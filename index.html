@@ -9,15 +9,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#fbfbf8;--sheet:#ffffff;--ink:#4a2c86;--ink-2:#efeaf8;--text:#22252b;--mute:#666b74;--rule:#e4e2dc;--grid:#dde7f1;
+  --paper:#fbfbf8;--sheet:#ffffff;--ink:#24467a;--ink-2:#e8eef7;--text:#22252b;--mute:#666b74;--rule:#e4e2dc;--grid:#dde7f1;
   --red:#c8261e;--red-2:#fdecea;--ok:#1d7a4c;--okbg:#e6f3ec;--hl:#fff2a8;--warnbg:#fff7d6;--warn:#7a5b00;
-  --c-read:#4a2c86;--c-listen:#1f6f80;--c-write:#a8620a;--c-speak:#2f5fc4;--c-vocab:#8a3a8f;--c-mix:#3b3f47;
+  --c-read:#24467a;--c-listen:#1f6f80;--c-write:#a8620a;--c-speak:#2f5fc4;--c-vocab:#8a3a8f;--c-mix:#3b3f47;
   --pen:"Caveat",cursive;
 }
 @media (prefers-color-scheme:dark){:root{
-  --paper:#141418;--sheet:#1b1b21;--ink:#b9a5f0;--ink-2:#262039;--text:#e8e6ee;--mute:#9a9aa6;--rule:#2d2d36;--grid:#20232c;
+  --paper:#141418;--sheet:#1b1b21;--ink:#8fb0e6;--ink-2:#1c2a40;--text:#e8e6ee;--mute:#9a9aa6;--rule:#2d2d36;--grid:#20232c;
   --red:#ff7b70;--red-2:#3a1d1b;--ok:#79d3a2;--okbg:#16281e;--hl:#4a4320;--warnbg:#2c2714;--warn:#e9c86a;
-  --c-read:#b9a5f0;--c-listen:#6cc3d3;--c-write:#e2a85a;--c-speak:#8fb0ff;--c-vocab:#e09ae6;--c-mix:#b5b8c0;}}
+  --c-read:#8fb0e6;--c-listen:#6cc3d3;--c-write:#e2a85a;--c-speak:#8fb0ff;--c-vocab:#e09ae6;--c-mix:#b5b8c0;}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
@@ -73,7 +73,7 @@ h1,h2,h3{font-weight:600;letter-spacing:0}h1{letter-spacing:-.01em}
 .btn.sm{padding:6px 12px;font-size:14px;border-radius:7px}
 .btn.okb{background:var(--ok);border-color:var(--ok)}.btn.badb{background:var(--red);border-color:var(--red)}
 .btn:disabled{opacity:.5;cursor:default}
-@media (prefers-color-scheme:dark){.btn:not(.ghost){color:#141418}}
+@media (prefers-color-scheme:dark){.btn:not(.ghost){color:#0b1220}}
 /* sections */
 .anchors{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 0}
 .anchors a{text-decoration:none;border:1px solid var(--rule);background:var(--sheet);color:var(--text);padding:6px 12px;border-radius:7px;font-weight:600;font-size:14px}
@@ -260,6 +260,74 @@ details.tpl>summary small{font-weight:500;color:var(--mute)}
 @media (max-width:980px){#home-steps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){#home-steps{grid-template-columns:1fr}}
 .tw table{font-variant-numeric:tabular-nums}
+/* ===== Trang chủ: tờ bài đã chấm, mục lục "Câu 1–5", phiếu điểm có thước ===== */
+:root{--accent:var(--ink);--accent-hover:#1f3a6b;--accent-soft:var(--ink-2);--mark:#c8261e;
+  --ul:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C40 3 80 10 120 6 S180 4 198 7' fill='none' stroke='%23c8261e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--accent-hover:#a9c3ee;--mark:#f07a6e;
+  --ul:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C40 3 80 10 120 6 S180 4 198 7' fill='none' stroke='%23f07a6e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}}
+.btn:not(.ghost):hover{background:var(--accent-hover);border-color:var(--accent-hover);filter:none}
+.logo i{color:var(--mark)}
+.mark-underline{position:relative;white-space:nowrap}
+.mark-underline::after{content:"";position:absolute;left:-2%;right:-2%;bottom:-.12em;height:.32em;background:var(--ul) no-repeat center/100% 100%;pointer-events:none}
+.hero h1 .mark-underline::after{animation:ul-draw .5s ease-out .2s both}
+@keyframes ul-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+/* tờ bài Viết đã chấm */
+.essay{margin:0;position:relative;background:var(--sheet);padding:14px 18px 12px 46px;transform:rotate(-1deg);border-radius:2px;
+  box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -12px rgba(0,0,0,.18)}
+.essay::before{content:"";position:absolute;top:0;bottom:0;left:32px;width:1.5px;background:var(--mark);opacity:.55}
+.essay-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:12px;color:var(--mute);margin-bottom:6px}
+.essay-score{flex:none;width:68px;height:64px;border:1.5px solid var(--mark);display:flex;align-items:center;justify-content:center}
+.essay-score .pen{font-family:var(--pen);font-size:44px;line-height:1;color:var(--mark)}
+.essay-body{margin:0;font-size:16px;line-height:28px;padding-top:12px;color:var(--text);
+  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,var(--grid) 27px,var(--grid) 28px);background-origin:content-box}
+.essay-body .es-err{position:relative}
+.ruler-you[hidden]{display:none}
+.essay-body .fix{position:absolute;left:50%;transform:translateX(-50%);top:-.95em;font-family:var(--pen);font-size:18px;line-height:1;color:var(--mark);white-space:nowrap;pointer-events:none}
+.essay-remark{margin:10px 0 0;font-family:var(--pen);font-size:22px;line-height:1.2;color:var(--mark);display:flex;gap:8px;align-items:flex-start}
+.essay-remark::before{content:"";flex:none;width:14px;height:14px;margin-top:6px;background:linear-gradient(135deg,transparent 45%,var(--mark) 45%,var(--mark) 57%,transparent 57%)}
+.essay-cap{margin-top:8px;text-align:right;font-size:12px;color:var(--mute)}
+.hero-stats{margin:16px 0 0;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.hero-stats b{color:var(--text);font-weight:600}
+@media (max-width:720px){.essay{transform:none}.essay-body{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+/* "Bài học hôm nay" + mục lục Câu 1–5 */
+.today-block{border:1px solid var(--rule);border-left:3px solid var(--accent);background:var(--sheet);border-radius:6px;padding:18px 20px;cursor:pointer;margin-bottom:8px}
+.today-block .lab{font-size:12px;color:var(--mute)}
+.today-block h3{font-size:20px;margin:2px 0 4px}
+.today-block p{margin:0;color:var(--mute);font-size:14px}
+.today-block .meta{margin-top:6px}
+.go-link{border:0;background:none;padding:10px 0;min-height:44px;font:inherit;font-weight:600;font-size:16px;color:var(--accent);cursor:pointer;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}
+.go-link:hover,.toc-row:hover .go-link,.today-block:hover .go-link{text-decoration:underline;text-underline-offset:3px}
+.toc{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.toc-row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;min-height:64px;padding:16px 4px;border-bottom:1px solid var(--rule);cursor:pointer}
+.toc-row:hover{background:var(--sheet)}
+.toc-n{display:flex;flex-direction:column;line-height:1;font-variant-numeric:tabular-nums}
+.toc-n small{font-size:12px;color:var(--mute);margin-bottom:4px}
+.toc-n b{font-size:28px;font-weight:600;color:var(--accent)}
+.toc-b h3{font-size:16px;font-weight:600;margin:0 0 2px}
+.toc-b p{margin:0;font-size:14px;color:var(--mute)}
+.toc-r{display:flex;align-items:center;gap:16px;justify-content:flex-end}
+.toc-m{font-size:14px;color:var(--mute);white-space:nowrap}
+@media (max-width:720px){.toc-row{grid-template-columns:52px 1fr;align-items:start}.toc-r{grid-column:2;justify-content:space-between}}
+/* phiếu điểm: thước 0–10 */
+.ruler{position:relative;margin:8px 0 22px;padding-top:30px}
+.ruler-row{display:grid;grid-template-columns:40fr 20fr 25fr 15fr}
+.ruler-lab{font-size:12px;font-weight:600;padding:0 4px 6px;line-height:1.3}
+.ruler-lab.dim{color:var(--mute);font-weight:400}
+.ruler-bar{height:12px;border-radius:6px;overflow:hidden}
+.ruler-bar span:nth-child(1){background:var(--paper);box-shadow:inset 0 0 0 1px var(--rule);border-radius:6px 0 0 6px}
+.ruler-bar span:nth-child(2){background:var(--accent-soft)}
+.ruler-bar span:nth-child(3){background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.ruler-bar span:nth-child(4){background:color-mix(in srgb,var(--accent) 45%,transparent)}
+.ruler-ticks{position:relative;height:20px;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ruler-ticks span{position:absolute;top:4px;transform:translateX(-50%)}
+.ruler-ticks span:first-child{transform:none}.ruler-ticks span:last-child{transform:translateX(-100%)}
+.ruler-toeic{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ruler-toeic div{padding:0 4px}
+.ruler-you{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--mark);pointer-events:none}
+.ruler-you .pen{font-family:var(--pen);font-size:18px;line-height:1;white-space:nowrap}
+.ruler-you svg{width:14px;height:18px;margin-top:-2px}
+.ruler+.tw table{font-size:14px}
+@media (max-width:720px){.ruler-toeic{display:none}}
 </style>
 </head>
 <body>
@@ -293,31 +361,40 @@ details.tpl>summary small{font-weight:500;color:var(--mute)}
 <div class="view on" id="v-home">
   <div class="hero"><div class="wrap hero-grid">
     <div>
-      <h1>Tự ôn VSTEP B1–B2 đủ 4 kỹ năng, rồi lên TOEIC</h1>
+      <h1>Tự ôn VSTEP B1–B2 <span class="mark-underline">đủ 4 kỹ năng</span>, rồi lên TOEIC</h1>
       <p class="lead">Mỗi lần bấm là một đề mới, làm trong phòng thi có bấm giờ như thi trên máy. Bài Viết và Nói được chấm theo tiêu chí VSTEP, chỉ ra từng lỗi và có bài mẫu.</p>
       <div class="btns">
         <button class="btn" data-go="today">Học bài hôm nay</button>
         <button class="btn ghost" id="h-quick">Thi thử nhanh 15 phút</button>
       </div>
     </div>
-    <div class="sheet" aria-label="Kết quả của bạn">
-      <div class="boxes">
-        <div class="box score"><span class="cap">Điểm</span><span class="pen" id="st-avg">?</span></div>
-        <div class="box remark"><span class="cap">Lời phê</span><span class="pen" id="st-remark">Chưa có bài nào. Làm thi thử nhanh để biết mình đang ở đâu.</span></div>
-      </div>
-      <dl><div><dt>Bài đã làm</dt><dd id="st-n">0</dd></div><div><dt>Thẻ từ cần ôn</dt><dd id="st-due">0</dd></div><div><dt>Lộ trình</dt><dd id="st-road">0%</dd></div></dl>
+    <div class="hero-side">
+      <figure class="essay" id="es">
+        <div class="essay-top"><span id="es-k">Writing · Task 1 · Thư cho bạn</span><span class="essay-score" aria-label="Điểm"><span class="pen" id="st-avg">6,5</span></span></div>
+        <p class="essay-body" id="es-body"></p>
+        <p class="essay-remark" id="st-remark">Ý rõ, đủ phần. Chú ý thì quá khứ.</p>
+        <figcaption class="essay-cap" id="es-cap">Ví dụ bài đã chấm</figcaption>
+      </figure>
+      <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b> · Lộ trình <b id="st-road">0%</b></p>
     </div>
   </div></div>
   <div class="wrap">
     <div class="sec">
-      <h2>Bắt đầu từ đâu?</h2>
+      <h2>Bắt đầu <span class="mark-underline">từ đâu</span>?</h2>
       <p>Gợi ý cho người đã chắc từ vựng B1 và nhắm bậc 4 (B2).</p>
-      <div class="grid" id="home-steps"></div>
+      <div id="home-steps"></div>
     </div>
     <div class="sec">
       <h2>Cách tính điểm VSTEP</h2>
       <div class="panel">
-        <p style="margin-top:0">Mỗi kỹ năng chấm thang 10 → lấy trung bình 4 kỹ năng → làm tròn đến 0,5.</p>
+        <p style="margin-top:0">Mỗi kỹ năng chấm thang 10 → lấy trung bình 4 kỹ năng → <span class="mark-underline">làm tròn đến 0,5</span>.</p>
+        <div class="ruler" aria-hidden="true">
+          <div class="ruler-row"><div class="ruler-lab dim">Không cấp</div><div class="ruler-lab">Bậc 3 · B1</div><div class="ruler-lab">Bậc 4 · B2</div><div class="ruler-lab">Bậc 5 · C1</div></div>
+          <div class="ruler-row ruler-bar"><span></span><span></span><span></span><span></span></div>
+          <div class="ruler-ticks"><span style="left:0">0</span><span style="left:20%">2</span><span style="left:40%">4</span><span style="left:60%">6</span><span style="left:80%">8</span><span style="left:100%">10</span></div>
+          <div class="ruler-row ruler-toeic"><div>—</div><div>L275 · R275 · S120 · W120</div><div>L400 · R385 · S160 · W150</div><div>L490 · R455 · S180 · W180</div></div>
+          <div class="ruler-you" id="ruler-you" hidden><span class="pen" id="ruler-you-t"></span><svg viewBox="0 0 14 18" aria-hidden="true"><path d="M3 10 L6.5 15 L12 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
         <div class="tw"><table>
           <tr><th>Điểm TB</th><th>Bậc</th><th>TOEIC tương ứng (tối thiểu từng phần)</th></tr>
           <tr><td>&lt; 4,0</td><td>Không cấp chứng chỉ</td><td>—</td></tr>
@@ -616,7 +693,7 @@ details.tpl>summary small{font-weight:500;color:var(--mute)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const STANDALONE=true;
-const BUILD='1796816149';
+const BUILD='1796876916';
 /* bản web: có bản mới thì tự tải lại (điện thoại khó bấm Ctrl+F5) */
 let bootT=Date.now();
 function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)||BUILD.startsWith('__'))return;
@@ -1873,22 +1950,51 @@ $('#toeic-cards').innerHTML=TOEIC.map(t=>tcard({...t,act:'toeic:'+t.id})).join('
 function renderHome(){
   const m={l:'VSTEP Nghe',r:'VSTEP Đọc',w:'VSTEP Viết',s:'VSTEP Nói'};const v=Object.values(m).map(k=>state.last[k]);
   const names=['Nghe','Đọc','Viết','Nói'],have=v.filter(x=>x!=null);
-  $('#st-avg').textContent=v.every(x=>x!=null)?round05(v.reduce((a,b)=>a+b,0)/4).toFixed(1):have.length?'…':'?';
-  let rm='Chưa có bài nào. Làm thi thử nhanh để biết mình đang ở đâu.';
-  if(have.length&&have.length<4)rm='Còn thiếu điểm '+names.filter((n,i)=>v[i]==null).join(', ')+'. Làm nốt để có điểm tổng.';
-  if(have.length===4){const avg=round05(v.reduce((a,b)=>a+b,0)/4),lo=v.indexOf(Math.min(...v));rm=(avg>=6?'Đã chạm bậc 4. ':avg>=4?'Đạt bậc 3. ':'Cố lên! ')+names[lo]+' đang yếu nhất ('+v[lo]+'), tập trung vào đó.';}
-  $('#st-remark').textContent=rm;
+  renderHeroSheet();renderRulerYou(v);
   $('#st-n').textContent=state.hist.length;$('#st-due').textContent=dueList().length;
   $('#st-road').textContent=Math.round(Object.values(state.road).filter(Boolean).length/ROAD.length*100)+'%';
-  $('#home-steps').innerHTML=[
-    {feat:1,c:'read',lab:'Mỗi ngày',title:'Bài học hôm nay',desc:'Kiểm tra bài cũ, từ mới, 1 bài ngữ pháp, 1 bài kỹ năng và ôn thẻ, theo đúng trình độ của bạn.',tags:[['30–45 phút'],['Theo trình độ','o']],act:'step:today',go:'Học ngay'},
-    {c:'mix',lab:'Bước 1',title:'Thi thử nhanh',desc:'15 phút để biết mình đang ở đâu, rồi làm thêm 1 bài Viết và 1 bài Nói.',tags:[['15 phút']],act:'quick:',go:'Bắt đầu'},
-    {c:'vocab',lab:'Bước 2',title:'Từ vựng B2 → C1',desc:'Bạn đã chắc B1: tạo bộ từ B2 theo chủ đề VSTEP, ôn 15–20 phút mỗi ngày.',tags:[['Thẻ nhớ','o']],act:'step:vocab',go:'Mở Từ vựng'},
-    {c:'write',lab:'Bước 3',title:'Writing & Speaking',desc:'Hai kỹ năng tăng điểm nhanh nhất. 2 bài Viết/tuần, 1 đề Nói/ngày.',tags:[['AI chấm','g']],act:'step:practice',go:'Luyện ngay'},
-    {c:'speak',lab:'Bước 4',title:'Template & dàn ý',desc:'Khung thư, luận, 3 phần Nói, mẹo Nghe–Đọc và ý tưởng cho 10 chủ đề hay ra.',tags:[['Template','o'],['Dàn ý AI','g']],act:'step:tips',go:'Xem bí kíp'},
-    {c:'read',lab:'Bước 5',title:'Kho đề chính thức',desc:'Tải đề mẫu VSTEP, ETS rồi nạp vào web để làm như phòng thi.',tags:[['PDF']],act:'step:bank',go:'Mở Kho đề'},
-  ].map(tcard).join('');
+  const steps=[
+    {title:'Thi thử nhanh',desc:'15 phút để biết mình đang ở đâu, rồi làm thêm 1 bài Viết và 1 bài Nói.',meta:'15 phút',act:'quick:',go:'Bắt đầu'},
+    {title:'Từ vựng B2 → C1',desc:'Bạn đã chắc B1: tạo bộ từ B2 theo chủ đề VSTEP, ôn 15–20 phút mỗi ngày.',meta:'thẻ nhớ',act:'step:vocab',go:'Mở Từ vựng'},
+    {title:'Writing & Speaking',desc:'Hai kỹ năng tăng điểm nhanh nhất. 2 bài Viết/tuần, 1 đề Nói/ngày.',meta:'AI chấm',act:'step:practice',go:'Luyện ngay'},
+    {title:'Template & dàn ý',desc:'Khung thư, luận, 3 phần Nói, mẹo Nghe–Đọc và ý tưởng cho 10 chủ đề hay ra.',meta:'template',act:'step:tips',go:'Xem bí kíp'},
+    {title:'Kho đề chính thức',desc:'Tải đề mẫu VSTEP, ETS rồi nạp vào web để làm như phòng thi.',meta:'PDF',act:'step:bank',go:'Mở Kho đề'}];
+  $('#home-steps').innerHTML=`<div class="today-block" data-act="step:today"><div class="lab">Mỗi ngày</div><h3>Bài học hôm nay</h3>
+      <p>Kiểm tra bài cũ, từ mới, 1 bài ngữ pháp, 1 bài kỹ năng và ôn thẻ, theo đúng trình độ của bạn.</p><p class="meta">30–45 phút · theo trình độ của bạn</p>
+      <button class="go-link" data-act="step:today">Học ngay →</button></div>
+    <ol class="toc">${steps.map((o,i)=>`<li class="toc-row" data-act="${o.act}"><span class="toc-n"><small>Câu</small><b>${i+1}</b></span>
+      <div class="toc-b"><h3>${esc(o.title)}</h3><p>${esc(o.desc)}</p></div>
+      <div class="toc-r"><span class="toc-m">${esc(o.meta)}</span><button class="go-link" data-act="${o.act}">${esc(o.go)} →</button></div></li>`).join('')}</ol>`;
 }
+const viNum=x=>{const n=+x;return isFinite(n)?n.toFixed(1).replace('.',','):String(x);};
+/* tờ bài Viết ở hero: bài Viết đã chấm gần nhất, chưa có thì bài mẫu (có nhãn "Ví dụ bài đã chấm") */
+const ES_SAMPLE={k:'Writing · Task 1 · Thư cho bạn',text:'Dear Lan, I am writing to tell you about my trip. Last week I go to Da Lat with my family. The weather was very cold and beautiful, and we visit many famous places…',
+  errs:[['go','went'],['cold and','cool but'],['visit','visited']],score:'6,5',remark:'Ý rõ, đủ phần. Chú ý thì quá khứ.',cap:'Ví dụ bài đã chấm'};
+function essayHTML(text,errs){const hits=[];
+  for(const [o,c] of errs){if(hits.length>=3)break;const re=new RegExp('(^|[^\\p{L}])('+o.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\p{L}])','u'),m=re.exec(text);if(!m)continue;
+    const at=m.index+m[1].length,end=at+o.length;if(hits.some(x=>at<x.end&&end>x.at))continue;hits.push({at,end,o,c});}
+  hits.sort((a,b)=>a.at-b.at);let h='',p=0;
+  for(const x of hits){h+=esc(text.slice(p,x.at))+`<span class="es-err"><span class="fix" aria-hidden="true">${esc(x.c)}</span><span class="mark-underline">${esc(x.o)}</span></span>`;p=x.end;}
+  return h+esc(text.slice(p));}
+function renderEssay(o){$('#es-k').textContent=o.k;$('#st-avg').textContent=o.score;$('#st-remark').textContent=o.remark;$('#es-cap').textContent=o.cap;$('#es-body').innerHTML=essayHTML(o.text,o.errs);
+  $('#es').setAttribute('aria-label',o.cap+': điểm '+o.score+'. Lời phê: '+o.remark);}
+async function renderHeroSheet(){
+  if(!$('#es-body'))return;renderEssay(ES_SAMPLE);
+  try{const a=(P().atts||[]).find(x=>x.kind==='write');if(!a)return;const d=await getDoc('att_'+a.id);if(!d||!d.answer||!d.grade)return;
+    let text=String(d.answer).replace(/\s+/g,' ').trim();if(text.length>230){text=text.slice(0,230).replace(/\s+\S*$/,'')+'…';}
+    const errs=(d.grade.errors||[]).filter(e=>e&&e.original&&e.correction&&text.includes(e.original)).map(e=>[e.original,e.correction]);
+    const sent=t=>{t=String(t||'').trim();const m=t.match(/^.{8,90}?[.!?](\s|$)/);return m?m[0].trim():t.slice(0,90);};
+    const remark=[sent(d.grade.strengths_vi),sent((d.grade.improve_vi||[])[0])].filter(Boolean).join(' ').slice(0,140)||'Đã chấm.';
+    const score=d.grade.overall!=null&&isFinite(+d.grade.overall)?viNum(d.grade.overall):(a.score||'').replace(/\/10$/,'').replace('.',',');
+    renderEssay({k:'Writing · '+String(a.title||'').replace(/^VSTEP\s*/,'').slice(0,48),text,errs,score:score||'—',remark,cap:'Bài gần nhất · '+new Date(a.t).toLocaleDateString('vi-VN')});
+  }catch(e){}
+}
+/* dấu tick "bạn: x,x" trên thước: điểm 4 kỹ năng nếu đủ, không thì điểm thi thử nhanh gần nhất */
+function renderRulerYou(v){const el=$('#ruler-you');if(!el)return;let sc=null;
+  if(v&&v.every(x=>x!=null))sc=round05(v.reduce((a,b)=>a+b,0)/4);
+  else{const h=(state.hist||[]).find(x=>x.skill==='Thi thử nhanh'&&isFinite(+x.score));if(h)sc=+h.score;}
+  if(sc==null){el.hidden=true;return;}sc=Math.max(0,Math.min(10,sc));
+  el.hidden=false;el.style.left=(sc*10)+'%';$('#ruler-you-t').textContent='bạn: '+viNum(sc);}
 
 /* =================== ROADMAP / SCORE =================== */
 const ROAD=[['Tuần 1','Hỏi Phòng Đào tạo: khóa mình cần bậc 3 hay bậc 4'],['Tuần 1','Thi thử đủ 4 kỹ năng để biết điểm hiện tại'],
