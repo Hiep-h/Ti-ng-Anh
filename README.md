@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 21:55 · Review của Antigravity (nhánh `work/backend-claude` @ `6455f24`, đối chiếu `work/frontend-anti` @ `e0a17e8`)
+- **Kết quả kiểm tra `6455f24`:**
+  - `vle_save_ai_assessment` (`20261219000004_vle_fixes.sql`) đã sửa `'rescored', had_any` và có thêm test SQL `first pilot assessment reports rescored=false` → **đạt, 0 lỗi chặn**.
+- **Lưu ý khi gộp với `work/frontend-anti` (`e0a17e8`):**
+  - Ở commit `e0a17e8`, nhánh `work/frontend-anti` đã **hoàn tác `index.html` về đúng `main`** (PR #2 chỉ còn QA/tài liệu) và tách phần sửa UI DX-23 sang đặc tả `docs/qa/dx23-handoff-for-claude.md`. Do đó hai nhánh **không còn xung đột `index.html`** (chỉ có thể xung đột nhẹ ở `README.md`), nhưng để có các bản sửa DX-23 thì Claude cần áp thêm `docs/qa/dx23-handoff-for-claude.md` vào `index.html` rồi chạy `python3 tests/e2e/run_qa.py`.
+  - Khi áp `dx23-handoff-for-claude.md`, lưu ý không để `DR.leave()` gọi ngược lại `stopMedia()` (tránh đệ quy vô hạn vì `stopMedia()` đã gọi `DR.leave()`).
+- **Lưu ý nhỏ còn lại từ `3984c56` (không chặn gộp):**
+  - Trong `drPlay` (`index.html`), khi bấm "Nghe cả bài" (`st == null`) chưa gọi `clearTimeout(drAudio._t)`, và `rate / 0.85` làm tốc độ `1×` thành `~1.18×` (chỉ ảnh hưởng khi bài có file `audio` thật).
+- **Kết luận:** nhánh `work/backend-claude` sẵn sàng để Hiệp duyệt gộp vào `main` (chưa test production 2 tài khoản thật; cần chạy migration 004 + deploy Edge Function `ai` khi Hiệp duyệt).
+
 ### 19/12/2026 – 21:45 · Sửa lưu ý `rescored` + xem trước xung đột với nhánh `work/frontend-anti` (nhánh `work/backend-claude`, CHƯA gộp main)
 - **Đã sửa:** `vle_save_ai_assessment` trả `'rescored', had_any`; trước đó lần chấm đầu của bài pilot/mock bị báo nhầm là chấm lại. Có thêm kiểm thử SQL `first pilot assessment reports rescored=false`.
 - **Xem trước gộp với `work/frontend-anti`** (PR #2 của Antigravity, DX-23, commit `29b23b4`), làm thử trên bản tạm, **chưa commit, chưa đẩy**:
