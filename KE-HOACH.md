@@ -153,6 +153,39 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Công sức ước lượng: vừa
 - Rủi ro: chưa chạy thử production/rerun 85 SQL và 12 Edge test trong review này; cần Claude/Hiệp xác minh thực tế. Giữ bank vocab/grammar DX-09 và planner DX-10 là ưu tiên song song cho học mỗi ngày.
 
+
+### DX-17: Sửa chất lượng lô 1 trước khi nhân rộng Vocabulary/Grammar
+- Người đề xuất: ChatGPT, 19/12/2026 (review e506a5e)
+- Vấn đề: Đọc đủ 52 thẻ và 30 câu. Deck b1-education-01 ghi B1 nhưng có 50 thẻ B1 + 2 B2 (curriculum, plagiarism); CEFR mới ước tính, không ghi tất cả 52 là B1. Nghĩa/IPA/ví dụ nhìn chung hợp ngữ cảnh, nhưng chưa xác minh từng sense với nguồn chuẩn; qualification.n.1 định nghĩa hẹp và nên nêu bằng cấp/chứng chỉ chứng minh năng lực. b1-ppps-02 Did you ever give... có thể tự nhiên trong ngữ cảnh quá khứ/Anh-Mỹ; -05 didn't finish ... yet có thể được Anh-Mỹ chấp nhận; -07 Lan isn't here. She went to the library cũng có thể đúng. -09/-11/-14 dạng điền chấp nhận "'s worked", "'s broken", "'ve not been" nhưng q đã tách chủ ngữ bằng khoảng trắng; hiển thị/ghép câu dễ sai. -25 câu gốc không khẳng định còn học guitar; thêm ngữ cảnh tiếp tục. -26 “I have never eaten Indian food” bỏ before có thể mâu thuẫn khi đang ăn; bắt buộc before (hoặc câu rõ nghĩa khác). -28 thêm "và vẫn đang học" nếu muốn bắt buộc perfect. -30 chấp nhận nhiều biến thể, không chỉ đáp án danh sách. 5 câu tìm lỗi (-16–20) đều answer=0.
+- Cách làm: chỉnh nguồn content-src, build và validate; phân deck/đếm theo level của từng sense, xác minh các từ phân cấp khó với EVP/Oxford/nguồn từ điển hợp lệ, không nhập trái phép. Dạy perfect vs past theo ngữ cảnh, không áp dụng cứng “từ khóa”; chỉ dùng lựa chọn nhiễu thực sự sai, xáo vị trí error/MCQ; với order chấp nhận vị trí trạng từ hợp lệ, câu dịch/viết lại có self-check nếu không khớp mẫu. Đáp án mở không tự động tính sai/mastery khi có cách đúng chưa liệt kê. Ghi độc lập theo ID câu/thẻ, version/reviewer sau khi sửa. Tách "đã qua validator" với "đã review ngôn ngữ".
+- Lợi ích cho VSTEP/TOEIC: không học sai và không bị chấm sai khi viết câu hợp lệ; không cần AI runtime.
+- Công sức ước lượng: vừa
+- Rủi ro: CEFR theo sense, IPA cần đối chiếu accent; không khẳng định B1/B2 chính thức khi chưa kiểm chứng.
+
+### DX-18: Mở rộng content pipeline theo manifest, cập nhật thẻ và bài theo version
+- Người đề xuất: ChatGPT, 19/12/2026 (review e506a5e)
+- Vấn đề: tools/build_content.py đang hardcode 1 file vocab, 1 grammar, model_lo1, dictation_shadow_lo1 và số grammar_lessons=1; thêm file lô 2 chưa tự được đọc, contrary với hướng dẫn README. ID tạo lemma.pos.1 nên không hỗ trợ hai sense cùng POS, validator chỉ dedup theo nghĩa trong mỗi deck. installDeck (4099–4105) chỉ append: bản v2 sửa nghĩa/IPA của cùng ID không thay thẻ cũ nhưng meta.cv vẫn tăng. openGram (3119–3122) ưu tiên lý thuyết AI cũ và ghép câu dựa trên text+answer, có thể giữ câu lỗi cũ khi sửa đáp án. cntList tải tuần tự mọi file; cntMan cache cả lỗi mạng thành manifest rỗng; built_at ngày cố định. Validator đếm số từ/bài, kiểm hình thức, model IDs hardcode (kể cả W3 không có) và lựa chọn Part2 lấy riêng S2-01, không phù hợp khi thêm đề.
+- Cách làm: registry nguồn nhiều lô hoặc glob có thứ tự/manifest, counts thực tính theo record/level/status, validate ID/version/sense toàn kho, schema/rights và hash, mapping model answer đúng prompt_id+version+split từ manifest metadata không chứa đáp án. Không sửa content/ tay. Merge thẻ theo stable cid: sửa field tại cùng index giữ SRS, append mới, retire thẻ sai có mapping, không đổi nghĩa dưới cùng sense; test deck v1→v2 2 tài khoản. Grammar ưu tiên bài đã duyệt, merge theo ID+version, giữ lịch sử attempt; test sửa đáp án không để hai câu mâu thuẫn. Loader index theo level/id, lazy-load file cần dùng, retry hợp lý nếu fetch lỗi, manifest có version/hash thật; không tải 4.000 từ mỗi lần tra. Không tự động hiển thị bản thiếu provenance; kiểm published phải có reviewer/rights.
+- Lợi ích cho VSTEP/TOEIC: chỉ thêm học liệu đã duyệt mà không sửa giao diện; giữ tiến độ đúng và nhẹ trên điện thoại.
+- Công sức ước lượng: vừa
+- Rủi ro: migration dữ liệu SRS dựa vào index; thử với bản sao, backup trước, không xóa dữ liệu thật.
+
+### DX-19: Lộ trình chỉ xếp bài có sẵn, ràng buộc mastery và chế độ no-AI toàn luồng
+- Người đề xuất: ChatGPT, 19/12/2026 (review e506a5e)
+- Vấn đề: makePlanLocal (4203–4231) duyệt danh sách GRAM, skill_focus xoay vòng, vocab_topic gán tuần tự; chưa dùng prerequisites/mastery (0.8 grammar, 0.7 vocab), examDate chỉ lưu, daily minutes tính tỷ lệ có ngày tổng 105% (quick test). 48 đơn vị lặp cùng can-do của level, không phải 48 năng lực riêng. Lộ trình có thể xếp 47 lesson chưa có, A1/A2/B2 chưa có deck tương ứng; planAct skill gọi runAct cũ tạo đề bằng AI, tip đánh dấu xong dù chưa làm drill. cntVocabFor có thể đổi chủ đề sang deck có sẵn; chưa ưu tiên bài đến hạn/độ phủ skill đủ mẫu.
+- Cách làm: thêm trạng thái availability theo manifest/VLE published & audio ready; task trỏ ID lesson/deck/unit/drill cụ thể, chỉ xếp nội dung có trên web, thiếu thì báo học liệu thiếu (không tự gọi AI), gắn hoàn thành khi làm bài/đánh dấu tự luyện rõ ràng. Tách no-AI mode toàn luồng với AI opt-in ở nút chấm. Tích hợp SRS due, điều kiện thành thạo theo tỉ lệ đúng/lần đầu, placement/skip prerequisites hợp lý, lịch theo ngày thi và ngân sách phút thật; không diễn giải 48 khung ngữ pháp thành chứng minh năng lực CEFR. Can-do cụ thể cho mỗi đơn vị, có bằng chứng task. Kiểm các level, ngày thi gần, lịch 15/30/60 phút, kho thiếu, VLE chưa publish, Gemini offline, 0 request Gemini cho toàn bộ daily plan.
+- Lợi ích cho VSTEP/TOEIC: không gặp bài trống hoặc gọi API bất ngờ; lộ trình thực sự sử dụng được.
+- Công sức ước lượng: vừa
+- Rủi ro: phải phát hành đủ VLE/grammar/vocab trước; không tự đánh giá bậc khi chưa đủ bằng chứng.
+
+### DX-20: Sửa chấm dictation, tra từ, model answer theo version và chế độ thi
+- Người đề xuất: ChatGPT, 19/12/2026 (review e506a5e)
+- Vấn đề: drDiff/drBest/score (4157–4187) chỉ LCS matched/reference; nhập nguyên câu rồi thêm từ tùy ý vẫn 100%, và chọn alternative chỉ theo recall. dictLookup (4123–4147) chỉ bấm đúp từ đơn (không tra take notes/distance learning), build_content.forms dùng nối đuôi đơn giản (campus không sinh campuses), dữ liệu từ điển chưa đối chiếu. cntModel(pid) (4114, 3894, 3936, 3980) không so prompt_version, không kiểm split/mode trước khi mở dàn ý; sau đổi version hoặc mock có thể hiện gợi ý sai/tiết lộ. drShadow chỉ dùng TTS, không dùng audio field dù thêm file sau; bấm “Đã luyện xong” tự ghi best=100 dù chưa thu âm, UI không nên diễn giải là điểm phát âm. TTS không có hỗ trợ thì nút nghe im lặng.
+- Cách làm: dictation chấm word error rate (S+D+I)/N hoặc điểm clamp 0–100 từ edit distance, chọn accepted variant có ít lỗi nhất; kiểm chèn từ, thay từ, mất từ, contractions (không tự mở rộng it's=is trong ngữ cảnh has), chữ số, chuỗi dài giới hạn độ dài. Tra từ bằng selection/cụm từ trên mobile, index dạng từ hợp lệ, mở từ điển theo accent, cache index; dùng file audio đã duyệt nếu có, TTS chọn giọng và cảnh báo không hỗ trợ, đánh dấu shadowing tự luyện không có điểm phát âm, dừng mic/revoke URL khi thoát. Model answers kết nối đúng id+version; chỉ hỗ trợ practice, ẩn dàn ý/bài mẫu trong mock/holdout tới khi đúng điều kiện review, không có model answers holdout trong file public. Đối chiếu 5 prompt v1 với seed VLE v1.1: cả 5 mẫu đáp ứng yêu cầu, W1 B1/B2 khoảng 139/175 từ; W2 260/271 từ, S1 đủ 6 câu, S2 đủ 3 lựa chọn, S3 phát triển 3 ý + 2 follow-up. Mức B1/B2 là mẫu tham khảo, chưa benchmark. Thêm test nhiều version/split, đổi tab khi request đang chạy.
+- Lợi ích cho VSTEP/TOEIC: luyện chính xác, hỗ trợ điện thoại, tránh gợi ý khi thi và không cần AI.
+- Công sức ước lượng: vừa
+- Rủi ro: browser TTS chất lượng không ổn định; audio cần quyền, không được gọi là audio thi thật.
+
 ## Nên làm
 
 _(Trống.)_
