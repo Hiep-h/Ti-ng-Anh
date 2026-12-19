@@ -1,0 +1,6 @@
+# Dữ liệu có đáp án / nguồn tham chiếu: KHÔNG đưa lên repo công khai (web phát cả thư mục này)
+*vle_seed*.sql
+units.json
+units.private.json
+reference/
+.env

@@ -140,4 +140,5 @@ _(Trống.)_
 - Lưu mọi lần làm bài và nháp bài đang làm dở.
 - Tài liệu tải lên làm chuẩn cho đề.
 - Người dùng tự dán key Gemini.
+- Ngân hàng đề VSTEP Learning Engine v1.1: 43 bài nháp, kho tham chiếu, chấm ở máy chủ, duyệt đề, tiến độ, ôn lỗi (xem docs/VLE.md; còn thiếu audio bài nghe và đề thi thử).
 - Thiết kế lại trang chủ (tờ bài đã chấm, mục lục hôm nay, thước điểm).

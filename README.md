@@ -25,12 +25,16 @@ Trong `index.html` chỉ có Project URL và publishable key (`sb_publishable_�
 - **Tài liệu chuẩn:** tài liệu người dùng tải lên được dùng làm chuẩn cho đề và bài tập của cả web.
 - **Nhóm:** tạo/nhập mã nhóm để dùng chung kho đề.
 - **Cập nhật:** có bản mới thì hiện thanh thông báo, không tự tải lại giữa lúc đang làm bài.
+- **Ngân hàng đề** (Thêm → Ngân hàng đề): đề tự soạn qua duyệt draft → phản biện → thử nghiệm → xuất bản; chấm trắc nghiệm ở máy chủ, AI chấm Viết/Nói theo rubric, lịch sử, ôn lỗi lặp lại, tiến độ theo dạng câu. Chi tiết: [docs/VLE.md](docs/VLE.md).
 
 ## Thư mục
 
 ```
 index.html                       toàn bộ web (bản đã build)
-supabase/functions/ai/index.ts   Edge Function gọi Gemini
+supabase/functions/ai/index.ts   Edge Function gọi Gemini (và chấm Viết/Nói của ngân hàng đề)
+supabase/migrations/             SQL ngân hàng đề (bảng vle_*, hàm chấm, quyền)
+supabase/tests/                  kiểm thử SQL và script gỡ (chỉ chạy ở staging)
+docs/VLE.md                      tài liệu ngân hàng đề
 README.md                        file này
 AGENTS.md                        quy tắc cho trợ lý AI (Codex/ChatGPT, Antigravity, Claude)
 KE-HOACH.md                      nơi đề xuất và phản biện kế hoạch phát triển

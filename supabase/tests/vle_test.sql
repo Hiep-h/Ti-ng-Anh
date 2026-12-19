@@ -1,0 +1,175 @@
+-- Kiểm thử VLE trên staging. Chạy bằng postgres; tự đổi vai anon / authenticated / service_role.
+\set ON_ERROR_STOP 1
+\set QUIET 1
+create or replace function pg_temp.ok(c boolean, name text) returns text language plpgsql as $$
+begin if c is not true then raise exception 'FAIL: %', name; end if; return 'PASS ' || name; end $$;
+create or replace function public.t_err(q text) returns text language plpgsql as $$
+begin execute q; return 'NO_ERROR'; exception when others then return sqlerrm; end $$;
+grant execute on function public.t_err(text) to anon, authenticated, service_role;
+
+insert into auth.users values ('00000000-0000-0000-0000-00000000000a','a@test'),('00000000-0000-0000-0000-00000000000b','b@test'),
+  ('00000000-0000-0000-0000-0000000000ad','admin@test');
+insert into vle_admins values ('00000000-0000-0000-0000-0000000000ad');
+
+-- 1. Ẩn danh bị chặn
+set role anon;
+select pg_temp.ok(t_err('select vle_list_units()') ~ 'permission denied', 'anon cannot call list');
+select pg_temp.ok(t_err('select count(*) from vle_units') ~ 'permission denied', 'anon cannot read units');
+select pg_temp.ok(t_err('select count(*) from vle_unit_private') ~ 'permission denied', 'anon cannot read private');
+reset role;
+
+-- 2. Người dùng thường: không thấy đáp án, không thấy draft
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(t_err('select count(*) from vle_unit_private') ~ 'permission denied', 'user cannot read private keys');
+select pg_temp.ok(t_err('select count(*) from vle_reference_records') ~ 'permission denied', 'user cannot read reference');
+select pg_temp.ok((select count(*) from vle_units) = 0, 'drafts hidden from direct select');
+select pg_temp.ok(jsonb_array_length(vle_list_units()) = 0, 'drafts hidden from list');
+select pg_temp.ok(vle_list_units(p_admin => true) = '[]'::jsonb, 'non-admin cannot ask for drafts');
+select pg_temp.ok(t_err($$select vle_start_attempt('R001',1,'practice','idem-a-0001')$$) ~ 'unit_not_available', 'cannot start draft');
+select pg_temp.ok(t_err($$select vle_admin_set_status('R001',1,'reviewed')$$) ~ 'admin_only', 'user cannot publish');
+select pg_temp.ok(t_err($$select vle_admin_unit('R001',1)$$) ~ 'admin_only', 'user cannot open editor view');
+select pg_temp.ok(t_err($$select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000a', gen_random_uuid(), '{}', 'x')$$) ~ 'permission denied', 'user cannot write AI scores');
+reset role;
+
+-- 3. Quản trị duyệt đề
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000ad';
+select pg_temp.ok(jsonb_array_length(vle_list_units(p_admin => true)) = 43, 'admin sees 43 drafts');
+select pg_temp.ok(vle_admin_unit('R001',1)->'private'->'questions'->0 ? 'answer', 'admin editor view has key');
+select pg_temp.ok(t_err($$select vle_admin_set_status('R001',1,'published')$$) ~ 'bad_transition', 'cannot skip review steps');
+select vle_admin_set_status(i,1,s,'duyệt thử') from (values ('R001'),('R002'),('W1-01'),('S1-01')) u(i), (values (1,'reviewed'),(2,'pilot'),(3,'published')) v(o,s) order by i,o;
+select pg_temp.ok(t_err($$select vle_admin_set_status('L1-01',1,'reviewed')$$) = 'NO_ERROR', 'listening can be reviewed');
+select pg_temp.ok(t_err($$select vle_admin_set_status('L1-01',1,'pilot')$$) ~ 'audio_missing', 'listening without audio cannot go to pilot');
+select pg_temp.ok(jsonb_array_length(vle_admin_reference('speaking')) > 0, 'admin reference topics');
+reset role;
+select pg_temp.ok((select count(*) from vle_unit_reviews) = 13, 'review log written');
+
+-- 4. Làm bài Reading: bắt đầu, idempotent, không lộ đáp án
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(jsonb_array_length(vle_list_units()) = 4, 'user sees 4 published');
+select vle_start_attempt('R001',1,'practice','idem-a-0001') as s1 \gset
+select pg_temp.ok((:'s1'::jsonb->>'resumed')::boolean = false, 'start new attempt');
+select pg_temp.ok(position('"answer"' in :'s1') = 0 and position('evidence' in :'s1') = 0 and position('explain_vi' in :'s1') = 0, 'start payload has no keys');
+select (:'s1'::jsonb->>'attempt_id') as att1 \gset
+select pg_temp.ok((vle_start_attempt('R001',1,'practice','idem-a-0001')->>'attempt_id') = :'att1', 'same idempotency key returns same attempt');
+select pg_temp.ok(t_err($$select vle_start_attempt('R001',1,'mock','idem-a-0002')$$) ~ 'mode_split_mismatch', 'practice unit not as mock');
+select pg_temp.ok(t_err(format('select vle_attempt_review(%L)', :'att1')) ~ 'not_submitted', 'no review before submit');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R001-1","selected_index":4}]')$$, :'att1')) ~ 'bad_option', 'option 4 rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R001-1","selected_index":1.5}]')$$, :'att1')) ~ 'bad_option', 'option 1.5 rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R001-1","selected_index":"1"}]')$$, :'att1')) ~ 'bad_option', 'string option rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R002-1","selected_index":1}]')$$, :'att1')) ~ 'unknown_question', 'question of other unit rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R001-1","selected_index":1},{"question_id":"R001-1","selected_index":2}]')$$, :'att1')) ~ 'duplicate', 'duplicate question rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L, '[{"question_id":"R001-1","selected_index":1,"elapsed_ms":-5}]')$$, :'att1')) ~ 'bad_elapsed', 'negative time rejected');
+reset role;
+-- đáp án thật để tạo bài nộp: câu 1-5 đúng, 6 sai, 7-10 bỏ trống
+select jsonb_agg(jsonb_build_object('question_id', q->>'id', 'selected_index',
+         case when o <= 5 then (q->>'answer')::int when o = 6 then ((q->>'answer')::int + 1) % 4 end, 'elapsed_ms', 30000)) as ans1
+from vle_unit_private p, jsonb_array_elements(p.private_payload->'questions') with ordinality x(q, o)
+where p.unit_id = 'R001' and o <= 6 \gset
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select vle_submit_attempt(:'att1', :'ans1'::jsonb) as r1 \gset
+select pg_temp.ok((:'r1'::jsonb->>'raw_correct')::int = 5 and (:'r1'::jsonb->>'raw_total')::int = 10, 'graded 5/10, blanks count in total');
+select pg_temp.ok((:'r1'::jsonb->>'estimated_score')::numeric = 5.00, 'estimate 10*c/t');
+select pg_temp.ok((:'r1'::jsonb->>'first_unassisted')::boolean, 'first attempt is unassisted');
+select pg_temp.ok((select count(*) from vle_error_reviews) = 5, '5 errors queued (1 wrong + 4 blank)');
+select vle_submit_attempt(:'att1', '[]'::jsonb) as r1b \gset
+select pg_temp.ok((:'r1b'::jsonb->>'replayed')::boolean and (:'r1b'::jsonb->>'raw_correct')::int = 5, 'replay returns stored result');
+select pg_temp.ok((select sum(error_count) from vle_error_reviews) = 5, 'replay does not double errors');
+select pg_temp.ok((select count(*) from vle_responses where attempt_id = :'att1') = 10, 'one row per question');
+select pg_temp.ok(t_err(format($$update vle_attempts set estimated_score = 10 where id = %L$$, :'att1')) ~ 'permission denied', 'user cannot edit score');
+select pg_temp.ok(t_err($$insert into vle_responses(attempt_id,user_id,question_id) values (gen_random_uuid(), auth.uid(), 'x')$$) ~ 'permission denied', 'user cannot insert responses');
+select vle_attempt_review(:'att1') as rv1 \gset
+select pg_temp.ok(jsonb_array_length(:'rv1'::jsonb->'questions') = 10 and (:'rv1'::jsonb->'questions'->0 ? 'answer'), 'review after submit shows keys');
+select pg_temp.ok((:'rv1'::jsonb->'questions'->0->>'is_correct')::boolean, 'review marks correct');
+-- 5. Người B không đụng được bài của A
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok(t_err(format('select vle_get_attempt(%L)', :'att1')) ~ 'attempt_not_found', 'B cannot get A attempt');
+select pg_temp.ok(t_err(format('select vle_attempt_review(%L)', :'att1')) ~ 'attempt_not_found', 'B cannot review A attempt');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L,'[]')$$, :'att1')) ~ 'attempt_not_found', 'B cannot submit A attempt');
+select pg_temp.ok((select count(*) from vle_attempts) = 0 and (select count(*) from vle_responses) = 0 and (select count(*) from vle_error_reviews) = 0, 'B sees none of A rows');
+select pg_temp.ok((vle_progress()->'history') = '[]'::jsonb, 'B progress empty');
+-- 6. A làm lại và ôn lỗi
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(jsonb_array_length(vle_review_due()) = 0, 'errors due tomorrow, not now');
+reset role; update vle_error_reviews set due_at = now() - interval '1 minute'; set role authenticated;
+select pg_temp.ok(jsonb_array_length(vle_review_due()) = 5, '5 errors due');
+reset role;
+select jsonb_agg(jsonb_build_object('question_id', q->>'id', 'selected_index', (q->>'answer')::int)) as ansall
+from vle_unit_private p, jsonb_array_elements(p.private_payload->'questions') q where p.unit_id = 'R001' \gset
+set role authenticated;
+select (vle_start_attempt('R001',1,'practice','idem-a-0003', true)->>'attempt_id') as att2 \gset
+select vle_submit_attempt(:'att2', :'ansall'::jsonb) as r2 \gset
+select pg_temp.ok(not (:'r2'::jsonb->>'first_unassisted')::boolean and (:'r2'::jsonb->>'is_retry')::boolean, 'retry not first_unassisted');
+select pg_temp.ok((select bool_and(consecutive_correct = 1 and mastery = 'reviewing' and due_at > now() + interval '2 days') from vle_error_reviews), 'first correct review → +3 days');
+select (vle_start_attempt('R001',1,'practice','idem-a-0004', true)->>'attempt_id') as att3 \gset
+select vle_submit_attempt(:'att3', :'ansall'::jsonb) as r3 \gset
+select pg_temp.ok((select bool_and(mastery = 'mastered' and consecutive_correct = 2) from vle_error_reviews), 'two correct reviews → mastered');
+select pg_temp.ok(jsonb_array_length(vle_review_due()) = 0, 'mastered not due');
+select vle_progress() as pg1 \gset
+select pg_temp.ok(jsonb_array_length(:'pg1'::jsonb->'history') = 3, 'history 3 attempts');
+select pg_temp.ok((:'pg1'::jsonb->'skills'->'reading'->>'n_first')::int = 1, 'one first-unassisted reading');
+select pg_temp.ok((:'pg1'::jsonb->'retry'->>'total')::int = 20, 'retry stats separate');
+select pg_temp.ok((select bool_and((x->>'enough')::boolean = ((x->>'total')::int >= 5)) from jsonb_array_elements(:'pg1'::jsonb->'by_qtype') x), 'enough flag respects sample size');
+select pg_temp.ok((select bool_and((x->>'unit_version')::int = 1) from jsonb_array_elements(:'pg1'::jsonb->'history') x), 'history keeps unit version');
+select pg_temp.ok(jsonb_array_length(:'pg1'::jsonb->'recommend') between 1 and 5, 'recommends unseen units');
+select pg_temp.ok(not exists (select 1 from jsonb_array_elements(:'pg1'::jsonb->'recommend') x where x->>'id' = 'R001'), 'does not recommend done family');
+select pg_temp.ok((vle_update_profile('B2', '2027-06-01', 45)->>'goal_level') = 'B2', 'profile update');
+select pg_temp.ok(t_err($$select vle_update_profile('Z9', null, 45)$$) ~ 'check', 'bad goal level rejected');
+select pg_temp.ok(t_err($$select vle_update_profile('B1', null, 9999)$$) ~ 'check', 'bad minutes rejected');
+
+-- 7. Viết: nộp → chờ chấm → AI (service_role) chấm, server lọc lỗi bịa và tự tính điểm
+select (vle_start_attempt('W1-01',1,'practice','idem-a-0005')->>'attempt_id') as w1 \gset
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L,'[{"question_id":"W1-01","response_text":"  "}]')$$, :'w1')) ~ 'empty_response', 'empty essay rejected');
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L,'[{"question_id":"W1-01","response_text":"x","audio_object_key":"00000000-0000-0000-0000-00000000000a/abcdefgh.wav"}]')$$, :'w1')) ~ 'bad_audio_key', 'audio not allowed for writing');
+select vle_submit_attempt(:'w1', '[{"question_id":"W1-01","response_text":"Dear Tom, I very happy you join our course. The schedule are busy."}]') as wr \gset
+select pg_temp.ok(:'wr'::jsonb->>'grading_status' = 'pending' and :'wr'::jsonb->>'status' = 'submitted', 'essay pending, not 0');
+reset role; set role service_role;
+select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000a', :'w1', '{
+  "criteria":[{"name":"task_fulfillment","score":11,"evidence":"x","comment_vi":"y"},{"name":"organization","score":6},
+              {"name":"vocabulary","score":5},{"name":"grammar","score":4}],
+  "errors":[{"original":"I very happy","correction":"I am very happy","explain_vi":"thiếu am","cat":"grammar"},
+            {"original":"câu bịa không có trong bài","correction":"x","cat":"grammar"},
+            {"original":"The schedule are","correction":"The schedule is","cat":"weird"}],
+  "strengths_vi":"Đủ ý"}', 'gemini-test') as as1 \gset
+select pg_temp.ok((:'as1'::jsonb->'criteria'->0->>'score')::numeric = 10, 'score clamped to 10');
+select pg_temp.ok((:'as1'::jsonb->>'estimated_score')::numeric = 6.25, 'server computes mean (10+6+5+4)/4');
+select pg_temp.ok(jsonb_array_length(:'as1'::jsonb->'feedback'->'errors') = 2, 'fabricated error dropped');
+select pg_temp.ok(:'as1'::jsonb->'feedback'->'errors'->1->>'cat' = 'other', 'unknown category normalised');
+select pg_temp.ok(t_err(format($$select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000b', %L, '{"criteria":[]}', 'x')$$, :'w1')) ~ 'attempt_not_found', 'service checks owner');
+reset role;
+-- 8. Nói không có ghi âm: không chấm phát âm → không có điểm tổng
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select (vle_start_attempt('S1-01',1,'practice','idem-a-0006')->>'attempt_id') as s1a \gset
+select pg_temp.ok(t_err(format($$select vle_submit_attempt(%L,'[{"question_id":"S1-01","audio_object_key":"00000000-0000-0000-0000-00000000000b/abcdefgh.wav"}]')$$, :'s1a')) ~ 'bad_audio_key', 'cannot point at another user audio');
+select vle_submit_attempt(:'s1a', '[{"question_id":"S1-01","response_text":"I usually drink coffee"}]') as sr \gset
+reset role; set role service_role;
+select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000a', :'s1a', '{"criteria":[{"name":"grammar","score":6},{"name":"vocabulary","score":6},
+  {"name":"pronunciation","score":8},{"name":"fluency","score":7},{"name":"discourse_management","score":6}],"transcript":"I usually drink coffee"}', 'gemini-test', false) as as2 \gset
+select pg_temp.ok((:'as2'::jsonb->'criteria'->2->>'score') is null and (:'as2'::jsonb->>'estimated_score') is null and :'as2'::jsonb->>'grading_status' = 'unassessed', 'no audio → pronunciation null, unassessed');
+reset role;
+-- 9. Đề thi thử giữ kín (holdout) không lộ đáp án
+insert into vle_families values ('test-holdout','holdout');
+insert into vle_units select 'TH1',1,'test-holdout',skill,part,topic,'published',public_payload from vle_units where id='R002';
+insert into vle_unit_private select 'TH1',1,private_payload from vle_unit_private where unit_id='R002';
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok(t_err($$select vle_start_attempt('TH1',1,'practice','idem-b-0001')$$) ~ 'mode_split_mismatch', 'holdout only as mock');
+select (vle_start_attempt('TH1',1,'mock','idem-b-0002')->>'attempt_id') as hb \gset
+select vle_submit_attempt(:'hb', '[]') as hr \gset
+select pg_temp.ok((vle_attempt_review(:'hb')->>'locked')::boolean and not (vle_attempt_review(:'hb') ? 'questions'), 'holdout review locked');
+-- 10. Lưu trữ ghi âm: chỉ thư mục của mình
+reset role; insert into storage.objects(bucket_id,name,owner) values ('vle-audio','00000000-0000-0000-0000-00000000000a/aaaaaaaa.wav','00000000-0000-0000-0000-00000000000a');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok((select count(*) from storage.objects) = 0, 'B cannot list A audio');
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-audio','00000000-0000-0000-0000-00000000000a/bbbbbbbb.wav')$$) ~ 'row-level security', 'B cannot upload into A folder');
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-audio','00000000-0000-0000-0000-00000000000b/bbbbbbbb.wav')$$) = 'NO_ERROR', 'B can upload own folder');
+-- 11. Xoá dữ liệu học tập: chỉ của mình
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok((vle_delete_my_data()->>'deleted_attempts')::int = 5, 'A deletes own 5 attempts');
+reset role;
+select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-0000-0000-0000-00000000000a') = 0
+  and (select count(*) from vle_responses where user_id='00000000-0000-0000-0000-00000000000a') = 0
+  and (select count(*) from vle_assessments where user_id='00000000-0000-0000-0000-00000000000a') = 0
+  and (select count(*) from vle_error_reviews where user_id='00000000-0000-0000-0000-00000000000a') = 0, 'A data gone');
+select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-0000-0000-0000-00000000000b') = 1, 'B data kept');
+delete from auth.users where id='00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok((select count(*) from vle_attempts) = 0, 'deleting account cascades learning data');
+select 'ALL VLE TESTS PASSED' as result;
