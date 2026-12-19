@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 · Đốm – học liệu tĩnh lô 2 (nhánh work/content-dom)
+- **Phạm vi:** chỉ nguồn `content-src/`, công cụ `tools/` và nhật ký này; không sửa `index.html`, Supabase hay main.
+- **Đã soạn:** 40 thẻ Work & careers (IPA BrE, nghĩa/giải thích Anh–Việt, ví dụ, collocations, word family, related words, dạng biến đổi); bài `b1-pass` gồm lý thuyết + 30 câu (8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch); 5 dictation + 5 shadowing A2–B2. Tất cả tự soạn, không sao chép Destination. Nhãn CEFR ước tính, trạng thái pilot, chưa có giáo viên duyệt độc lập.
+- **Lô 1:** chỉnh nghĩa qualification, phương án PP/PS dễ có hai đáp án, bổ sung ngữ cảnh và cân bằng vị trí lỗi. Thêm metadata `grading: self_check` cho dịch/viết lại vì không thể liệt kê mọi đáp án đúng; runtime chưa xử lý field này.
+- **Công cụ:** tự nhận các lô JSON theo tên; không chạy mã Python từ nguồn từ vựng cũ (đọc literal AST); phát hiện ID trùng, đếm động, manifest SHA-256/bytes/revision, dictionary nhiều deck; giữ schema v1. Validator kiểm thêm count, ID trùng xuyên lô, hash, byte, liên kết dictionary, cấm model split mock/holdout. Quy tắc ID model chỉ kiểm định dạng, chưa đối chiếu registry phiên bản đề thực tế.
+- **Kết quả build thử cục bộ:** 92 thẻ (90 nhãn B1 + 2 B2), 2 bài ngữ pháp/60 câu, 5 đề/10 bài mẫu giữ nguyên, 10 dictation, 10 shadowing, 196 dạng tra từ, 48 đơn vị lộ trình giữ nguyên. Đây là số liệu nguồn sau build, KHÔNG phải web production. 48 đơn vị lộ trình không đồng nghĩa 48 bài lý thuyết đã có.
+- **Kiểm tra:** `python3 tools/build_content.py`, `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo), `python3 tools/test_content.py` (build lặp giống hệt, phát hiện file thiếu, hash lỗi, count sai và trùng ID); `python3 -m py_compile tools/*.py`. Không gọi API, không phụ thuộc thư viện ngoài Python.
+- **Bàn giao Claude:** build/validate/test trên nhánh tích hợp, rebuild `content/`, xử lý cache theo `content_revision` và cập nhật deck không làm mất SRS; tự kiểm cho rewrite/trans (không báo sai chỉ vì khác mẫu), kiểm bài order có nhiều cách đúng, kiểm scoring dictation không bỏ qua từ thừa. Test điện thoại trước khi merge. Audio dùng TTS trình duyệt như lô 1; chưa có audio thu âm. Cần review IPA, mức CEFR, bài giải, bản quyền nguồn tham khảo và UI thực tế. Không merge/deploy ở bước này.
+- **Commit:** commit chứa mục nhật ký này trên nhánh `work/content-dom`; xem SHA trong lịch sử nhánh/PR.
+
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**
   - thêm mục Nhật ký này, bổ sung thư mục `content/`, `content-src/`, `tools/` vào phần Thư mục;
