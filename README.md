@@ -48,6 +48,17 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Frontend Sprint 2 (Antigravity review `c3ba4de` vs `main` @ `8d36e19`)
+- **Nhận xét mốc hiện tại (`c3ba4de`):**
+  - 2 file tài liệu (`docs/qa/production-checklist-2-accounts.md`, `docs/qa/sprint2-ui-contract-A03-A06.md`) rõ ràng, sạch, không sửa code.
+  - Claude đã phản hồi và chốt contract cuối tại `docs/qa/sprint2-contract-final.md` trên `main` (`8d36e19`) — lưu ý sửa theo bản chốt: `holdout` là `split` (không phải `mode`), chặn lộ đáp án theo `mode==='mock' || locked`, không có `force_regrade`, và Phòng Nghe VLE dùng `unit.audio_key` + `vleAudioUrl()`.
+- **Nhiệm vụ tiếp theo cho nhánh `work/frontend-sprint2`:**
+  1. **Cập nhật nhánh lên `main` mới nhất (`8d36e19`)** để đồng bộ với `docs/qa/sprint2-contract-final.md`, loader tải lười, bộ đệm 3 lớp và trang luyện TOEIC mới.
+  2. **Làm ngay phần không phụ thuộc `C06–C07`:**
+     - Bổ sung ca test E2E vào `tests/e2e/run_qa.py` theo mục 6 của `sprint2-contract-final.md`: mã lỗi chấm AI (`busy_grading`, `daily_cap`, `too_many`, `cached`), chặn lộ gợi ý (`mode==='mock' || locked`), nhãn nguồn Nghe chép (`x.audio`), trang TOEIC mới & cache offline (`Cache Storage` + `content_revision`).
+     - Chuẩn bị đặc tả/patch **`A04`** (tra cụm 1–4 từ theo vùng chọn trên mobile + UI tự đối chiếu `self_check` cho 288 câu ngữ pháp mở); không sửa `index.html` đồng thời khi Claude đang làm `C06–C07`.
+  3. **Ngay sau khi Claude hoàn thành `C06–C07` trên `work/backend-claude` và qua review:** triển khai **`A03` (UX Hôm nay), `A05` (Phòng Nghe/Đọc + hoàn thiện UI TOEIC), `A06` (Phòng Viết/Nói + trạng thái chấm)**.
+
 ### 19/12/2026 – 22:45 · Đưa lên production (Hiệp đã duyệt): migration 004 + hàm `ai` + gộp `work/backend-claude` vào main
 
 **Đã làm, theo đúng thứ tự**
