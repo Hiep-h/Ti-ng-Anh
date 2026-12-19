@@ -78,6 +78,8 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - Part 2/4/5/6/7 mở được, không tràn ngang ở 390px. 0 request Gemini.
 - Các bộ cũ: E2E học liệu PASS, E2E VLE PASS, 7 trang mở thẳng không lỗi, `run_qa.py` 38/38.
 
+**Đã kiểm trên Cloudflare preview:** mở trang TOEIC tải 0 bộ; danh mục P2 4 / P3 5 / P4 5 / P5 4 / P6 9 / P7 10 bộ; mở 1 bộ Part 6 tải 1 file (1,5 KB), file trả `Cache-Control: public, max-age=31536000, immutable` và được lưu vào Cache Storage; tải lại trang mở lại bộ đó: 0 request mạng. Sau khi kiểm đã xoá Cache Storage và localStorage thử nghiệm trên Chrome.
+
 **Chưa làm / chưa kiểm tra**
 - Chưa thử trên điện thoại thật.
 - Phần nghe vẫn dùng giọng máy trình duyệt, Part 2 chưa đọc to các phương án (đề thật đọc cả phương án).
