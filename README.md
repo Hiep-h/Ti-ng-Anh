@@ -48,6 +48,20 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:10 · Review lô 8 của Antigravity (`work/content-dom` @ `608f29a`, đối chiếu `main` @ `c6d2402`)
+- **Phạm vi & kiểm thử độc lập:** 17 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Xác nhận đã sửa sạch các điểm từ review lô 7:**
+  - `dictation_shadow_lo7.json`: **25/25** bài shadowing đã có dấu ngắt nhịp `|`.
+  - `gram_b2_art.json`: đã thay câu trùng với `a1-art` (toàn kho 48 bài ngữ pháp còn **0** câu trùng đề).
+  - `dict/index.json`: đã thêm `card_decks` (`card_id → deck_id`) hỗ trợ lazy-load đúng 1 deck khi tra từ.
+  - `tools/validate_content.py`: đã thêm kiểm `type(v.get("prompt_version")) is not int`.
+- **Kiểm tra ngân hàng TOEIC mới (`toeic_lo8_listening.json`, `toeic_lo8_reading.json`, `TOEIC-INTEGRATION.md`):**
+  - 23 bộ / 127 câu (`split: practice`, `status: pilot`; Part 2: 20, Part 3: 12, Part 4: 12, Part 5: 40, Part 6: 20, Part 7: 23); catalog metadata nhẹ trong `manifest.banks.toeic` (`id, part, level, title, count, split`) giúp lazy-load từng bộ rất hợp lý; `TOEIC-INTEGRATION.md` rõ ràng, giữ nguyên nguyên tắc 0 Gemini và không quy đổi điểm 10–990.
+  - **1 điểm phân bố đáp án nên chỉnh ở TOEIC Part 3 & Part 4:** cả 12 câu Part 3 (`{0:4, 1:4, 2:4}`) và 12 câu Part 4 (`{0:4, 1:4, 2:4}`) đều có 4 lựa chọn A–D nhưng **0/24 câu có đáp án D (`answer = 3`)**, dễ tạo thói quen loại trừ D khi luyện. Nên đảo lại ~3 câu mỗi part sang đáp án D (và có thể thêm kiểm phân bố 4 phương án cho Part 3/4 trong validator).
+- **Lưu ý khi Claude gộp vào `main` (`c6d2402`) và rebuild `content/`:**
+  - Gỡ 2 xung đột merge (`README.md`, `tools/validate_content.py`); tận dụng ngay `card_decks` trong `dict/index.json` và lazy-load `grammar/<id>.json` (nay đã lên 79 file vocab + 48 file grammar + 23 file TOEIC); nối adapter đọc `manifest.banks.toeic` theo `content-src/TOEIC-INTEGRATION.md` và thêm chế độ `self_check` cho 288 câu ngữ pháp mở.
+- **Kết luận:** lô 8 **sạch về kỹ thuật, 0 lỗi chặn validator/test**, chỉ nên chỉnh phân bố đáp án D cho TOEIC Part 3/4 (trước hoặc trong lô tiếp theo) rồi bàn giao Claude tích hợp.
+
 ### 19/12/2026 · Đốm – học liệu tĩnh lô 8 (nhánh work/content-dom)
 - **Từ vựng:** +100 thẻ trong 7 deck (B1 +57, B2 +43), bối cảnh TOEIC: du lịch công tác, giấy tờ/chi phí, văn phòng, cơ sở vật chất, nhân sự, tài chính và kho vận. Giữ nguyên ID cũ, lọc trùng, IPA BrE và ví dụ/giải thích/collocation song ngữ tự soạn. Hai deck có hậu tố 08 đã có trên nền lô 7, không tính lại. Nhãn CEFR chỉ ước tính; một số thuật ngữ chuyên ngành có thể vượt B2.
 - **TOEIC Listening & Reading riêng:** +23 bộ luyện mini / 127 câu trắc nghiệm có đáp án (Part 2: 20, 3: 12, 4: 12, 5: 40, 6: 20, 7: 23; 44 Listening, 83 Reading). Tự soạn theo format [ETS](https://www.ets.org/toeic/about/listening-reading.html), không sao chép đề chính thức. Giải thích tiếng Việt, tag lỗi, evidence trích từ script/văn bản tự soạn, đáp án index. Part 1 chưa có ảnh, Listening TTS, chưa có đề full 200 câu hay quy đổi điểm. Tất cả pilot.
