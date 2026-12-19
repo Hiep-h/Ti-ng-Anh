@@ -732,7 +732,7 @@ details.tpl>summary small{font-weight:500;color:var(--mute)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const STANDALONE=true;
-const BUILD='1797679437';
+const BUILD='1797681093';
 /* bản web: có bản mới thì tự tải lại (điện thoại khó bấm Ctrl+F5) */
 let bootT=Date.now();
 function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)||BUILD.startsWith('__'))return;
@@ -784,7 +784,7 @@ function show(v){
   if(v==='vocab') renderVocab();
   if(v==='bank') renderBank();
   if(v==='vle') renderVle();
-  if(v!=='vle'&&typeof vleStopTimer==='function') vleStopTimer();
+  if(v!=='vle'){try{vleStopTimer();}catch(e){}}
   if(v==='home') renderHome();
   if(v==='tips') renderAnchors();
   if(v==='grammar') renderGrammar();
