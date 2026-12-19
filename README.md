@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:55 · Review lô 9 của Antigravity (`work/content-dom` @ `68f0438`, đối chiếu `work/backend-claude` @ `e55bba4`)
+- **Phạm vi & kiểm thử độc lập:** 19 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Xác nhận đã sửa sạch góp ý lô 8 & kiểm định lô 9:**
+  - **Phân bố đáp án TOEIC toàn kho (37 bộ / 223 câu) đã cân bằng đều trên cả 6 part:** P2 `12/12/12`, P3 `4/4/4/3`, P4 `4/4/4/3`, P5 `20/20/20/20`, P6 `9/9/9/9`, P7 `10/10/10/11`; 6 bộ Part 3/4 đổi thứ tự phương án đã nâng `version: 2`, `manifest.banks.toeic` có thêm `version`, và `validate_content.py` đã có luật chặn thiếu/lệch vị trí cho Part 3/4.
+  - **Từ vựng (1.711 thẻ trong 89 deck):** A1 265 / A2 279 / B1 621 / B2 546; **0** trùng `(word, pos)`, **0** sai định dạng IPA; tổng output sau build **191 file (~1,73 MB)**.
+- **Lưu ý tích hợp với nhánh `work/backend-claude` (`e55bba4`):**
+  1. **Thống nhất tên field `card_decks` vs `card_deck`:** nhánh này đang dùng `card_decks` (số nhiều) trong `dict/index.json`, `build_content.py`, `validate_content.py` và `TOEIC-INTEGRATION.md`; còn nhánh `work/backend-claude` (đã tích hợp lô 2–7 + loader tải lười) đặt là `card_deck` (số ít) và thêm `META` cho vocab/grammar trong `manifest.json`. Khi Claude gộp lô 8–9 cần thống nhất 1 tên (hoặc cho `dictLookup` đọc `ix.card_deck || ix.card_decks`), giữ cả `META` vocab/grammar + catalog `toeic`, và thêm `/content/toeic/*` vào `_headers`.
+  2. **Duyệt độc lập & audio:** toàn bộ vẫn ở trạng thái `pilot`, chưa có người duyệt độc lập IPA/CEFR/nghĩa; TOEIC Listening vẫn dùng TTS trình duyệt.
+- **Kết luận:** lô 9 **sạch về kỹ thuật, 0 lỗi chặn**, cân bằng đáp án TOEIC rất tốt; sẵn sàng bàn giao Claude gộp cùng lô 8 và nối adapter TOEIC.
+
 ### 19/12/2026 · Đốm – học liệu tĩnh lô 9 (nhánh work/content-dom)
 - **Từ vựng:** +159 thẻ / 10 deck (B1 +76, B2 +83). Chủ đề B1: khách sạn/du lịch, bán lẻ, ca làm/đồ dùng, nhà hàng/sự kiện, thông báo. B2: động từ/tính từ thương mại, quản lý dự án, chất lượng/mua sắm, tài chính. Tự soạn định nghĩa/ví dụ song ngữ, IPA BrE, collocation, word family, dạng từ/related; lọc trùng với toàn kho. CEFR ước tính, một số thuật ngữ chuyên môn có thể cao hơn B2. Không sao chép sách/đề thi.
 - **TOEIC L&R:** +14 bộ / 96 câu luyện tập tự soạn: Part 2 +16, 3 +3, 4 +3, 5 +40, 6 +16, 7 +18. Tăng đọc đa tài liệu (2–3 văn bản), email công sở, lịch trình, báo giá, điều khoản, dạng nối câu và từ loại/giới từ/mệnh đề. Tất cả split=practice, pilot; evidence nguyên văn ở Part 3/4/6/7. Cấu trúc tham chiếu ETS như lô 8; Part 1 chưa có ảnh với nguồn/quyền rõ, chưa làm đề full 200 câu, chuẩn hóa điểm, đồ họa listening hoặc TOEIC Speaking/Writing. Không gọi AI khi làm bài/chấm trắc nghiệm; giọng máy trình duyệt.
