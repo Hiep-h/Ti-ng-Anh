@@ -1,0 +1,703 @@
+{
+  "id": "a1-describe-01",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Feelings & personality",
+  "cards": [
+    {
+      "id": "big.adj.1",
+      "w": "big",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/bɪɡ/",
+      "accent": "BrE",
+      "vi": "to, lớn",
+      "def": "large in size or amount",
+      "ex": "They have a big house.",
+      "ex_vi": "Họ có nhà lớn.",
+      "col": [
+        "big house",
+        "big family"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "small",
+          "type": "liên quan",
+          "vi": "nhỏ"
+        }
+      ],
+      "forms": [
+        "bigger",
+        "biggest"
+      ]
+    },
+    {
+      "id": "small.adj.1",
+      "w": "small",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/smɔːl/",
+      "accent": "BrE",
+      "vi": "nhỏ",
+      "def": "little in size or amount",
+      "ex": "I need a small bag.",
+      "ex_vi": "Tôi cần túi nhỏ.",
+      "col": [
+        "small room",
+        "small bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "big",
+          "type": "liên quan",
+          "vi": "to"
+        }
+      ],
+      "forms": [
+        "smaller",
+        "smallest"
+      ]
+    },
+    {
+      "id": "long.adj.1",
+      "w": "long",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/lɒŋ/",
+      "accent": "BrE",
+      "vi": "dài",
+      "def": "measuring a great distance or time",
+      "ex": "She has long hair.",
+      "ex_vi": "Cô ấy có tóc dài.",
+      "col": [
+        "long hair",
+        "long road"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "short",
+          "type": "liên quan",
+          "vi": "ngắn"
+        }
+      ],
+      "forms": [
+        "longer",
+        "longest"
+      ]
+    },
+    {
+      "id": "short.adj.1",
+      "w": "short",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ʃɔːt/",
+      "accent": "BrE",
+      "vi": "ngắn, thấp",
+      "def": "not long or not tall",
+      "ex": "This story is short.",
+      "ex_vi": "Câu chuyện này ngắn.",
+      "col": [
+        "short story",
+        "short hair"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "long",
+          "type": "liên quan",
+          "vi": "dài"
+        }
+      ],
+      "forms": [
+        "shorter",
+        "shortest"
+      ]
+    },
+    {
+      "id": "tall.adj.1",
+      "w": "tall",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/tɔːl/",
+      "accent": "BrE",
+      "vi": "cao",
+      "def": "having a great height",
+      "ex": "My brother is tall.",
+      "ex_vi": "Anh tôi cao.",
+      "col": [
+        "tall man",
+        "tall building"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "short",
+          "type": "liên quan",
+          "vi": "thấp"
+        }
+      ],
+      "forms": [
+        "taller",
+        "tallest"
+      ]
+    },
+    {
+      "id": "new.adj.1",
+      "w": "new",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/njuː/",
+      "accent": "BrE",
+      "vi": "mới",
+      "def": "recently made, bought or introduced",
+      "ex": "I bought a new phone.",
+      "ex_vi": "Tôi mua điện thoại mới.",
+      "col": [
+        "new phone",
+        "new student"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "old",
+          "type": "liên quan",
+          "vi": "cũ"
+        }
+      ],
+      "forms": [
+        "newer",
+        "newest"
+      ]
+    },
+    {
+      "id": "good.adj.1",
+      "w": "good",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ɡʊd/",
+      "accent": "BrE",
+      "vi": "tốt",
+      "def": "of a high or satisfactory quality",
+      "ex": "That's a good idea.",
+      "ex_vi": "Đó là ý hay.",
+      "col": [
+        "good idea",
+        "good job"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bad",
+          "type": "liên quan",
+          "vi": "xấu"
+        }
+      ],
+      "forms": [
+        "better",
+        "best"
+      ]
+    },
+    {
+      "id": "bad.adj.1",
+      "w": "bad",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/bæd/",
+      "accent": "BrE",
+      "vi": "xấu, tệ",
+      "def": "of poor quality or unpleasant",
+      "ex": "The weather is bad today.",
+      "ex_vi": "Thời tiết hôm nay xấu.",
+      "col": [
+        "bad weather",
+        "bad news"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "good",
+          "type": "liên quan",
+          "vi": "tốt"
+        }
+      ],
+      "forms": [
+        "worse",
+        "worst"
+      ]
+    },
+    {
+      "id": "beautiful.adj.1",
+      "w": "beautiful",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈbjuːtɪfəl/",
+      "accent": "BrE",
+      "vi": "đẹp",
+      "def": "very pleasant to look at or experience",
+      "ex": "The garden is beautiful.",
+      "ex_vi": "Khu vườn đẹp.",
+      "col": [
+        "beautiful flower",
+        "beautiful view"
+      ],
+      "fam": "beauty (n) – beautiful (adj) – beautifully (adv)",
+      "rel": [
+        {
+          "w": "pretty",
+          "type": "liên quan",
+          "vi": "xinh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "nice.adj.1",
+      "w": "nice",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/naɪs/",
+      "accent": "BrE",
+      "vi": "dễ chịu, tốt",
+      "def": "pleasant or friendly",
+      "ex": "We had a nice evening.",
+      "ex_vi": "Chúng tôi có buổi tối vui vẻ.",
+      "col": [
+        "nice day",
+        "nice person"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pleasant",
+          "type": "liên quan",
+          "vi": "dễ chịu"
+        }
+      ],
+      "forms": [
+        "nicer",
+        "nicest"
+      ]
+    },
+    {
+      "id": "clean.adj.1",
+      "w": "clean",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/kliːn/",
+      "accent": "BrE",
+      "vi": "sạch",
+      "def": "free from dirt",
+      "ex": "Your hands are clean.",
+      "ex_vi": "Tay bạn sạch.",
+      "col": [
+        "clean room",
+        "clean clothes"
+      ],
+      "fam": "clean (adj/v) – cleaner (n) – cleanliness (n)",
+      "rel": [
+        {
+          "w": "dirty",
+          "type": "liên quan",
+          "vi": "bẩn"
+        }
+      ],
+      "forms": [
+        "cleaner",
+        "cleanest"
+      ]
+    },
+    {
+      "id": "dirty.adj.1",
+      "w": "dirty",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈdɜːti/",
+      "accent": "BrE",
+      "vi": "bẩn",
+      "def": "covered with dirt or marks",
+      "ex": "The floor is dirty.",
+      "ex_vi": "Sàn nhà bẩn.",
+      "col": [
+        "dirty shoes",
+        "dirty clothes"
+      ],
+      "fam": "dirty (adj) – dirt (n)",
+      "rel": [
+        {
+          "w": "clean",
+          "type": "liên quan",
+          "vi": "sạch"
+        }
+      ],
+      "forms": [
+        "dirtier",
+        "dirtiest"
+      ]
+    },
+    {
+      "id": "hot.adj.1",
+      "w": "hot",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/hɒt/",
+      "accent": "BrE",
+      "vi": "nóng",
+      "def": "having a high temperature",
+      "ex": "The soup is hot.",
+      "ex_vi": "Súp nóng.",
+      "col": [
+        "hot weather",
+        "hot food"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cold",
+          "type": "liên quan",
+          "vi": "lạnh"
+        }
+      ],
+      "forms": [
+        "hotter",
+        "hottest"
+      ]
+    },
+    {
+      "id": "cold.adj.1",
+      "w": "cold",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/kəʊld/",
+      "accent": "BrE",
+      "vi": "lạnh",
+      "def": "having a low temperature",
+      "ex": "The water is cold.",
+      "ex_vi": "Nước lạnh.",
+      "col": [
+        "cold water",
+        "cold weather"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hot",
+          "type": "liên quan",
+          "vi": "nóng"
+        }
+      ],
+      "forms": [
+        "colder",
+        "coldest"
+      ]
+    },
+    {
+      "id": "warm.adj.1",
+      "w": "warm",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/wɔːm/",
+      "accent": "BrE",
+      "vi": "ấm",
+      "def": "slightly hot in a pleasant way",
+      "ex": "Your coat is warm.",
+      "ex_vi": "Áo khoác bạn ấm.",
+      "col": [
+        "warm coat",
+        "warm room"
+      ],
+      "fam": "warm (adj/v) – warmth (n)",
+      "rel": [
+        {
+          "w": "cool",
+          "type": "liên quan",
+          "vi": "mát"
+        }
+      ],
+      "forms": [
+        "warmer",
+        "warmest"
+      ]
+    },
+    {
+      "id": "cool.adj.1",
+      "w": "cool",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/kuːl/",
+      "accent": "BrE",
+      "vi": "mát",
+      "def": "slightly cold, often pleasantly",
+      "ex": "The morning air is cool.",
+      "ex_vi": "Không khí buổi sáng mát.",
+      "col": [
+        "cool air",
+        "cool weather"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "warm",
+          "type": "liên quan",
+          "vi": "ấm"
+        }
+      ],
+      "forms": [
+        "cooler",
+        "coolest"
+      ]
+    },
+    {
+      "id": "fast.adj.1",
+      "w": "fast",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/fɑːst/",
+      "accent": "BrE",
+      "vi": "nhanh",
+      "def": "moving or able to move quickly",
+      "ex": "This train is fast.",
+      "ex_vi": "Tàu này nhanh.",
+      "col": [
+        "fast car",
+        "fast train"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "slow",
+          "type": "liên quan",
+          "vi": "chậm"
+        }
+      ],
+      "forms": [
+        "faster",
+        "fastest"
+      ]
+    },
+    {
+      "id": "slow.adj.1",
+      "w": "slow",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/sləʊ/",
+      "accent": "BrE",
+      "vi": "chậm",
+      "def": "moving or happening without much speed",
+      "ex": "The bus is slow today.",
+      "ex_vi": "Xe buýt hôm nay chậm.",
+      "col": [
+        "slow bus",
+        "slow journey"
+      ],
+      "fam": "slow (adj/v) – slowly (adv)",
+      "rel": [
+        {
+          "w": "fast",
+          "type": "liên quan",
+          "vi": "nhanh"
+        }
+      ],
+      "forms": [
+        "slower",
+        "slowest"
+      ]
+    },
+    {
+      "id": "strong.adj.1",
+      "w": "strong",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/strɒŋ/",
+      "accent": "BrE",
+      "vi": "khỏe, mạnh",
+      "def": "having great physical force",
+      "ex": "My brother is strong.",
+      "ex_vi": "Anh tôi khỏe.",
+      "col": [
+        "strong person",
+        "strong arms"
+      ],
+      "fam": "strong (adj) – strength (n) – strengthen (v)",
+      "rel": [
+        {
+          "w": "weak",
+          "type": "liên quan",
+          "vi": "yếu"
+        }
+      ],
+      "forms": [
+        "stronger",
+        "strongest"
+      ]
+    },
+    {
+      "id": "weak.adj.1",
+      "w": "weak",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/wiːk/",
+      "accent": "BrE",
+      "vi": "yếu",
+      "def": "not strong",
+      "ex": "He felt weak after the illness.",
+      "ex_vi": "Anh ấy thấy yếu sau trận ốm.",
+      "col": [
+        "feel weak",
+        "weak muscles"
+      ],
+      "fam": "weak (adj) – weakness (n) – weaken (v)",
+      "rel": [
+        {
+          "w": "strong",
+          "type": "liên quan",
+          "vi": "mạnh"
+        }
+      ],
+      "forms": [
+        "weaker",
+        "weakest"
+      ]
+    },
+    {
+      "id": "angry.adj.1",
+      "w": "angry",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈæŋɡri/",
+      "accent": "BrE",
+      "vi": "tức giận",
+      "def": "feeling strong displeasure",
+      "ex": "She was angry about the mistake.",
+      "ex_vi": "Cô ấy tức giận về lỗi đó.",
+      "col": [
+        "feel angry",
+        "angry with someone"
+      ],
+      "fam": "angry (adj) – anger (n) – angrily (adv)",
+      "rel": [
+        {
+          "w": "calm",
+          "type": "liên quan",
+          "vi": "bình tĩnh"
+        }
+      ],
+      "forms": [
+        "angrier",
+        "angriest"
+      ]
+    },
+    {
+      "id": "afraid.adj.1",
+      "w": "afraid",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/əˈfreɪd/",
+      "accent": "BrE",
+      "vi": "sợ",
+      "def": "feeling fear",
+      "ex": "I am afraid of dogs.",
+      "ex_vi": "Tôi sợ chó.",
+      "col": [
+        "afraid of",
+        "feel afraid"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "scared",
+          "type": "liên quan",
+          "vi": "sợ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sorry.adj.1",
+      "w": "sorry",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈsɒri/",
+      "accent": "BrE",
+      "vi": "xin lỗi, tiếc",
+      "def": "feeling regret or sympathy",
+      "ex": "I'm sorry I'm late.",
+      "ex_vi": "Tôi xin lỗi vì đến muộn.",
+      "col": [
+        "sorry about",
+        "feel sorry"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "apology",
+          "type": "liên quan",
+          "vi": "lời xin lỗi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ready.adj.1",
+      "w": "ready",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈredi/",
+      "accent": "BrE",
+      "vi": "sẵn sàng",
+      "def": "prepared for something",
+      "ex": "Are you ready for class?",
+      "ex_vi": "Bạn sẵn sàng vào lớp chưa?",
+      "col": [
+        "ready to leave",
+        "ready for school"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "prepare",
+          "type": "liên quan",
+          "vi": "chuẩn bị"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "free.adj.1",
+      "w": "free",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/friː/",
+      "accent": "BrE",
+      "vi": "rảnh",
+      "def": "not busy or occupied",
+      "ex": "I am free this afternoon.",
+      "ex_vi": "Chiều nay tôi rảnh.",
+      "col": [
+        "free time",
+        "be free"
+      ],
+      "fam": "free (adj/v) – freedom (n) – freely (adv)",
+      "rel": [
+        {
+          "w": "busy",
+          "type": "liên quan",
+          "vi": "bận"
+        }
+      ],
+      "forms": [
+        "freer",
+        "freest"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A1 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

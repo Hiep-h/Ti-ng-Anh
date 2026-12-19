@@ -1,0 +1,827 @@
+{
+  "id": "b2-business-01",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "afford.v.1",
+      "w": "afford",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈfɔːd/",
+      "accent": "BrE",
+      "vi": "có khả năng chi trả",
+      "def": "to have enough money or resources for something",
+      "ex": "Many small shops cannot afford expensive equipment.",
+      "ex_vi": "Nhiều cửa hàng nhỏ không đủ khả năng mua thiết bị đắt.",
+      "col": [
+        "afford to buy",
+        "can afford"
+      ],
+      "fam": "affordable (adj)",
+      "rel": [
+        {
+          "w": "cost",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "affords",
+        "afforded",
+        "affording"
+      ]
+    },
+    {
+      "id": "allocate.v.1",
+      "w": "allocate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈæləkeɪt/",
+      "accent": "BrE",
+      "vi": "phân bổ",
+      "def": "to assign resources or time for a particular purpose",
+      "ex": "The company allocated extra funds to training.",
+      "ex_vi": "Công ty phân bổ thêm kinh phí đào tạo.",
+      "col": [
+        "allocate resources",
+        "allocate funds"
+      ],
+      "fam": "allocation (n)",
+      "rel": [
+        {
+          "w": "distribute",
+          "type": "liên quan",
+          "vi": "phân phối"
+        }
+      ],
+      "forms": [
+        "allocates",
+        "allocated",
+        "allocating"
+      ]
+    },
+    {
+      "id": "asset.n.1",
+      "w": "asset",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈæset/",
+      "accent": "BrE",
+      "vi": "tài sản",
+      "def": "something valuable owned by a person or organisation",
+      "ex": "The building is an important company asset.",
+      "ex_vi": "Tòa nhà là tài sản quan trọng của công ty.",
+      "col": [
+        "valuable asset",
+        "financial asset"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "property",
+          "type": "liên quan",
+          "vi": "tài sản"
+        }
+      ],
+      "forms": [
+        "assets"
+      ]
+    },
+    {
+      "id": "budget.n.1",
+      "w": "budget",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbʌdʒɪt/",
+      "accent": "BrE",
+      "vi": "ngân sách",
+      "def": "a plan for how much money can be spent",
+      "ex": "We must finish the project within the budget.",
+      "ex_vi": "Chúng tôi phải hoàn thành dự án trong ngân sách.",
+      "col": [
+        "annual budget",
+        "within budget"
+      ],
+      "fam": "budget (v)",
+      "rel": [
+        {
+          "w": "expense",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "budgets"
+      ]
+    },
+    {
+      "id": "competitive.adj.1",
+      "w": "competitive",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/kəmˈpetətɪv/",
+      "accent": "BrE",
+      "vi": "có tính cạnh tranh",
+      "def": "able to compete successfully with others",
+      "ex": "The firm offers a competitive price.",
+      "ex_vi": "Công ty đưa ra giá cạnh tranh.",
+      "col": [
+        "competitive price",
+        "competitive market"
+      ],
+      "fam": "compete (v) – competition (n)",
+      "rel": [
+        {
+          "w": "rival",
+          "type": "liên quan",
+          "vi": "đối thủ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "consumer.n.1",
+      "w": "consumer",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˈsjuːmə/",
+      "accent": "BrE",
+      "vi": "người tiêu dùng",
+      "def": "someone who buys goods or services for personal use",
+      "ex": "Consumers often compare prices before buying.",
+      "ex_vi": "Người tiêu dùng thường so sánh giá trước khi mua.",
+      "col": [
+        "consumer demand",
+        "consumer rights"
+      ],
+      "fam": "consume (v) – consumption (n)",
+      "rel": [
+        {
+          "w": "customer",
+          "type": "liên quan",
+          "vi": "khách hàng"
+        }
+      ],
+      "forms": [
+        "consumers"
+      ]
+    },
+    {
+      "id": "cost-effective.adj.1",
+      "w": "cost-effective",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌkɒst ɪˈfektɪv/",
+      "accent": "BrE",
+      "vi": "hiệu quả về chi phí",
+      "def": "providing useful results at a reasonable cost",
+      "ex": "Shared equipment may be a cost-effective solution.",
+      "ex_vi": "Thiết bị dùng chung có thể là giải pháp hiệu quả về chi phí.",
+      "col": [
+        "cost-effective solution",
+        "cost-effective method"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "efficient",
+          "type": "liên quan",
+          "vi": "hiệu quả"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "decline.v.1",
+      "w": "decline",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪˈklaɪn/",
+      "accent": "BrE",
+      "vi": "suy giảm",
+      "def": "to become less in amount, strength or quality",
+      "ex": "Sales declined during the winter.",
+      "ex_vi": "Doanh số giảm trong mùa đông.",
+      "col": [
+        "decline gradually",
+        "decline sharply"
+      ],
+      "fam": "decline (n)",
+      "rel": [
+        {
+          "w": "increase",
+          "type": "liên quan",
+          "vi": "tăng"
+        }
+      ],
+      "forms": [
+        "declines",
+        "declined",
+        "declining"
+      ]
+    },
+    {
+      "id": "demand.n.1",
+      "w": "demand",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˈmɑːnd/",
+      "accent": "BrE",
+      "vi": "nhu cầu",
+      "def": "the amount of a product or service people want to buy",
+      "ex": "Demand for online courses grew last year.",
+      "ex_vi": "Nhu cầu khóa học trực tuyến tăng năm ngoái.",
+      "col": [
+        "consumer demand",
+        "meet demand"
+      ],
+      "fam": "demand (v)",
+      "rel": [
+        {
+          "w": "supply",
+          "type": "liên quan",
+          "vi": "nguồn cung"
+        }
+      ],
+      "forms": [
+        "demands"
+      ]
+    },
+    {
+      "id": "efficient.adj.1",
+      "w": "efficient",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ɪˈfɪʃənt/",
+      "accent": "BrE",
+      "vi": "hiệu quả, ít lãng phí",
+      "def": "achieving a purpose without wasting time, energy or resources",
+      "ex": "The new system is more efficient than the old one.",
+      "ex_vi": "Hệ thống mới hiệu quả hơn hệ thống cũ.",
+      "col": [
+        "efficient method",
+        "energy-efficient appliance"
+      ],
+      "fam": "efficiency (n)",
+      "rel": [
+        {
+          "w": "inefficient",
+          "type": "liên quan",
+          "vi": "kém hiệu quả"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "enterprise.n.1",
+      "w": "enterprise",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈentəpraɪz/",
+      "accent": "BrE",
+      "vi": "doanh nghiệp",
+      "def": "a business or organised commercial activity",
+      "ex": "The town supports small enterprises.",
+      "ex_vi": "Thị trấn hỗ trợ các doanh nghiệp nhỏ.",
+      "col": [
+        "small enterprise",
+        "social enterprise"
+      ],
+      "fam": "enterprising (adj)",
+      "rel": [
+        {
+          "w": "business",
+          "type": "liên quan",
+          "vi": "doanh nghiệp"
+        }
+      ],
+      "forms": [
+        "enterprises"
+      ]
+    },
+    {
+      "id": "expenditure.n.1",
+      "w": "expenditure",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪkˈspendɪtʃə/",
+      "accent": "BrE",
+      "vi": "chi tiêu",
+      "def": "the act or amount of spending money",
+      "ex": "The firm reviewed its monthly expenditure.",
+      "ex_vi": "Công ty xem xét chi tiêu hàng tháng.",
+      "col": [
+        "public expenditure",
+        "reduce expenditure"
+      ],
+      "fam": "expend (v)",
+      "rel": [
+        {
+          "w": "spending",
+          "type": "liên quan",
+          "vi": "chi tiêu"
+        }
+      ],
+      "forms": [
+        "expenditures"
+      ]
+    },
+    {
+      "id": "export.v.1",
+      "w": "export",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪkˈspɔːt/",
+      "accent": "BrE",
+      "vi": "xuất khẩu",
+      "def": "to sell and send goods or services to another country",
+      "ex": "The company exports coffee to several countries.",
+      "ex_vi": "Công ty xuất khẩu cà phê sang vài nước.",
+      "col": [
+        "export goods",
+        "export products"
+      ],
+      "fam": "export (n) – exporter (n)",
+      "rel": [
+        {
+          "w": "import",
+          "type": "liên quan",
+          "vi": "nhập khẩu"
+        }
+      ],
+      "forms": [
+        "exports",
+        "exported",
+        "exporting"
+      ]
+    },
+    {
+      "id": "import.v.1",
+      "w": "import",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪmˈpɔːt/",
+      "accent": "BrE",
+      "vi": "nhập khẩu",
+      "def": "to bring goods or services into a country from abroad",
+      "ex": "The factory imports some of its materials.",
+      "ex_vi": "Nhà máy nhập khẩu một số nguyên liệu.",
+      "col": [
+        "import goods",
+        "import machinery"
+      ],
+      "fam": "import (n) – importer (n)",
+      "rel": [
+        {
+          "w": "export",
+          "type": "liên quan",
+          "vi": "xuất khẩu"
+        }
+      ],
+      "forms": [
+        "imports",
+        "imported",
+        "importing"
+      ]
+    },
+    {
+      "id": "inflation.n.1",
+      "w": "inflation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈfleɪʃən/",
+      "accent": "BrE",
+      "vi": "lạm phát",
+      "def": "a general rise in prices over time",
+      "ex": "Inflation can reduce the purchasing power of money.",
+      "ex_vi": "Lạm phát có thể làm giảm sức mua của tiền.",
+      "col": [
+        "high inflation",
+        "inflation rate"
+      ],
+      "fam": "inflationary (adj)",
+      "rel": [
+        {
+          "w": "price rise",
+          "type": "liên quan",
+          "vi": "tăng giá"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "investment.n.1",
+      "w": "investment",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈvestmənt/",
+      "accent": "BrE",
+      "vi": "đầu tư",
+      "def": "money or resources committed in expectation of a future benefit",
+      "ex": "The company made an investment in staff training.",
+      "ex_vi": "Công ty đầu tư vào đào tạo nhân viên.",
+      "col": [
+        "long-term investment",
+        "make an investment"
+      ],
+      "fam": "invest (v) – investor (n)",
+      "rel": [
+        {
+          "w": "capital",
+          "type": "liên quan",
+          "vi": "vốn"
+        }
+      ],
+      "forms": [
+        "investments"
+      ]
+    },
+    {
+      "id": "labour.n.1",
+      "w": "labour",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈleɪbə/",
+      "accent": "BrE",
+      "vi": "lao động",
+      "def": "work or the people available to do it",
+      "ex": "The project requires skilled labour.",
+      "ex_vi": "Dự án cần lao động có tay nghề.",
+      "col": [
+        "labour costs",
+        "skilled labour"
+      ],
+      "fam": "labour (v)",
+      "rel": [
+        {
+          "w": "workforce",
+          "type": "liên quan",
+          "vi": "lực lượng lao động"
+        }
+      ],
+      "forms": [
+        "labor"
+      ]
+    },
+    {
+      "id": "liability.n.1",
+      "w": "liability",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "accent": "BrE",
+      "vi": "nghĩa vụ nợ",
+      "def": "an amount of money or obligation a person or company owes",
+      "ex": "The report lists the company's liabilities.",
+      "ex_vi": "Báo cáo liệt kê các khoản nợ của công ty.",
+      "col": [
+        "financial liability",
+        "current liabilities"
+      ],
+      "fam": "liable (adj)",
+      "rel": [
+        {
+          "w": "asset",
+          "type": "liên quan",
+          "vi": "tài sản"
+        }
+      ],
+      "forms": [
+        "liabilities"
+      ]
+    },
+    {
+      "id": "market-share.n.1",
+      "w": "market share",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈmɑːkɪt ʃeə/",
+      "accent": "BrE",
+      "vi": "thị phần",
+      "def": "the proportion of sales in a market made by one business",
+      "ex": "The firm increased its market share last year.",
+      "ex_vi": "Công ty tăng thị phần năm ngoái.",
+      "col": [
+        "gain market share",
+        "lose market share"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "competition",
+          "type": "liên quan",
+          "vi": "cạnh tranh"
+        }
+      ],
+      "forms": [
+        "market shares"
+      ]
+    },
+    {
+      "id": "negotiate.v.1",
+      "w": "negotiate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/nɪˈɡəʊʃieɪt/",
+      "accent": "BrE",
+      "vi": "đàm phán",
+      "def": "to discuss something in order to reach an agreement",
+      "ex": "The teams negotiated a new contract.",
+      "ex_vi": "Các nhóm đàm phán một hợp đồng mới.",
+      "col": [
+        "negotiate a contract",
+        "negotiate a price"
+      ],
+      "fam": "negotiation (n)",
+      "rel": [
+        {
+          "w": "agreement",
+          "type": "liên quan",
+          "vi": "thỏa thuận"
+        }
+      ],
+      "forms": [
+        "negotiates",
+        "negotiated",
+        "negotiating"
+      ]
+    },
+    {
+      "id": "outcome.n.1",
+      "w": "outcome",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈaʊtkʌm/",
+      "accent": "BrE",
+      "vi": "kết quả",
+      "def": "the result of an action or situation",
+      "ex": "The outcome of the meeting was positive.",
+      "ex_vi": "Kết quả cuộc họp tích cực.",
+      "col": [
+        "expected outcome",
+        "positive outcome"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "result",
+          "type": "liên quan",
+          "vi": "kết quả"
+        }
+      ],
+      "forms": [
+        "outcomes"
+      ]
+    },
+    {
+      "id": "productivity.n.1",
+      "w": "productivity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "accent": "BrE",
+      "vi": "năng suất",
+      "def": "the amount produced relative to the time or resources used",
+      "ex": "Better tools can improve worker productivity.",
+      "ex_vi": "Công cụ tốt hơn có thể tăng năng suất lao động.",
+      "col": [
+        "increase productivity",
+        "worker productivity"
+      ],
+      "fam": "productive (adj)",
+      "rel": [
+        {
+          "w": "efficiency",
+          "type": "liên quan",
+          "vi": "hiệu suất"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "profit.n.1",
+      "w": "profit",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈprɒfɪt/",
+      "accent": "BrE",
+      "vi": "lợi nhuận",
+      "def": "money remaining after relevant costs are paid",
+      "ex": "The shop made a small profit this month.",
+      "ex_vi": "Cửa hàng có một khoản lợi nhuận nhỏ tháng này.",
+      "col": [
+        "make a profit",
+        "profit margin"
+      ],
+      "fam": "profitable (adj)",
+      "rel": [
+        {
+          "w": "loss",
+          "type": "liên quan",
+          "vi": "thua lỗ"
+        }
+      ],
+      "forms": [
+        "profits"
+      ]
+    },
+    {
+      "id": "recession.n.1",
+      "w": "recession",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈseʃən/",
+      "accent": "BrE",
+      "vi": "suy thoái kinh tế",
+      "def": "a period of falling economic activity",
+      "ex": "Some businesses struggled during the recession.",
+      "ex_vi": "Một số doanh nghiệp gặp khó khăn trong thời kỳ suy thoái.",
+      "col": [
+        "economic recession",
+        "deep recession"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "downturn",
+          "type": "liên quan",
+          "vi": "suy giảm"
+        }
+      ],
+      "forms": [
+        "recessions"
+      ]
+    },
+    {
+      "id": "revenue.n.1",
+      "w": "revenue",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈrevənjuː/",
+      "accent": "BrE",
+      "vi": "doanh thu",
+      "def": "money received by an organisation from its activities",
+      "ex": "The business reported higher revenue this quarter.",
+      "ex_vi": "Doanh nghiệp báo cáo doanh thu cao hơn trong quý này.",
+      "col": [
+        "annual revenue",
+        "sales revenue"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "income",
+          "type": "liên quan",
+          "vi": "thu nhập"
+        }
+      ],
+      "forms": [
+        "revenues"
+      ]
+    },
+    {
+      "id": "sector.n.1",
+      "w": "sector",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsektə/",
+      "accent": "BrE",
+      "vi": "lĩnh vực, khu vực kinh tế",
+      "def": "a distinct part of an economy or society",
+      "ex": "She works in the public sector.",
+      "ex_vi": "Cô ấy làm việc trong khu vực công.",
+      "col": [
+        "public sector",
+        "private sector"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "industry",
+          "type": "liên quan",
+          "vi": "ngành"
+        }
+      ],
+      "forms": [
+        "sectors"
+      ]
+    },
+    {
+      "id": "stakeholder.n.1",
+      "w": "stakeholder",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsteɪkhəʊldə/",
+      "accent": "BrE",
+      "vi": "bên liên quan",
+      "def": "a person or group affected by or interested in a decision or activity",
+      "ex": "The organisation consulted stakeholders before making changes.",
+      "ex_vi": "Tổ chức tham vấn các bên liên quan trước khi thay đổi.",
+      "col": [
+        "key stakeholder",
+        "consult stakeholders"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "participant",
+          "type": "liên quan",
+          "vi": "người tham gia"
+        }
+      ],
+      "forms": [
+        "stakeholders"
+      ]
+    },
+    {
+      "id": "strategy.n.1",
+      "w": "strategy",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈstrætədʒi/",
+      "accent": "BrE",
+      "vi": "chiến lược",
+      "def": "a plan intended to achieve a longer-term goal",
+      "ex": "The team developed a new sales strategy.",
+      "ex_vi": "Nhóm xây dựng chiến lược bán hàng mới.",
+      "col": [
+        "business strategy",
+        "develop a strategy"
+      ],
+      "fam": "strategic (adj)",
+      "rel": [
+        {
+          "w": "plan",
+          "type": "liên quan",
+          "vi": "kế hoạch"
+        }
+      ],
+      "forms": [
+        "strategies"
+      ]
+    },
+    {
+      "id": "supply.n.1",
+      "w": "supply",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/səˈplaɪ/",
+      "accent": "BrE",
+      "vi": "nguồn cung",
+      "def": "the amount of something available for use or purchase",
+      "ex": "A reliable supply of raw materials is important for factories.",
+      "ex_vi": "Nguồn cung nguyên liệu ổn định rất quan trọng đối với các nhà máy.",
+      "col": [
+        "supply chain",
+        "limited supply"
+      ],
+      "fam": "supply (v) – supplier (n)",
+      "rel": [
+        {
+          "w": "demand",
+          "type": "liên quan",
+          "vi": "nhu cầu"
+        }
+      ],
+      "forms": [
+        "supplies"
+      ]
+    },
+    {
+      "id": "transaction.n.1",
+      "w": "transaction",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/trænˈzækʃən/",
+      "accent": "BrE",
+      "vi": "giao dịch",
+      "def": "an exchange or transfer involving money, goods or services",
+      "ex": "Each online transaction produces a receipt.",
+      "ex_vi": "Mỗi giao dịch trực tuyến tạo một biên nhận.",
+      "col": [
+        "financial transaction",
+        "complete a transaction"
+      ],
+      "fam": "transact (v)",
+      "rel": [
+        {
+          "w": "payment",
+          "type": "liên quan",
+          "vi": "thanh toán"
+        }
+      ],
+      "forms": [
+        "transactions"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "id": "a1-family-01",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Family & relationships",
+  "cards": [
+    {
+      "id": "family.n.1",
+      "w": "family",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfæməli/",
+      "accent": "BrE",
+      "vi": "gia đình",
+      "def": "a group of related people",
+      "ex": "My family lives in Hanoi.",
+      "ex_vi": "Gia đình tôi sống ở Hà Nội.",
+      "col": [
+        "small family",
+        "family dinner"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "relative",
+          "type": "liên quan",
+          "vi": "họ hàng"
+        }
+      ],
+      "forms": [
+        "families"
+      ]
+    },
+    {
+      "id": "parent.n.1",
+      "w": "parent",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈpeərənt/",
+      "accent": "BrE",
+      "vi": "cha hoặc mẹ",
+      "def": "a mother or father",
+      "ex": "A parent must sign this form.",
+      "ex_vi": "Cha hoặc mẹ phải ký mẫu đơn này.",
+      "col": [
+        "single parent",
+        "meet your parents"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "child",
+          "type": "liên quan",
+          "vi": "con"
+        }
+      ],
+      "forms": [
+        "parents"
+      ]
+    },
+    {
+      "id": "father.n.1",
+      "w": "father",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfɑːðə/",
+      "accent": "BrE",
+      "vi": "bố",
+      "def": "a male parent",
+      "ex": "My father works at home.",
+      "ex_vi": "Bố tôi làm việc tại nhà.",
+      "col": [
+        "my father",
+        "father and son"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mother",
+          "type": "liên quan",
+          "vi": "mẹ"
+        }
+      ],
+      "forms": [
+        "fathers"
+      ]
+    },
+    {
+      "id": "mother.n.1",
+      "w": "mother",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmʌðə/",
+      "accent": "BrE",
+      "vi": "mẹ",
+      "def": "a female parent",
+      "ex": "Her mother is a teacher.",
+      "ex_vi": "Mẹ cô ấy là giáo viên.",
+      "col": [
+        "my mother",
+        "mother and daughter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "father",
+          "type": "liên quan",
+          "vi": "bố"
+        }
+      ],
+      "forms": [
+        "mothers"
+      ]
+    },
+    {
+      "id": "brother.n.1",
+      "w": "brother",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbrʌðə/",
+      "accent": "BrE",
+      "vi": "anh hoặc em trai",
+      "def": "a boy or man who has the same parent as you",
+      "ex": "My brother plays football.",
+      "ex_vi": "Anh trai tôi chơi bóng đá.",
+      "col": [
+        "younger brother",
+        "older brother"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sister",
+          "type": "liên quan",
+          "vi": "chị hoặc em gái"
+        }
+      ],
+      "forms": [
+        "brothers"
+      ]
+    },
+    {
+      "id": "sister.n.1",
+      "w": "sister",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsɪstə/",
+      "accent": "BrE",
+      "vi": "chị hoặc em gái",
+      "def": "a girl or woman who has the same parent as you",
+      "ex": "My sister likes music.",
+      "ex_vi": "Chị gái tôi thích âm nhạc.",
+      "col": [
+        "younger sister",
+        "older sister"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "brother",
+          "type": "liên quan",
+          "vi": "anh hoặc em trai"
+        }
+      ],
+      "forms": [
+        "sisters"
+      ]
+    },
+    {
+      "id": "son.n.1",
+      "w": "son",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/sʌn/",
+      "accent": "BrE",
+      "vi": "con trai",
+      "def": "a male child in relation to a parent",
+      "ex": "Their son is five years old.",
+      "ex_vi": "Con trai họ năm tuổi.",
+      "col": [
+        "young son",
+        "only son"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "daughter",
+          "type": "liên quan",
+          "vi": "con gái"
+        }
+      ],
+      "forms": [
+        "sons"
+      ]
+    },
+    {
+      "id": "daughter.n.1",
+      "w": "daughter",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈdɔːtə/",
+      "accent": "BrE",
+      "vi": "con gái",
+      "def": "a female child in relation to a parent",
+      "ex": "Their daughter is at school.",
+      "ex_vi": "Con gái họ đang ở trường.",
+      "col": [
+        "young daughter",
+        "only daughter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "son",
+          "type": "liên quan",
+          "vi": "con trai"
+        }
+      ],
+      "forms": [
+        "daughters"
+      ]
+    },
+    {
+      "id": "child.n.1",
+      "w": "child",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/tʃaɪld/",
+      "accent": "BrE",
+      "vi": "đứa trẻ, con",
+      "def": "a young person or someone's son or daughter",
+      "ex": "The child is playing outside.",
+      "ex_vi": "Đứa trẻ đang chơi bên ngoài.",
+      "col": [
+        "young child",
+        "only child"
+      ],
+      "fam": "childhood (n)",
+      "rel": [
+        {
+          "w": "adult",
+          "type": "liên quan",
+          "vi": "người lớn"
+        }
+      ],
+      "forms": [
+        "children"
+      ]
+    },
+    {
+      "id": "baby.n.1",
+      "w": "baby",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbeɪbi/",
+      "accent": "BrE",
+      "vi": "em bé",
+      "def": "a very young child",
+      "ex": "The baby is sleeping.",
+      "ex_vi": "Em bé đang ngủ.",
+      "col": [
+        "new baby",
+        "baby boy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "child",
+          "type": "liên quan",
+          "vi": "trẻ em"
+        }
+      ],
+      "forms": [
+        "babies"
+      ]
+    },
+    {
+      "id": "grandmother.n.1",
+      "w": "grandmother",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɡrænmʌðə/",
+      "accent": "BrE",
+      "vi": "bà",
+      "def": "the mother of your mother or father",
+      "ex": "My grandmother makes delicious soup.",
+      "ex_vi": "Bà tôi nấu súp ngon.",
+      "col": [
+        "visit your grandmother",
+        "maternal grandmother"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "grandfather",
+          "type": "liên quan",
+          "vi": "ông"
+        }
+      ],
+      "forms": [
+        "grandmothers"
+      ]
+    },
+    {
+      "id": "grandfather.n.1",
+      "w": "grandfather",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɡrænfɑːðə/",
+      "accent": "BrE",
+      "vi": "ông",
+      "def": "the father of your mother or father",
+      "ex": "My grandfather likes gardening.",
+      "ex_vi": "Ông tôi thích làm vườn.",
+      "col": [
+        "visit your grandfather",
+        "paternal grandfather"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "grandmother",
+          "type": "liên quan",
+          "vi": "bà"
+        }
+      ],
+      "forms": [
+        "grandfathers"
+      ]
+    },
+    {
+      "id": "grandparent.n.1",
+      "w": "grandparent",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɡrænpeərənt/",
+      "accent": "BrE",
+      "vi": "ông hoặc bà",
+      "def": "a parent of one of your parents",
+      "ex": "I visit my grandparents every month.",
+      "ex_vi": "Tôi thăm ông bà mỗi tháng.",
+      "col": [
+        "visit grandparents",
+        "live with grandparents"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "parent",
+          "type": "liên quan",
+          "vi": "cha hoặc mẹ"
+        }
+      ],
+      "forms": [
+        "grandparents"
+      ]
+    },
+    {
+      "id": "aunt.n.1",
+      "w": "aunt",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɑːnt/",
+      "accent": "BrE",
+      "vi": "cô, dì, bác gái, thím, mợ",
+      "def": "a sister of a parent or the wife of an uncle",
+      "ex": "My aunt lives near the sea.",
+      "ex_vi": "Dì tôi sống gần biển.",
+      "col": [
+        "my aunt",
+        "visit your aunt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "uncle",
+          "type": "liên quan",
+          "vi": "chú hoặc bác trai"
+        }
+      ],
+      "forms": [
+        "aunts"
+      ]
+    },
+    {
+      "id": "uncle.n.1",
+      "w": "uncle",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈʌŋkəl/",
+      "accent": "BrE",
+      "vi": "chú, bác, cậu, dượng",
+      "def": "a brother of a parent or the husband of an aunt",
+      "ex": "My uncle has a small shop.",
+      "ex_vi": "Chú tôi có một cửa hàng nhỏ.",
+      "col": [
+        "my uncle",
+        "visit your uncle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "aunt",
+          "type": "liên quan",
+          "vi": "dì hoặc cô"
+        }
+      ],
+      "forms": [
+        "uncles"
+      ]
+    },
+    {
+      "id": "cousin.n.1",
+      "w": "cousin",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈkʌzən/",
+      "accent": "BrE",
+      "vi": "anh chị em họ",
+      "def": "a child of your aunt or uncle",
+      "ex": "I often play with my cousin.",
+      "ex_vi": "Tôi thường chơi với em họ.",
+      "col": [
+        "first cousin",
+        "meet your cousins"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "relative",
+          "type": "liên quan",
+          "vi": "họ hàng"
+        }
+      ],
+      "forms": [
+        "cousins"
+      ]
+    },
+    {
+      "id": "husband.n.1",
+      "w": "husband",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈhʌzbənd/",
+      "accent": "BrE",
+      "vi": "chồng",
+      "def": "a married man in relation to his spouse",
+      "ex": "Her husband is a doctor.",
+      "ex_vi": "Chồng cô ấy là bác sĩ.",
+      "col": [
+        "her husband",
+        "husband and wife"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "wife",
+          "type": "liên quan",
+          "vi": "vợ"
+        }
+      ],
+      "forms": [
+        "husbands"
+      ]
+    },
+    {
+      "id": "wife.n.1",
+      "w": "wife",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/waɪf/",
+      "accent": "BrE",
+      "vi": "vợ",
+      "def": "a married woman in relation to her spouse",
+      "ex": "His wife works in a school.",
+      "ex_vi": "Vợ anh ấy làm việc tại trường.",
+      "col": [
+        "his wife",
+        "husband and wife"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "husband",
+          "type": "liên quan",
+          "vi": "chồng"
+        }
+      ],
+      "forms": [
+        "wives"
+      ]
+    },
+    {
+      "id": "friend.n.1",
+      "w": "friend",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/frend/",
+      "accent": "BrE",
+      "vi": "bạn bè",
+      "def": "someone you know well and like",
+      "ex": "My friend lives next door.",
+      "ex_vi": "Bạn tôi sống ở nhà bên cạnh.",
+      "col": [
+        "best friend",
+        "close friend"
+      ],
+      "fam": "friendly (adj) – friendship (n)",
+      "rel": [
+        {
+          "w": "classmate",
+          "type": "liên quan",
+          "vi": "bạn cùng lớp"
+        }
+      ],
+      "forms": [
+        "friends"
+      ]
+    },
+    {
+      "id": "neighbour.n.1",
+      "w": "neighbour",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈneɪbə/",
+      "accent": "BrE",
+      "vi": "hàng xóm",
+      "def": "a person living near you",
+      "ex": "Our neighbour has a dog.",
+      "ex_vi": "Hàng xóm nhà tôi có một con chó.",
+      "col": [
+        "next-door neighbour",
+        "friendly neighbour"
+      ],
+      "fam": "neighbourhood (n)",
+      "rel": [
+        {
+          "w": "resident",
+          "type": "liên quan",
+          "vi": "cư dân"
+        }
+      ],
+      "forms": [
+        "neighbours",
+        "neighbor",
+        "neighbors"
+      ]
+    },
+    {
+      "id": "name.n.1",
+      "w": "name",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/neɪm/",
+      "accent": "BrE",
+      "vi": "tên",
+      "def": "a word used to identify a person or thing",
+      "ex": "What is your name?",
+      "ex_vi": "Bạn tên gì?",
+      "col": [
+        "first name",
+        "family name"
+      ],
+      "fam": "name (v)",
+      "rel": [
+        {
+          "w": "surname",
+          "type": "liên quan",
+          "vi": "họ"
+        }
+      ],
+      "forms": [
+        "names"
+      ]
+    },
+    {
+      "id": "age.n.1",
+      "w": "age",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/eɪdʒ/",
+      "accent": "BrE",
+      "vi": "tuổi",
+      "def": "the number of years someone has lived",
+      "ex": "Please tell me your age.",
+      "ex_vi": "Vui lòng cho tôi biết tuổi của bạn.",
+      "col": [
+        "at the age of",
+        "the same age"
+      ],
+      "fam": "age (v)",
+      "rel": [
+        {
+          "w": "birthday",
+          "type": "liên quan",
+          "vi": "sinh nhật"
+        }
+      ],
+      "forms": [
+        "ages"
+      ]
+    },
+    {
+      "id": "young.adj.1",
+      "w": "young",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/jʌŋ/",
+      "accent": "BrE",
+      "vi": "trẻ",
+      "def": "having lived for a short time",
+      "ex": "My dog is still young.",
+      "ex_vi": "Chó của tôi vẫn còn nhỏ.",
+      "col": [
+        "young child",
+        "young person"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "old",
+          "type": "liên quan",
+          "vi": "già"
+        }
+      ],
+      "forms": [
+        "younger",
+        "youngest"
+      ]
+    },
+    {
+      "id": "old.adj.1",
+      "w": "old",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/əʊld/",
+      "accent": "BrE",
+      "vi": "già, lớn tuổi",
+      "def": "having lived for a long time",
+      "ex": "My grandfather is old.",
+      "ex_vi": "Ông tôi đã lớn tuổi.",
+      "col": [
+        "old man",
+        "old woman"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "young",
+          "type": "liên quan",
+          "vi": "trẻ"
+        }
+      ],
+      "forms": [
+        "older",
+        "oldest"
+      ]
+    },
+    {
+      "id": "kind.adj.1",
+      "w": "kind",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/kaɪnd/",
+      "accent": "BrE",
+      "vi": "tốt bụng",
+      "def": "caring and helpful towards others",
+      "ex": "Our teacher is very kind.",
+      "ex_vi": "Giáo viên của chúng tôi rất tốt bụng.",
+      "col": [
+        "kind person",
+        "be kind to someone"
+      ],
+      "fam": "kindness (n)",
+      "rel": [
+        {
+          "w": "helpful",
+          "type": "liên quan",
+          "vi": "hay giúp đỡ"
+        }
+      ],
+      "forms": [
+        "kinder",
+        "kindest"
+      ]
+    },
+    {
+      "id": "happy.adj.1",
+      "w": "happy",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈhæpi/",
+      "accent": "BrE",
+      "vi": "vui vẻ",
+      "def": "feeling pleasure or satisfaction",
+      "ex": "I am happy to see you.",
+      "ex_vi": "Tôi vui khi gặp bạn.",
+      "col": [
+        "feel happy",
+        "happy birthday"
+      ],
+      "fam": "happiness (n)",
+      "rel": [
+        {
+          "w": "sad",
+          "type": "liên quan",
+          "vi": "buồn"
+        }
+      ],
+      "forms": [
+        "happier",
+        "happiest"
+      ]
+    },
+    {
+      "id": "sad.adj.1",
+      "w": "sad",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/sæd/",
+      "accent": "BrE",
+      "vi": "buồn",
+      "def": "feeling unhappy",
+      "ex": "She looks sad today.",
+      "ex_vi": "Hôm nay cô ấy trông buồn.",
+      "col": [
+        "feel sad",
+        "sad story"
+      ],
+      "fam": "sadness (n)",
+      "rel": [
+        {
+          "w": "happy",
+          "type": "liên quan",
+          "vi": "vui"
+        }
+      ],
+      "forms": [
+        "sadder",
+        "saddest"
+      ]
+    },
+    {
+      "id": "meet.v.1",
+      "w": "meet",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/miːt/",
+      "accent": "BrE",
+      "vi": "gặp",
+      "def": "to come together with another person",
+      "ex": "I meet my friends after class.",
+      "ex_vi": "Tôi gặp bạn sau giờ học.",
+      "col": [
+        "meet a friend",
+        "meet someone new"
+      ],
+      "fam": "meeting (n)",
+      "rel": [
+        {
+          "w": "visit",
+          "type": "liên quan",
+          "vi": "thăm"
+        }
+      ],
+      "forms": [
+        "meets",
+        "met",
+        "meeting"
+      ]
+    },
+    {
+      "id": "help.v.1",
+      "w": "help",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/help/",
+      "accent": "BrE",
+      "vi": "giúp đỡ",
+      "def": "to make something easier for someone",
+      "ex": "I help my mother in the kitchen.",
+      "ex_vi": "Tôi giúp mẹ trong bếp.",
+      "col": [
+        "help someone",
+        "help with homework"
+      ],
+      "fam": "helpful (adj) – help (n)",
+      "rel": [
+        {
+          "w": "support",
+          "type": "liên quan",
+          "vi": "hỗ trợ"
+        }
+      ],
+      "forms": [
+        "helps",
+        "helped",
+        "helping"
+      ]
+    },
+    {
+      "id": "love.v.1",
+      "w": "love",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/lʌv/",
+      "accent": "BrE",
+      "vi": "yêu thương",
+      "def": "to care deeply about someone",
+      "ex": "I love my family.",
+      "ex_vi": "Tôi yêu gia đình mình.",
+      "col": [
+        "love your family",
+        "love someone"
+      ],
+      "fam": "love (n)",
+      "rel": [
+        {
+          "w": "care",
+          "type": "liên quan",
+          "vi": "quan tâm"
+        }
+      ],
+      "forms": [
+        "loves",
+        "loved",
+        "loving"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A1 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

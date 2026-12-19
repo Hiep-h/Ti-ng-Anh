@@ -1,0 +1,621 @@
+{
+  "S1-02": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 1,
+    "prompt_text": "Topic 1: Learning\n1. What subject do you enjoy?\n2. How do you review new information?\n3. Would you rather study with friends or alone? Why?\nTopic 2: Hobbies\n1. What do you do in your free time?\n2. How did you start that hobby?\n3. What new activity would you like to try?",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Nêu môn học và lý do",
+      "Mô tả cách ôn với ví dụ",
+      "Chọn học riêng hay nhóm, giải thích",
+      "Sở thích, khởi đầu, mục tiêu mới"
+    ],
+    "phrases": [
+      "put it into my own words",
+      "catch up",
+      "I would be interested in…"
+    ],
+    "checklist_vi": [
+      "Trả lời đủ 6 câu",
+      "Mỗi câu có chi tiết hoặc lý do",
+      "Thay trải nghiệm mẫu bằng trải nghiệm thật"
+    ],
+    "B1": "Topic 1\n1. I enjoy English because I can use it when I travel. I also like watching short videos in English.\n2. I write down new words and review them before bed. Then I make my own sentences.\n3. I prefer studying alone when I need to concentrate. However, friends can help me with difficult questions.\n\nTopic 2\n1. I usually play badminton with my cousin at weekends. It helps me relax.\n2. I started playing at secondary school when my friend invited me to join a club.\n3. I'd like to try swimming because it is good exercise and I want to feel safe in water.",
+    "B2": "Topic 1\n1. Of all my subjects, English appeals to me most because it opens up access to information that I cannot easily find in Vietnamese.\n2. I normally test myself rather than simply rereading my notes. If I cannot recall an idea, I revisit it and put it into my own words.\n3. It depends on the task. I work alone when learning the basics, but discussion with classmates is valuable once we have something to compare.\n\nTopic 2\n1. At weekends, I tend to play badminton with my cousin. Besides getting some exercise, it gives us a chance to catch up.\n2. A classmate introduced me to the sport at secondary school. I wasn't very good initially, but regular practice made it much more enjoyable.\n3. I'd be interested in learning to swim properly. It's a useful life skill as well as a way to exercise without putting too much strain on my knees.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "e364f4f6f72584c43d51ef59ac594a1b12c8c1f27606fa87aa7985e0d50727fd"
+  },
+  "S1-03": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 1,
+    "prompt_text": "Topic 1: Food\n1. What do you usually eat for lunch?\n2. Do you enjoy cooking?\n3. What meal would you recommend to a visitor?\nTopic 2: Technology\n1. What device do you use most?\n2. How does it help you study?\n3. What problem can technology cause?",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Kể bữa trưa thường lệ",
+      "Nêu sở thích nấu ăn và món gợi ý",
+      "Nêu thiết bị thường dùng",
+      "Lợi ích học tập và một vấn đề"
+    ],
+    "phrases": [
+      "pick up something",
+      "rely on",
+      "put my phone on silent"
+    ],
+    "checklist_vi": [
+      "Trả lời đủ 6 câu",
+      "Mỗi câu có chi tiết hoặc lý do",
+      "Thay trải nghiệm mẫu bằng trải nghiệm thật"
+    ],
+    "B1": "Topic 1\n1. I usually eat rice, vegetables and some fish for lunch. Sometimes I buy lunch near my university.\n2. Yes, I enjoy cooking simple meals. It is cheaper than eating out.\n3. I would recommend pho. It is a noodle soup with a delicious broth and you can find it in many places.\n\nTopic 2\n1. I use my phone most because I carry it everywhere.\n2. It helps me look up words, check my timetable and contact my classmates.\n3. Technology can waste time. I sometimes spend too long watching videos instead of studying.",
+    "B2": "Topic 1\n1. On weekdays I usually have rice with vegetables and fish, though when classes run late I pick up something from a nearby café.\n2. I find cooking quite relaxing, especially when I have enough time to experiment. Preparing food at home also gives me more control over what I eat.\n3. I'd suggest trying pho, preferably at a busy local restaurant. The combination of fresh herbs and a rich broth makes it a memorable introduction to Vietnamese food.\n\nTopic 2\n1. My smartphone is easily the device I rely on most, since it combines a camera, a dictionary and a planner.\n2. I use it to access lecture materials and to review vocabulary during short breaks. It saves me from carrying several books.\n3. The main drawback is distraction. Notifications can interrupt deep concentration, so I tend to put my phone on silent when working on a difficult assignment.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "262d91f9b0b18cff6fde46515e00b972fa34080a2a4ccdcd9001d896b5fcc676"
+  },
+  "S1-04": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 1,
+    "prompt_text": "Topic 1: Local area\n1. What do you like about your neighbourhood?\n2. Where do people go to relax?\n3. What would make the area better?\nTopic 2: Friends\n1. How often do you meet friends?\n2. What do you usually do together?\n3. What qualities make a good friend?",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Nêu đặc điểm khu phố và lý do",
+      "Nơi thư giãn và cải thiện",
+      "Tần suất, hoạt động cùng bạn",
+      "Phẩm chất bạn tốt và ví dụ"
+    ],
+    "phrases": [
+      "within a few minutes",
+      "pedestrian facilities",
+      "reliability matters most"
+    ],
+    "checklist_vi": [
+      "Trả lời đủ 6 câu",
+      "Mỗi câu có chi tiết hoặc lý do",
+      "Thay trải nghiệm mẫu bằng trải nghiệm thật"
+    ],
+    "B1": "Topic 1\n1. I like my neighbourhood because the shops are close to my house and the people are friendly.\n2. Many people go to a small park in the evening. Some walk and others play sports.\n3. I think we need wider pavements because walking beside busy roads is difficult.\n\nTopic 2\n1. I meet my friends about twice a week, usually after class.\n2. We have coffee or play football together. Sometimes we study for a test.\n3. A good friend should be honest and helpful. I want to have someone I can trust.",
+    "B2": "Topic 1\n1. What I appreciate most is how convenient the area is. I can buy groceries or get a bus within a few minutes, and familiar faces make it feel welcoming.\n2. The public park is popular, particularly towards the end of the day when the temperature drops. Families, joggers and older residents all use it.\n3. I'd like the local authorities to improve pedestrian facilities. Wider, safer pavements would encourage people to leave their motorbikes at home for short journeys.\n\nTopic 2\n1. I normally see my closest friends a couple of times a week, depending on our university schedules.\n2. We often meet for coffee, although during exam season we tend to work through problems together. It's a good balance between socialising and studying.\n3. For me, reliability matters most. A good friend keeps promises, listens without judging and is willing to be honest even when the truth is uncomfortable.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "ce9bc850329cd0cf4e87858393fb577abd9a0a8daf3c839b9e3e30d6fa6cf9bd"
+  },
+  "S1-05": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 1,
+    "prompt_text": "Topic 1: Travel\n1. Where did you last travel?\n2. What do you pack for a journey?\n3. Do you prefer short or long trips? Why?\nTopic 2: Study\n1. When do you study best?\n2. Where do you usually study?\n3. What helps you concentrate?",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Kể chuyến gần nhất với quá khứ đơn",
+      "Vật dụng và lựa chọn kiểu chuyến đi",
+      "Thời gian, nơi học",
+      "Chiến lược tập trung"
+    ],
+    "phrases": [
+      "pack light",
+      "fit around my studies",
+      "out of reach"
+    ],
+    "checklist_vi": [
+      "Trả lời đủ 6 câu",
+      "Mỗi câu có chi tiết hoặc lý do",
+      "Thay trải nghiệm mẫu bằng trải nghiệm thật"
+    ],
+    "B1": "Topic 1\n1. My last trip was to Da Lat with my family. We stayed there for three days and visited a lake.\n2. I pack clothes, a toothbrush, my phone charger and some medicine. I also bring water.\n3. I prefer short trips because they are cheaper and I do not have to miss many classes.\n\nTopic 2\n1. I study best in the morning because I feel fresh then.\n2. I usually study at my desk at home. When it is noisy, I go to the library.\n3. A clear plan and a quiet room help me concentrate. I turn off notifications on my phone.",
+    "B2": "Topic 1\n1. The most recent place I visited was Da Lat, where I spent a long weekend with my family. The cooler weather was a welcome change from Hanoi.\n2. I try to pack light: a few suitable clothes, basic toiletries, a charger and anything the weather forecast suggests I might need.\n3. For the moment I prefer shorter breaks because they fit around my studies and are easier to budget for. Longer trips would be appealing during the summer holidays, though.\n\nTopic 2\n1. I'm at my most productive in the morning, before messages and other commitments begin to interrupt me.\n2. Most of my studying takes place at home, but if I need extended concentration, I choose a quiet corner of the university library.\n3. Setting one realistic target for each session works well for me. I also keep my phone out of reach, which makes it much easier to resist distractions.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "abf420847be6179dbc2e4e8c96e82bc634cd5ac5e1e4d05ffeba473d154d6f0f"
+  },
+  "S2-02": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 2,
+    "prompt_text": "Your neighbourhood wants to reduce litter. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+    "prompt_options": [
+      "more bins",
+      "a volunteer clean-up",
+      "an awareness campaign"
+    ],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Chọn thêm thùng rác",
+      "Tiện lợi + hiệu quả hằng ngày",
+      "So sánh dọn tình nguyện và truyền thông",
+      "Giải pháp bảo trì"
+    ],
+    "phrases": [
+      "dispose of litter properly",
+      "one-off event",
+      "on balance"
+    ],
+    "checklist_vi": [
+      "Chọn rõ một phương án",
+      "Nêu ít nhất hai lý do phù hợp tình huống",
+      "Đề cập cả hai phương án còn lại một cách công bằng",
+      "Kết luận lựa chọn"
+    ],
+    "B1": "I would choose more bins. First, people need somewhere to put their rubbish. If there are bins near shops and bus stops, they will not have to carry rubbish very far. Second, more bins can help keep the streets clean every day, not just on one occasion. A volunteer clean-up is useful for rubbish that is already on the ground, but volunteers may not be available every week. An awareness campaign can teach people why litter is bad, but some people will still drop rubbish if there is no bin nearby. For these reasons, I think more bins are the most practical choice. The neighbourhood should also make sure that the bins are emptied regularly.",
+    "B2": "I would prioritise more bins, particularly at locations where people tend to buy food or wait for transport. The first advantage is convenience: people are more likely to dispose of litter properly if they can do so without taking a detour. The second is continuity. Unlike a one-off event, well-maintained bins can prevent rubbish accumulating throughout the week. A volunteer clean-up would certainly improve the appearance of the neighbourhood and could bring residents together, but its effect would be temporary unless the underlying problem were addressed. An awareness campaign might change attitudes in the longer term, although it would be less effective if residents lacked suitable facilities. Admittedly, additional bins involve maintenance costs, so I would locate them based on where litter is most common and arrange reliable collection. On balance, this seems the most sustainable starting point.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "0ad5c67f4c04549c29a4932eec27a8711b4254f38c363950224d61de6c9e43fa"
+  },
+  "S2-03": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 2,
+    "prompt_text": "A visiting friend has one day in your city. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+    "prompt_options": [
+      "a museum visit",
+      "a food tour",
+      "a park trip"
+    ],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Chọn food tour",
+      "Ẩm thực văn hóa + linh hoạt",
+      "Bảo tàng và công viên",
+      "Kiểm nhu cầu ăn uống"
+    ],
+    "phrases": [
+      "opt for",
+      "provide insight into",
+      "strike a balance"
+    ],
+    "checklist_vi": [
+      "Chọn rõ một phương án",
+      "Nêu ít nhất hai lý do phù hợp tình huống",
+      "Đề cập cả hai phương án còn lại một cách công bằng",
+      "Kết luận lựa chọn"
+    ],
+    "B1": "I would choose a food tour. My friend only has one day, so I want to show them something special about our city. First, a food tour lets us try several local dishes in a short time. Second, we can walk around and talk to each other while we eat, which is relaxing. A museum visit is a good choice for someone interested in history, but my friend may feel tired after reading many signs. A park trip is cheap and peaceful, but parks in different cities can be quite similar. If my friend has any food allergies, I will check the menu in advance. Overall, a food tour would give us a fun and memorable day.",
+    "B2": "I would opt for a food tour because a single day calls for an activity that combines several experiences rather than focusing on just one. Sampling local dishes would introduce my friend to everyday culture, and moving between small restaurants would also let us see different parts of the city. Another benefit is flexibility: we could adjust the route depending on the weather and my friend's energy. A museum visit might provide a deeper understanding of the city's history, but it would occupy much of the day indoors. A park trip would be an excellent place to unwind, especially after travelling, yet it might offer less insight into what makes the city distinctive. I would check dietary requirements beforehand and choose a few reliable, reasonably priced places. In my view, this option strikes the best balance between sightseeing and spending quality time together.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "b6217f10ec477ab9cbcec99fb0d2315dedb8666b65122914699483912ba480bd"
+  },
+  "S2-04": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 2,
+    "prompt_text": "Your club needs to raise money for a project. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+    "prompt_options": [
+      "a second-hand market",
+      "a sponsored walk",
+      "a small concert"
+    ],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Chọn chợ đồ cũ",
+      "Ít vốn + lợi ích người mua",
+      "So sánh đi bộ tài trợ và hòa nhạc",
+      "Cách tổ chức minh bạch"
+    ],
+    "phrases": [
+      "low-risk",
+      "initial expense",
+      "put pressure on"
+    ],
+    "checklist_vi": [
+      "Chọn rõ một phương án",
+      "Nêu ít nhất hai lý do phù hợp tình huống",
+      "Đề cập cả hai phương án còn lại một cách công bằng",
+      "Kết luận lựa chọn"
+    ],
+    "B1": "I would organise a second-hand market. First, club members can donate books, clothes and other things they no longer use. We do not need to spend much money before the event. Second, people can buy useful items at low prices, so students may be interested. A sponsored walk could be healthy and enjoyable, but it may be cancelled if the weather is bad. A small concert might attract many people, but we would need sound equipment and performers. That could cost a lot. We could hold the market in a classroom with permission and advertise it online. I think it is a realistic way to raise money for our project.",
+    "B2": "A second-hand market would be my preferred option. From a financial perspective, it is relatively low-risk: members can contribute unwanted items, which means the club does not have to purchase much stock. It also gives customers a clear reason to participate, since they can find affordable goods while supporting a useful project. A sponsored walk could attract publicity and promote a healthy lifestyle, but it would depend on securing enough sponsors and choosing a safe route in suitable weather. A small concert might raise more money if ticket sales were strong, yet the initial expense of equipment and venue arrangements could reduce the final profit. I would ask members to record donated items, set sensible prices and obtain permission to use a suitable space. With careful organisation, a market should offer a reliable return without putting unnecessary pressure on our limited budget.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "63bc33adbdce914ad1d394df07c7774ab160c8eb67ca605a88c3a819da13d072"
+  },
+  "S2-05": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 2,
+    "prompt_text": "Your study group wants to share notes more effectively. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+    "prompt_options": [
+      "a shared online folder",
+      "weekly face-to-face meetings",
+      "a messaging group"
+    ],
+    "prompt_ideas": [],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Chọn thư mục chung",
+      "Tổ chức tài liệu + học bất đồng bộ",
+      "So sánh gặp trực tiếp và nhóm chat",
+      "Quy tắc đặt tên/quyền chỉnh sửa"
+    ],
+    "phrases": [
+      "asynchronously",
+      "naming convention",
+      "editing permissions"
+    ],
+    "checklist_vi": [
+      "Chọn rõ một phương án",
+      "Nêu ít nhất hai lý do phù hợp tình huống",
+      "Đề cập cả hai phương án còn lại một cách công bằng",
+      "Kết luận lựa chọn"
+    ],
+    "B1": "I would choose a shared online folder for our study group. First, everyone can upload notes and find them whenever they need them. Second, we can organise files by subject, which makes revision easier. Weekly face-to-face meetings are useful when we want to discuss a difficult topic, but it can be hard to find a time that suits everyone. A messaging group is convenient for quick questions, but important files may be lost among many messages. I would create a folder for each subject and ask members to use clear file names. We should also agree not to delete other people's work. I think this system would save time and help us study more regularly.",
+    "B2": "I would recommend a shared online folder, provided all members have access to it. Its principal advantage is that information can be organised systematically rather than scattered across separate conversations. A second advantage is that contributions can be made asynchronously, which is particularly useful for students with different timetables. Weekly face-to-face meetings would allow more in-depth discussion and immediate feedback, but relying on them for exchanging notes could delay access to important materials. A messaging group would be excellent for reminders or quick questions, although locating a particular file weeks later might become frustrating. To make the folder effective, I would establish a clear naming convention, arrange materials by subject and ensure that editing permissions are appropriate. We could still use messages to notify people of updates. Ultimately, the folder offers a practical foundation for sharing notes without requiring everyone to be available at the same time.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "68d25563053ac4e310e91ecc500bd68dae0b7c0bc5aa8b83cd2e78a4d015296d"
+  },
+  "S3-02": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 3,
+    "prompt_text": "Mobile applications can make everyday life easier. Develop the topic, using these ideas or your own.",
+    "prompt_options": [],
+    "prompt_ideas": [
+      "saving time",
+      "access to information",
+      "communication"
+    ],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Tiết kiệm thời gian",
+      "Tiếp cận thông tin",
+      "Liên lạc",
+      "Giới hạn dùng điện thoại và khả năng tiếp cận"
+    ],
+    "phrases": [
+      "at the cost of",
+      "digital literacy",
+      "remain in control"
+    ],
+    "checklist_vi": [
+      "Mở bài nêu quan điểm",
+      "Phát triển đủ 3 ý bằng lý do/ví dụ",
+      "Kết luận",
+      "Trả lời hai câu hỏi mở rộng"
+    ],
+    "B1": "Mobile applications can make our daily lives easier in several ways. First, they save time. For example, I can buy a bus ticket or order food without waiting in a long queue. Second, apps help us find information quickly. Students can look up words or check the weather before leaving home. Third, they improve communication. We can send messages and make video calls to friends who live far away. However, we should not depend on our phones for everything. It is important to choose useful apps and use them at the right time. In conclusion, mobile apps are helpful if we use them wisely.\n\nFollow-up 1: People should avoid phones when crossing roads, driving or talking to someone face to face.\nFollow-up 2: Not everyone has a smartphone or knows how to use apps, so simple instructions and other ways to access services are important.",
+    "B2": "Mobile applications have simplified many routine activities, although their value depends on how thoughtfully we use them. To begin with, apps reduce waiting and travel time. For instance, a banking application allows users to transfer money without visiting a branch. They also make information more accessible: a student can consult a dictionary, compare bus routes or receive updates about a class almost instantly. A third advantage is communication. Video calls help families maintain relationships across long distances, while messaging apps make it easier for groups to coordinate plans. Nevertheless, convenience should not come at the cost of attention or privacy. We need to consider whether an application genuinely helps us and what information it collects. Overall, mobile apps can support a more efficient and connected lifestyle, provided that users remain in control.\n\nFollow-up 1: Phones should be put aside during activities that require full attention, such as driving, and during important personal conversations.\nFollow-up 2: Benefits are uneven because access depends on device ownership, connectivity, digital literacy and accessibility. Public services should retain alternatives and offer support.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [
+      "When should people avoid using their phones?",
+      "Can everyone benefit equally from apps?"
+    ],
+    "prompt_fingerprint": "a0080afadc92c095928b359b8c0b0a4d59aa749b5fa99d827d3f223855d2dc9c"
+  },
+  "S3-03": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 3,
+    "prompt_text": "Public parks improve urban life. Develop the topic, using these ideas or your own.",
+    "prompt_options": [],
+    "prompt_ideas": [
+      "exercise",
+      "social interaction",
+      "green space"
+    ],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Exercise và tiếp cận miễn phí",
+      "Tương tác cộng đồng",
+      "Không gian xanh",
+      "Bảo trì và lý do ít người đến"
+    ],
+    "phrases": [
+      "accessible facilities",
+      "a welcome break from",
+      "distributed fairly"
+    ],
+    "checklist_vi": [
+      "Mở bài nêu quan điểm",
+      "Phát triển đủ 3 ý bằng lý do/ví dụ",
+      "Kết luận",
+      "Trả lời hai câu hỏi mở rộng"
+    ],
+    "B1": "Public parks make city life better in three main ways. First, parks give people a place to exercise. Residents can walk, run or play sports without paying for a gym. Second, parks help people meet each other. For example, parents can talk while their children play. Third, trees and grass make a city more pleasant. On hot days, people can sit in the shade and enjoy fresh air. Of course, parks need to be clean and safe. If local governments take care of them, more residents will use them. In conclusion, parks are important for both our health and our community.\n\nFollow-up 1: Cities should collect rubbish, repair paths and provide enough lights.\nFollow-up 2: People may avoid parks if they are far away, dirty or feel unsafe.",
+    "B2": "I believe public parks are a vital part of a well-designed city. First, they make physical activity more accessible. Walking paths and open spaces give residents opportunities to exercise regardless of whether they can afford a gym membership. Second, parks provide informal meeting places where people from different backgrounds can interact. A playground, for example, can help parents build relationships with neighbours. Finally, green spaces offer a welcome break from traffic, concrete and noise. Trees provide shade, and time outdoors can help residents relax after a demanding day. These advantages depend heavily on good planning: green spaces should be distributed fairly and maintained regularly. In short, investment in parks can improve everyday life in ways that benefit both individuals and communities.\n\nFollow-up 1: Councils should prioritise safe paths, waste collection, accessible facilities and appropriate lighting, while consulting residents about local needs.\nFollow-up 2: Distance, poor maintenance, lack of accessibility and concerns about safety can discourage visitors.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [
+      "How should cities maintain parks?",
+      "What might discourage people from visiting parks?"
+    ],
+    "prompt_fingerprint": "c4fb5bc5323d6bb7eeaf8f32699d6d112d9265d3c188412c64f1d474b6a8a39d"
+  },
+  "S3-04": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 3,
+    "prompt_text": "Learning new skills is valuable at work. Develop the topic, using these ideas or your own.",
+    "prompt_options": [],
+    "prompt_ideas": [
+      "confidence",
+      "adaptability",
+      "career opportunities"
+    ],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Tự tin",
+      "Thích nghi",
+      "Cơ hội nghề nghiệp",
+      "Chi phí đào tạo và quản lý thời gian"
+    ],
+    "phrases": [
+      "continuous learning",
+      "broaden career opportunities",
+      "protected time"
+    ],
+    "checklist_vi": [
+      "Mở bài nêu quan điểm",
+      "Phát triển đủ 3 ý bằng lý do/ví dụ",
+      "Kết luận",
+      "Trả lời hai câu hỏi mở rộng"
+    ],
+    "B1": "Learning new skills is useful for people at work. First, it gives workers more confidence because they understand their tasks better. For example, someone who learns to use a new computer program can finish work more easily. Second, new skills help people adapt when their job changes. Technology develops quickly, so workers need to keep learning. Third, extra skills may create career opportunities. A worker who improves their English may be able to apply for a better position. However, learning takes time, so people should choose skills that match their goals. In conclusion, learning throughout our careers is a good investment.\n\nFollow-up 1: Employers should pay for training that workers need for their jobs. Workers can also choose to pay for personal courses.\nFollow-up 2: Adults can study in short sessions during the week and practise at weekends.",
+    "B2": "Continuous learning has become increasingly important in the workplace. Firstly, developing a new skill improves confidence by giving employees a stronger sense of control over unfamiliar tasks. Secondly, it increases adaptability. When an organisation introduces new software or changes its procedures, workers who are accustomed to learning can respond more effectively instead of feeling overwhelmed. Thirdly, training can broaden career opportunities. For instance, an employee who develops presentation skills may become eligible for roles involving clients or team leadership. Nevertheless, learning is most valuable when it addresses a genuine need rather than simply adding another certificate to a CV. Employers and employees should therefore discuss which abilities are likely to make a practical difference. Overall, professional development benefits both personal progress and the organisation.\n\nFollow-up 1: Employers should normally fund job-specific training because they gain from it, while broader personal qualifications may justify shared responsibility.\nFollow-up 2: Adults could combine short scheduled study periods with practical learning at work and negotiate protected time where possible.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [
+      "Who should pay for employee training?",
+      "How can adults find time to learn?"
+    ],
+    "prompt_fingerprint": "060fb4ae70d9717a030483225f6aae3130e644faebe3a12bfb71c30e00cf544b"
+  },
+  "S3-05": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "speaking",
+    "part": 3,
+    "prompt_text": "Local festivals are important to communities. Develop the topic, using these ideas or your own.",
+    "prompt_options": [],
+    "prompt_ideas": [
+      "traditions",
+      "local businesses",
+      "social connections"
+    ],
+    "prompt_requirements": [],
+    "outline_vi": [
+      "Bảo tồn truyền thống",
+      "Hỗ trợ kinh tế địa phương",
+      "Gắn kết cộng đồng",
+      "Thu hút người trẻ và tác động du lịch"
+    ],
+    "phrases": [
+      "cultural preservation",
+      "shared project",
+      "rooted in local participation"
+    ],
+    "checklist_vi": [
+      "Mở bài nêu quan điểm",
+      "Phát triển đủ 3 ý bằng lý do/ví dụ",
+      "Kết luận",
+      "Trả lời hai câu hỏi mở rộng"
+    ],
+    "B1": "Local festivals are important because they bring many benefits to a community. First, they help people remember traditions. Children can learn about music, food or stories from older people. Second, festivals support local businesses. Small shops and food sellers can earn more when visitors come. Third, festivals bring people together. Residents can prepare activities and celebrate with their neighbours. However, organisers should try to keep the festival clean and avoid too much noise. Local people should also have a say in how the event is organised. To conclude, festivals can protect local culture and make communities stronger.\n\nFollow-up 1: Young people may enjoy modern music, interactive workshops and chances to help organise events.\nFollow-up 2: Tourism can bring money, but traditions may change if activities are designed only for visitors.",
+    "B2": "Local festivals play a meaningful role in maintaining a community's identity. One benefit is cultural preservation: traditions become easier to pass on when younger residents can participate in them rather than simply read about them. Another is economic activity. Independent shops, food stalls and craftspeople may gain new customers, which can support livelihoods in the area. Festivals can also strengthen social connections by giving residents a shared project and a chance to meet outside their usual routines. However, these advantages are not automatic. Events that become overly commercial or create excessive waste may frustrate the very community they are intended to celebrate. Local residents should therefore help decide which traditions to highlight and how to manage visitor numbers. On balance, festivals are valuable when they remain rooted in local participation.\n\nFollow-up 1: Give young people genuine responsibilities and opportunities to reinterpret traditions through contemporary art or media.\nFollow-up 2: Tourism can provide resources for preservation, but constant pressure to entertain visitors may change the meaning or timing of traditional activities.",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [
+      "How can festivals attract young people?",
+      "Can tourism change local traditions?"
+    ],
+    "prompt_fingerprint": "75e9cd6b478b2ce233c5c5d9ed0b9b97dd68d43b812c418a362650047a9433ac"
+  },
+  "W1-02": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "writing",
+    "part": 1,
+    "prompt_text": "You invited a friend to visit, but you need to change your plan. Write an email of at least 120 words. Cover all three points.",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [
+      "explain why the plan changed",
+      "suggest a new time and place",
+      "describe what you can do together"
+    ],
+    "outline_vi": [
+      "Xin lỗi, lý do đổi kế hoạch",
+      "Đề xuất thời gian + địa điểm thay thế",
+      "Nêu hoạt động và phương án dự phòng"
+    ],
+    "phrases": [
+      "Would Sunday suit you?",
+      "Let me know if…",
+      "catching up"
+    ],
+    "checklist_vi": [
+      "Đủ cả ba yêu cầu",
+      "Chào và kết thư đúng đối tượng",
+      "Từ 120 từ trở lên",
+      "Ngôn ngữ nhất quán, kiểm tra thời gian và chính tả"
+    ],
+    "B1": "Hi Alex,\n\nI am writing because I need to change our plan for Saturday morning. I am sorry about this, but my teacher has arranged an extra class at the university, and I have to attend because our exam is next week. The class should finish at twelve.\n\nCould we meet at two o'clock on Sunday afternoon instead? I suggest meeting in front of the main entrance to Central Park because it is easy to find and there is a bus stop nearby.\n\nAfter we meet, we can walk around the park and have something to drink at my favourite café. If the weather is bad, we can go to the cinema near the park. I think we will still have a great time together.\n\nPlease let me know if Sunday works for you. I am really looking forward to seeing you.\n\nBest wishes,\nMinh",
+    "B2": "Hi Alex,\n\nI'm really sorry to have to rearrange our Saturday morning plans. My university has scheduled an additional revision session ahead of next week's exam, and unfortunately it overlaps with the time we were supposed to meet. I would rather not miss the session, as our lecturer will be explaining several difficult topics.\n\nWould Sunday at around two in the afternoon suit you instead? We could meet at the main entrance to Central Park, which is only a short walk from the bus stop. Let me know if a different time would be more convenient.\n\nI've discovered a lovely café beside the park that serves excellent cakes, so we could take a walk and then have a relaxed conversation there. Alternatively, if the weather turns unpleasant, there's a cinema nearby that we could visit.\n\nApologies again for the inconvenience. I hope the change won't cause you too much trouble, and I'm looking forward to catching up.\n\nAll the best,\nMinh",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "ba39d89896e400d8bf124f2b084a1e99f23113652aab15ddb6980ab6b0b82a47"
+  },
+  "W1-03": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "writing",
+    "part": 1,
+    "prompt_text": "You borrowed equipment from a community centre and discovered a problem. Write an email of at least 120 words. Cover all three points.",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [
+      "describe the item and problem",
+      "explain when you noticed it",
+      "ask what to do next"
+    ],
+    "outline_vi": [
+      "Mô tả thiết bị và lỗi cụ thể",
+      "Khi phát hiện và đã kiểm gì",
+      "Hỏi trả hay đổi thiết bị"
+    ],
+    "phrases": [
+      "I am contacting you regarding…",
+      "the issue persists",
+      "at your earliest convenience"
+    ],
+    "checklist_vi": [
+      "Đủ cả ba yêu cầu",
+      "Chào và kết thư đúng đối tượng",
+      "Từ 120 từ trở lên",
+      "Ngôn ngữ nhất quán, kiểm tra thời gian và chính tả"
+    ],
+    "B1": "Dear Community Centre Team,\n\nI am writing about a projector that I borrowed from the centre on Monday for a small presentation at my university. The projector turns on, but the picture disappears after a few minutes. I checked the cable and tried a different laptop, but the same problem happened.\n\nI first noticed the problem yesterday evening when I was preparing my slides at home. I had not used the projector before that time. I have kept it in its case whenever I am not using it.\n\nCould you please tell me what I should do next? Should I return the projector to the centre today, or would it be possible to exchange it for another one? My presentation is on Friday, so I would be grateful for your advice.\n\nThank you very much for your help. I look forward to hearing from you.\n\nKind regards,\nMinh",
+    "B2": "Dear Community Centre Team,\n\nI am contacting you regarding a portable projector that I collected from the equipment desk on Monday. Although the power indicator lights up normally, the image repeatedly disappears after approximately five minutes. I have checked both the connection cable and the laptop settings and tested the projector with a second device, but the issue persists.\n\nI discovered the fault on Tuesday evening while setting up a practice presentation at home. As this was the first occasion on which I had used the equipment, I cannot say whether the problem existed when I collected it. The projector has been stored securely in its original case.\n\nWould you advise me to bring it in for inspection, or is a replacement available? I would appreciate guidance at your earliest convenience, since I need functioning equipment for a university presentation on Friday.\n\nThank you for your assistance, and please let me know if you require any further details.\n\nKind regards,\nMinh",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "83c6dd09d48774af5310a11cb541b465503857c26c26d22766071c52c03d72bb"
+  },
+  "W1-04": {
+    "prompt_version": 1,
+    "split": "practice",
+    "skill": "writing",
+    "part": 1,
+    "prompt_text": "A volunteer coordinator wants feedback about a recent event. Write an email of at least 120 words. Cover all three points.",
+    "prompt_options": [],
+    "prompt_ideas": [],
+    "prompt_requirements": [
+      "describe your role",
+      "mention one positive experience",
+      "suggest one improvement"
+    ],
+    "outline_vi": [
+      "Mô tả vai trò",
+      "Trải nghiệm tích cực có ví dụ",
+      "Đề xuất cải thiện và lợi ích"
+    ],
+    "phrases": [
+      "I was responsible for…",
+      "What I particularly appreciated was…",
+      "My main suggestion concerns…"
+    ],
+    "checklist_vi": [
+      "Đủ cả ba yêu cầu",
+      "Chào và kết thư đúng đối tượng",
+      "Từ 120 từ trở lên",
+      "Ngôn ngữ nhất quán, kiểm tra thời gian và chính tả"
+    ],
+    "B1": "Dear Volunteer Coordinator,\n\nThank you for inviting me to give feedback about last weekend's community book fair. I enjoyed taking part in the event and would like to share my experience.\n\nMy role was to welcome visitors at the entrance and explain where they could find different kinds of books. I also helped carry boxes when the stalls were being prepared. The best part was seeing many children choose books with their parents. Several families told me that they were happy to find affordable books.\n\nOne thing that could be improved is the information signs. Some visitors could not find the children's section and had to ask for directions. I suggest putting a large map near the entrance and adding clear signs above each stall. This would make it easier for visitors and save time for volunteers.\n\nI hope my feedback is helpful. Thank you again for organising such an enjoyable event.\n\nBest regards,\nMinh",
+    "B2": "Dear Volunteer Coordinator,\n\nThank you for giving volunteers the opportunity to comment on Saturday's community book fair. Overall, I found the experience rewarding and felt that the event achieved its aim of making reading materials more accessible.\n\nI was responsible for welcoming visitors, explaining the layout of the stalls and helping the organisers unpack donated books. What I particularly appreciated was the friendly atmosphere. I saw several children discover books they were excited about, and parents expressed their gratitude for the reasonable prices and broad selection.\n\nMy main suggestion concerns navigation. During the busiest periods, a considerable number of visitors approached the entrance desk because they could not locate the children's books. Installing a simple map at the entrance, along with clearly visible signs identifying each category, would make the layout easier to understand. It would also allow volunteers to focus on providing assistance where it is genuinely needed.\n\nI would be pleased to volunteer again and hope these comments are useful for future events.\n\nKind regards,\nMinh",
+    "notes_vi": "Mẫu luyện tập tự soạn; không phải đáp án duy nhất hay mẫu chấm chính thức.",
+    "provenance": {
+      "author": "Đốm (ChatGPT)",
+      "status": "pilot",
+      "reviewer": null,
+      "level_note": "Hai mức mục tiêu chưa được giám khảo hiệu chuẩn."
+    },
+    "prompt_follow_up": [],
+    "prompt_fingerprint": "4a9da9d63d5a67ff289fa816fd86cb3a64e3ae4ee6ef0f5eb8eeb06aafa60473"
+  }
+}

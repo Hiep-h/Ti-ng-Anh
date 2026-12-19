@@ -1,0 +1,374 @@
+{
+  "id": "b1-used",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Used to + V nói về thói quen hoặc trạng thái trước đây nay đã thay đổi. Be used to + noun/V-ing nghĩa là đã quen; get used to nghĩa là dần quen.",
+  "form": [
+    {
+      "label": "Thói quen quá khứ",
+      "pattern": "S + used to + V"
+    },
+    {
+      "label": "Phủ định/nghi vấn",
+      "pattern": "S + didn't use to + V; Did + S + use to + V?"
+    },
+    {
+      "label": "Đã quen",
+      "pattern": "S + be used to + noun/V-ing"
+    },
+    {
+      "label": "Dần quen",
+      "pattern": "S + get used to + noun/V-ing"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Thói quen cũ",
+      "en": "I used to walk to school, but now I cycle.",
+      "ex_vi": "Trước đây tôi đi bộ tới trường, nhưng giờ đạp xe."
+    },
+    {
+      "vi": "Đã quen",
+      "en": "She is used to working late.",
+      "ex_vi": "Cô ấy đã quen làm muộn."
+    },
+    {
+      "vi": "Dần quen",
+      "en": "I'm getting used to the new timetable.",
+      "ex_vi": "Tôi đang dần quen lịch mới."
+    }
+  ],
+  "notes_vi": [
+    "Sau be/get used to là danh từ hoặc V-ing vì to là giới từ.",
+    "Trong bài thi chuẩn, dùng didn't use to và Did ... use to. Used to không dùng diễn tả hiện tại."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am used to wake up early.",
+      "right": "I am used to waking up early.",
+      "why_vi": "Be used to + V-ing."
+    },
+    {
+      "wrong": "She didn't used to drink tea.",
+      "right": "She didn't use to drink tea.",
+      "why_vi": "Sau didn't dùng use."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I _____ play football, but now I play tennis.",
+      "options": [
+        "use to",
+        "am used to",
+        "used to",
+        "get used to"
+      ],
+      "answer": 2,
+      "explain_vi": "Thói quen đã thay đổi."
+    },
+    {
+      "type": "mcq",
+      "q": "She is used to _____ early.",
+      "options": [
+        "wake up",
+        "wakes up",
+        "woke up",
+        "waking up"
+      ],
+      "answer": 3,
+      "explain_vi": "Be used to + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "Did you _____ live here?",
+      "options": [
+        "used to",
+        "use to",
+        "using to",
+        "are used to"
+      ],
+      "answer": 1,
+      "explain_vi": "Did + use to."
+    },
+    {
+      "type": "mcq",
+      "q": "I'm slowly getting used to _____ in a new city.",
+      "options": [
+        "lived",
+        "live",
+        "lives",
+        "living"
+      ],
+      "answer": 3,
+      "explain_vi": "Get used to + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "He _____ have long hair, but now it is short.",
+      "options": [
+        "is used to",
+        "used to",
+        "uses to",
+        "gets used to"
+      ],
+      "answer": 1,
+      "explain_vi": "Trạng thái quá khứ nay thay đổi."
+    },
+    {
+      "type": "mcq",
+      "q": "We _____ to the noise now. It no longer bothers us.",
+      "options": [
+        "use",
+        "used",
+        "are used",
+        "did use"
+      ],
+      "answer": 2,
+      "explain_vi": "Are used to + noun."
+    },
+    {
+      "type": "mcq",
+      "q": "She didn't _____ to like coffee.",
+      "options": [
+        "use",
+        "used",
+        "uses",
+        "using"
+      ],
+      "answer": 0,
+      "explain_vi": "Didn't + use."
+    },
+    {
+      "type": "mcq",
+      "q": "It took me weeks to get used to _____ on the left.",
+      "options": [
+        "driving",
+        "drove",
+        "drive",
+        "drives"
+      ],
+      "answer": 0,
+      "explain_vi": "Get used to + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "I _____ (used to/go) by bus, but now I walk.",
+      "answer": [
+        "used to go"
+      ],
+      "explain_vi": "Used to + V."
+    },
+    {
+      "type": "type",
+      "q": "She is used to _____ (work) at night.",
+      "answer": [
+        "working"
+      ],
+      "explain_vi": "Be used to + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "Did he _____ (use to) play the piano?",
+      "answer": [
+        "use to"
+      ],
+      "explain_vi": "Did + use to."
+    },
+    {
+      "type": "type",
+      "q": "We are getting used to _____ (live) here.",
+      "answer": [
+        "living"
+      ],
+      "explain_vi": "Get used to + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "I didn't _____ (use to) eat breakfast.",
+      "answer": [
+        "use to"
+      ],
+      "explain_vi": "Didn't + use to."
+    },
+    {
+      "type": "type",
+      "q": "They are used to _____ (study) together.",
+      "answer": [
+        "studying"
+      ],
+      "explain_vi": "Be used to + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "It took time to get used to _____ (speak) English at work.",
+      "answer": [
+        "speaking"
+      ],
+      "explain_vi": "Get used to + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "She is used to work at night.",
+      "options": [
+        "work",
+        "at night",
+        "is used to",
+        "She"
+      ],
+      "answer": 0,
+      "fix": "working",
+      "explain_vi": "Be used to + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "Did he used to play chess?",
+      "options": [
+        "play chess",
+        "used to",
+        "he",
+        "Did"
+      ],
+      "answer": 1,
+      "fix": "use to",
+      "explain_vi": "Did + use to."
+    },
+    {
+      "type": "error",
+      "q": "I didn't used to drink tea.",
+      "options": [
+        "didn't",
+        "used to",
+        "drink tea",
+        "I"
+      ],
+      "answer": 1,
+      "fix": "use to",
+      "explain_vi": "Didn't + use to."
+    },
+    {
+      "type": "error",
+      "q": "They are getting used to live here.",
+      "options": [
+        "They are",
+        "getting used to",
+        "here",
+        "live"
+      ],
+      "answer": 3,
+      "fix": "living",
+      "explain_vi": "Get used to + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "He used to playing tennis before his injury.",
+      "options": [
+        "He",
+        "used to",
+        "playing tennis",
+        "before his injury"
+      ],
+      "answer": 2,
+      "fix": "play tennis",
+      "explain_vi": "Used to + V."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I used to walk to school",
+      "vi": "Trước đây tôi thường đi bộ tới trường.",
+      "explain_vi": "Used to + walk.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She is used to working late",
+      "vi": "Cô ấy đã quen làm việc muộn.",
+      "explain_vi": "Be used to + V-ing.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Did you use to live here",
+      "vi": "Trước đây bạn từng sống ở đây à?",
+      "explain_vi": "Did + use to.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He is getting used to the noise",
+      "vi": "Anh ấy đang dần quen tiếng ồn.",
+      "explain_vi": "Getting used to + noun.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "I often played football in the past, but I don't now.",
+      "hint": "Dùng used to.",
+      "answer": [
+        "I used to play football.",
+        "I used to play football, but I don't now."
+      ],
+      "explain_vi": "Thói quen không còn.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Working at night is familiar to her.",
+      "hint": "Dùng be used to.",
+      "answer": [
+        "She is used to working at night."
+      ],
+      "explain_vi": "Đã quen.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Living alone is becoming easier for him as he adapts.",
+      "hint": "Dùng getting used to.",
+      "answer": [
+        "He is getting used to living alone."
+      ],
+      "explain_vi": "Dần quen.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Trước đây tôi thường dậy muộn (nay không còn).",
+      "answer": [
+        "I used to get up late."
+      ],
+      "explain_vi": "Used to + V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy đã quen với thời tiết lạnh.",
+      "answer": [
+        "She is used to the cold weather.",
+        "She's used to cold weather."
+      ],
+      "explain_vi": "Be used to + noun.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi đang dần quen nói tiếng Anh ở nơi làm việc.",
+      "answer": [
+        "I am getting used to speaking English at work.",
+        "I'm getting used to speaking English at work."
+      ],
+      "explain_vi": "Get used to + V-ing.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

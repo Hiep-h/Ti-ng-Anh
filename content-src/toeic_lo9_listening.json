@@ -1,0 +1,396 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p2-b1-lo9-01",
+      "version": 1,
+      "part": 2,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Hỏi đáp: văn phòng và dịch vụ",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p2-b1-lo9-01-01",
+          "q": "Where should I leave the visitor badge?",
+          "options": [
+            "No, it isn't very expensive.",
+            "At the reception desk.",
+            "I arrived yesterday."
+          ],
+          "answer": 1,
+          "explain_vi": "Where hỏi địa điểm, tại quầy lễ tân.",
+          "tag": "where"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-02",
+          "q": "Has the technician fixed the printer yet?",
+          "options": [
+            "It's on the first page.",
+            "A box of paper, please.",
+            "Not yet, she's still working on it."
+          ],
+          "answer": 2,
+          "explain_vi": "Has ... yet hỏi việc đã hoàn tất chưa, not yet là chưa.",
+          "tag": "yes_no"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-03",
+          "q": "Who is leading tomorrow's training session?",
+          "options": [
+            "For about an hour.",
+            "In the conference room.",
+            "The new safety officer."
+          ],
+          "answer": 2,
+          "explain_vi": "Who hỏi người phụ trách.",
+          "tag": "who"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-04",
+          "q": "Could you send me a printed copy?",
+          "options": [
+            "We went there by train.",
+            "It's a very bright colour.",
+            "Of course, I'll print one now."
+          ],
+          "answer": 2,
+          "explain_vi": "Đây là lời yêu cầu, đáp lại đồng ý in một bản.",
+          "tag": "request"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-05",
+          "q": "Why was the afternoon meeting cancelled?",
+          "options": [
+            "Yes, I found the room.",
+            "The client couldn't attend.",
+            "About twenty people."
+          ],
+          "answer": 1,
+          "explain_vi": "Why hỏi lý do, khách hàng không thể tham dự.",
+          "tag": "why"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-06",
+          "q": "How long does the installation normally take?",
+          "options": [
+            "About two hours.",
+            "By the end of the corridor.",
+            "At the main office."
+          ],
+          "answer": 0,
+          "explain_vi": "How long hỏi khoảng thời gian.",
+          "tag": "how_long"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-07",
+          "q": "Would you prefer to collect the parcel or have it delivered?",
+          "options": [
+            "Yes, it's a large parcel.",
+            "I'd rather collect it.",
+            "The shop closes at six."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu hỏi lựa chọn, đáp chọn tự nhận hàng.",
+          "tag": "choice"
+        },
+        {
+          "id": "toeic-p2-b1-lo9-01-08",
+          "q": "When do we need to submit the expense form?",
+          "options": [
+            "By Friday afternoon.",
+            "The manager signed it.",
+            "In the top drawer."
+          ],
+          "answer": 0,
+          "explain_vi": "When hỏi thời hạn, trước chiều thứ Sáu.",
+          "tag": "when"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p2-b2-lo9-01",
+      "version": 1,
+      "part": 2,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Hỏi đáp gián tiếp: lịch và chi phí",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p2-b2-lo9-01-01",
+          "q": "Didn't you receive the revised quotation?",
+          "options": [
+            "The price was revised annually.",
+            "I usually take the bus.",
+            "It may have gone to my spam folder."
+          ],
+          "answer": 2,
+          "explain_vi": "Đáp gián tiếp giải thích khả năng chưa thấy báo giá.",
+          "tag": "indirect_response"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-02",
+          "q": "Do we have enough chairs for the workshop?",
+          "options": [
+            "I'll count the ones in the storage room.",
+            "The workshop ended at four.",
+            "The chairs were delivered by truck last month."
+          ],
+          "answer": 0,
+          "explain_vi": "Người trả lời sẽ kiểm đếm để xác định có đủ hay không.",
+          "tag": "indirect_response"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-03",
+          "q": "Why don't we postpone the launch until Monday?",
+          "options": [
+            "The new logo is blue.",
+            "The launch was on the ground floor.",
+            "That would give us more time to test it."
+          ],
+          "answer": 2,
+          "explain_vi": "Why don't we đề nghị, câu trả lời đánh giá lợi ích của đề nghị.",
+          "tag": "suggestion"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-04",
+          "q": "The budget still needs approval, doesn't it?",
+          "options": [
+            "No, we don't have a spare keyboard.",
+            "Yes, the finance director hasn't signed it.",
+            "It has a large reception area."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu hỏi đuôi xác nhận ngân sách chưa được duyệt.",
+          "tag": "tag_question"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-05",
+          "q": "Could you tell me whether parking is included in the room rate?",
+          "options": [
+            "The hotel has three floors.",
+            "I'll be staying for two nights.",
+            "I'll ask the receptionist to confirm."
+          ],
+          "answer": 2,
+          "explain_vi": "Đáp gián tiếp sẽ xác minh thông tin.",
+          "tag": "indirect_response"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-06",
+          "q": "Who is authorised to revise the contract?",
+          "options": [
+            "The contract ends in December.",
+            "Only the legal department can do that.",
+            "We've ordered more copies."
+          ],
+          "answer": 1,
+          "explain_vi": "Who hỏi người hoặc đơn vị có quyền sửa.",
+          "tag": "who"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-07",
+          "q": "How soon can the replacement parts be dispatched?",
+          "options": [
+            "As early as tomorrow morning.",
+            "The invoice includes two items.",
+            "They're packed in cardboard cartons."
+          ],
+          "answer": 0,
+          "explain_vi": "How soon hỏi thời điểm sớm nhất.",
+          "tag": "how_soon"
+        },
+        {
+          "id": "toeic-p2-b2-lo9-01-08",
+          "q": "Should I book the smaller conference room instead?",
+          "options": [
+            "The chairs are made of wood.",
+            "Only if fewer than fifteen people are coming.",
+            "It was renovated last year."
+          ],
+          "answer": 1,
+          "explain_vi": "Đáp điều kiện để chọn phòng nhỏ.",
+          "tag": "suggestion"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b1-lo9-catering",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Hội thoại: đặt suất ăn",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "dialogue",
+          "title": "Catering call",
+          "turns": [
+            {
+              "speaker": "Woman",
+              "text": "Hello, I'm calling about the lunch order for our staff workshop next Thursday. We originally ordered twenty sandwiches, but three more people have registered."
+            },
+            {
+              "speaker": "Man",
+              "text": "That's fine. Would you like all the additional sandwiches to be vegetarian?"
+            },
+            {
+              "speaker": "Woman",
+              "text": "Two vegetarian and one chicken, please. Could you deliver everything to the second-floor meeting room at twelve fifteen?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Of course. I'll send an updated confirmation this afternoon."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b1-lo9-catering-01",
+          "q": "Why is the woman calling?",
+          "options": [
+            "To request a refund.",
+            "To change a catering order.",
+            "To book a hotel room.",
+            "To cancel a workshop."
+          ],
+          "answer": 1,
+          "explain_vi": "Cô gọi để điều chỉnh đơn ăn trưa do có thêm người đăng ký.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "We originally ordered twenty sandwiches, but three more people have registered."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-lo9-catering-02",
+          "q": "How many extra vegetarian sandwiches does she request?",
+          "options": [
+            "Two.",
+            "Three.",
+            "Twenty.",
+            "One."
+          ],
+          "answer": 0,
+          "explain_vi": "Cô yêu cầu hai bánh chay, một bánh gà.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "Two vegetarian and one chicken, please."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-lo9-catering-03",
+          "q": "What will the man do this afternoon?",
+          "options": [
+            "Deliver the food.",
+            "Register more participants.",
+            "Send an updated confirmation.",
+            "Visit the meeting room."
+          ],
+          "answer": 2,
+          "explain_vi": "Anh sẽ gửi xác nhận cập nhật vào buổi chiều.",
+          "tag": "next_action",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "I'll send an updated confirmation this afternoon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b2-lo9-renovation",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Thông báo: sửa chữa sảnh",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "talk",
+          "title": "Building management announcement",
+          "turns": [
+            {
+              "speaker": "Announcer",
+              "text": "Attention, all tenants. Work on the main lobby will begin next Monday and is expected to last three weeks. During this period, the entrance on Park Street will remain open, but visitors must collect temporary access cards at the security desk on the ground floor. Deliveries should continue to use the rear loading bay. Although the lift near the lobby will be unavailable, the two lifts beside the east staircase will operate as usual. We appreciate your cooperation and will send a further update if the schedule changes."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b2-lo9-renovation-01",
+          "q": "What is the purpose of the announcement?",
+          "options": [
+            "To announce a permanent closure of the building.",
+            "To advertise new office space.",
+            "To explain temporary arrangements during renovation.",
+            "To invite tenants to a meeting."
+          ],
+          "answer": 2,
+          "explain_vi": "Thông báo hướng dẫn sử dụng lối vào, thẻ và thang máy trong thời gian sửa sảnh.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "Work on the main lobby will begin next Monday and is expected to last three weeks."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-lo9-renovation-02",
+          "q": "Where should visitors obtain temporary access cards?",
+          "options": [
+            "At the security desk on the ground floor.",
+            "At the east staircase.",
+            "At the lift near the lobby.",
+            "At the rear loading bay."
+          ],
+          "answer": 0,
+          "explain_vi": "Khách phải lấy thẻ tạm tại bàn an ninh tầng trệt.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "visitors must collect temporary access cards at the security desk on the ground floor."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-lo9-renovation-03",
+          "q": "What is mentioned about the lifts beside the east staircase?",
+          "options": [
+            "They will stop operating for three weeks.",
+            "They will remain in service.",
+            "They may be used only by delivery drivers.",
+            "They will be replaced next week."
+          ],
+          "answer": 1,
+          "explain_vi": "Hai thang máy bên cầu thang phía đông hoạt động bình thường.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "the two lifts beside the east staircase will operate as usual."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

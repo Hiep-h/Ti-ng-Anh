@@ -1,0 +1,308 @@
+{
+  "id": "b1-logistics-01",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "invoice.n.1",
+      "w": "invoice",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɪnvɔɪs/",
+      "accent": "BrE",
+      "vi": "hóa đơn yêu cầu thanh toán",
+      "def": "a document listing goods or services and the amount owed",
+      "ex": "Please check the invoice before paying.",
+      "ex_vi": "Vui lòng kiểm tra hóa đơn trước khi trả tiền.",
+      "col": [
+        "issue an invoice",
+        "pay an invoice"
+      ],
+      "fam": "invoice (v)",
+      "rel": [
+        {
+          "w": "receipt",
+          "type": "liên quan",
+          "vi": "biên lai"
+        }
+      ],
+      "forms": [
+        "invoices"
+      ]
+    },
+    {
+      "id": "shipment.n.1",
+      "w": "shipment",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈʃɪpmənt/",
+      "accent": "BrE",
+      "vi": "lô hàng gửi đi",
+      "def": "goods transported together",
+      "ex": "The shipment reached the warehouse on Monday.",
+      "ex_vi": "Lô hàng đến kho hôm thứ Hai.",
+      "col": [
+        "track a shipment",
+        "incoming shipment"
+      ],
+      "fam": "ship (v)",
+      "rel": [
+        {
+          "w": "freight",
+          "type": "liên quan",
+          "vi": "hàng vận chuyển"
+        }
+      ],
+      "forms": [
+        "shipments"
+      ]
+    },
+    {
+      "id": "warehouse.n.1",
+      "w": "warehouse",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈweəhaʊs/",
+      "accent": "BrE",
+      "vi": "nhà kho",
+      "def": "a large building for storing goods",
+      "ex": "The spare parts are in the warehouse.",
+      "ex_vi": "Các linh kiện dự phòng ở trong kho.",
+      "col": [
+        "distribution warehouse",
+        "warehouse staff"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "storage",
+          "type": "liên quan",
+          "vi": "lưu kho"
+        }
+      ],
+      "forms": [
+        "warehouses"
+      ]
+    },
+    {
+      "id": "supplier.n.1",
+      "w": "supplier",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/səˈplaɪə/",
+      "accent": "BrE",
+      "vi": "nhà cung cấp",
+      "def": "a person or company providing goods or services",
+      "ex": "Our supplier delivers on Tuesdays.",
+      "ex_vi": "Nhà cung cấp của chúng tôi giao hàng vào thứ Ba.",
+      "col": [
+        "local supplier",
+        "reliable supplier"
+      ],
+      "fam": "supply (v)",
+      "rel": [
+        {
+          "w": "manufacturer",
+          "type": "liên quan",
+          "vi": "nhà sản xuất"
+        }
+      ],
+      "forms": [
+        "suppliers"
+      ]
+    },
+    {
+      "id": "stock.n.1",
+      "w": "stock",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/stɒk/",
+      "accent": "BrE",
+      "vi": "hàng tồn kho",
+      "def": "goods available for sale or use",
+      "ex": "We have enough stock for this week.",
+      "ex_vi": "Chúng tôi có đủ hàng cho tuần này.",
+      "col": [
+        "in stock",
+        "out of stock"
+      ],
+      "fam": "stock (v)",
+      "rel": [
+        {
+          "w": "inventory",
+          "type": "liên quan",
+          "vi": "hàng tồn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "courier.n.1",
+      "w": "courier",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkʊriə/",
+      "accent": "BrE",
+      "vi": "người hoặc dịch vụ chuyển phát",
+      "def": "a person or service that delivers documents or packages",
+      "ex": "A courier will collect the parcel at noon.",
+      "ex_vi": "Người chuyển phát sẽ lấy bưu kiện lúc trưa.",
+      "col": [
+        "courier service",
+        "send by courier"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "delivery",
+          "type": "liên quan",
+          "vi": "giao hàng"
+        }
+      ],
+      "forms": [
+        "couriers"
+      ]
+    },
+    {
+      "id": "dispatch.v.1",
+      "w": "dispatch",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/dɪˈspætʃ/",
+      "accent": "BrE",
+      "vi": "gửi đi",
+      "def": "to send goods or people to a destination",
+      "ex": "We dispatch orders within two days.",
+      "ex_vi": "Chúng tôi gửi đơn hàng trong vòng hai ngày.",
+      "col": [
+        "dispatch an order",
+        "dispatch goods"
+      ],
+      "fam": "dispatch (n)",
+      "rel": [
+        {
+          "w": "ship",
+          "type": "liên quan",
+          "vi": "gửi hàng"
+        }
+      ],
+      "forms": [
+        "dispatches",
+        "dispatched",
+        "dispatching"
+      ]
+    },
+    {
+      "id": "tracking-number.phr.1",
+      "w": "tracking number",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈtrækɪŋ ˌnʌmbə/",
+      "accent": "BrE",
+      "vi": "mã theo dõi",
+      "def": "a number used to follow the progress of a delivery",
+      "ex": "Enter the tracking number to locate your parcel.",
+      "ex_vi": "Nhập mã theo dõi để xác định vị trí bưu kiện.",
+      "col": [
+        "provide a tracking number",
+        "check a tracking number"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shipment",
+          "type": "liên quan",
+          "vi": "lô hàng"
+        }
+      ],
+      "forms": [
+        "tracking numbers"
+      ]
+    },
+    {
+      "id": "urgent.adj.1",
+      "w": "urgent",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈɜːdʒənt/",
+      "accent": "BrE",
+      "vi": "khẩn cấp",
+      "def": "needing immediate attention",
+      "ex": "This is an urgent delivery.",
+      "ex_vi": "Đây là một đơn giao khẩn cấp.",
+      "col": [
+        "urgent request",
+        "urgent delivery"
+      ],
+      "fam": "urgency (n); urgently (adv)",
+      "rel": [
+        {
+          "w": "priority",
+          "type": "liên quan",
+          "vi": "ưu tiên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "damaged.adj.1",
+      "w": "damaged",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈdæmɪdʒd/",
+      "accent": "BrE",
+      "vi": "bị hư hỏng",
+      "def": "harmed or broken in some way",
+      "ex": "We received a damaged package.",
+      "ex_vi": "Chúng tôi nhận một gói hàng bị hư hỏng.",
+      "col": [
+        "damaged goods",
+        "damaged packaging"
+      ],
+      "fam": "damage (n/v)",
+      "rel": [
+        {
+          "w": "defect",
+          "type": "liên quan",
+          "vi": "lỗi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "replacement.n.1",
+      "w": "replacement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈpleɪsmənt/",
+      "accent": "BrE",
+      "vi": "sản phẩm hoặc người thay thế",
+      "def": "something or someone used instead of another",
+      "ex": "A replacement will arrive tomorrow.",
+      "ex_vi": "Sản phẩm thay thế sẽ đến ngày mai.",
+      "col": [
+        "request a replacement",
+        "replacement part"
+      ],
+      "fam": "replace (v)",
+      "rel": [
+        {
+          "w": "refund",
+          "type": "liên quan",
+          "vi": "tiền hoàn"
+        }
+      ],
+      "forms": [
+        "replacements"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

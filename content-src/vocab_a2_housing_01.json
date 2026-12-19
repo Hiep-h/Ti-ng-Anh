@@ -1,0 +1,821 @@
+{
+  "id": "a2-housing-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Housing & cities",
+  "cards": [
+    {
+      "id": "flat.n.1",
+      "w": "flat",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/flæt/",
+      "accent": "BrE",
+      "vi": "căn hộ",
+      "def": "a group of rooms used as a home in a larger building",
+      "ex": "We rent a flat near the university.",
+      "ex_vi": "Chúng tôi thuê một căn hộ gần trường đại học.",
+      "col": [
+        "rent a flat",
+        "small flat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "apartment",
+          "type": "liên quan",
+          "vi": "căn hộ"
+        }
+      ],
+      "forms": [
+        "flats"
+      ]
+    },
+    {
+      "id": "rent.v.1",
+      "w": "rent",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rent/",
+      "accent": "BrE",
+      "vi": "thuê",
+      "def": "to pay regularly to use a home or other property",
+      "ex": "They rent a house near the station.",
+      "ex_vi": "Họ thuê nhà gần nhà ga.",
+      "col": [
+        "rent a house",
+        "rent a room"
+      ],
+      "fam": "rent (n) – rental (n)",
+      "rel": [
+        {
+          "w": "tenant",
+          "type": "liên quan",
+          "vi": "người thuê"
+        }
+      ],
+      "forms": [
+        "rents",
+        "rented",
+        "renting"
+      ]
+    },
+    {
+      "id": "entrance.n.1",
+      "w": "entrance",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈentrəns/",
+      "accent": "BrE",
+      "vi": "lối vào",
+      "def": "a place where you enter a building or area",
+      "ex": "Meet me at the main entrance.",
+      "ex_vi": "Gặp tôi ở lối vào chính.",
+      "col": [
+        "main entrance",
+        "front entrance"
+      ],
+      "fam": "enter (v)",
+      "rel": [
+        {
+          "w": "exit",
+          "type": "liên quan",
+          "vi": "lối ra"
+        }
+      ],
+      "forms": [
+        "entrances"
+      ]
+    },
+    {
+      "id": "exit.n.1",
+      "w": "exit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈeɡzɪt/",
+      "accent": "BrE",
+      "vi": "lối ra",
+      "def": "a place where you can leave a building or area",
+      "ex": "The exit is on your left.",
+      "ex_vi": "Lối ra ở bên trái bạn.",
+      "col": [
+        "emergency exit",
+        "nearest exit"
+      ],
+      "fam": "exit (v)",
+      "rel": [
+        {
+          "w": "entrance",
+          "type": "liên quan",
+          "vi": "lối vào"
+        }
+      ],
+      "forms": [
+        "exits"
+      ]
+    },
+    {
+      "id": "stairs.n.1",
+      "w": "stairs",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/steəz/",
+      "accent": "BrE",
+      "vi": "cầu thang",
+      "def": "a set of steps between levels of a building",
+      "ex": "We took the stairs to the second floor.",
+      "ex_vi": "Chúng tôi đi cầu thang lên tầng hai.",
+      "col": [
+        "climb the stairs",
+        "take the stairs"
+      ],
+      "fam": "stair (n)",
+      "rel": [
+        {
+          "w": "lift",
+          "type": "liên quan",
+          "vi": "thang máy"
+        }
+      ],
+      "forms": [
+        "stair"
+      ]
+    },
+    {
+      "id": "lift.n.1",
+      "w": "lift",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/lɪft/",
+      "accent": "BrE",
+      "vi": "thang máy",
+      "def": "a moving compartment that carries people between floors",
+      "ex": "The lift is not working today.",
+      "ex_vi": "Hôm nay thang máy không hoạt động.",
+      "col": [
+        "take the lift",
+        "lift doors"
+      ],
+      "fam": "lift (v)",
+      "rel": [
+        {
+          "w": "stairs",
+          "type": "liên quan",
+          "vi": "cầu thang"
+        }
+      ],
+      "forms": [
+        "lifts"
+      ]
+    },
+    {
+      "id": "floor.n.1",
+      "w": "floor",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/flɔː/",
+      "accent": "BrE",
+      "vi": "tầng",
+      "def": "a level in a building",
+      "ex": "Their office is on the third floor.",
+      "ex_vi": "Văn phòng họ ở tầng ba.",
+      "col": [
+        "ground floor",
+        "top floor"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stairs",
+          "type": "liên quan",
+          "vi": "cầu thang"
+        }
+      ],
+      "forms": [
+        "floors"
+      ]
+    },
+    {
+      "id": "balcony.n.1",
+      "w": "balcony",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbælkəni/",
+      "accent": "BrE",
+      "vi": "ban công",
+      "def": "an outdoor platform above ground attached to a building",
+      "ex": "We grow flowers on the balcony.",
+      "ex_vi": "Chúng tôi trồng hoa trên ban công.",
+      "col": [
+        "small balcony",
+        "stand on the balcony"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "window",
+          "type": "liên quan",
+          "vi": "cửa sổ"
+        }
+      ],
+      "forms": [
+        "balconies"
+      ]
+    },
+    {
+      "id": "ceiling.n.1",
+      "w": "ceiling",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsiːlɪŋ/",
+      "accent": "BrE",
+      "vi": "trần nhà",
+      "def": "the inside upper surface of a room",
+      "ex": "The ceiling is painted white.",
+      "ex_vi": "Trần nhà được sơn màu trắng.",
+      "col": [
+        "high ceiling",
+        "ceiling light"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "roof",
+          "type": "liên quan",
+          "vi": "mái nhà"
+        }
+      ],
+      "forms": [
+        "ceilings"
+      ]
+    },
+    {
+      "id": "roof.n.1",
+      "w": "roof",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ruːf/",
+      "accent": "BrE",
+      "vi": "mái nhà",
+      "def": "the structure covering the top of a building",
+      "ex": "They repaired the roof last week.",
+      "ex_vi": "Họ sửa mái nhà tuần trước.",
+      "col": [
+        "flat roof",
+        "leaking roof"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ceiling",
+          "type": "liên quan",
+          "vi": "trần nhà"
+        }
+      ],
+      "forms": [
+        "roofs"
+      ]
+    },
+    {
+      "id": "wall.n.1",
+      "w": "wall",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/wɔːl/",
+      "accent": "BrE",
+      "vi": "tường",
+      "def": "a vertical structure that encloses or divides a place",
+      "ex": "There is a picture on the wall.",
+      "ex_vi": "Có một bức tranh trên tường.",
+      "col": [
+        "brick wall",
+        "paint a wall"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ceiling",
+          "type": "liên quan",
+          "vi": "trần nhà"
+        }
+      ],
+      "forms": [
+        "walls"
+      ]
+    },
+    {
+      "id": "furniture.n.1",
+      "w": "furniture",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfɜːnɪtʃə/",
+      "accent": "BrE",
+      "vi": "đồ nội thất",
+      "def": "movable items such as chairs, tables and beds",
+      "ex": "We bought some furniture for our new flat.",
+      "ex_vi": "Chúng tôi mua một ít nội thất cho căn hộ mới.",
+      "col": [
+        "office furniture",
+        "piece of furniture"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "chair",
+          "type": "liên quan",
+          "vi": "ghế"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "shelf.n.1",
+      "w": "shelf",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ʃelf/",
+      "accent": "BrE",
+      "vi": "kệ",
+      "def": "a flat board on which things can be placed",
+      "ex": "Put the books on the shelf.",
+      "ex_vi": "Đặt sách lên kệ.",
+      "col": [
+        "top shelf",
+        "bookshelf"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cupboard",
+          "type": "liên quan",
+          "vi": "tủ"
+        }
+      ],
+      "forms": [
+        "shelves"
+      ]
+    },
+    {
+      "id": "cupboard.n.1",
+      "w": "cupboard",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkʌbəd/",
+      "accent": "BrE",
+      "vi": "tủ có cửa",
+      "def": "a piece of furniture with shelves and doors",
+      "ex": "The cups are in the cupboard.",
+      "ex_vi": "Cốc ở trong tủ.",
+      "col": [
+        "kitchen cupboard",
+        "open a cupboard"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shelf",
+          "type": "liên quan",
+          "vi": "kệ"
+        }
+      ],
+      "forms": [
+        "cupboards"
+      ]
+    },
+    {
+      "id": "curtain.n.1",
+      "w": "curtain",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɜːtən/",
+      "accent": "BrE",
+      "vi": "rèm cửa",
+      "def": "a piece of hanging cloth used to cover a window",
+      "ex": "She opened the curtains in the morning.",
+      "ex_vi": "Cô ấy mở rèm vào buổi sáng.",
+      "col": [
+        "open the curtains",
+        "close the curtains"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "window",
+          "type": "liên quan",
+          "vi": "cửa sổ"
+        }
+      ],
+      "forms": [
+        "curtains"
+      ]
+    },
+    {
+      "id": "carpet.n.1",
+      "w": "carpet",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɑːpɪt/",
+      "accent": "BrE",
+      "vi": "thảm",
+      "def": "a thick covering for a floor",
+      "ex": "The bedroom has a soft carpet.",
+      "ex_vi": "Phòng ngủ có thảm mềm.",
+      "col": [
+        "lay a carpet",
+        "clean a carpet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "floor",
+          "type": "liên quan",
+          "vi": "sàn"
+        }
+      ],
+      "forms": [
+        "carpets"
+      ]
+    },
+    {
+      "id": "sofa.n.1",
+      "w": "sofa",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsəʊfə/",
+      "accent": "BrE",
+      "vi": "ghế sofa",
+      "def": "a comfortable seat for more than one person",
+      "ex": "We sat on the sofa and talked.",
+      "ex_vi": "Chúng tôi ngồi trên ghế sofa và trò chuyện.",
+      "col": [
+        "comfortable sofa",
+        "sit on a sofa"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "armchair",
+          "type": "liên quan",
+          "vi": "ghế bành"
+        }
+      ],
+      "forms": [
+        "sofas"
+      ]
+    },
+    {
+      "id": "repair.v.1",
+      "w": "repair",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rɪˈpeə/",
+      "accent": "BrE",
+      "vi": "sửa chữa",
+      "def": "to make something damaged work or look right again",
+      "ex": "Can you repair the broken door?",
+      "ex_vi": "Bạn có thể sửa cửa bị hỏng không?",
+      "col": [
+        "repair a roof",
+        "repair a door"
+      ],
+      "fam": "repair (n)",
+      "rel": [
+        {
+          "w": "fix",
+          "type": "liên quan",
+          "vi": "sửa"
+        }
+      ],
+      "forms": [
+        "repairs",
+        "repaired",
+        "repairing"
+      ]
+    },
+    {
+      "id": "broken.adj.1",
+      "w": "broken",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈbrəʊkən/",
+      "accent": "BrE",
+      "vi": "bị hỏng",
+      "def": "damaged or no longer working properly",
+      "ex": "The washing machine is broken.",
+      "ex_vi": "Máy giặt bị hỏng.",
+      "col": [
+        "broken window",
+        "broken machine"
+      ],
+      "fam": "break (v)",
+      "rel": [
+        {
+          "w": "damaged",
+          "type": "liên quan",
+          "vi": "bị hư hỏng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "comfortable.adj.1",
+      "w": "comfortable",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkʌmftəbəl/",
+      "accent": "BrE",
+      "vi": "thoải mái",
+      "def": "providing physical ease or relaxation",
+      "ex": "This chair is comfortable.",
+      "ex_vi": "Chiếc ghế này thoải mái.",
+      "col": [
+        "comfortable chair",
+        "comfortable room"
+      ],
+      "fam": "comfort (n)",
+      "rel": [
+        {
+          "w": "uncomfortable",
+          "type": "liên quan",
+          "vi": "khó chịu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "quiet.adj.1",
+      "w": "quiet",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkwaɪət/",
+      "accent": "BrE",
+      "vi": "yên tĩnh",
+      "def": "making little or no noise",
+      "ex": "Our neighbourhood is quiet at night.",
+      "ex_vi": "Khu phố của chúng tôi yên tĩnh buổi đêm.",
+      "col": [
+        "quiet street",
+        "quiet room"
+      ],
+      "fam": "quietly (adv)",
+      "rel": [
+        {
+          "w": "noisy",
+          "type": "liên quan",
+          "vi": "ồn ào"
+        }
+      ],
+      "forms": [
+        "quieter",
+        "quietest"
+      ]
+    },
+    {
+      "id": "noisy.adj.1",
+      "w": "noisy",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈnɔɪzi/",
+      "accent": "BrE",
+      "vi": "ồn ào",
+      "def": "making a lot of noise",
+      "ex": "The road is noisy during the day.",
+      "ex_vi": "Con đường ồn ào vào ban ngày.",
+      "col": [
+        "noisy street",
+        "noisy neighbours"
+      ],
+      "fam": "noise (n)",
+      "rel": [
+        {
+          "w": "quiet",
+          "type": "liên quan",
+          "vi": "yên tĩnh"
+        }
+      ],
+      "forms": [
+        "noisier",
+        "noisiest"
+      ]
+    },
+    {
+      "id": "street.n.1",
+      "w": "street",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/striːt/",
+      "accent": "BrE",
+      "vi": "đường phố",
+      "def": "a public road in a town or city with buildings along it",
+      "ex": "There is a bakery on our street.",
+      "ex_vi": "Có một tiệm bánh trên đường nhà tôi.",
+      "col": [
+        "busy street",
+        "main street"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "road",
+          "type": "liên quan",
+          "vi": "đường"
+        }
+      ],
+      "forms": [
+        "streets"
+      ]
+    },
+    {
+      "id": "traffic.n.1",
+      "w": "traffic",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtræfɪk/",
+      "accent": "BrE",
+      "vi": "giao thông, xe cộ",
+      "def": "vehicles travelling along roads",
+      "ex": "There is heavy traffic in the morning.",
+      "ex_vi": "Buổi sáng có nhiều xe cộ.",
+      "col": [
+        "heavy traffic",
+        "traffic jam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "vehicle",
+          "type": "liên quan",
+          "vi": "phương tiện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pavement.n.1",
+      "w": "pavement",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpeɪvmənt/",
+      "accent": "BrE",
+      "vi": "vỉa hè",
+      "def": "a hard path beside a road for pedestrians",
+      "ex": "Please keep your bicycle off the pavement.",
+      "ex_vi": "Vui lòng không để xe đạp trên vỉa hè.",
+      "col": [
+        "wide pavement",
+        "walk on the pavement"
+      ],
+      "fam": "pave (v)",
+      "rel": [
+        {
+          "w": "pedestrian",
+          "type": "liên quan",
+          "vi": "người đi bộ"
+        }
+      ],
+      "forms": [
+        "pavements"
+      ]
+    },
+    {
+      "id": "crossing.n.1",
+      "w": "crossing",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkrɒsɪŋ/",
+      "accent": "BrE",
+      "vi": "nơi qua đường",
+      "def": "a place intended for crossing a road or other route",
+      "ex": "Use the crossing near the school.",
+      "ex_vi": "Hãy dùng nơi sang đường gần trường.",
+      "col": [
+        "pedestrian crossing",
+        "zebra crossing"
+      ],
+      "fam": "cross (v)",
+      "rel": [
+        {
+          "w": "traffic lights",
+          "type": "liên quan",
+          "vi": "đèn giao thông"
+        }
+      ],
+      "forms": [
+        "crossings"
+      ]
+    },
+    {
+      "id": "square.n.1",
+      "w": "square",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/skweə/",
+      "accent": "BrE",
+      "vi": "quảng trường",
+      "def": "an open public area surrounded by buildings",
+      "ex": "The festival takes place in the town square.",
+      "ex_vi": "Lễ hội diễn ra ở quảng trường thị trấn.",
+      "col": [
+        "town square",
+        "main square"
+      ],
+      "fam": "square (adj)",
+      "rel": [
+        {
+          "w": "park",
+          "type": "liên quan",
+          "vi": "công viên"
+        }
+      ],
+      "forms": [
+        "squares"
+      ]
+    },
+    {
+      "id": "district.n.1",
+      "w": "district",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdɪstrɪkt/",
+      "accent": "BrE",
+      "vi": "quận, khu vực",
+      "def": "a part of a city or region with a particular identity",
+      "ex": "The shopping district is easy to reach by bus.",
+      "ex_vi": "Khu mua sắm dễ đến bằng xe buýt.",
+      "col": [
+        "shopping district",
+        "residential district"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "area",
+          "type": "liên quan",
+          "vi": "khu vực"
+        }
+      ],
+      "forms": [
+        "districts"
+      ]
+    },
+    {
+      "id": "suburb.n.1",
+      "w": "suburb",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsʌbɜːb/",
+      "accent": "BrE",
+      "vi": "vùng ngoại ô",
+      "def": "a residential area near the edge of a city",
+      "ex": "They moved to a quiet suburb.",
+      "ex_vi": "Họ chuyển đến một vùng ngoại ô yên tĩnh.",
+      "col": [
+        "quiet suburb",
+        "live in a suburb"
+      ],
+      "fam": "suburban (adj)",
+      "rel": [
+        {
+          "w": "city centre",
+          "type": "liên quan",
+          "vi": "trung tâm thành phố"
+        }
+      ],
+      "forms": [
+        "suburbs"
+      ]
+    },
+    {
+      "id": "convenient.adj.1",
+      "w": "convenient",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/kənˈviːniənt/",
+      "accent": "BrE",
+      "vi": "thuận tiện",
+      "def": "easy to use or suitable for someone's needs",
+      "ex": "The location is convenient for students.",
+      "ex_vi": "Vị trí thuận tiện cho sinh viên.",
+      "col": [
+        "convenient location",
+        "convenient time"
+      ],
+      "fam": "convenience (n)",
+      "rel": [
+        {
+          "w": "inconvenient",
+          "type": "liên quan",
+          "vi": "bất tiện"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

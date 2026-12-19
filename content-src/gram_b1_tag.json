@@ -1,0 +1,367 @@
+{
+  "id": "b1-tag",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Câu hỏi đuôi thường có trợ động từ hoặc be và đại từ. Mệnh đề khẳng định thường dùng đuôi phủ định; mệnh đề phủ định dùng đuôi khẳng định.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "positive statement, negative auxiliary + pronoun?"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "negative statement, positive auxiliary + pronoun?"
+    },
+    {
+      "label": "Không có trợ động từ",
+      "pattern": "present simple: do/does; past simple: did"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Be",
+      "en": "You're ready, aren't you?",
+      "ex_vi": "Bạn sẵn sàng rồi, phải không?"
+    },
+    {
+      "vi": "Động từ thường",
+      "en": "She works here, doesn't she?",
+      "ex_vi": "Cô ấy làm ở đây, đúng không?"
+    },
+    {
+      "vi": "Phủ định",
+      "en": "They didn't call, did they?",
+      "ex_vi": "Họ không gọi, đúng không?"
+    }
+  ],
+  "notes_vi": [
+    "I am → aren't I?; Let's → shall we?; never mang nghĩa phủ định nên dùng đuôi khẳng định. Câu hỏi đuôi cùng cực tính cũng có trong giao tiếp, nhưng bài này luyện mẫu xác nhận chuẩn."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is ready, doesn't she?",
+      "right": "She is ready, isn't she?",
+      "why_vi": "Dùng be tương ứng."
+    },
+    {
+      "wrong": "They didn't call, didn't they?",
+      "right": "They didn't call, did they?",
+      "why_vi": "Mẫu xác nhận: phủ định → khẳng định."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Use the usual confirmation tag: You are ready, _____?",
+      "options": [
+        "aren't you",
+        "weren't you",
+        "don't you",
+        "isn't you"
+      ],
+      "answer": 0,
+      "explain_vi": "Are → aren't."
+    },
+    {
+      "type": "mcq",
+      "q": "She works here, _____?",
+      "options": [
+        "didn't she",
+        "isn't she",
+        "don't she",
+        "doesn't she"
+      ],
+      "answer": 3,
+      "explain_vi": "Works hiện tại đơn, doesn't she."
+    },
+    {
+      "type": "mcq",
+      "q": "They didn't call, _____?",
+      "options": [
+        "does they",
+        "were they",
+        "don't they",
+        "did they"
+      ],
+      "answer": 3,
+      "explain_vi": "Didn't → did."
+    },
+    {
+      "type": "mcq",
+      "q": "He can drive, _____?",
+      "options": [
+        "doesn't he",
+        "can't he",
+        "can he not to",
+        "isn't he"
+      ],
+      "answer": 1,
+      "explain_vi": "Can → can't."
+    },
+    {
+      "type": "mcq",
+      "q": "Use the usual tag: I'm late, _____?",
+      "options": [
+        "aren't I",
+        "aren't me",
+        "don't I",
+        "isn't I"
+      ],
+      "answer": 0,
+      "explain_vi": "I am → aren't I."
+    },
+    {
+      "type": "mcq",
+      "q": "Let's take a break, _____?",
+      "options": [
+        "do we",
+        "shall we",
+        "are we",
+        "did we"
+      ],
+      "answer": 1,
+      "explain_vi": "Let's → shall we."
+    },
+    {
+      "type": "mcq",
+      "q": "She has finished the report, _____?",
+      "options": [
+        "doesn't she",
+        "haven't she",
+        "hasn't she",
+        "didn't she"
+      ],
+      "answer": 2,
+      "explain_vi": "Has → hasn't."
+    },
+    {
+      "type": "mcq",
+      "q": "He never eats meat, _____?",
+      "options": [
+        "doesn't he",
+        "is he",
+        "does he",
+        "did he"
+      ],
+      "answer": 2,
+      "explain_vi": "Never mang nghĩa phủ định."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: It's cold today, _____?",
+      "answer": [
+        "isn't it"
+      ],
+      "explain_vi": "Is → isn't."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: You don't know him, _____?",
+      "answer": [
+        "do you"
+      ],
+      "explain_vi": "Don't → do."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: We can leave now, _____?",
+      "answer": [
+        "can't we"
+      ],
+      "explain_vi": "Can → can't."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: She arrived yesterday, _____?",
+      "answer": [
+        "didn't she"
+      ],
+      "explain_vi": "Past simple → didn't."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: They haven't paid yet, _____?",
+      "answer": [
+        "have they"
+      ],
+      "explain_vi": "Haven't → have."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: I am early, _____?",
+      "answer": [
+        "aren't I"
+      ],
+      "explain_vi": "I am → aren't I."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual confirmation tag: Let's check the list, _____?",
+      "answer": [
+        "shall we"
+      ],
+      "explain_vi": "Let's → shall we."
+    },
+    {
+      "type": "error",
+      "q": "He is ready, doesn't he?",
+      "options": [
+        "is ready",
+        "doesn't",
+        "He",
+        "he"
+      ],
+      "answer": 1,
+      "fix": "isn't",
+      "explain_vi": "Be → be."
+    },
+    {
+      "type": "error",
+      "q": "They work here, doesn't they?",
+      "options": [
+        "work here",
+        "they",
+        "doesn't",
+        "They"
+      ],
+      "answer": 2,
+      "fix": "don't",
+      "explain_vi": "They + do."
+    },
+    {
+      "type": "error",
+      "q": "You can swim, don't you?",
+      "options": [
+        "don't",
+        "You",
+        "you",
+        "can swim"
+      ],
+      "answer": 0,
+      "fix": "can't",
+      "explain_vi": "Can → can't."
+    },
+    {
+      "type": "error",
+      "q": "She didn't call, does she?",
+      "options": [
+        "She",
+        "she",
+        "didn't call",
+        "does"
+      ],
+      "answer": 3,
+      "fix": "did",
+      "explain_vi": "Past simple → did."
+    },
+    {
+      "type": "error",
+      "q": "We have finished, hasn't we?",
+      "options": [
+        "hasn't",
+        "we",
+        "We",
+        "have finished"
+      ],
+      "answer": 0,
+      "fix": "haven't",
+      "explain_vi": "We + have."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "You are ready aren't you",
+      "vi": "Bạn sẵn sàng, đúng không?",
+      "explain_vi": "Are → aren't.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She works here doesn't she",
+      "vi": "Cô ấy làm ở đây, đúng không?",
+      "explain_vi": "Works → doesn't.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They didn't call did they",
+      "vi": "Họ không gọi, đúng không?",
+      "explain_vi": "Didn't → did.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Let's take a break shall we",
+      "vi": "Chúng ta nghỉ một chút nhé?",
+      "explain_vi": "Let's → shall we.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "He can speak English.",
+      "hint": "Thêm question tag xác nhận.",
+      "answer": [
+        "He can speak English, can't he?"
+      ],
+      "explain_vi": "Can → can't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "They didn't arrive yesterday.",
+      "hint": "Thêm question tag xác nhận.",
+      "answer": [
+        "They didn't arrive yesterday, did they?"
+      ],
+      "explain_vi": "Didn't → did.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "You have finished the form.",
+      "hint": "Thêm question tag xác nhận.",
+      "answer": [
+        "You have finished the form, haven't you?"
+      ],
+      "explain_vi": "Have → haven't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy sống ở đây, phải không?",
+      "answer": [
+        "She lives here, doesn't she?"
+      ],
+      "explain_vi": "Lives → doesn't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn không biết anh ấy, đúng không?",
+      "answer": [
+        "You don't know him, do you?"
+      ],
+      "explain_vi": "Don't → do.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Trời lạnh, phải không?",
+      "answer": [
+        "It's cold, isn't it?",
+        "It is cold, isn't it?"
+      ],
+      "explain_vi": "Is → isn't.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

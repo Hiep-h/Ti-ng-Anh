@@ -1,0 +1,408 @@
+{
+  "id": "b1-travel-business-08",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Travel & tourism",
+  "cards": [
+    {
+      "id": "departure-lounge.phr.1",
+      "w": "departure lounge",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/dɪˈpɑːtʃə laʊndʒ/",
+      "accent": "BrE",
+      "vi": "phòng chờ khởi hành",
+      "def": "an area where passengers wait before boarding a flight",
+      "ex": "The departure lounge has a small café.",
+      "ex_vi": "Phòng chờ khởi hành có quán cà phê nhỏ.",
+      "col": [
+        "airport departure lounge",
+        "wait in the departure lounge"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "gate",
+          "type": "liên quan",
+          "vi": "cổng"
+        }
+      ],
+      "forms": [
+        "departure lounges"
+      ]
+    },
+    {
+      "id": "boarding-gate.phr.1",
+      "w": "boarding gate",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈbɔːdɪŋ ɡeɪt/",
+      "accent": "BrE",
+      "vi": "cổng lên máy bay",
+      "def": "the place passengers pass through to board a flight",
+      "ex": "Please be at the boarding gate by eight.",
+      "ex_vi": "Vui lòng có mặt ở cổng lên máy bay trước tám giờ.",
+      "col": [
+        "boarding gate number",
+        "change of boarding gate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "terminal",
+          "type": "liên quan",
+          "vi": "nhà ga"
+        }
+      ],
+      "forms": [
+        "boarding gates"
+      ]
+    },
+    {
+      "id": "baggage-claim.phr.1",
+      "w": "baggage claim",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈbæɡɪdʒ kleɪm/",
+      "accent": "BrE",
+      "vi": "khu nhận hành lý",
+      "def": "the airport area where arriving passengers collect checked bags",
+      "ex": "Meet us near baggage claim.",
+      "ex_vi": "Gặp chúng tôi gần khu nhận hành lý.",
+      "col": [
+        "baggage claim area",
+        "go to baggage claim"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "luggage",
+          "type": "liên quan",
+          "vi": "hành lý"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "checked-baggage.phr.1",
+      "w": "checked baggage",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/tʃekt ˈbæɡɪdʒ/",
+      "accent": "BrE",
+      "vi": "hành lý ký gửi",
+      "def": "bags transported in the aircraft hold rather than in the cabin",
+      "ex": "The fare includes one item of checked baggage.",
+      "ex_vi": "Giá vé bao gồm một kiện hành lý ký gửi.",
+      "col": [
+        "checked baggage allowance",
+        "checked baggage fee"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "carry-on",
+          "type": "liên quan",
+          "vi": "hành lý xách tay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "connecting-flight.phr.1",
+      "w": "connecting flight",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/kəˈnektɪŋ flaɪt/",
+      "accent": "BrE",
+      "vi": "chuyến bay nối chuyến",
+      "def": "a flight that continues a journey after an earlier flight",
+      "ex": "We missed our connecting flight because of the delay.",
+      "ex_vi": "Chúng tôi lỡ chuyến nối chuyến vì chậm trễ.",
+      "col": [
+        "catch a connecting flight",
+        "miss a connecting flight"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "layover",
+          "type": "liên quan",
+          "vi": "thời gian chờ giữa các chặng"
+        }
+      ],
+      "forms": [
+        "connecting flights"
+      ]
+    },
+    {
+      "id": "layover.n.1",
+      "w": "layover",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈleɪəʊvə/",
+      "accent": "BrE",
+      "vi": "thời gian dừng giữa các chặng",
+      "def": "a period of waiting between stages of a journey",
+      "ex": "We have a three-hour layover in Frankfurt.",
+      "ex_vi": "Chúng tôi dừng ba giờ ở Frankfurt giữa hai chặng.",
+      "col": [
+        "long layover",
+        "short layover"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "connection",
+          "type": "liên quan",
+          "vi": "chuyến nối"
+        }
+      ],
+      "forms": [
+        "layovers"
+      ]
+    },
+    {
+      "id": "round-trip.phr.1",
+      "w": "round trip",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˌraʊnd ˈtrɪp/",
+      "accent": "BrE",
+      "vi": "chuyến đi khứ hồi",
+      "def": "a journey to a place and back again",
+      "ex": "The round trip takes about six hours.",
+      "ex_vi": "Chuyến khứ hồi mất khoảng sáu giờ.",
+      "col": [
+        "round trip ticket",
+        "round trip fare"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "return ticket",
+          "type": "liên quan",
+          "vi": "vé khứ hồi"
+        }
+      ],
+      "forms": [
+        "round trips"
+      ]
+    },
+    {
+      "id": "one-way-ticket.phr.1",
+      "w": "one-way ticket",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˌwʌn weɪ ˈtɪkɪt/",
+      "accent": "BrE",
+      "vi": "vé một chiều",
+      "def": "a ticket for travel in only one direction",
+      "ex": "I bought a one-way ticket to Bristol.",
+      "ex_vi": "Tôi mua vé một chiều tới Bristol.",
+      "col": [
+        "buy a one-way ticket",
+        "one-way ticket price"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "return ticket",
+          "type": "liên quan",
+          "vi": "vé khứ hồi"
+        }
+      ],
+      "forms": [
+        "one-way tickets"
+      ]
+    },
+    {
+      "id": "room-rate.phr.1",
+      "w": "room rate",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈruːm reɪt/",
+      "accent": "BrE",
+      "vi": "giá phòng",
+      "def": "the price charged for a hotel room",
+      "ex": "The room rate includes access to the gym.",
+      "ex_vi": "Giá phòng bao gồm quyền dùng phòng gym.",
+      "col": [
+        "nightly room rate",
+        "discounted room rate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "accommodation",
+          "type": "liên quan",
+          "vi": "chỗ ở"
+        }
+      ],
+      "forms": [
+        "room rates"
+      ]
+    },
+    {
+      "id": "reception-desk.phr.1",
+      "w": "reception desk",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/rɪˈsepʃən desk/",
+      "accent": "BrE",
+      "vi": "quầy lễ tân",
+      "def": "the counter where visitors or hotel guests receive assistance",
+      "ex": "Leave your key at the reception desk.",
+      "ex_vi": "Để chìa khóa ở quầy lễ tân.",
+      "col": [
+        "hotel reception desk",
+        "staffed reception desk"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reception",
+          "type": "liên quan",
+          "vi": "lễ tân"
+        }
+      ],
+      "forms": [
+        "reception desks"
+      ]
+    },
+    {
+      "id": "housekeeping.n.1",
+      "w": "housekeeping",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈhaʊskiːpɪŋ/",
+      "accent": "BrE",
+      "vi": "bộ phận dọn phòng",
+      "def": "the work of cleaning and maintaining rooms, especially in hotels",
+      "ex": "Please contact housekeeping for extra towels.",
+      "ex_vi": "Vui lòng liên hệ bộ phận dọn phòng để lấy thêm khăn.",
+      "col": [
+        "housekeeping staff",
+        "housekeeping service"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cleaning",
+          "type": "liên quan",
+          "vi": "dọn dẹp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "occupancy.n.1",
+      "w": "occupancy",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɒkjəpənsi/",
+      "accent": "BrE",
+      "vi": "mức độ sử dụng phòng",
+      "def": "the state or proportion of rooms being occupied",
+      "ex": "Hotel occupancy is high during the conference.",
+      "ex_vi": "Công suất phòng cao trong thời gian hội nghị.",
+      "col": [
+        "room occupancy",
+        "high occupancy"
+      ],
+      "fam": "occupy (v)",
+      "rel": [
+        {
+          "w": "vacancy",
+          "type": "liên quan",
+          "vi": "chỗ trống"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "travel-expenses.phr.1",
+      "w": "travel expenses",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈtrævəl ɪkˌspensɪz/",
+      "accent": "BrE",
+      "vi": "chi phí công tác, đi lại",
+      "def": "costs incurred while travelling",
+      "ex": "Keep receipts for your travel expenses.",
+      "ex_vi": "Giữ biên lai cho chi phí công tác của bạn.",
+      "col": [
+        "claim travel expenses",
+        "reimburse travel expenses"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reimbursement",
+          "type": "liên quan",
+          "vi": "hoàn chi phí"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "travel-insurance.phr.1",
+      "w": "travel insurance",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈtrævəl ɪnˌʃʊərəns/",
+      "accent": "BrE",
+      "vi": "bảo hiểm du lịch",
+      "def": "insurance covering specified risks during travel",
+      "ex": "The company arranges travel insurance for overseas trips.",
+      "ex_vi": "Công ty thu xếp bảo hiểm du lịch cho chuyến ra nước ngoài.",
+      "col": [
+        "purchase travel insurance",
+        "travel insurance policy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "insurance",
+          "type": "liên quan",
+          "vi": "bảo hiểm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "booking-reference.phr.1",
+      "w": "booking reference",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈbʊkɪŋ ˌrefrəns/",
+      "accent": "BrE",
+      "vi": "mã đặt chỗ",
+      "def": "a code used to identify a reservation",
+      "ex": "Enter your booking reference to view the reservation.",
+      "ex_vi": "Nhập mã đặt chỗ để xem đặt chỗ.",
+      "col": [
+        "booking reference number",
+        "quote a booking reference"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reservation",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "booking references"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

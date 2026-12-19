@@ -1,0 +1,369 @@
+{
+  "id": "b2-purpose",
+  "version": 1,
+  "level": "B2",
+  "intro_vi": "Dùng to/in order to/so as to hoặc so that để chỉ mục đích; so...that và such...that diễn tả mức độ dẫn tới kết quả.",
+  "form": [
+    {
+      "label": "Mục đích cùng chủ thể",
+      "pattern": "to / in order to / so as to + V"
+    },
+    {
+      "label": "Mục đích có mệnh đề",
+      "pattern": "so that + S + can/could/will/would + V"
+    },
+    {
+      "label": "Kết quả",
+      "pattern": "so + adj/adv + that + clause; such + (a/an) + adj + noun + that + clause"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Mục đích",
+      "en": "We arrived early in order to check the equipment.",
+      "ex_vi": "Chúng tôi đến sớm để kiểm tra thiết bị."
+    },
+    {
+      "vi": "Chủ thể khác",
+      "en": "I sent the link so that everyone could join.",
+      "ex_vi": "Tôi gửi liên kết để mọi người có thể tham gia."
+    },
+    {
+      "vi": "Kết quả",
+      "en": "It was such a useful workshop that we stayed until the end.",
+      "ex_vi": "Buổi tập huấn hữu ích đến mức chúng tôi ở đến cuối."
+    }
+  ],
+  "notes_vi": [
+    "So much/many/little/few + noun + that là cấu trúc thông dụng. In order not to + V dùng khi mục đích là tránh việc gì."
+  ],
+  "mistakes": [
+    {
+      "wrong": "It was so a useful meeting that we stayed.",
+      "right": "It was such a useful meeting that we stayed.",
+      "why_vi": "Such + a + adj + noun."
+    },
+    {
+      "wrong": "She left early for catch the bus.",
+      "right": "She left early to catch the bus.",
+      "why_vi": "To + V chỉ mục đích."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "We booked a larger room _____ accommodate everyone.",
+      "options": [
+        "so that",
+        "such that",
+        "in order for",
+        "in order to"
+      ],
+      "answer": 3,
+      "explain_vi": "In order to + V."
+    },
+    {
+      "type": "mcq",
+      "q": "I sent a reminder _____ nobody would forget the appointment.",
+      "options": [
+        "to",
+        "in order to",
+        "so that",
+        "so as"
+      ],
+      "answer": 2,
+      "explain_vi": "So that + mệnh đề."
+    },
+    {
+      "type": "mcq",
+      "q": "The delay was _____ long that several passengers left.",
+      "options": [
+        "so",
+        "too much",
+        "such",
+        "such a"
+      ],
+      "answer": 0,
+      "explain_vi": "So + adj + that."
+    },
+    {
+      "type": "mcq",
+      "q": "It was _____ a busy day that we skipped lunch.",
+      "options": [
+        "very",
+        "such",
+        "so much",
+        "so"
+      ],
+      "answer": 1,
+      "explain_vi": "Such a + adj + noun."
+    },
+    {
+      "type": "mcq",
+      "q": "We spoke quietly _____ disturb the other guests.",
+      "options": [
+        "in order not to",
+        "so that not",
+        "in order to not being",
+        "not so that"
+      ],
+      "answer": 0,
+      "explain_vi": "In order not to + V."
+    },
+    {
+      "type": "mcq",
+      "q": "There were _____ many requests that the system crashed.",
+      "options": [
+        "too many",
+        "such a",
+        "so",
+        "such"
+      ],
+      "answer": 2,
+      "explain_vi": "So many + plural noun."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose a purpose expression: She took notes _____ remember the instructions.",
+      "options": [
+        "so that",
+        "so as to",
+        "such to",
+        "so as"
+      ],
+      "answer": 1,
+      "explain_vi": "So as to + V."
+    },
+    {
+      "type": "mcq",
+      "q": "The instructions were _____ clear that everyone understood them.",
+      "options": [
+        "such a",
+        "such",
+        "enough",
+        "so"
+      ],
+      "answer": 3,
+      "explain_vi": "So + adj + that."
+    },
+    {
+      "type": "type",
+      "q": "Use so or such: It was _____ an expensive repair that we replaced the machine.",
+      "answer": [
+        "such"
+      ],
+      "explain_vi": "Such an + adj + noun."
+    },
+    {
+      "type": "type",
+      "q": "Use so or such: The speaker talked _____ quickly that I missed some details.",
+      "answer": [
+        "so"
+      ],
+      "explain_vi": "So + adv."
+    },
+    {
+      "type": "type",
+      "q": "Use in order to: We reviewed the list _____ (avoid) mistakes.",
+      "answer": [
+        "in order to avoid"
+      ],
+      "explain_vi": "In order to + V."
+    },
+    {
+      "type": "type",
+      "q": "Use so that: I explained it again _____ everyone could understand.",
+      "answer": [
+        "so that"
+      ],
+      "explain_vi": "So that + clause."
+    },
+    {
+      "type": "type",
+      "q": "Use so or such: We had _____ little time that we could not finish.",
+      "answer": [
+        "so"
+      ],
+      "explain_vi": "So little + noun."
+    },
+    {
+      "type": "type",
+      "q": "Use in order not to: She wrote the address down _____ (forget) it.",
+      "answer": [
+        "in order not to forget"
+      ],
+      "explain_vi": "Mục đích phủ định."
+    },
+    {
+      "type": "type",
+      "q": "Use so or such: They gave us _____ useful advice that we changed the plan.",
+      "answer": [
+        "such"
+      ],
+      "explain_vi": "Such + adj + uncountable noun."
+    },
+    {
+      "type": "error",
+      "q": "We left early so that catch the train.",
+      "options": [
+        "left early",
+        "so that",
+        "catch the train",
+        "We"
+      ],
+      "answer": 1,
+      "fix": "to",
+      "explain_vi": "To + V, so that cần mệnh đề."
+    },
+    {
+      "type": "error",
+      "q": "It was so a long meeting that I got tired.",
+      "options": [
+        "a long meeting",
+        "It was",
+        "so",
+        "that I got tired"
+      ],
+      "answer": 2,
+      "fix": "such",
+      "explain_vi": "Such a + adj + noun."
+    },
+    {
+      "type": "error",
+      "q": "The room was such cold that we moved.",
+      "options": [
+        "cold that we moved",
+        "The room",
+        "was",
+        "such"
+      ],
+      "answer": 3,
+      "fix": "so",
+      "explain_vi": "So + adj."
+    },
+    {
+      "type": "error",
+      "q": "She checked twice in order avoid mistakes.",
+      "options": [
+        "in order",
+        "avoid mistakes",
+        "She",
+        "checked twice"
+      ],
+      "answer": 0,
+      "fix": "in order to",
+      "explain_vi": "Thiếu to."
+    },
+    {
+      "type": "error",
+      "q": "He spoke clarity so that everyone could follow.",
+      "options": [
+        "He",
+        "clarity",
+        "so that everyone could follow",
+        "spoke"
+      ],
+      "answer": 1,
+      "fix": "clearly",
+      "explain_vi": "Trạng từ cách thức."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We arrived early in order to prepare the room",
+      "vi": "Chúng tôi đến sớm để chuẩn bị phòng.",
+      "explain_vi": "In order to + V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "It was such a good offer that we accepted",
+      "vi": "Đó là lời đề nghị tốt đến mức chúng tôi nhận.",
+      "explain_vi": "Such a + noun.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She spoke so clearly that everyone understood",
+      "vi": "Cô ấy nói rõ đến mức ai cũng hiểu.",
+      "explain_vi": "So + adv.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I sent the details so that everyone could prepare",
+      "vi": "Tôi gửi chi tiết để mọi người có thể chuẩn bị.",
+      "explain_vi": "So that + clause.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "We left early because we wanted to catch the train.",
+      "hint": "Dùng in order to.",
+      "answer": [
+        "We left early in order to catch the train."
+      ],
+      "explain_vi": "Diễn tả mục đích cùng chủ thể.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The queue was very long, and as a result we left.",
+      "hint": "Dùng so...that.",
+      "answer": [
+        "The queue was so long that we left."
+      ],
+      "explain_vi": "Kết quả theo mức độ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The presentation was very useful, and as a result we took many notes.",
+      "hint": "Dùng such...that.",
+      "answer": [
+        "It was such a useful presentation that we took many notes."
+      ],
+      "explain_vi": "Such a + adj + noun.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi gửi email để mọi người có thể đọc thông báo.",
+      "answer": [
+        "I sent an email so that everyone could read the notice.",
+        "I sent the email so that everyone could read the notice."
+      ],
+      "explain_vi": "So that + clause.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Căn phòng ồn đến mức chúng tôi không thể nghe.",
+      "answer": [
+        "The room was so noisy that we could not hear.",
+        "The room was so noisy that we couldn't hear."
+      ],
+      "explain_vi": "So + adj + that.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi kiểm tra kỹ để tránh sai sót.",
+      "answer": [
+        "We checked carefully in order to avoid mistakes.",
+        "We checked carefully to avoid mistakes."
+      ],
+      "explain_vi": "To + V.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

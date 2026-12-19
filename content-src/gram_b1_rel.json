@@ -1,0 +1,374 @@
+{
+  "id": "b1-rel",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Mệnh đề quan hệ xác định bổ sung thông tin cần thiết để nhận ra người hoặc vật đang nói tới. Who/that chỉ người, which/that chỉ vật, whose chỉ sở hữu, where chỉ nơi chốn. Có thể bỏ đại từ quan hệ khi là tân ngữ, không bỏ khi là chủ ngữ.",
+  "form": [
+    {
+      "label": "Người",
+      "pattern": "person + who/that + clause"
+    },
+    {
+      "label": "Vật",
+      "pattern": "thing + which/that + clause"
+    },
+    {
+      "label": "Sở hữu",
+      "pattern": "noun + whose + noun + clause"
+    },
+    {
+      "label": "Nơi chốn",
+      "pattern": "place + where + S + V"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Chỉ người",
+      "en": "The woman who teaches English is my aunt.",
+      "ex_vi": "Người phụ nữ dạy tiếng Anh là dì tôi."
+    },
+    {
+      "vi": "Chỉ vật",
+      "en": "The book that I borrowed is useful.",
+      "ex_vi": "Cuốn sách tôi mượn rất hữu ích."
+    },
+    {
+      "vi": "Chỉ nơi",
+      "en": "This is the café where we first met.",
+      "ex_vi": "Đây là quán nơi chúng tôi gặp nhau lần đầu."
+    }
+  ],
+  "notes_vi": [
+    "Không thêm chủ ngữ/tân ngữ thừa: the man who lives here, không nói who he lives here.",
+    "Mệnh đề xác định thông thường không dùng dấu phẩy; that không dùng trong mệnh đề không xác định."
+  ],
+  "mistakes": [
+    {
+      "wrong": "The student who he sits here is my friend.",
+      "right": "The student who sits here is my friend.",
+      "why_vi": "Who đã là chủ ngữ."
+    },
+    {
+      "wrong": "The house who we bought is old.",
+      "right": "The house which we bought is old.",
+      "why_vi": "Vật dùng which/that."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The man _____ lives next door is a doctor.",
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "when"
+      ],
+      "answer": 0,
+      "explain_vi": "Who chỉ người, làm chủ ngữ."
+    },
+    {
+      "type": "mcq",
+      "q": "This is the bag _____ I bought yesterday.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "explain_vi": "Which chỉ vật."
+    },
+    {
+      "type": "mcq",
+      "q": "The girl _____ bike was stolen called the police.",
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "answer": 3,
+      "explain_vi": "Whose + noun chỉ sở hữu."
+    },
+    {
+      "type": "mcq",
+      "q": "This is the school _____ I studied as a child.",
+      "options": [
+        "whose",
+        "where",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "explain_vi": "Where = at which."
+    },
+    {
+      "type": "mcq",
+      "q": "The woman _____ teaches us maths is very kind.",
+      "options": [
+        "where",
+        "that",
+        "whose",
+        "which"
+      ],
+      "answer": 1,
+      "explain_vi": "That thay who trong mệnh đề xác định."
+    },
+    {
+      "type": "mcq",
+      "q": "The film _____ we watched last night was funny.",
+      "options": [
+        "who",
+        "whose",
+        "that",
+        "where"
+      ],
+      "answer": 2,
+      "explain_vi": "That chỉ vật, làm tân ngữ."
+    },
+    {
+      "type": "mcq",
+      "q": "I know a boy _____ father works here.",
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "who"
+      ],
+      "answer": 2,
+      "explain_vi": "Whose father."
+    },
+    {
+      "type": "mcq",
+      "q": "The park _____ we play football is nearby.",
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "where"
+      ],
+      "answer": 3,
+      "explain_vi": "Where = in which."
+    },
+    {
+      "type": "type",
+      "q": "The doctor _____ (who/which) treated me was helpful.",
+      "answer": [
+        "who"
+      ],
+      "explain_vi": "Người dùng who."
+    },
+    {
+      "type": "type",
+      "q": "The phone _____ (which/where) I lost was new.",
+      "answer": [
+        "which"
+      ],
+      "explain_vi": "Vật dùng which."
+    },
+    {
+      "type": "type",
+      "q": "The student _____ (whose/who) essay won is here.",
+      "answer": [
+        "whose"
+      ],
+      "explain_vi": "Sở hữu: whose essay."
+    },
+    {
+      "type": "type",
+      "q": "This is the room _____ (where/who) we study.",
+      "answer": [
+        "where"
+      ],
+      "explain_vi": "Nơi chốn."
+    },
+    {
+      "type": "type",
+      "q": "The dog _____ (that/where) barks loudly lives next door.",
+      "answer": [
+        "that"
+      ],
+      "explain_vi": "That chỉ con vật."
+    },
+    {
+      "type": "type",
+      "q": "The teacher _____ (who/whose) helped us is retiring.",
+      "answer": [
+        "who"
+      ],
+      "explain_vi": "Đại từ làm chủ ngữ."
+    },
+    {
+      "type": "type",
+      "q": "I found the keys _____ (which/whose) I dropped.",
+      "answer": [
+        "which"
+      ],
+      "explain_vi": "Vật làm tân ngữ."
+    },
+    {
+      "type": "error",
+      "q": "The woman which works here is friendly.",
+      "options": [
+        "which",
+        "works here",
+        "is friendly",
+        "The woman"
+      ],
+      "answer": 0,
+      "fix": "who",
+      "explain_vi": "Người dùng who hoặc that."
+    },
+    {
+      "type": "error",
+      "q": "The book who I bought yesterday is interesting.",
+      "options": [
+        "The book",
+        "who",
+        "is interesting",
+        "I bought yesterday"
+      ],
+      "answer": 1,
+      "fix": "which",
+      "explain_vi": "Vật dùng which/that."
+    },
+    {
+      "type": "error",
+      "q": "The boy whose he lives here is my cousin.",
+      "options": [
+        "The boy",
+        "is my cousin",
+        "whose he",
+        "lives here"
+      ],
+      "answer": 2,
+      "fix": "who",
+      "explain_vi": "Who là chủ ngữ."
+    },
+    {
+      "type": "error",
+      "q": "This is the café who we met last week.",
+      "options": [
+        "who",
+        "we met last week",
+        "the café",
+        "This is"
+      ],
+      "answer": 0,
+      "fix": "where",
+      "explain_vi": "Nơi gặp → where."
+    },
+    {
+      "type": "error",
+      "q": "I know a girl who brother is a nurse.",
+      "options": [
+        "I know",
+        "is a nurse",
+        "a girl",
+        "who brother"
+      ],
+      "answer": 3,
+      "fix": "whose brother",
+      "explain_vi": "Whose + danh từ."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The woman who lives here is kind",
+      "vi": "Người phụ nữ sống ở đây rất tốt bụng.",
+      "explain_vi": "Who + V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This is the book that I borrowed",
+      "vi": "Đây là cuốn sách tôi đã mượn.",
+      "explain_vi": "That + I borrowed.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I met a boy whose sister is a doctor",
+      "vi": "Tôi gặp một cậu bé có chị gái là bác sĩ.",
+      "explain_vi": "Whose + sister.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This is the park where we play",
+      "vi": "Đây là công viên nơi chúng tôi chơi.",
+      "explain_vi": "Where + S + V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "The woman is my aunt. She teaches English.",
+      "hint": "Nối bằng who.",
+      "answer": [
+        "The woman who teaches English is my aunt."
+      ],
+      "explain_vi": "Who thay she.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I bought a phone. It was very cheap.",
+      "hint": "Dùng which, bắt đầu The phone.",
+      "answer": [
+        "The phone which I bought was very cheap."
+      ],
+      "explain_vi": "Which thay tân ngữ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "We visited a village. My father was born there.",
+      "hint": "Dùng where.",
+      "answer": [
+        "We visited a village where my father was born."
+      ],
+      "explain_vi": "Where thay there.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Người đàn ông sống cạnh nhà tôi là bác sĩ.",
+      "answer": [
+        "The man who lives next door to me is a doctor.",
+        "The man that lives next door to me is a doctor."
+      ],
+      "explain_vi": "Who/that chỉ người.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây là cuốn sách mà tôi cần.",
+      "answer": [
+        "This is the book that I need.",
+        "This is the book which I need.",
+        "This is the book I need."
+      ],
+      "explain_vi": "Đại từ làm tân ngữ có thể bỏ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây là nơi chúng tôi gặp nhau.",
+      "answer": [
+        "This is the place where we met."
+      ],
+      "explain_vi": "Where + S + V.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

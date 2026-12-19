@@ -1,0 +1,371 @@
+{
+  "id": "a2-past",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Dùng để kể hành động hoặc trạng thái đã kết thúc trong quá khứ. Động từ thường dùng V2/-ed; phủ định và nghi vấn dùng did + V nguyên mẫu. Be dùng was/were.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "S + V2/V-ed"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "S + did not + V"
+    },
+    {
+      "label": "Câu hỏi",
+      "pattern": "Did + S + V?"
+    },
+    {
+      "label": "Be",
+      "pattern": "I/he/she/it was; you/we/they were"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Việc đã xong",
+      "en": "I visited Hue last summer.",
+      "ex_vi": "Tôi đến Huế hè trước."
+    },
+    {
+      "vi": "Chuỗi việc",
+      "en": "She woke up, ate breakfast and left.",
+      "ex_vi": "Cô ấy thức dậy, ăn sáng và rời đi."
+    }
+  ],
+  "notes_vi": [
+    "Study → studied; stop → stopped; go → went; take → took.",
+    "Không dùng did với was/were trong câu hỏi thông thường."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I didn't went home.",
+      "right": "I didn't go home.",
+      "why_vi": "Sau did dùng V."
+    },
+    {
+      "wrong": "They was tired.",
+      "right": "They were tired.",
+      "why_vi": "They đi với were."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "We _____ to the beach yesterday.",
+      "options": [
+        "go",
+        "going",
+        "goed",
+        "went"
+      ],
+      "answer": 3,
+      "explain_vi": "Go → went."
+    },
+    {
+      "type": "mcq",
+      "q": "She _____ the letter last night.",
+      "options": [
+        "written",
+        "wrote",
+        "write",
+        "writed"
+      ],
+      "answer": 1,
+      "explain_vi": "Write → wrote."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ you see Minh yesterday?",
+      "options": [
+        "Do",
+        "Did",
+        "Was",
+        "Are"
+      ],
+      "answer": 1,
+      "explain_vi": "Did + V."
+    },
+    {
+      "type": "mcq",
+      "q": "He _____ finish the report yesterday.",
+      "options": [
+        "didn't",
+        "doesn't",
+        "wasn't",
+        "aren't"
+      ],
+      "answer": 0,
+      "explain_vi": "Didn't + V."
+    },
+    {
+      "type": "mcq",
+      "q": "I _____ at home last Sunday.",
+      "options": [
+        "was",
+        "be",
+        "am",
+        "were"
+      ],
+      "answer": 0,
+      "explain_vi": "I + was."
+    },
+    {
+      "type": "mcq",
+      "q": "They _____ happy after the match.",
+      "options": [
+        "was",
+        "be",
+        "were",
+        "are"
+      ],
+      "answer": 2,
+      "explain_vi": "They + were."
+    },
+    {
+      "type": "mcq",
+      "q": "My brother _____ his bike in 2020.",
+      "options": [
+        "buying",
+        "buy",
+        "buyed",
+        "bought"
+      ],
+      "answer": 3,
+      "explain_vi": "Buy → bought."
+    },
+    {
+      "type": "mcq",
+      "q": "We _____ the film two days ago.",
+      "options": [
+        "watching",
+        "watch",
+        "watched",
+        "watches"
+      ],
+      "answer": 2,
+      "explain_vi": "Watch + ed."
+    },
+    {
+      "type": "type",
+      "q": "I _____ (meet) my cousin yesterday.",
+      "answer": [
+        "met"
+      ],
+      "explain_vi": "Meet → met."
+    },
+    {
+      "type": "type",
+      "q": "She _____ (study) for two hours last night.",
+      "answer": [
+        "studied"
+      ],
+      "explain_vi": "Study → studied."
+    },
+    {
+      "type": "type",
+      "q": "The bus _____ (stop) here ten minutes ago.",
+      "answer": [
+        "stopped"
+      ],
+      "explain_vi": "Stop gấp đôi p."
+    },
+    {
+      "type": "type",
+      "q": "He didn't _____ (eat) breakfast.",
+      "answer": [
+        "eat"
+      ],
+      "explain_vi": "Sau didn't dùng V."
+    },
+    {
+      "type": "type",
+      "q": "Did you _____ (take) the train yesterday?",
+      "answer": [
+        "take"
+      ],
+      "explain_vi": "Sau did dùng V."
+    },
+    {
+      "type": "type",
+      "q": "They _____ (be) at school yesterday.",
+      "answer": [
+        "were"
+      ],
+      "explain_vi": "They + were."
+    },
+    {
+      "type": "type",
+      "q": "I _____ (forget) my keys yesterday.",
+      "answer": [
+        "forgot"
+      ],
+      "explain_vi": "Forget → forgot."
+    },
+    {
+      "type": "error",
+      "q": "We goed to the zoo yesterday.",
+      "options": [
+        "goed",
+        "to the zoo",
+        "yesterday",
+        "We"
+      ],
+      "answer": 0,
+      "fix": "went",
+      "explain_vi": "Go bất quy tắc."
+    },
+    {
+      "type": "error",
+      "q": "She didn't finished her lunch.",
+      "options": [
+        "didn't",
+        "her lunch",
+        "finished",
+        "She"
+      ],
+      "answer": 2,
+      "fix": "finish",
+      "explain_vi": "Sau didn't dùng V."
+    },
+    {
+      "type": "error",
+      "q": "Was they at the party last night?",
+      "options": [
+        "at the party",
+        "last night",
+        "they",
+        "Was"
+      ],
+      "answer": 3,
+      "fix": "Were",
+      "explain_vi": "They + were."
+    },
+    {
+      "type": "error",
+      "q": "My dad buyed a car last year.",
+      "options": [
+        "a car",
+        "buyed",
+        "last year",
+        "My dad"
+      ],
+      "answer": 1,
+      "fix": "bought",
+      "explain_vi": "Buy → bought."
+    },
+    {
+      "type": "error",
+      "q": "Did he took the bus yesterday?",
+      "options": [
+        "he",
+        "the bus",
+        "took",
+        "Did"
+      ],
+      "answer": 2,
+      "fix": "take",
+      "explain_vi": "Sau did dùng V."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We visited our grandparents yesterday",
+      "vi": "Hôm qua chúng tôi thăm ông bà.",
+      "explain_vi": "Visited + mốc quá khứ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Did you enjoy the film",
+      "vi": "Bạn có thích bộ phim không?",
+      "explain_vi": "Did + you + V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He did not call me",
+      "vi": "Anh ấy đã không gọi tôi.",
+      "explain_vi": "Did not + call.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They were tired after work",
+      "vi": "Họ mệt sau giờ làm.",
+      "explain_vi": "Were + tính từ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "She didn't buy a ticket.",
+      "hint": "Viết dạng đầy đủ.",
+      "answer": [
+        "She did not buy a ticket."
+      ],
+      "explain_vi": "Didn't = did not; sau did dùng buy.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "They arrived at the hotel at six last night.",
+      "hint": "Dùng got to thay arrived at.",
+      "answer": [
+        "They got to the hotel at six last night."
+      ],
+      "explain_vi": "Arrived at = got to, đều ở quá khứ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I visited the museum yesterday.",
+      "hint": "Bắt đầu Yesterday.",
+      "answer": [
+        "Yesterday I visited the museum.",
+        "Yesterday, I visited the museum."
+      ],
+      "explain_vi": "Mốc thời gian yesterday có thể đứng ở đầu câu.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi đến trường hôm qua.",
+      "answer": [
+        "I went to school yesterday.",
+        "Yesterday I went to school."
+      ],
+      "explain_vi": "Go → went.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi không xem phim tối qua.",
+      "answer": [
+        "We did not watch a film last night.",
+        "We didn't watch a film last night.",
+        "We didn't watch a movie last night."
+      ],
+      "explain_vi": "Didn't + watch.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn đã ăn sáng chưa (sáng nay đã qua)?",
+      "answer": [
+        "Did you have breakfast this morning?",
+        "Did you eat breakfast this morning?"
+      ],
+      "explain_vi": "Did + V, mốc đã qua.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

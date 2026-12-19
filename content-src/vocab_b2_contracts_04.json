@@ -1,0 +1,414 @@
+{
+  "id": "b2-contracts-04",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "clause.n.1",
+      "w": "clause",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/klɔːz/",
+      "accent": "BrE",
+      "vi": "điều khoản",
+      "def": "a separate provision in a legal document",
+      "ex": "The contract contains a confidentiality clause.",
+      "ex_vi": "Hợp đồng chứa điều khoản bảo mật.",
+      "col": [
+        "contract clause",
+        "confidentiality clause"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "provision",
+          "type": "liên quan",
+          "vi": "điều khoản"
+        }
+      ],
+      "forms": [
+        "clauses"
+      ]
+    },
+    {
+      "id": "binding.adj.1",
+      "w": "binding",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈbaɪndɪŋ/",
+      "accent": "BrE",
+      "vi": "có tính ràng buộc",
+      "def": "creating a duty or obligation that must be followed",
+      "ex": "Both parties signed a binding agreement.",
+      "ex_vi": "Hai bên ký một thỏa thuận có tính ràng buộc.",
+      "col": [
+        "legally binding",
+        "binding agreement"
+      ],
+      "fam": "bind (v)",
+      "rel": [
+        {
+          "w": "obligation",
+          "type": "liên quan",
+          "vi": "nghĩa vụ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "amendment.n.1",
+      "w": "amendment",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/əˈmendmənt/",
+      "accent": "BrE",
+      "vi": "sửa đổi",
+      "def": "a formal change to a document or agreement",
+      "ex": "Both sides approved the amendment.",
+      "ex_vi": "Hai bên đã phê duyệt phần sửa đổi.",
+      "col": [
+        "contract amendment",
+        "propose an amendment"
+      ],
+      "fam": "amend (v)",
+      "rel": [
+        {
+          "w": "revision",
+          "type": "liên quan",
+          "vi": "bản sửa"
+        }
+      ],
+      "forms": [
+        "amendments"
+      ]
+    },
+    {
+      "id": "renewal.n.1",
+      "w": "renewal",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈnjuːəl/",
+      "accent": "BrE",
+      "vi": "việc gia hạn",
+      "def": "the process of extending an agreement for another period",
+      "ex": "The renewal is due at the end of June.",
+      "ex_vi": "Việc gia hạn đến hạn cuối tháng Sáu.",
+      "col": [
+        "contract renewal",
+        "subscription renewal"
+      ],
+      "fam": "renew (v)",
+      "rel": [
+        {
+          "w": "extension",
+          "type": "liên quan",
+          "vi": "gia hạn"
+        }
+      ],
+      "forms": [
+        "renewals"
+      ]
+    },
+    {
+      "id": "termination.n.1",
+      "w": "termination",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌtɜːmɪˈneɪʃən/",
+      "accent": "BrE",
+      "vi": "việc chấm dứt",
+      "def": "the act of ending an agreement or process",
+      "ex": "The contract specifies the conditions for termination.",
+      "ex_vi": "Hợp đồng nêu điều kiện chấm dứt.",
+      "col": [
+        "early termination",
+        "termination notice"
+      ],
+      "fam": "terminate (v)",
+      "rel": [
+        {
+          "w": "cancellation",
+          "type": "liên quan",
+          "vi": "hủy bỏ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "breach.n.1",
+      "w": "breach",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/briːtʃ/",
+      "accent": "BrE",
+      "vi": "sự vi phạm",
+      "def": "a failure to follow an agreement or rule",
+      "ex": "Late disclosure may constitute a breach of the agreement.",
+      "ex_vi": "Công bố muộn có thể cấu thành vi phạm thỏa thuận.",
+      "col": [
+        "breach of contract",
+        "serious breach"
+      ],
+      "fam": "breach (v)",
+      "rel": [
+        {
+          "w": "violation",
+          "type": "liên quan",
+          "vi": "vi phạm"
+        }
+      ],
+      "forms": [
+        "breaches"
+      ]
+    },
+    {
+      "id": "dispute.n.1",
+      "w": "dispute",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˈspjuːt/",
+      "accent": "BrE",
+      "vi": "tranh chấp",
+      "def": "a disagreement between people or organisations",
+      "ex": "The parties settled the dispute through discussion.",
+      "ex_vi": "Các bên giải quyết tranh chấp qua thảo luận.",
+      "col": [
+        "resolve a dispute",
+        "contractual dispute"
+      ],
+      "fam": "dispute (v)",
+      "rel": [
+        {
+          "w": "disagreement",
+          "type": "liên quan",
+          "vi": "bất đồng"
+        }
+      ],
+      "forms": [
+        "disputes"
+      ]
+    },
+    {
+      "id": "arbitration.n.1",
+      "w": "arbitration",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌɑːbɪˈtreɪʃən/",
+      "accent": "BrE",
+      "vi": "giải quyết tranh chấp bằng trọng tài",
+      "def": "the process of settling a dispute through an independent decision maker",
+      "ex": "The agreement provides for arbitration if talks fail.",
+      "ex_vi": "Thỏa thuận quy định dùng trọng tài nếu đàm phán thất bại.",
+      "col": [
+        "commercial arbitration",
+        "arbitration proceedings"
+      ],
+      "fam": "arbitrate (v)",
+      "rel": [
+        {
+          "w": "mediation",
+          "type": "liên quan",
+          "vi": "hòa giải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "confidentiality.n.1",
+      "w": "confidentiality",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌkɒnfɪdenʃiˈæləti/",
+      "accent": "BrE",
+      "vi": "tính bảo mật",
+      "def": "the practice of keeping information private",
+      "ex": "All employees must respect client confidentiality.",
+      "ex_vi": "Mọi nhân viên phải tôn trọng tính bảo mật của khách hàng.",
+      "col": [
+        "confidentiality agreement",
+        "maintain confidentiality"
+      ],
+      "fam": "confidential (adj)",
+      "rel": [
+        {
+          "w": "privacy",
+          "type": "liên quan",
+          "vi": "sự riêng tư"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "proprietary.adj.1",
+      "w": "proprietary",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/prəˈpraɪətəri/",
+      "accent": "BrE",
+      "vi": "thuộc quyền sở hữu riêng",
+      "def": "owned and controlled by a particular company or person",
+      "ex": "The software uses a proprietary format.",
+      "ex_vi": "Phần mềm dùng định dạng thuộc sở hữu riêng.",
+      "col": [
+        "proprietary technology",
+        "proprietary software"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ownership",
+          "type": "liên quan",
+          "vi": "quyền sở hữu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "authorisation.n.1",
+      "w": "authorisation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌɔːθəraɪˈzeɪʃən/",
+      "accent": "BrE",
+      "vi": "sự cho phép chính thức",
+      "def": "official permission to take an action",
+      "ex": "Written authorisation is required before payment.",
+      "ex_vi": "Cần phê duyệt bằng văn bản trước thanh toán.",
+      "col": [
+        "written authorisation",
+        "prior authorisation"
+      ],
+      "fam": "authorise (v)",
+      "rel": [
+        {
+          "w": "approval",
+          "type": "liên quan",
+          "vi": "phê duyệt"
+        }
+      ],
+      "forms": [
+        "authorization",
+        "authorisations",
+        "authorizations"
+      ]
+    },
+    {
+      "id": "jurisdiction.n.1",
+      "w": "jurisdiction",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌdʒʊərɪsˈdɪkʃən/",
+      "accent": "BrE",
+      "vi": "thẩm quyền pháp lý",
+      "def": "the authority of a court or body to act in an area",
+      "ex": "The agreement specifies the relevant jurisdiction.",
+      "ex_vi": "Thỏa thuận nêu rõ thẩm quyền pháp lý liên quan.",
+      "col": [
+        "legal jurisdiction",
+        "exclusive jurisdiction"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "authority",
+          "type": "liên quan",
+          "vi": "thẩm quyền"
+        }
+      ],
+      "forms": [
+        "jurisdictions"
+      ]
+    },
+    {
+      "id": "stipulate.v.1",
+      "w": "stipulate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈstɪpjuleɪt/",
+      "accent": "BrE",
+      "vi": "quy định rõ",
+      "def": "to state a requirement formally",
+      "ex": "The terms stipulate a thirty-day notice period.",
+      "ex_vi": "Các điều khoản quy định thời hạn báo trước ba mươi ngày.",
+      "col": [
+        "stipulate conditions",
+        "stipulate requirements"
+      ],
+      "fam": "stipulation (n)",
+      "rel": [
+        {
+          "w": "specify",
+          "type": "liên quan",
+          "vi": "nêu rõ"
+        }
+      ],
+      "forms": [
+        "stipulates",
+        "stipulated",
+        "stipulating"
+      ]
+    },
+    {
+      "id": "enforce.v.1",
+      "w": "enforce",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪnˈfɔːs/",
+      "accent": "BrE",
+      "vi": "thực thi",
+      "def": "to make sure a rule or agreement is followed",
+      "ex": "The company must enforce its safety procedures.",
+      "ex_vi": "Công ty phải thực thi các quy trình an toàn.",
+      "col": [
+        "enforce a rule",
+        "enforce standards"
+      ],
+      "fam": "enforcement (n)",
+      "rel": [
+        {
+          "w": "implement",
+          "type": "liên quan",
+          "vi": "triển khai"
+        }
+      ],
+      "forms": [
+        "enforces",
+        "enforced",
+        "enforcing"
+      ]
+    },
+    {
+      "id": "contractual.adj.1",
+      "w": "contractual",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/kənˈtræktʃuəl/",
+      "accent": "BrE",
+      "vi": "thuộc hợp đồng",
+      "def": "relating to the terms of a contract",
+      "ex": "Both firms must meet their contractual obligations.",
+      "ex_vi": "Cả hai công ty phải thực hiện nghĩa vụ theo hợp đồng.",
+      "col": [
+        "contractual obligation",
+        "contractual terms"
+      ],
+      "fam": "contract (n)",
+      "rel": [
+        {
+          "w": "binding",
+          "type": "liên quan",
+          "vi": "ràng buộc"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

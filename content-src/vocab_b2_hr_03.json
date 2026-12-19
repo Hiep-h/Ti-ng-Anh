@@ -1,0 +1,331 @@
+{
+  "id": "b2-hr-03",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "appraisal.n.1",
+      "w": "appraisal",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/əˈpreɪzəl/",
+      "accent": "BrE",
+      "vi": "đánh giá hiệu suất",
+      "def": "a formal assessment of performance or value",
+      "ex": "The annual appraisal includes a discussion of goals.",
+      "ex_vi": "Đánh giá hằng năm bao gồm thảo luận mục tiêu.",
+      "col": [
+        "performance appraisal",
+        "annual appraisal"
+      ],
+      "fam": "appraise (v)",
+      "rel": [
+        {
+          "w": "evaluation",
+          "type": "liên quan",
+          "vi": "đánh giá"
+        }
+      ],
+      "forms": [
+        "appraisals"
+      ]
+    },
+    {
+      "id": "induction.n.1",
+      "w": "induction",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈdʌkʃən/",
+      "accent": "BrE",
+      "vi": "đào tạo hội nhập",
+      "def": "the process of introducing a new employee to an organisation",
+      "ex": "New staff attend an induction session on Monday.",
+      "ex_vi": "Nhân viên mới dự buổi hội nhập thứ Hai.",
+      "col": [
+        "staff induction",
+        "induction programme"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "orientation",
+          "type": "liên quan",
+          "vi": "định hướng"
+        }
+      ],
+      "forms": [
+        "inductions"
+      ]
+    },
+    {
+      "id": "probation.n.1",
+      "w": "probation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/prəˈbeɪʃən/",
+      "accent": "BrE",
+      "vi": "thời gian thử việc",
+      "def": "a trial period during which a worker's suitability is assessed",
+      "ex": "Her employment will be reviewed after probation.",
+      "ex_vi": "Việc làm của cô sẽ được xem xét sau thử việc.",
+      "col": [
+        "probation period",
+        "on probation"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trial period",
+          "type": "liên quan",
+          "vi": "giai đoạn thử"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "retention.n.1",
+      "w": "retention",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈtenʃən/",
+      "accent": "BrE",
+      "vi": "việc giữ chân",
+      "def": "the act of keeping people or things",
+      "ex": "Staff retention improved after the pay review.",
+      "ex_vi": "Khả năng giữ chân nhân viên cải thiện sau đợt xem xét lương.",
+      "col": [
+        "staff retention",
+        "employee retention"
+      ],
+      "fam": "retain (v)",
+      "rel": [
+        {
+          "w": "turnover",
+          "type": "liên quan",
+          "vi": "sự thay đổi nhân sự"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "redundancy.n.1",
+      "w": "redundancy",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈdʌndənsi/",
+      "accent": "BrE",
+      "vi": "mất việc do vị trí không còn cần",
+      "def": "the situation in which a job is no longer needed",
+      "ex": "The restructuring resulted in several redundancies.",
+      "ex_vi": "Việc tái cơ cấu dẫn đến một số trường hợp mất việc do cắt vị trí.",
+      "col": [
+        "voluntary redundancy",
+        "redundancy payment"
+      ],
+      "fam": "redundant (adj)",
+      "rel": [
+        {
+          "w": "restructuring",
+          "type": "liên quan",
+          "vi": "tái cơ cấu"
+        }
+      ],
+      "forms": [
+        "redundancies"
+      ]
+    },
+    {
+      "id": "redeploy.v.1",
+      "w": "redeploy",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌriːdɪˈplɔɪ/",
+      "accent": "BrE",
+      "vi": "điều chuyển nhân sự",
+      "def": "to move employees or resources to different duties or locations",
+      "ex": "We plan to redeploy staff to the new branch.",
+      "ex_vi": "Chúng tôi định điều chuyển nhân viên sang chi nhánh mới.",
+      "col": [
+        "redeploy staff",
+        "redeploy resources"
+      ],
+      "fam": "redeployment (n)",
+      "rel": [
+        {
+          "w": "transfer",
+          "type": "liên quan",
+          "vi": "chuyển"
+        }
+      ],
+      "forms": [
+        "redeploys",
+        "redeployed",
+        "redeploying"
+      ]
+    },
+    {
+      "id": "remuneration.n.1",
+      "w": "remuneration",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˌmjuːnəˈreɪʃən/",
+      "accent": "BrE",
+      "vi": "thù lao",
+      "def": "money paid to someone for work",
+      "ex": "The contract states the annual remuneration.",
+      "ex_vi": "Hợp đồng ghi mức thù lao hằng năm.",
+      "col": [
+        "annual remuneration",
+        "remuneration package"
+      ],
+      "fam": "remunerate (v)",
+      "rel": [
+        {
+          "w": "salary",
+          "type": "liên quan",
+          "vi": "lương"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "incentive.n.1",
+      "w": "incentive",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈsentɪv/",
+      "accent": "BrE",
+      "vi": "biện pháp khuyến khích",
+      "def": "something that encourages a person to act",
+      "ex": "The company introduced an incentive for staff who mentor newcomers.",
+      "ex_vi": "Công ty đưa ra biện pháp khuyến khích nhân viên hướng dẫn người mới.",
+      "col": [
+        "financial incentive",
+        "offer an incentive"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "motivation",
+          "type": "liên quan",
+          "vi": "động lực"
+        }
+      ],
+      "forms": [
+        "incentives"
+      ]
+    },
+    {
+      "id": "entitlement.n.1",
+      "w": "entitlement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈtaɪtəlmənt/",
+      "accent": "BrE",
+      "vi": "quyền lợi được hưởng",
+      "def": "something that a person has a right to receive",
+      "ex": "The handbook explains your annual leave entitlement.",
+      "ex_vi": "Sổ tay giải thích quyền nghỉ phép năm của bạn.",
+      "col": [
+        "leave entitlement",
+        "benefit entitlement"
+      ],
+      "fam": "entitle (v)",
+      "rel": [
+        {
+          "w": "benefit",
+          "type": "liên quan",
+          "vi": "quyền lợi"
+        }
+      ],
+      "forms": [
+        "entitlements"
+      ]
+    },
+    {
+      "id": "absenteeism.n.1",
+      "w": "absenteeism",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌæbsənˈtiːɪzəm/",
+      "accent": "BrE",
+      "vi": "tình trạng thường xuyên vắng mặt",
+      "def": "the practice of being absent from work or school repeatedly",
+      "ex": "The company is investigating rising absenteeism.",
+      "ex_vi": "Công ty đang tìm hiểu tình trạng vắng mặt gia tăng.",
+      "col": [
+        "staff absenteeism",
+        "reduce absenteeism"
+      ],
+      "fam": "absent (adj)",
+      "rel": [
+        {
+          "w": "attendance",
+          "type": "liên quan",
+          "vi": "sự có mặt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "grievance.n.1",
+      "w": "grievance",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈɡriːvəns/",
+      "accent": "BrE",
+      "vi": "khiếu nại nội bộ",
+      "def": "a complaint about unfair treatment, especially at work",
+      "ex": "Employees may raise a grievance through HR.",
+      "ex_vi": "Nhân viên có thể gửi khiếu nại qua phòng nhân sự.",
+      "col": [
+        "raise a grievance",
+        "grievance procedure"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "complaint",
+          "type": "liên quan",
+          "vi": "khiếu nại"
+        }
+      ],
+      "forms": [
+        "grievances"
+      ]
+    },
+    {
+      "id": "confidential.adj.1",
+      "w": "confidential",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌkɒnfɪˈdenʃəl/",
+      "accent": "BrE",
+      "vi": "bảo mật",
+      "def": "intended to be kept private",
+      "ex": "The appraisal documents are confidential.",
+      "ex_vi": "Tài liệu đánh giá hiệu suất được bảo mật.",
+      "col": [
+        "confidential information",
+        "strictly confidential"
+      ],
+      "fam": "confidentiality (n)",
+      "rel": [
+        {
+          "w": "private",
+          "type": "liên quan",
+          "vi": "riêng tư"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

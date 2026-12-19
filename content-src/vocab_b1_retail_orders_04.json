@@ -1,0 +1,422 @@
+{
+  "id": "b1-retail-orders-04",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Money & shopping",
+  "cards": [
+    {
+      "id": "purchase.n.1",
+      "w": "purchase",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpɜːtʃəs/",
+      "accent": "BrE",
+      "vi": "món hàng mua hoặc việc mua",
+      "def": "something bought or the act of buying it",
+      "ex": "Keep this receipt as proof of purchase.",
+      "ex_vi": "Giữ biên lai này làm bằng chứng mua hàng.",
+      "col": [
+        "proof of purchase",
+        "make a purchase"
+      ],
+      "fam": "purchase (v)",
+      "rel": [
+        {
+          "w": "order",
+          "type": "liên quan",
+          "vi": "đơn hàng"
+        }
+      ],
+      "forms": [
+        "purchases"
+      ]
+    },
+    {
+      "id": "checkout.n.1",
+      "w": "checkout",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtʃekaʊt/",
+      "accent": "BrE",
+      "vi": "quầy tính tiền",
+      "def": "the place or stage where payment is made",
+      "ex": "There is a long line at the checkout.",
+      "ex_vi": "Có một hàng dài ở quầy tính tiền.",
+      "col": [
+        "checkout counter",
+        "online checkout"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cashier",
+          "type": "liên quan",
+          "vi": "thu ngân"
+        }
+      ],
+      "forms": [
+        "checkouts"
+      ]
+    },
+    {
+      "id": "voucher.n.1",
+      "w": "voucher",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈvaʊtʃə/",
+      "accent": "BrE",
+      "vi": "phiếu ưu đãi",
+      "def": "a document or code that can be exchanged for value",
+      "ex": "This voucher gives you ten percent off.",
+      "ex_vi": "Phiếu này giảm cho bạn mười phần trăm.",
+      "col": [
+        "gift voucher",
+        "discount voucher"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "coupon",
+          "type": "liên quan",
+          "vi": "phiếu giảm giá"
+        }
+      ],
+      "forms": [
+        "vouchers"
+      ]
+    },
+    {
+      "id": "coupon.n.1",
+      "w": "coupon",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkuːpɒn/",
+      "accent": "BrE",
+      "vi": "phiếu giảm giá",
+      "def": "a printed or digital offer reducing a price",
+      "ex": "Enter the coupon code before paying.",
+      "ex_vi": "Nhập mã phiếu giảm giá trước khi trả tiền.",
+      "col": [
+        "coupon code",
+        "redeem a coupon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "voucher",
+          "type": "liên quan",
+          "vi": "phiếu ưu đãi"
+        }
+      ],
+      "forms": [
+        "coupons"
+      ]
+    },
+    {
+      "id": "redeem.v.1",
+      "w": "redeem",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈdiːm/",
+      "accent": "BrE",
+      "vi": "đổi lấy ưu đãi",
+      "def": "to use a voucher or points to receive a benefit",
+      "ex": "You can redeem the points at any branch.",
+      "ex_vi": "Bạn có thể đổi điểm tại bất kỳ chi nhánh nào.",
+      "col": [
+        "redeem points",
+        "redeem a voucher"
+      ],
+      "fam": "redemption (n)",
+      "rel": [
+        {
+          "w": "voucher",
+          "type": "liên quan",
+          "vi": "phiếu ưu đãi"
+        }
+      ],
+      "forms": [
+        "redeems",
+        "redeemed",
+        "redeeming"
+      ]
+    },
+    {
+      "id": "subtotal.n.1",
+      "w": "subtotal",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsʌbtəʊtəl/",
+      "accent": "BrE",
+      "vi": "tổng phụ",
+      "def": "the sum of part of a bill before the final total",
+      "ex": "The subtotal does not include delivery charges.",
+      "ex_vi": "Tổng phụ chưa gồm phí giao hàng.",
+      "col": [
+        "order subtotal",
+        "calculate a subtotal"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "total",
+          "type": "liên quan",
+          "vi": "tổng"
+        }
+      ],
+      "forms": [
+        "subtotals"
+      ]
+    },
+    {
+      "id": "itemised.adj.1",
+      "w": "itemised",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈaɪtəmaɪzd/",
+      "accent": "BrE",
+      "vi": "liệt kê chi tiết từng mục",
+      "def": "listed separately with details or prices",
+      "ex": "Please send me an itemised bill.",
+      "ex_vi": "Vui lòng gửi hóa đơn liệt kê từng khoản.",
+      "col": [
+        "itemised bill",
+        "itemised receipt"
+      ],
+      "fam": "itemise (v)",
+      "rel": [
+        {
+          "w": "detailed",
+          "type": "liên quan",
+          "vi": "chi tiết"
+        }
+      ],
+      "forms": [
+        "itemized"
+      ]
+    },
+    {
+      "id": "restock.v.1",
+      "w": "restock",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˌriːˈstɒk/",
+      "accent": "BrE",
+      "vi": "bổ sung hàng",
+      "def": "to fill supplies again",
+      "ex": "We restock these shelves every morning.",
+      "ex_vi": "Chúng tôi bổ sung hàng trên các kệ này mỗi sáng.",
+      "col": [
+        "restock shelves",
+        "restock supplies"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stock",
+          "type": "liên quan",
+          "vi": "hàng tồn"
+        }
+      ],
+      "forms": [
+        "restocks",
+        "restocked",
+        "restocking"
+      ]
+    },
+    {
+      "id": "aisle.n.1",
+      "w": "aisle",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/aɪl/",
+      "accent": "BrE",
+      "vi": "lối đi giữa các dãy",
+      "def": "a passage between rows of shelves or seats",
+      "ex": "The cleaning products are in aisle six.",
+      "ex_vi": "Các sản phẩm vệ sinh ở lối đi số sáu.",
+      "col": [
+        "shopping aisle",
+        "aisle seat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shelf",
+          "type": "liên quan",
+          "vi": "kệ"
+        }
+      ],
+      "forms": [
+        "aisles"
+      ]
+    },
+    {
+      "id": "display.n.1",
+      "w": "display",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/dɪˈspleɪ/",
+      "accent": "BrE",
+      "vi": "phần trưng bày",
+      "def": "an arrangement of objects for people to see",
+      "ex": "The new display is near the entrance.",
+      "ex_vi": "Khu trưng bày mới gần lối vào.",
+      "col": [
+        "window display",
+        "product display"
+      ],
+      "fam": "display (v)",
+      "rel": [
+        {
+          "w": "exhibition",
+          "type": "liên quan",
+          "vi": "triển lãm"
+        }
+      ],
+      "forms": [
+        "displays"
+      ]
+    },
+    {
+      "id": "sample.n.1",
+      "w": "sample",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsɑːmpəl/",
+      "accent": "BrE",
+      "vi": "mẫu thử",
+      "def": "a small amount used to show what something is like",
+      "ex": "The shop offers a free sample of the tea.",
+      "ex_vi": "Cửa hàng cho dùng thử một mẫu trà.",
+      "col": [
+        "free sample",
+        "product sample"
+      ],
+      "fam": "sample (v)",
+      "rel": [
+        {
+          "w": "trial",
+          "type": "liên quan",
+          "vi": "thử"
+        }
+      ],
+      "forms": [
+        "samples"
+      ]
+    },
+    {
+      "id": "bundle.n.1",
+      "w": "bundle",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈbʌndəl/",
+      "accent": "BrE",
+      "vi": "gói sản phẩm",
+      "def": "a group of products sold together",
+      "ex": "The bundle includes a charger and a case.",
+      "ex_vi": "Gói sản phẩm gồm bộ sạc và vỏ bảo vệ.",
+      "col": [
+        "product bundle",
+        "special bundle"
+      ],
+      "fam": "bundle (v)",
+      "rel": [
+        {
+          "w": "package",
+          "type": "liên quan",
+          "vi": "gói"
+        }
+      ],
+      "forms": [
+        "bundles"
+      ]
+    },
+    {
+      "id": "bulk.n.1",
+      "w": "bulk",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/bʌlk/",
+      "accent": "BrE",
+      "vi": "số lượng lớn",
+      "def": "a large amount or quantity of goods",
+      "ex": "We buy office supplies in bulk.",
+      "ex_vi": "Chúng tôi mua văn phòng phẩm với số lượng lớn.",
+      "col": [
+        "buy in bulk",
+        "bulk order"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "quantity",
+          "type": "liên quan",
+          "vi": "số lượng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "return-policy.phr.1",
+      "w": "return policy",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/rɪˈtɜːn ˌpɒləsi/",
+      "accent": "BrE",
+      "vi": "chính sách trả hàng",
+      "def": "rules explaining when purchases can be returned",
+      "ex": "The return policy is printed on the receipt.",
+      "ex_vi": "Chính sách trả hàng được in trên biên lai.",
+      "col": [
+        "check the return policy",
+        "clear return policy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "refund",
+          "type": "liên quan",
+          "vi": "hoàn tiền"
+        }
+      ],
+      "forms": [
+        "return policies"
+      ]
+    },
+    {
+      "id": "loyalty-card.n.1",
+      "w": "loyalty card",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈlɔɪəlti kɑːd/",
+      "accent": "BrE",
+      "vi": "thẻ khách hàng thân thiết",
+      "def": "a card used to collect rewards for frequent purchases",
+      "ex": "Show your loyalty card at the checkout.",
+      "ex_vi": "Xuất trình thẻ khách hàng thân thiết tại quầy.",
+      "col": [
+        "store loyalty card",
+        "use a loyalty card"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reward",
+          "type": "liên quan",
+          "vi": "phần thưởng"
+        }
+      ],
+      "forms": [
+        "loyalty cards"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

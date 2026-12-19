@@ -1,0 +1,664 @@
+{
+  "id": "a2-feelings-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Feelings & personality",
+  "cards": [
+    {
+      "id": "excited.adj.1",
+      "w": "excited",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "accent": "BrE",
+      "vi": "háo hức",
+      "def": "feeling happy and eager about something",
+      "ex": "I am excited about the trip.",
+      "ex_vi": "Tôi háo hức về chuyến đi.",
+      "col": [
+        "excited about",
+        "feel excited"
+      ],
+      "fam": "excite (v) – excited (adj) – exciting (adj) – excitement (n)",
+      "rel": [
+        {
+          "w": "exciting",
+          "type": "liên quan",
+          "vi": "thú vị"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bored.adj.1",
+      "w": "bored",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/bɔːd/",
+      "accent": "BrE",
+      "vi": "chán",
+      "def": "feeling uninterested in what is happening",
+      "ex": "I felt bored during the long meeting.",
+      "ex_vi": "Tôi thấy chán trong cuộc họp dài.",
+      "col": [
+        "feel bored",
+        "bored with"
+      ],
+      "fam": "bore (v) – bored (adj) – boring (adj) – boredom (n)",
+      "rel": [
+        {
+          "w": "boring",
+          "type": "liên quan",
+          "vi": "nhàm chán"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "worried.adj.1",
+      "w": "worried",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈwʌrid/",
+      "accent": "BrE",
+      "vi": "lo lắng",
+      "def": "feeling anxious about a possible problem",
+      "ex": "She is worried about the test.",
+      "ex_vi": "Cô ấy lo về bài kiểm tra.",
+      "col": [
+        "worried about",
+        "look worried"
+      ],
+      "fam": "worry (v/n) – worried (adj) – worrying (adj)",
+      "rel": [
+        {
+          "w": "anxious",
+          "type": "liên quan",
+          "vi": "lo lắng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "nervous.adj.1",
+      "w": "nervous",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈnɜːvəs/",
+      "accent": "BrE",
+      "vi": "hồi hộp",
+      "def": "feeling uneasy before an event",
+      "ex": "I always feel nervous before a talk.",
+      "ex_vi": "Tôi luôn hồi hộp trước khi phát biểu.",
+      "col": [
+        "feel nervous",
+        "nervous about"
+      ],
+      "fam": "nerve (n) – nervous (adj) – nervousness (n)",
+      "rel": [
+        {
+          "w": "calm",
+          "type": "liên quan",
+          "vi": "bình tĩnh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "surprised.adj.1",
+      "w": "surprised",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/səˈpraɪzd/",
+      "accent": "BrE",
+      "vi": "ngạc nhiên",
+      "def": "feeling that something unexpected has happened",
+      "ex": "We were surprised by the news.",
+      "ex_vi": "Chúng tôi ngạc nhiên vì tin đó.",
+      "col": [
+        "surprised by",
+        "pleasantly surprised"
+      ],
+      "fam": "surprise (v/n) – surprised (adj) – surprising (adj)",
+      "rel": [
+        {
+          "w": "unexpected",
+          "type": "liên quan",
+          "vi": "bất ngờ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "proud.adj.1",
+      "w": "proud",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/praʊd/",
+      "accent": "BrE",
+      "vi": "tự hào",
+      "def": "feeling pleased about an achievement or someone",
+      "ex": "I am proud of my sister.",
+      "ex_vi": "Tôi tự hào về chị.",
+      "col": [
+        "proud of",
+        "feel proud"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pride",
+          "type": "liên quan",
+          "vi": "niềm tự hào"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "shy.adj.1",
+      "w": "shy",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ʃaɪ/",
+      "accent": "BrE",
+      "vi": "nhút nhát",
+      "def": "uncomfortable when meeting or speaking to people",
+      "ex": "He is shy around new people.",
+      "ex_vi": "Anh ấy nhút nhát khi gặp người mới.",
+      "col": [
+        "shy person",
+        "feel shy"
+      ],
+      "fam": "shy (adj) – shyness (n)",
+      "rel": [
+        {
+          "w": "confident",
+          "type": "liên quan",
+          "vi": "tự tin"
+        }
+      ],
+      "forms": [
+        "shyer",
+        "shyest"
+      ]
+    },
+    {
+      "id": "friendly.adj.1",
+      "w": "friendly",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈfrendli/",
+      "accent": "BrE",
+      "vi": "thân thiện",
+      "def": "behaving kindly towards others",
+      "ex": "Our neighbours are friendly.",
+      "ex_vi": "Hàng xóm thân thiện.",
+      "col": [
+        "friendly person",
+        "friendly smile"
+      ],
+      "fam": "friend (n) – friendly (adj) – friendship (n)",
+      "rel": [
+        {
+          "w": "friend",
+          "type": "liên quan",
+          "vi": "bạn bè"
+        }
+      ],
+      "forms": [
+        "friendlier",
+        "friendliest"
+      ]
+    },
+    {
+      "id": "helpful.adj.1",
+      "w": "helpful",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈhelpfəl/",
+      "accent": "BrE",
+      "vi": "hay giúp đỡ, hữu ích",
+      "def": "willing to help or making something easier",
+      "ex": "The staff were very helpful.",
+      "ex_vi": "Nhân viên rất nhiệt tình.",
+      "col": [
+        "helpful advice",
+        "helpful staff"
+      ],
+      "fam": "help (v/n) – helpful (adj) – helpless (adj)",
+      "rel": [
+        {
+          "w": "help",
+          "type": "liên quan",
+          "vi": "giúp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "honest.adj.1",
+      "w": "honest",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈɒnɪst/",
+      "accent": "BrE",
+      "vi": "trung thực",
+      "def": "telling the truth and not cheating",
+      "ex": "Please be honest with me.",
+      "ex_vi": "Hãy trung thực với tôi.",
+      "col": [
+        "honest answer",
+        "honest person"
+      ],
+      "fam": "honest (adj) – honesty (n) – honestly (adv)",
+      "rel": [
+        {
+          "w": "honesty",
+          "type": "liên quan",
+          "vi": "sự trung thực"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "funny.adj.1",
+      "w": "funny",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈfʌni/",
+      "accent": "BrE",
+      "vi": "hài hước",
+      "def": "making people laugh",
+      "ex": "He told a funny story.",
+      "ex_vi": "Anh ấy kể chuyện hài.",
+      "col": [
+        "funny story",
+        "funny joke"
+      ],
+      "fam": "fun (n) – funny (adj)",
+      "rel": [
+        {
+          "w": "laugh",
+          "type": "liên quan",
+          "vi": "cười"
+        }
+      ],
+      "forms": [
+        "funnier",
+        "funniest"
+      ]
+    },
+    {
+      "id": "serious.adj.1",
+      "w": "serious",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈsɪəriəs/",
+      "accent": "BrE",
+      "vi": "nghiêm túc",
+      "def": "not treating something as a joke",
+      "ex": "She is serious about her studies.",
+      "ex_vi": "Cô ấy nghiêm túc với việc học.",
+      "col": [
+        "serious student",
+        "serious about"
+      ],
+      "fam": "serious (adj) – seriously (adv) – seriousness (n)",
+      "rel": [
+        {
+          "w": "careful",
+          "type": "liên quan",
+          "vi": "cẩn thận"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "patient.adj.1",
+      "w": "patient",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈpeɪʃənt/",
+      "accent": "BrE",
+      "vi": "kiên nhẫn",
+      "def": "able to wait without becoming annoyed",
+      "ex": "Our teacher is patient with beginners.",
+      "ex_vi": "Giáo viên kiên nhẫn với người mới.",
+      "col": [
+        "patient with",
+        "be patient"
+      ],
+      "fam": "patient (adj) – patience (n) – impatient (adj)",
+      "rel": [
+        {
+          "w": "patience",
+          "type": "liên quan",
+          "vi": "sự kiên nhẫn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "calm.adj.1",
+      "w": "calm",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/kɑːm/",
+      "accent": "BrE",
+      "vi": "bình tĩnh",
+      "def": "not upset or excited",
+      "ex": "Try to stay calm before the interview.",
+      "ex_vi": "Cố giữ bình tĩnh trước phỏng vấn.",
+      "col": [
+        "stay calm",
+        "calm voice"
+      ],
+      "fam": "calm (adj/v) – calmly (adv) – calmness (n)",
+      "rel": [
+        {
+          "w": "nervous",
+          "type": "liên quan",
+          "vi": "hồi hộp"
+        }
+      ],
+      "forms": [
+        "calmer",
+        "calmest"
+      ]
+    },
+    {
+      "id": "confident.adj.1",
+      "w": "confident",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkɒnfɪdənt/",
+      "accent": "BrE",
+      "vi": "tự tin",
+      "def": "feeling sure of your ability",
+      "ex": "I feel more confident when I practise.",
+      "ex_vi": "Tôi tự tin hơn khi luyện tập.",
+      "col": [
+        "feel confident",
+        "confident speaker"
+      ],
+      "fam": "confident (adj) – confidence (n) – confidently (adv)",
+      "rel": [
+        {
+          "w": "confidence",
+          "type": "liên quan",
+          "vi": "sự tự tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lonely.adj.1",
+      "w": "lonely",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈləʊnli/",
+      "accent": "BrE",
+      "vi": "cô đơn",
+      "def": "unhappy because you are alone or lack close relationships",
+      "ex": "She felt lonely in the new city.",
+      "ex_vi": "Cô ấy cảm thấy cô đơn ở thành phố mới.",
+      "col": [
+        "feel lonely",
+        "lonely person"
+      ],
+      "fam": "lonely (adj) – loneliness (n)",
+      "rel": [
+        {
+          "w": "alone",
+          "type": "liên quan",
+          "vi": "một mình"
+        }
+      ],
+      "forms": [
+        "lonelier",
+        "loneliest"
+      ]
+    },
+    {
+      "id": "upset.adj.1",
+      "w": "upset",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ʌpˈset/",
+      "accent": "BrE",
+      "vi": "buồn bực",
+      "def": "unhappy or worried about something",
+      "ex": "He was upset about losing his bag.",
+      "ex_vi": "Anh ấy buồn vì mất túi.",
+      "col": [
+        "feel upset",
+        "upset about"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sad",
+          "type": "liên quan",
+          "vi": "buồn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "glad.adj.1",
+      "w": "glad",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ɡlæd/",
+      "accent": "BrE",
+      "vi": "vui",
+      "def": "pleased about something",
+      "ex": "I'm glad you came.",
+      "ex_vi": "Tôi vui vì bạn đến.",
+      "col": [
+        "glad to see",
+        "glad that"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "happy",
+          "type": "liên quan",
+          "vi": "vui"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pleased.adj.1",
+      "w": "pleased",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/pliːzd/",
+      "accent": "BrE",
+      "vi": "hài lòng",
+      "def": "happy or satisfied about a result",
+      "ex": "My parents were pleased with my result.",
+      "ex_vi": "Bố mẹ hài lòng với kết quả của tôi.",
+      "col": [
+        "pleased with",
+        "pleased to meet"
+      ],
+      "fam": "please (v) – pleased (adj) – pleasant (adj) – pleasure (n)",
+      "rel": [
+        {
+          "w": "satisfied",
+          "type": "liên quan",
+          "vi": "hài lòng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "careful.adj.1",
+      "w": "careful",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkeəfəl/",
+      "accent": "BrE",
+      "vi": "cẩn thận",
+      "def": "taking care to avoid mistakes or harm",
+      "ex": "Be careful with the glass.",
+      "ex_vi": "Cẩn thận với cái ly.",
+      "col": [
+        "careful driver",
+        "careful with"
+      ],
+      "fam": "care (n/v) – careful (adj) – careless (adj) – carefully (adv)",
+      "rel": [
+        {
+          "w": "careless",
+          "type": "liên quan",
+          "vi": "bất cẩn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "careless.adj.1",
+      "w": "careless",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkeələs/",
+      "accent": "BrE",
+      "vi": "bất cẩn",
+      "def": "not paying enough attention",
+      "ex": "I made a careless mistake.",
+      "ex_vi": "Tôi mắc lỗi bất cẩn.",
+      "col": [
+        "careless mistake",
+        "careless driver"
+      ],
+      "fam": "care (n/v) – careful (adj) – careless (adj) – carefully (adv)",
+      "rel": [
+        {
+          "w": "careful",
+          "type": "liên quan",
+          "vi": "cẩn thận"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lazy.adj.1",
+      "w": "lazy",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈleɪzi/",
+      "accent": "BrE",
+      "vi": "lười",
+      "def": "unwilling to make an effort",
+      "ex": "I felt lazy on Sunday morning.",
+      "ex_vi": "Tôi thấy lười sáng Chủ nhật.",
+      "col": [
+        "lazy day",
+        "feel lazy"
+      ],
+      "fam": "lazy (adj) – laziness (n)",
+      "rel": [
+        {
+          "w": "hard-working",
+          "type": "liên quan",
+          "vi": "chăm chỉ"
+        }
+      ],
+      "forms": [
+        "lazier",
+        "laziest"
+      ]
+    },
+    {
+      "id": "hard-working.adj.1",
+      "w": "hard-working",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+      "accent": "BrE",
+      "vi": "chăm chỉ",
+      "def": "putting a lot of effort into work",
+      "ex": "She is a hard-working student.",
+      "ex_vi": "Cô ấy là sinh viên chăm chỉ.",
+      "col": [
+        "hard-working student",
+        "hard-working employee"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lazy",
+          "type": "liên quan",
+          "vi": "lười"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "clever.adj.1",
+      "w": "clever",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈklevə/",
+      "accent": "BrE",
+      "vi": "thông minh",
+      "def": "quick to learn or understand things",
+      "ex": "That was a clever idea.",
+      "ex_vi": "Đó là một ý thông minh.",
+      "col": [
+        "clever idea",
+        "clever child"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "intelligent",
+          "type": "liên quan",
+          "vi": "thông minh"
+        }
+      ],
+      "forms": [
+        "cleverer",
+        "cleverest"
+      ]
+    },
+    {
+      "id": "brave.adj.1",
+      "w": "brave",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/breɪv/",
+      "accent": "BrE",
+      "vi": "dũng cảm",
+      "def": "willing to face difficulty or danger despite fear",
+      "ex": "She was brave enough to speak first.",
+      "ex_vi": "Cô ấy đủ dũng cảm để nói trước.",
+      "col": [
+        "brave person",
+        "brave enough"
+      ],
+      "fam": "brave (adj) – bravery (n) – bravely (adv)",
+      "rel": [
+        {
+          "w": "courage",
+          "type": "liên quan",
+          "vi": "lòng can đảm"
+        }
+      ],
+      "forms": [
+        "braver",
+        "bravest"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "id": "b1-food-events-09",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Food & cooking",
+  "cards": [
+    {
+      "id": "menu-choice.n.1",
+      "w": "menu choice",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈmenjuː tʃɔɪs/",
+      "accent": "BrE",
+      "vi": "lựa chọn món ăn",
+      "def": "a food option listed on a menu",
+      "ex": "Send us your menu choice by Thursday.",
+      "ex_vi": "Hãy gửi lựa chọn món ăn trước thứ Năm.",
+      "col": [
+        "confirm a menu choice",
+        "vegetarian menu choice"
+      ],
+      "fam": "choose (v), choice (n)",
+      "rel": [
+        {
+          "w": "menu",
+          "type": "liên quan",
+          "vi": "thực đơn"
+        }
+      ],
+      "forms": [
+        "menu choices"
+      ]
+    },
+    {
+      "id": "caterer.n.1",
+      "w": "caterer",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkeɪtərə/",
+      "accent": "BrE",
+      "vi": "đơn vị cung cấp đồ ăn",
+      "def": "a person or company supplying food for events",
+      "ex": "The caterer needs the final guest count.",
+      "ex_vi": "Đơn vị cung cấp đồ ăn cần số khách cuối cùng.",
+      "col": [
+        "hire a caterer",
+        "local caterer"
+      ],
+      "fam": "cater (v), catering (n)",
+      "rel": [
+        {
+          "w": "buffet",
+          "type": "liên quan",
+          "vi": "tiệc tự chọn"
+        }
+      ],
+      "forms": [
+        "caterers"
+      ]
+    },
+    {
+      "id": "food-allergy.n.1",
+      "w": "food allergy",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/fuːd ˈælədʒi/",
+      "accent": "BrE",
+      "vi": "dị ứng thực phẩm",
+      "def": "a harmful reaction to a particular food",
+      "ex": "Tell the waiter if you have a food allergy.",
+      "ex_vi": "Báo nhân viên phục vụ nếu bạn dị ứng thực phẩm.",
+      "col": [
+        "report a food allergy",
+        "severe food allergy"
+      ],
+      "fam": "allergic (adj), allergy (n)",
+      "rel": [
+        {
+          "w": "ingredient",
+          "type": "liên quan",
+          "vi": "thành phần"
+        }
+      ],
+      "forms": [
+        "food allergies"
+      ]
+    },
+    {
+      "id": "serving-size.n.1",
+      "w": "serving size",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsɜːvɪŋ saɪz/",
+      "accent": "BrE",
+      "vi": "khẩu phần",
+      "def": "the amount of food intended for one person",
+      "ex": "The serving size is listed on the package.",
+      "ex_vi": "Khẩu phần được ghi trên bao bì.",
+      "col": [
+        "standard serving size",
+        "check the serving size"
+      ],
+      "fam": "serve (v), serving (n)",
+      "rel": [
+        {
+          "w": "portion",
+          "type": "liên quan",
+          "vi": "phần ăn"
+        }
+      ],
+      "forms": [
+        "serving sizes"
+      ]
+    },
+    {
+      "id": "starter.n.1",
+      "w": "starter",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈstɑːtə/",
+      "accent": "BrE",
+      "vi": "món khai vị",
+      "def": "a small dish eaten before the main meal",
+      "ex": "We ordered soup as a starter.",
+      "ex_vi": "Chúng tôi gọi súp làm món khai vị.",
+      "col": [
+        "choose a starter",
+        "serve a starter"
+      ],
+      "fam": "start (v)",
+      "rel": [
+        {
+          "w": "main course",
+          "type": "liên quan",
+          "vi": "món chính"
+        }
+      ],
+      "forms": [
+        "starters"
+      ]
+    },
+    {
+      "id": "main-course.n.1",
+      "w": "main course",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/meɪn kɔːs/",
+      "accent": "BrE",
+      "vi": "món chính",
+      "def": "the main dish of a meal",
+      "ex": "Fish is the main course today.",
+      "ex_vi": "Cá là món chính hôm nay.",
+      "col": [
+        "order a main course",
+        "vegetarian main course"
+      ],
+      "fam": "main (adj), course (n)",
+      "rel": [
+        {
+          "w": "starter",
+          "type": "liên quan",
+          "vi": "món khai vị"
+        }
+      ],
+      "forms": [
+        "main courses"
+      ]
+    },
+    {
+      "id": "side-dish.n.1",
+      "w": "side dish",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/saɪd dɪʃ/",
+      "accent": "BrE",
+      "vi": "món ăn kèm",
+      "def": "a smaller dish served with the main dish",
+      "ex": "We chose rice as a side dish.",
+      "ex_vi": "Chúng tôi chọn cơm làm món ăn kèm.",
+      "col": [
+        "order a side dish",
+        "serve a side dish"
+      ],
+      "fam": "side (n), dish (n)",
+      "rel": [
+        {
+          "w": "meal",
+          "type": "liên quan",
+          "vi": "bữa ăn"
+        }
+      ],
+      "forms": [
+        "side dishes"
+      ]
+    },
+    {
+      "id": "table-service.n.1",
+      "w": "table service",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈteɪbl ˈsɜːvɪs/",
+      "accent": "BrE",
+      "vi": "phục vụ tại bàn",
+      "def": "a service in which staff bring food to diners",
+      "ex": "The café offers table service at lunchtime.",
+      "ex_vi": "Quán cà phê phục vụ tại bàn vào giờ trưa.",
+      "col": [
+        "provide table service",
+        "full table service"
+      ],
+      "fam": "serve (v), service (n)",
+      "rel": [
+        {
+          "w": "self-service",
+          "type": "liên quan",
+          "vi": "tự phục vụ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "table-reservation.n.1",
+      "w": "table reservation",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈteɪbl ˌrezəˈveɪʃn/",
+      "accent": "BrE",
+      "vi": "đặt bàn",
+      "def": "an arrangement to keep a restaurant table available",
+      "ex": "I made a table reservation for six people.",
+      "ex_vi": "Tôi đặt bàn cho sáu người.",
+      "col": [
+        "make a table reservation",
+        "confirm a table reservation"
+      ],
+      "fam": "reserve (v), reservation (n)",
+      "rel": [
+        {
+          "w": "booking",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "table reservations"
+      ]
+    },
+    {
+      "id": "takeaway.n.1",
+      "w": "takeaway",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈteɪkəweɪ/",
+      "accent": "BrE",
+      "vi": "đồ ăn mang đi",
+      "def": "food bought to eat somewhere else",
+      "ex": "The restaurant also sells takeaway meals.",
+      "ex_vi": "Nhà hàng cũng bán đồ ăn mang đi.",
+      "col": [
+        "order a takeaway",
+        "takeaway meal"
+      ],
+      "fam": "take away (phr)",
+      "rel": [
+        {
+          "w": "delivery",
+          "type": "liên quan",
+          "vi": "giao hàng"
+        }
+      ],
+      "forms": [
+        "takeaways"
+      ]
+    },
+    {
+      "id": "refreshment-break.n.1",
+      "w": "refreshment break",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈfreʃmənt breɪk/",
+      "accent": "BrE",
+      "vi": "giờ nghỉ dùng đồ uống/đồ ăn nhẹ",
+      "def": "a short break for drinks or snacks",
+      "ex": "There is a refreshment break at eleven.",
+      "ex_vi": "Có giờ nghỉ dùng đồ ăn nhẹ lúc mười một giờ.",
+      "col": [
+        "schedule a refreshment break",
+        "short refreshment break"
+      ],
+      "fam": "refresh (v), refreshment (n)",
+      "rel": [
+        {
+          "w": "coffee break",
+          "type": "liên quan",
+          "vi": "giờ nghỉ uống cà phê"
+        }
+      ],
+      "forms": [
+        "refreshment breaks"
+      ]
+    },
+    {
+      "id": "vegetarian-option.n.1",
+      "w": "vegetarian option",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌvedʒəˈteəriən ˈɒpʃn/",
+      "accent": "BrE",
+      "vi": "lựa chọn món chay",
+      "def": "a meal choice containing no meat or fish",
+      "ex": "Every set menu has a vegetarian option.",
+      "ex_vi": "Mỗi thực đơn theo suất có một lựa chọn món chay.",
+      "col": [
+        "offer a vegetarian option",
+        "choose a vegetarian option"
+      ],
+      "fam": "vegetarian (n/adj), option (n)",
+      "rel": [
+        {
+          "w": "plant-based",
+          "type": "liên quan",
+          "vi": "nguồn gốc thực vật"
+        }
+      ],
+      "forms": [
+        "vegetarian options"
+      ]
+    },
+    {
+      "id": "food-stall.n.1",
+      "w": "food stall",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/fuːd stɔːl/",
+      "accent": "BrE",
+      "vi": "quầy đồ ăn",
+      "def": "a small stand selling prepared food",
+      "ex": "A food stall sells noodles near the station.",
+      "ex_vi": "Một quầy đồ ăn bán mì gần ga.",
+      "col": [
+        "visit a food stall",
+        "street food stall"
+      ],
+      "fam": "food (n), stall (n)",
+      "rel": [
+        {
+          "w": "vendor",
+          "type": "liên quan",
+          "vi": "người bán"
+        }
+      ],
+      "forms": [
+        "food stalls"
+      ]
+    },
+    {
+      "id": "guest-list.n.1",
+      "w": "guest list",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɡest lɪst/",
+      "accent": "BrE",
+      "vi": "danh sách khách mời",
+      "def": "a list of people invited to an event",
+      "ex": "Check the guest list before opening the doors.",
+      "ex_vi": "Kiểm tra danh sách khách trước khi mở cửa.",
+      "col": [
+        "prepare a guest list",
+        "final guest list"
+      ],
+      "fam": "guest (n), list (n/v)",
+      "rel": [
+        {
+          "w": "invitation",
+          "type": "liên quan",
+          "vi": "lời mời"
+        }
+      ],
+      "forms": [
+        "guest lists"
+      ]
+    },
+    {
+      "id": "dining-hall.n.1",
+      "w": "dining hall",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈdaɪnɪŋ hɔːl/",
+      "accent": "BrE",
+      "vi": "phòng ăn lớn",
+      "def": "a large room used for meals",
+      "ex": "Lunch is served in the dining hall.",
+      "ex_vi": "Bữa trưa được phục vụ tại phòng ăn lớn.",
+      "col": [
+        "school dining hall",
+        "enter the dining hall"
+      ],
+      "fam": "dine (v), dining (n)",
+      "rel": [
+        {
+          "w": "canteen",
+          "type": "liên quan",
+          "vi": "nhà ăn"
+        }
+      ],
+      "forms": [
+        "dining halls"
+      ]
+    },
+    {
+      "id": "set-menu.n.1",
+      "w": "set menu",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/set ˈmenjuː/",
+      "accent": "BrE",
+      "vi": "thực đơn theo suất",
+      "def": "a meal with a fixed selection of courses",
+      "ex": "The set menu includes a drink and dessert.",
+      "ex_vi": "Thực đơn theo suất gồm đồ uống và món tráng miệng.",
+      "col": [
+        "choose a set menu",
+        "lunch set menu"
+      ],
+      "fam": "set (adj), menu (n)",
+      "rel": [
+        {
+          "w": "course",
+          "type": "liên quan",
+          "vi": "món ăn"
+        }
+      ],
+      "forms": [
+        "set menus"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

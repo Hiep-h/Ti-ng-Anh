@@ -728,7 +728,8 @@ select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
     <p class="lead">Sau khi có VSTEP: 6–10 tuần học chiến thuật Part 1–7 và luyện đề ETS, rồi 4–6 tuần cho Speaking & Writing nếu cần. Điểm TOEIC có hạn 2 năm, nên thi gần lúc xin việc.</p>
   </div></div>
   <div class="wrap">
-    <div class="sec"><h2>Luyện dạng bài TOEIC</h2><p>Chấm theo thang ETS (ước lượng).</p><div class="grid" id="toeic-cards"></div></div>
+    <div class="sec" id="toeic-bank"></div>
+    <div class="sec"><h2>Luyện dạng bài TOEIC bằng AI</h2><p>AI soạn đề mới mỗi lần (cần kết nối AI). Chấm theo thang ETS (ước lượng).</p><div class="grid" id="toeic-cards"></div></div>
     <div class="panel">
       <h2>Cấu trúc đề</h2>
       <div class="tw"><table>
@@ -817,6 +818,7 @@ function show(v){
   if(v==='vocab') renderVocab();
   if(v==='bank') renderBank();
   if(v==='vle') renderVle();
+  if(v==='toeic') renderToeicBank();
   if(v==='drill') renderDrill();
   if(v==='home') renderHome();
   if(v==='tips') renderAnchors();
@@ -1661,7 +1663,7 @@ function guessQtype(q){const t=String(q||'').toLowerCase();return /closest in me
 function logQ(skill,qt,ok){const m=mist(),k=skill+':'+qt;const r=m.q[k]=m.q[k]||{n:0,w:0};r.n++;if(!ok)r.w++;}
 const ECAT_VI={tense:'Thì động từ',agreement:'Hoà hợp chủ ngữ – động từ',article:'Mạo từ a/an/the',preposition:'Giới từ','word form':'Từ loại (word form)','word choice':'Dùng từ sai nghĩa',collocation:'Collocation','sentence structure':'Cấu trúc câu','punctuation/spelling':'Chính tả, dấu câu','linking/coherence':'Liên kết ý',plural:'Số ít / số nhiều',other:'Khác'};
 function logErrors(src,errs){const m=mist();(errs||[]).forEach(e=>{const c=ECAT_VI[e.cat]?e.cat:'other';m.e[c]=(m.e[c]||0)+1;m.ex.unshift({cat:c,o:String(e.original||'').slice(0,160),c:String(e.correction||'').slice(0,160),src,t:Date.now()});});m.ex=m.ex.slice(0,80);save();}
-function logGram(id,ok){const m=mist();const r=m.g[id]=m.g[id]||{n:0,w:0};r.n++;if(!ok)r.w++;}
+function logGram(id,ok,ovr){const m=mist();const r=m.g[id]=m.g[id]||{n:0,w:0};if(ovr){if(r.w>0)r.w--;save();return;}r.n++;if(!ok)r.w++;}
 function focusData(){
   const m=mist(),q=Object.entries(m.q).map(([k,r])=>{const[sk,t]=k.split(':');return{sk,t,n:r.n,w:r.w,acc:r.n?(r.n-r.w)/r.n:1};}).filter(x=>x.n>=3).sort((a,b)=>a.acc-b.acc);
   const e=Object.entries(m.e).filter(([k])=>k!=='other').sort((a,b)=>b[1]-a[1]);
@@ -2924,6 +2926,10 @@ function normA(s){return String(s||'').toLowerCase().replace(/[’`]/g,"'").repl
 const canSpeak=()=>!!tts||('speechSynthesis' in window);
 function exQuiz(el,items,opt){
   opt=opt||{};let i=0,score=0,total=0;const wrong=[];const q=s=>el.querySelector(s);
+  /* Người học tự công nhận câu đúng (câu mở/ sắp xếp khác mẫu): sửa lại lượt đã tính sai thay vì cộng thêm một lượt mới */
+  const exOverride=(it,ex,paint)=>{if(it._ovr)return;it._ovr=true;score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);
+    opt.onItem&&opt.onItem(it,true,true);const b=ex.querySelector('b');if(b){b.textContent='Đúng (bạn tự đối chiếu).';b.style.color='var(--ok)';}
+    const o=q('.ex-ovr');if(o)o.remove();paint&&paint();};
   const header=()=>`<div class="row" style="justify-content:space-between"><span class="mute">Câu ${i+1}/${items.length}</span><span class="mute">Đúng ${score}/${total}</span></div><div class="bar" style="margin-bottom:6px"><i style="width:${i/items.length*100}%;background:var(--ink)"></i></div>`;
   const next=()=>{if(i>=items.length)return finish();const it=items[i];it.t==='match'?renderMatch(it):render(it);};
   function render(it){
@@ -2946,7 +2952,7 @@ function exQuiz(el,items,opt){
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> '+(it.t!=='mcq'?`Đáp án: <b>${esc([].concat(it.answer)[0])}</b>. `:''))+fmt(it.explain||'');ex.classList.remove('hidden');
       if(it.t==='free'){ex.innerHTML=it.own?((ok?'<b style="color:var(--ok)">Đạt.</b> Tự đọc lại xem ngữ pháp đã đúng chưa. ':'<b style="color:var(--red)">Chưa đạt.</b> Câu cần có từ đã cho và ít nhất 5 từ. ')+(it.answer?`Câu ví dụ: <b>${esc(it.answer)}</b> `:'')):(ok?'<b style="color:var(--ok)">Đạt.</b> ':'<b style="color:var(--red)">Chưa sát câu mẫu.</b> ')+`Câu mẫu: <b>${esc(it.answer)}</b> `+(ok?'':'Câu của bạn có thể vẫn đúng nếu diễn đạt khác. ')+fmt(it.explain||'');
-        if(!ok){ex.insertAdjacentHTML('beforeend',' <button class="btn ghost sm ex-ovr">Mình dịch đúng</button>');q('.ex-ovr').onclick=()=>{score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);opt.onItem&&opt.onItem(it,true);q('.ex-ovr').remove();inp.style.borderColor='var(--ok)';};}}
+        if(!ok){ex.insertAdjacentHTML('beforeend',' <button class="btn ghost sm ex-ovr">Mình dịch đúng</button>');q('.ex-ovr').onclick=()=>{exOverride(it,ex,()=>{inp.style.borderColor='var(--ok)';});};}}
       go.textContent=i+1<items.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;go.focus();
     };
   }
@@ -2961,10 +2967,13 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       if(picked.length<toks.length)return;
-      const ok=normA(picked.map(x=>x.t).join(' '))===normA(toks.join(' '));
+      const got=normA(picked.map(x=>x.t).join(' '));const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       build.style.borderColor=ok?'var(--ok)':'var(--red)';
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':`<b style="color:var(--red)">Chưa đúng.</b> Câu đúng: <b>${esc(toks.join(' '))}</b> `)+fmt(it.explain||'');ex.classList.remove('hidden');
+      /* Câu sắp xếp có thể có trật tự khác vẫn đúng (grading self_check_if_variant): cho người học tự đối chiếu */
+      if(!ok&&it.selfCheck){ex.insertAdjacentHTML('beforeend',' <span class="mute">Nếu câu của bạn cũng đúng ngữ pháp và giữ nguyên nghĩa thì có thể tính đúng.</span> <button class="btn ghost sm ex-ovr">Câu mình cũng đúng</button>');
+        q('.ex-ovr').onclick=()=>{exOverride(it,ex,()=>{build.style.borderColor='var(--ok)';});};}
       q('.ex-clr').remove();go.textContent=i+1<items.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;go.focus();
     };
   }
@@ -3045,10 +3054,11 @@ function vocabItems(cards,mode,n){
   if(mode==='mix'&&pool.length>=4)out.splice(Math.min(3,out.length),0,...vocabItems(pool,'match',1));
   return out;
 }
-function srsHook(it,ok){
+function srsHook(it,ok,ovr){
   const cs=it.card?[it.card]:[];if(!cs.length)return;
   cs.forEach(c=>{if(c._d==null)return;const s=srsOf(c._d),cur=s[c._i];
-    if(!ok)s[c._i]=[0,Date.now()+10*60000];else if(!cur)s[c._i]=[1,Date.now()+DAY];});
+    if(ovr){if('_srsPrev' in it){if(it._srsPrev)s[c._i]=it._srsPrev;else s[c._i]=[1,Date.now()+DAY];}return;}
+    if(!ok){it._srsPrev=cur?cur.slice():null;s[c._i]=[0,Date.now()+10*60000];}else if(!cur)s[c._i]=[1,Date.now()+DAY];});
   save();
 }
 function vpractice(el,cards){
@@ -3117,7 +3127,7 @@ const GMODES=[['mix','Trộn tất cả'],['mcq','Trắc nghiệm'],['type','Đi
 function gramItem(e){
   const ex=e.explain_vi||'',ans=[].concat(e.answer||[]).filter(Boolean);
   if(e.type==='error'&&Array.isArray(e.options))return{t:'mcq',q:'Tìm phần SAI trong câu: '+e.q,options:e.options,answer:+e.answer,explain:(e.fix?'Sửa đúng: `'+e.fix+'`. ':'')+ex,review:e.q+(e.fix?' → '+e.fix:''),gt:'error'};
-  if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
+  if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,alts:ans,selfCheck:/self_check/.test(e.grading||''),q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
   if(e.type==='rewrite'&&ans[0])return{t:'free',q:'Viết lại câu, giữ nguyên nghĩa'+(e.hint?` (${e.hint})`:'')+': '+e.q,answer:ans[0],alts:ans,key:'',explain:ex+(ans.length>1?' Cách khác: '+ans.slice(1).join(' / '):''),review:e.q+' → '+ans[0],gt:'rewrite'};
   if(e.type==='trans'&&ans[0])return{t:'free',q:`Dịch sang tiếng Anh: “${e.q}”`,answer:ans[0],alts:ans,key:'',explain:ex+(ans.length>1?' Cách khác: '+ans.slice(1).join(' / '):''),review:e.q+' → '+ans[0],gt:'trans'};
   if(e.type==='type'||!Array.isArray(e.options))return{t:'type',q:e.q,answer:ans,explain:ex,review:e.q,gt:'type'};
@@ -3168,7 +3178,7 @@ Return ONLY JSON: {"exercises":[{"type":"mcq|type|error|order|rewrite|trans","q"
       if(items.length<Math.min(n,mode==='mix'?n:6)){$('#g-msg').innerHTML=`<p class="mute">Kho mới có ${items.length} câu${mode==='mix'?'':' dạng này'}. Bấm "Tạo thêm 20 câu" để có đủ ${n} câu, hoặc làm luôn số câu đang có.</p><button class="btn sm" id="g-anyway">Làm ${items.length} câu</button>`;
         if(!items.length){$('#g-anyway').remove();}else $('#g-anyway').onclick=()=>{$('#g-msg').innerHTML='';runEx(items);};return;}
       $('#g-msg').innerHTML='';runEx(items);};
-    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok)=>{logGram(id,ok);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
+    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
   };
   if(L&&L.intro_vi)return draw();
   $('#g-body').innerHTML=`<p class="mute">Bài học này chưa có. AI sẽ soạn một lần (lý thuyết, ví dụ, lỗi hay gặp và 20 câu bài tập nhiều dạng; tạo thêm lúc nào cũng được), lưu lại để lần sau mở ngay.</p><button class="btn" id="g-gen">Soạn bài học</button>`;
@@ -4117,17 +4127,53 @@ async function vleAdminRef(sk){
 /* ================= HỌC LIỆU SOẠN SẴN (content/, không cần AI) =================
    content/manifest.json liệt kê 8 ngân hàng: vocab, grammar (+ bài tập), model, dictation, shadowing, dictionary, curriculum.
    Web chỉ đọc file tĩnh cùng tên miền; không gọi Gemini để tạo, tra hay xếp lịch. Bản "pilot" hiện nhãn Thử nghiệm. */
-var CNT={man:null,cache:{},SHOW:['pilot','published']};
-async function cnt(rel,h){if(!CNT)throw new Error('not ready');if(CNT.cache[rel])return CNT.cache[rel];const r=await fetch('content/'+rel+'?h='+encodeURIComponent(h||BUILD));if(!r.ok)throw new Error('content '+rel);return CNT.cache[rel]=await r.json();}
-/* manifest luôn hỏi lại máy chủ (no-cache); lỗi mạng thì không lưu kết quả rỗng để lần sau thử lại */
-async function cntMan(){if(!CNT)return {banks:{},counts:{}};if(CNT.man)return CNT.man;try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;CNT.man=await r.json();}catch(e){return {banks:{},counts:{}};}return CNT.man;}
+var CNT={man:null,manAt:0,cache:{},SHOW:['pilot','published']};
+/* Bộ đệm 3 lớp, không gọi API nào:
+   1) bộ nhớ trong phiên; 2) Cache Storage của trình duyệt (còn sau khi tắt máy, dùng được khi mất mạng);
+   3) HTTP cache (_headers: file học liệu cache 1 năm). URL file luôn kèm ?h=<sha256 rút gọn> lấy từ manifest,
+   nên học liệu đổi là URL đổi, không bao giờ đọc nhầm bản cũ. */
+const CNT_CS='tuhoc-content-v1';
+const cntCS=()=>{try{return window.caches&&location.protocol!=='file:'?caches.open(CNT_CS):null;}catch(e){return null;}};
+async function cnt(rel,h){if(!CNT)throw new Error('not ready');const key=rel+'?h='+encodeURIComponent(h||BUILD);if(CNT.cache[key])return CNT.cache[key];
+  const url='content/'+key;let r=null,c=null;
+  try{c=await cntCS();if(c)r=await c.match(url);}catch(e){c=null;r=null;}
+  if(!r){r=await fetch(url);if(!r.ok)throw new Error('content '+rel);if(c){try{await c.put(url,r.clone());}catch(e){}}}
+  return CNT.cache[key]=await r.json();}
+/* manifest luôn hỏi lại máy chủ (no-cache). Có bản mới (content_revision đổi) thì dọn các file cũ trong Cache Storage.
+   Mất mạng: dùng manifest lần trước (localStorage) để mở được học liệu đã tải; 30 giây sau thử mạng lại. */
+async function cntMan(){if(!CNT)return {banks:{},counts:{}};
+  if(CNT.man&&!(CNT.man._offline&&Date.now()-CNT.manAt>30000))return CNT.man;
+  let m=null;
+  try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;m=await r.json();try{localStorage.setItem('cnt-man',JSON.stringify(m));}catch(e){}}
+  catch(e){try{m=JSON.parse(localStorage.getItem('cnt-man')||'null');}catch(_){m=null;}if(!m)return {banks:{},counts:{}};m._offline=true;}
+  CNT.man=m;CNT.manAt=Date.now();if(!m._offline)cntPrune(m);return m;}
+async function cntPrune(m){try{
+  let old=null;try{old=localStorage.getItem('cnt-rev');}catch(e){}if(old&&old===m.content_revision)return;
+  const c=await cntCS();if(c){const keep=new Set();Object.values(m.banks||{}).forEach(l=>l.forEach(f=>keep.add('content/'+f.path+'?h='+encodeURIComponent((f.sha256||'').slice(0,12)))));
+    for(const req of await c.keys()){const u=new URL(req.url);if(!keep.has(u.pathname.replace(/^\//,'').replace(/^.*?(content\/)/,'$1')+u.search))await c.delete(req);}}
+  Object.keys(CNT.cache).forEach(k=>{const [rel,q]=k.split('?h=');const f=Object.values(m.banks||{}).flat().find(x=>x.path===rel);if(!f||decodeURIComponent(q)!==(f.sha256||'').slice(0,12))delete CNT.cache[k];});
+  try{localStorage.setItem('cnt-rev',m.content_revision||'');}catch(e){}
+}catch(e){}}
+/* Web mở lâu (để trên điện thoại cả ngày): quay lại tab sau 10 phút thì hỏi lại manifest để nhận học liệu mới */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&CNT&&CNT.man&&Date.now()-CNT.manAt>600000){CNT.man=null;}});
 const cntOk=p=>!p||CNT.SHOW.includes(p.status);
 const cntTag=p=>p&&p.status==='pilot'?'<span class="tag" title="Học liệu đang thử nghiệm, báo lỗi nếu thấy sai">Thử nghiệm</span>':'';
-async function cntList(bank){const m=await cntMan();return (await Promise.all((m.banks[bank]||[]).map(f=>cnt(f.path,(f.sha256||'').slice(0,12)).catch(()=>null)))).filter(Boolean);}
-/* Ngữ pháp */
-async function cntGram(id){for(const g of await cntList('grammar'))if(g.id===id&&cntOk(g.provenance))return g;return null;}
+/* Tải lười: manifest có tóm tắt từng file (id, cấp độ, chủ đề, số mục, trạng thái) nên liệt kê không cần tải file.
+   Chỉ tải đúng file cần; URL gắn ?h=<sha> nên trình duyệt/CDN giữ được lâu, đổi nội dung thì đổi URL. */
+const cntFile=f=>cnt(f.path,(f.sha256||'').slice(0,12));
+async function cntEntries(bank){const m=await cntMan();return m.banks[bank]||[];}
+async function cntList(bank){return (await Promise.all((await cntEntries(bank)).map(f=>cntFile(f).catch(()=>null)))).filter(Boolean);}
+/* Ngữ pháp: đọc thẳng grammar/<id>.json */
+async function cntGram(id){const f=(await cntEntries('grammar')).find(e=>e.id===id||e.path==='grammar/'+id+'.json');if(!f)return null;
+  try{const g=await cntFile(f);return g&&g.id===id&&cntOk(g.provenance)?g:null;}catch(e){return null;}}
 /* Từ vựng: cài bộ soạn sẵn thành bộ của người học (id cố định c-<deck>), cập nhật chỉ thêm thẻ mới ở cuối nên giữ nguyên tiến độ SRS */
 async function cntDecks(){return (await cntList('vocab')).filter(d=>cntOk(d.provenance));}
+/* Danh sách bộ từ chỉ từ manifest (manifest cũ không có tóm tắt thì mới phải tải hết) */
+async function cntDeckMeta(){const es=await cntEntries('vocab');
+  if(es.length&&es.every(e=>e.id&&e.lvl))return es.filter(e=>cntOk({status:e.status}));
+  return (await cntDecks()).map(d=>({id:d.id,version:d.version,lvl:d.lvl,cat:d.cat,topic:d.topic,n:d.cards.filter(c=>!c.retired).length,status:(d.provenance||{}).status,path:'vocab/'+d.id+'.json',_d:d}));}
+async function cntDeck(id){const es=await cntEntries('vocab');const f=es.find(e=>e.id===id||e.path==='vocab/'+id+'.json');if(!f)return null;
+  try{const d=await cntFile(f);return d&&cntOk(d.provenance)?d:null;}catch(e){return null;}}
 async function installDeck(d){
   /* Thẻ khớp theo cid (id ổn định): sửa nghĩa/IPA tại chỗ (giữ chỉ số SRS), thẻ mới nối cuối, thẻ bị bỏ thì đánh dấu retired và xoá lịch ôn của thẻ đó */
   const id='c-'+d.id,meta=state.decks.find(x=>x.id===id),strip=c=>{const o=stripCard(c);o.cid=c.id;if(c.retired)o.retired=true;return o;};
@@ -4139,11 +4185,19 @@ async function installDeck(d){
   state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.filter(c=>!c.retired).length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.filter(c=>!c.retired).length,updated:0};
 }
 async function renderPreDecks(){
-  const el=$('#v-pre');if(!el||!CNT)return;const ds=await cntDecks();
-  if(!ds.length){el.innerHTML='';return;}
-  el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p><div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.filter(c=>!c.retired).length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
-  el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{const d=ds.find(x=>x.id===b.dataset.pre);const r=await installDeck(d);renderVocab();openDeck(r.id);});
+  const el=$('#v-pre');if(!el||!CNT)return;const all=await cntDeckMeta();
+  if(!all.length){el.innerHTML='';return;}
+  const lvs=['A1','A2','B1','B2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
+  let lv=state.preLvl;if(!lvs.includes(lv)){const g=(P0.test&&P0.test.overall)||P0.daily.level||'B1';lv=lvs.includes(g)?g:lvs[0];}
+  const ds=all.filter(d=>d.lvl===lv);
+  el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">${all.length} bộ, ${all.reduce((a,d)=>a+(d.n||0),0)} từ. Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p>
+    <div class="seg" role="group" aria-label="Chọn trình độ" style="margin-bottom:10px">${lvs.map(l=>`<button type="button" data-plv="${l}" class="${l===lv?'on':''}" aria-pressed="${l===lv}">${l} · ${all.filter(d=>d.lvl===l).length}</button>`).join('')}</div>
+    <div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+  el.querySelectorAll('[data-plv]').forEach(b=>b.onclick=()=>{state.preLvl=b.dataset.plv;save();renderPreDecks();});
+  el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Đang tải…';
+    const d=await cntDeck(b.dataset.pre);if(!d){b.disabled=false;b.textContent='Lỗi mạng, bấm thử lại';return;}
+    const r=await installDeck(d);renderVocab();openDeck(r.id);});
 }
 /* Bài mẫu Viết/Nói theo ID đề */
 async function cntModel(pid,ver,mode){if(mode==='mock')return null;for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance)&&v.prompt_version&&(!ver||+v.prompt_version===+ver))return v;}return null;}
@@ -4156,10 +4210,12 @@ function modelHTML(v,full){
 }
 /* Từ điển: chỉ mục dạng từ → mục từ trong kho từ vựng */
 async function dictLookup(word){
-  const m=await cntMan();if(!(m.banks.dictionary||[]).length)return [];const ix=await cnt(m.banks.dictionary[0].path);
+  const m=await cntMan();if(!(m.banks.dictionary||[]).length)return [];const ix=await cntFile(m.banks.dictionary[0]);
   const k=String(word||'').toLowerCase().replace(/[’]/g,"'").replace(/^[^a-z]+|[^a-z']+$/g,'');
   const ids=ix.entries[k]||ix.entries[k.replace(/'s$/,'')]||[];if(!ids.length)return [];
-  const out=[];for(const d of await cntDecks())for(const c of d.cards)if(ids.includes(c.id))out.push(Object.assign({},c,{_deck:d.id}));return out;
+  const cd=ix.card_deck||ix.card_decks;const want=cd?[...new Set(ids.map(i=>cd[i]).filter(Boolean))]:null;
+  const decks=want?(await Promise.all(want.map(cntDeck))).filter(Boolean):await cntDecks();
+  const out=[];for(const d of decks)for(const c of d.cards)if(ids.includes(c.id)&&!c.retired)out.push(Object.assign({},c,{_deck:d.id}));return out;
 }
 function dictLocked(){return typeof VLE!=='undefined'&&VLE.cur&&VLE.cur.mode==='mock'&&$('#vle-sub')&&!$('#vle-sub').disabled;}
 async function dictPopup(word,x,y){
@@ -4260,7 +4316,7 @@ async function makePlanLocal(opts){
   const cur=(await cntList('curriculum'))[0];if(!cur)throw{message:'Chưa tải được Curriculum Bank (cần bản web có tên miền).'};
   let units=cur.units.filter(u=>LVN[u.level]>=lo&&LVN[u.level]<=Math.min(hi,4));
   const todo=units.filter(u=>!(state.gram[u.grammar_id]&&state.gram[u.grammar_id].done));if(todo.length)units=todo;
-  const decks=await cntDecks(),acts=SKILLACTS().map(a=>a[0]);
+  const decks=await cntDeckMeta(),acts=SKILLACTS().map(a=>a[0]);
   const weak=t?['read','listen','write','speak'].map(k=>[k,LVN[(t[k]||{}).level]||9]).sort((a,b)=>a[1]-b[1])[0][0]:null;
   const actFor=(skill,level)=>{const k={reading:'read',listening:'listen',writing:'write',speaking:'speak'}[skill];
     if(LVN[level]<=2){const b={reading:'basic:ar',listening:'basic:al',writing:'basic:aw',speaking:'basic:as'}[skill];if(acts.includes(b))return b;}
@@ -4268,7 +4324,7 @@ async function makePlanLocal(opts){
   const nDays=(opts.dpw||5)*4,mins=opts.minutes||60,startDay=(p.plan&&opts.continue)?p.plan.days.length:0,days=[];
   for(let i=0;i<nDays;i++){
     const u=units[i%units.length],tasks=[];
-    const vl=LVN[u.level]<LVN[lv]?lv:u.level,dk=decks.find(d=>d.lvl===vl)||null;
+    const vl=LVN[u.level]<LVN[lv]?lv:u.level,dc=decks.filter(d=>d.lvl===vl),ui=units.indexOf(u),dk=dc.length?dc[ui%dc.length]:null;
     tasks.push({type:'vocab',level:dk?dk.lvl:vl,topic:dk?dk.topic:u.vocab_topic,n:wpd(vl),min:Math.round(mins*0.25)});
     if(!units.slice(0,i).some(x=>x.grammar_id===u.grammar_id))tasks.push({type:'grammar',id:u.grammar_id,min:Math.round(mins*0.3)});
     const wk=Math.floor(i/(opts.dpw||5));
@@ -4285,14 +4341,57 @@ async function makePlanLocal(opts){
 }
 /* Từ mới cho lộ trình: ưu tiên bộ soạn sẵn; chỉ tạo bằng AI khi người học bấm */
 async function cntVocabFor(x){
-  const decks=await cntDecks();const cand=decks.filter(d=>d.lvl===x.level&&d.topic===x.topic).concat(decks.filter(d=>d.lvl===x.level&&d.topic!==x.topic));
-  for(const d of cand){const r=await installDeck(d);const meta=state.decks.find(m=>m.id===r.id);const s=state.srs[r.id]||{};if(Object.keys(s).length<meta.n){x.topic=d.topic;x.level=d.lvl;save();return true;}}
+  const decks=await cntDeckMeta();const cand=decks.filter(d=>d.lvl===x.level&&d.topic===x.topic).concat(decks.filter(d=>d.lvl===x.level&&d.topic!==x.topic));
+  for(const m of cand){const mine=state.decks.find(z=>z.id==='c-'+m.id);if(mine&&mine.cv===m.version){const s=state.srs[mine.id]||{};if(Object.keys(s).length>=mine.n)continue;}
+    const d=m._d||await cntDeck(m.id);if(!d)continue;const r=await installDeck(d);const meta=state.decks.find(m=>m.id===r.id);const s=state.srs[r.id]||{};if(Object.keys(s).length<meta.n){x.topic=d.topic;x.level=d.lvl;save();return true;}}
   return false;
 }
 
 
+/* ================= TOEIC soạn sẵn (content/toeic, không cần AI) =================
+   Danh mục lấy từ manifest (part, level, title, count) nên mở trang không tải bộ đề nào; bấm bộ nào tải đúng file đó (có bộ đệm). */
+const TOEIC_PARTS={2:'Part 2 · Hỏi – đáp',3:'Part 3 · Hội thoại',4:'Part 4 · Bài nói ngắn',5:'Part 5 · Điền câu',6:'Part 6 · Điền đoạn',7:'Part 7 · Đọc hiểu'};
+async function toeicCatalog(){return (await cntEntries('toeic')).filter(e=>e.id&&e.part&&e.split==='practice');}
+async function renderToeicBank(){
+  const el=$('#toeic-bank');if(!el||!CNT)return;
+  let cat=[];try{cat=await toeicCatalog();}catch(e){}
+  if(!cat.length){el.innerHTML='';return;}
+  const parts=[...new Set(cat.map(e=>e.part))].sort();let pt=+state.toeicPart;if(!parts.includes(pt))pt=parts[0];
+  const done=state.toeicSets||{},list=cat.filter(e=>e.part===pt);
+  el.innerHTML=`<h2>Luyện TOEIC soạn sẵn</h2><p class="mute" style="margin-top:0">${cat.length} bộ, ${cat.reduce((a,e)=>a+(e.count||0),0)} câu tự soạn theo dạng bài TOEIC (không phải đề ETS, không quy đổi điểm). Chấm ngay trên máy, không cần AI.${[2,3,4].includes(pt)?' Phần nghe dùng giọng đọc của trình duyệt.':''}</p>
+    <div class="seg" role="group" aria-label="Chọn Part" style="margin-bottom:10px">${parts.map(p=>`<button type="button" data-tp="${p}" class="${p===pt?'on':''}" aria-pressed="${p===pt}">P${p} · ${cat.filter(e=>e.part===p).length}</button>`).join('')}</div>
+    <h3 style="margin:4px 0 8px">${esc(TOEIC_PARTS[pt]||('Part '+pt))}</h3>
+    <div class="grid">${list.map(e=>{const d=done[e.id];const stale=d&&d.v!==e.version;
+      return `<div class="tcard" style="--sk:var(--c-${[2,3,4].includes(e.part)?'listen':'read'})"><div class="thumb">${IC[[2,3,4].includes(e.part)?'listen':'read']||''}<span class="lab">P${e.part} · ${esc(e.level)}</span></div><div class="body"><h3>${esc(e.title)} ${cntTag({status:'pilot'})}</h3><p>${e.count} câu${d?` · lần trước ${d.last}${stale?' (bộ đã cập nhật)':''}`:''}</p><button class="go" data-ts="${esc(e.id)}">${d?'Làm lại':'Làm bài'}</button></div></div>`;}).join('')}</div>`;
+  el.querySelectorAll('[data-tp]').forEach(b=>b.onclick=()=>{state.toeicPart=+b.dataset.tp;save();renderToeicBank();});
+  el.querySelectorAll('[data-ts]').forEach(b=>b.onclick=()=>openToeicSet(b.dataset.ts));
+  try{segFade();}catch(e){}
+}
+/* Đổi bộ đề sang dạng mcqRoom đang dùng cho đề AI: nghe có lines (đọc bằng giọng máy), đọc có text */
+function toeicToPart(x){
+  const ex=q=>(q.explain_vi||'')+((q.evidence||[]).length?` Căn cứ: “${q.evidence.map(v=>v.quote).join(' … ')}”`:'');
+  const qs=x.items.map(q=>({q:q.q,options:q.options,answer:q.answer,explain_vi:ex(q)}));
+  if(x.part===2)return {title:x.title,lines:x.items.map((q,i)=>({speaker:'N',text:`Number ${i+1}. ${q.q}`})),
+    questions:x.items.map((q,i)=>({q:`Câu ${i+1}: nghe câu hỏi số ${i+1}, chọn câu đáp phù hợp nhất.`,options:q.options,answer:q.answer,explain_vi:`Câu hỏi: “${q.q}”. `+ex(q)}))};
+  if(x.part===3||x.part===4){const lines=[];(x.sources||[]).forEach((s,k)=>{if(k)lines.push({speaker:'N',text:(x.part===3?'Conversation ':'Talk ')+(k+1)+'.'});
+      (s.turns||[{speaker:'N',text:s.text||''}]).forEach(t=>lines.push({speaker:t.speaker||'N',text:t.text}));});
+    return {title:x.title,lines,questions:qs};}
+  const text=x.part===5?'Chọn đáp án đúng nhất để hoàn thành mỗi câu.':(x.sources||[]).map(s=>(s.title?s.title+'\n\n':'')+(s.text||'')).join('\n\n────────\n\n');
+  return {title:x.title,text,questions:qs};
+}
+async function openToeicSet(id){
+  const e=(await toeicCatalog()).find(z=>z.id===id);const body=openRoom('TOEIC '+(e?('Part '+e.part+': '+e.title):id));
+  body.innerHTML=spin('Đang mở bộ đề…');
+  let x=null;try{x=e&&await cntFile(e);}catch(er){x=null;}
+  if(!x||!Array.isArray(x.items)||x.split!=='practice'){body.innerHTML='<div class="pane">Không tải được bộ đề. Kiểm tra mạng rồi thử lại.</div>';return;}
+  const lab='TOEIC P'+x.part+': '+x.title,done=doneFor({score:'toeic',label:lab});
+  mcqRoom(body,[toeicToPart(x)],{minutes:Math.max(3,Math.ceil(x.items.length*(x.part>=5?0.6:0.8))),onDone:(c,t)=>{
+    state.toeicSets=state.toeicSets||{};const o=state.toeicSets[x.id]||{};state.toeicSets[x.id]={last:`${c}/${t}`,best:Math.max(o.best||0,Math.round(c/t*100)),v:x.version,t:Date.now()};save();
+    try{renderToeicBank();}catch(er){}return done(c,t);}});
+}
+
 /* trang mở thẳng bằng #drill / #vocab: vẽ lại sau khi mọi khai báo đã sẵn sàng */
-if($('#v-drill').classList.contains('on'))renderDrill();if($('#v-vocab').classList.contains('on'))renderPreDecks();
+if($('#v-drill').classList.contains('on'))renderDrill();if($('#v-vocab').classList.contains('on'))renderPreDecks();if($('#v-toeic').classList.contains('on'))renderToeicBank();
 </script>
 </body>
 </html>
