@@ -48,6 +48,19 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 22:55 · Chốt contract Sprint 2 C05–C07 ↔ A03–A06 (nhánh `work/backend-claude`, chỉ tài liệu)
+
+**Đã làm**
+- Thêm `docs/qa/sprint2-contract-final.md`, trả lời đề xuất `docs/qa/sprint2-ui-contract-A03-A06.md` của Antigravity:
+  - **C06:** task có thêm `target_id`, `available`, `missing_reason_vi`, `source` (`content`/`vle`/`srs`), và loại mới `drill` kèm `drill_tab`. Claude sẽ viết helper `openTask`, `taskDraft`, `vleDueCount`.
+  - **C07:** không trả `audio_url`. Server trả `unit.audio_key` + `unit.seg_times`, UI lấy URL qua `vleAudioUrl()`. Storage chỉ cho đọc khi người học đang có lượt làm unit đó.
+  - **C05:** bảng mã lỗi lấy đúng theo hàm `ai` đang chạy: `busy_grading` (409), `daily_cap` (429, kèm `cap`), `too_many`, `cached`. Không có `force_regrade`, nên không cần hộp xác nhận tốn lượt.
+- Sửa một chỗ trong đề xuất: `holdout` là split, không phải mode. Chặn lộ đáp án theo điều kiện `mode==='mock' || locked`.
+
+**Đã kiểm tra:** đối chiếu với code trên `main` @ `c6d2402`, gồm `supabase/functions/ai/index.ts`, `vle_review_due`, storage policy và `makePlanLocal`.
+
+**Chưa làm:** chưa sửa code. C05–C07 sẽ làm tiếp trên nhánh này.
+
 ### 19/12/2026 – 22:45 · Đưa lên production (Hiệp đã duyệt): migration 004 + hàm `ai` + gộp `work/backend-claude` vào main
 
 **Đã làm, theo đúng thứ tự**
