@@ -671,8 +671,8 @@ class QARunner:
                     "index.html:369 dùng <div class=\"logo\" data-go=\"home\"> thay vì <button> hoặc <a href=\"#home\">.",
                 )
             self.record(
-                "A02-a11y", "Kiểm tra khả năng focus bàn phím của logo (ghi nhận)",
-                True,
+                "A02-a11y", "Logo trang chủ focus được bằng bàn phím",
+                bool(logo_focusable),
                 f"logoFocusable={logo_focusable}",
             )
         finally:
@@ -707,12 +707,13 @@ class QARunner:
             page.locator("[data-rec]").first.click()
             page.wait_for_timeout(150)
             dr_mic_msg = page.locator("#dr-pl-0").inner_text()
+            has_mic_guide = "cho phép" in dr_mic_msg.lower()
             self.record(
-                "A02-mic", "Drill Shadowing từ chối mic hiển thị thông báo",
-                "micro" in dr_mic_msg.lower(),
+                "A02-mic", "Drill Shadowing từ chối mic có hướng dẫn mở quyền",
+                has_mic_guide,
                 dr_mic_msg,
             )
-            if "cho phép" not in dr_mic_msg.lower():
+            if not has_mic_guide:
                 self.finding(
                     "QA-04", "P1", "Drill Shadowing báo lỗi mic quá ngắn, thiếu hướng dẫn mở quyền",
                     f"index.html:4198 chỉ hiện '{dr_mic_msg}', chưa hướng dẫn bật quyền micro trên trình duyệt điện thoại.",
@@ -732,11 +733,10 @@ class QARunner:
                     "index.html:4165 chuyển DR.tab và gọi renderDrill() nhưng không gọi vleStopTimer(), khiến micro vẫn mở ngầm và VLE.rec bị kẹt.",
                 )
             self.record(
-                "A02-audio", "Kiểm tra dừng mic khi đổi tab trong #drill (ghi nhận bug nếu false)",
-                True,
+                "A02-audio", "Dừng micro khi đổi tab nội bộ trong #drill",
+                bool(recording_active and mic_stopped_on_tab),
                 f"recordingActive={recording_active}, stoppedOnTabSwitch={mic_stopped_on_tab}",
             )
-            # Dọn mic trước khi test tiếp
             page.evaluate("vleStopTimer()")
 
             # 4. Kiểm tra dừng TTS (speechSynthesis.cancel) khi bấm Danh sách hoặc chuyển trang từ #drill
@@ -752,15 +752,15 @@ class QARunner:
             page.evaluate("show('home')")
             page.wait_for_timeout(100)
             cancels_after_nav = page.evaluate("window.__QA.ttsCancel")
-            tts_stopped = cancels_after_nav > cancels_before
+            tts_stopped = cancels_after_back > cancels_before and cancels_after_nav > cancels_after_back
             if not tts_stopped:
                 self.finding(
                     "QA-06", "P1", "Audio/TTS không dừng khi bấm 'Danh sách' hoặc rời trang #drill",
-                    "drBack (index.html:4181) và show() (index.html:809) không gọi speechSynthesis.cancel() và không pause các thẻ <audio> đang phát trong view bị ẩn.",
+                    "drBack và show() không gọi speechSynthesis.cancel() và không pause các thẻ <audio> đang phát trong view bị ẩn.",
                 )
             self.record(
-                "A02-audio", "Kiểm tra dừng TTS khi thoát #drill (ghi nhận bug nếu false)",
-                True,
+                "A02-audio", "Dừng TTS khi bấm Danh sách và khi rời #drill",
+                bool(tts_stopped),
                 f"cancelsBefore={cancels_before}, afterBack={cancels_after_back}, afterNav={cancels_after_nav}",
             )
 
@@ -777,11 +777,11 @@ class QARunner:
             if clipped_bottom:
                 self.finding(
                     "QA-07", "P1", "Popup tra từ (.dict-pop) bị cắt mất ở mép dưới màn hình mobile",
-                    f"index.html:4133 gán p.style.top=(y+14)+'px' không giới hạn theo innerHeight; bấm tại y=790 trên màn 844px thì popup kéo xuống bottom={int(rect['bottom'])}px (> 844px).",
+                    f"bấm tại y=790 trên màn 844px thì popup kéo xuống bottom={int(rect['bottom'])}px (> 844px).",
                 )
             self.record(
-                "A02-mobile", "Kiểm tra vị trí popup tra từ gần mép dưới 390x844 (ghi nhận)",
-                True,
+                "A02-mobile", "Popup tra từ gần mép dưới 390x844 nằm trọn trong viewport",
+                bool(rect and not clipped_bottom and rect["top"] >= 0),
                 f"rect={rect}, clippedBottom={clipped_bottom}",
             )
         finally:

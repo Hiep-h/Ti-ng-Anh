@@ -45,3 +45,11 @@
 - Đăng nhập 2 tài khoản thật trên Supabase production (RLS giữa người A/B, nhóm, đồng bộ 2 máy).
 - Chấm Writing/Speaking bằng Gemini thật qua Edge Function `ai` (quota thật, độ trễ thật).
 - Thiết bị điện thoại thật (iOS Safari, Android Chrome) với micro phần cứng, Web Speech API thực tế và mạng 4G chập chờn.
+
+## 4. Kết quả sau patch `DX-23` (trên nhánh `work/frontend-anti`)
+
+- **Lệnh chạy lại:** `python3 tests/e2e/run_qa.py --json docs/qa/after-dx23.json` ([after-dx23.json](after-dx23.json))
+- **Kết quả:** **38 PASS, 0 FAIL** (`0` request Gemini ở luồng core, `0` tràn ngang trên `360/390/430 px` cả light & dark).
+- **Đã khắc phục hoàn toàn:** `QA-05` (dừng mic khi đổi `#dr-tabs`), `QA-NAV` (menu `Thêm` mở ổn định 13/13 nút + Escape trả focus trên `390px`), `QA-OV-360` (`#bank` và `#gpt` hết tràn 360px), `QA-06` (`stopMedia()` dừng TTS/audio khi thoát/chuyển trang + revoke Blob URL), `QA-07` (`.dict-pop` kẹp trong viewport `bottom=780px <= 844px`), `QA-04` (hướng dẫn mở quyền micro ở Shadowing), `QA-03` (`.logo` là `<button>` focus được).
+- **Còn giữ lại đúng ranh giới cho Claude/Đốm:** `QA-01` (`drDiff` chèn từ thừa — `DX-20`) và `QA-02` (`cntMan` cache lỗi mạng — `DX-18` / `C01`).
+
