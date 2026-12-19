@@ -199,6 +199,15 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Công sức ước lượng: nhỏ (điều phối), vừa/lớn cho các việc đã có DX riêng.
 - Rủi ro: hiện AGENTS.md chỉ cho ChatGPT đề xuất; Hiệp cần chốt quyền sửa tools/content-src và nhánh trước khi Đốm thực hiện. Chưa kiểm thử giai đoạn này; không coi danh sách phân công là việc đã giao hoặc đã làm.
 
+
+### DX-22: Roadmap 3 AI – thêm Antigravity phụ trách frontend và QA
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: DX-21 mới phân Đốm/Claude; cần thêm Antigravity để làm song song mà không trùng token, đặc biệt index.html là bản build một file.
+- Cách làm: áp dụng backlog D01–D08 (Đốm: nguồn/dữ liệu/tools), C01–C08 (Claude: backend/runtime/release), A01–A08 (Antigravity: UI/mobile/e2e) trong [README – Roadmap thực hiện song song](README.md#roadmap-thực-hiện-song-song-đốm-claude-antigravity-đề-xuất-19122026); mỗi sprint có cổng test và dependency. Đốm/Anti chỉ sửa phần được Hiệp giao rõ; không cùng chỉnh index.html; nếu chưa có nguồn UI tách, Anti dùng patch trên base commit đã chốt và Claude merge/build. Không nhân rộng dữ liệu trước D01/C01; P0 RLS/AI quota/ôn lỗi trước release; staged QA 0 Gemini. Hiệp chốt quyền và release; không tự sửa AGENTS.md.
+- Lợi ích cho VSTEP/TOEIC: 3 bên làm độc lập, ra phiên bản học được nhanh, giảm chi phí API và token review trùng.
+- Công sức ước lượng: nhỏ (điều phối), các task theo roadmap.
+- Rủi ro: nhánh/patch cần đồng bộ hợp đồng, không deploy main khi chưa QA, chưa xác nhận quyền sửa mới hoặc kiểm thử production.
+
 ## Nên làm
 
 _(Trống.)_
