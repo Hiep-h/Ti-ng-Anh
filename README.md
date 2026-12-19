@@ -35,10 +35,70 @@ supabase/functions/ai/index.ts   Edge Function gọi Gemini (và chấm Viết/N
 supabase/migrations/             SQL ngân hàng đề (bảng vle_*, hàm chấm, quyền)
 supabase/tests/                  kiểm thử SQL và script gỡ (chỉ chạy ở staging)
 docs/VLE.md                      tài liệu ngân hàng đề
+content/                         học liệu tĩnh đã dựng (web đọc trực tiếp); KHÔNG sửa tay
+content-src/                     nguồn soạn học liệu (sửa ở đây)
+tools/build_content.py           dựng content/ từ content-src/
+tools/validate_content.py        kiểm định content/ (phải 0 lỗi trước khi đẩy)
 README.md                        file này
 AGENTS.md                        quy tắc cho trợ lý AI (Codex/ChatGPT, Antigravity, Claude)
 KE-HOACH.md                      nơi đề xuất và phản biện kế hoạch phát triển
 ```
+
+## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
+
+### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
+- **Đã làm:**
+  - thêm mục Nhật ký này, bổ sung thư mục `content/`, `content-src/`, `tools/` vào phần Thư mục;
+  - AGENTS.md có thêm quy tắc: mọi thay đổi phải ghi vào nhật ký.
+- **Commit:** commit chỉ sửa tài liệu ngay sau `e506a5e`.
+
+### 19/12/2026 – 18:55 · Giai đoạn 1 học liệu tĩnh (lô 1), học không cần AI · `e506a5e`
+- **Đã làm:**
+  - **Học liệu lô 1:** 52 từ B1; bài ngữ pháp `b1-ppps` kèm 30 câu bài tập; 10 bài mẫu B1/B2 cho 5 đề Ngân hàng đề; 5 bài nghe chép; 5 đoạn nói nhại; từ điển 117 dạng từ; lộ trình 48 đơn vị A1–B2.
+  - **Không gọi AI khi học:**
+    - bài ngữ pháp mở bằng bài soạn sẵn;
+    - lộ trình hằng ngày lấy từ mới từ bộ soạn sẵn; AI chỉ chạy khi người học bấm;
+    - "Tạo lộ trình" xếp bằng quy tắc (`makePlanLocal`).
+  - **Trang mới:** Thêm → Nghe chép & nhại; tra từ khi bấm đúp; dàn ý, checklist và bài mẫu trong phòng Viết/Nói của Ngân hàng đề.
+- **Code chính trong `index.html`:** `cnt`, `cntMan`, `installDeck`, `renderPreDecks`, `cntModel`, `modelHTML`, `dictLookup`, `dictPopup`, `renderDrill`, `drDiff`, `makePlanLocal`, `cntVocabFor`. Ngoài ra sửa `openGram`, nhánh từ vựng của `planAct`, và tách `makePlan` thành `makePlanLocal` / `makePlanAI`.
+- **Đã kiểm tra:**
+  - `tools/validate_content.py` báo 0 lỗi; lần chạy đầu bắt và sửa 3 lỗi nội dung.
+  - Playwright 20 bước học liệu, có kiểm tra **0 request Gemini**; Ngân hàng đề 29 bước.
+  - Mở thẳng 7 trang không lỗi; điện thoại 390 px không tràn ngang.
+  - Trên web thật: manifest tải được, tra "graduated" ra đúng 2 nghĩa, ngữ pháp có 30 câu.
+- **Cần review:**
+  - nghĩa, IPA, cấp độ của 52 từ;
+  - đáp án 30 câu ngữ pháp;
+  - bài mẫu đúng yêu cầu đề và đúng mức B1/B2;
+  - can-do của lộ trình;
+  - thứ tự bài trong `makePlanLocal`.
+
+### 19/12/2026 – 18:50 · Vá lỗi production · `0e4d4d7`
+- **Lỗi:** từ `c54788d`, tải lại web ở trang khác `#vle` (vd. `#home`, `#today`) làm script dừng: `show()` gọi `vleStopTimer()` trước khi `VLE` được khai báo. Lỗi tồn tại khoảng 1 giờ.
+- **Sửa:** bọc lời gọi bằng `try`, và có kiểm thử mở thẳng từng trang.
+- **Đã kiểm tra:** bản cũ lỗi 4/6 trang, bản vá 6/6; Cloudflare build thành công.
+
+### 19/12/2026 – 18:30 · README: trạng thái Ngân hàng đề · `5bc0fa4`
+- **Đã làm:** viết mục "Trạng thái ngân hàng đề" (đã làm / chưa làm / nhờ review).
+
+### 19/12/2026 – 18:25 · Ngân hàng đề VSTEP (Learning Engine v1.1) · `c54788d`
+- **Đã làm:**
+  - **CSDL:** bảng `vle_*` + 17 hàm SQL chấm phía server; bucket ghi âm riêng tư.
+  - **Dữ liệu:** 43 bài nháp + kho tham chiếu (626 chủ đề, 692 lượt ghi nhận, 35 nguồn) đã nhập lên Supabase thật.
+  - **Chấm AI:** Edge Function `ai` thêm chế độ chấm Viết/Nói theo rubric v1.
+  - **Giao diện:** trang Ngân hàng đề (làm bài, kết quả, ôn lỗi, tiến độ, duyệt đề).
+- **Đã kiểm tra:**
+  - 85 kiểm thử SQL trên Postgres staging cục bộ, kèm thử gỡ rồi cài lại;
+  - 12 kiểm thử Edge Function (Gemini giả lập);
+  - 27 bước Playwright;
+  - kiểm tra quyền trên production.
+- **Chưa kiểm tra:** làm bài khi đã đăng nhập trên web thật; chấm bằng Gemini thật.
+- **Cần review:** xem mục Trạng thái ngân hàng đề và DX-13–16 trong KE-HOACH.md.
+
+### 19/12/2026 – 17:35 · Tạo README, AGENTS.md, KE-HOACH.md · `73c4665`
+- **Đã làm:** quy trình GPT/Antigravity đề xuất, Claude phản biện, Hiệp chốt.
 
 ## Trạng thái ngân hàng đề (cập nhật 19/12/2026, Claude)
 

@@ -8,6 +8,12 @@ File này dành cho mọi trợ lý AI làm việc với repo (ChatGPT/Codex, Go
 - **Claude:** phản biện từng đề xuất, quyết định cái nào nên làm, rồi sửa code.
 - **Hiệp (chủ repo):** chốt cuối cùng.
 
+## Ghi nhật ký
+
+- Ai sửa code, dữ liệu hoặc cấu hình (kể cả Claude) đều phải thêm một mục vào **"Nhật ký thay đổi"** trong README.md, mới nhất ở trên.
+- Mỗi mục ghi: ngày giờ, việc đã làm, commit, đã kiểm tra bằng cách nào, việc chưa làm và chỗ cần review.
+- Không ghi "đã xong" cho việc chưa kiểm tra.
+
 ## Được làm
 
 - Thêm đề xuất mới vào mục **"Đề xuất mới"** trong `KE-HOACH.md`, đúng mẫu ở đầu file đó.
