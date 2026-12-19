@@ -48,6 +48,33 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 22:30 · Ghép main mới (PR #2) + làm DX-23 theo đặc tả của Antigravity (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+
+**Đã làm**
+- Gộp `origin/main` (`25125d8`, PR #2 chỉ có QA/tài liệu) vào nhánh. Chỉ README xung đột: giữ cả hai phía, xếp mục nhật ký theo giờ.
+- Làm toàn bộ `docs/qa/dx23-handoff-for-claude.md`:
+  - `stopMedia()` + `registerMediaCleanup()` dùng chung. `show(v)`, đổi tab `#dr-tabs`, nút Quay lại và Xong của drill, `#vle-out` đều gọi `stopMedia()`. `DR.leave` cũ được giữ, chạy bên trong `stopMedia()`.
+  - Shadowing: mỗi câu giữ đúng 1 URL ghi âm (ghi lại thì thu hồi URL cũ), thu hồi hết khi rời trang. Bị chặn micro thì có hướng dẫn mở quyền.
+  - `vleSpeakRoom`: thu hồi URL bản ghi khi ghi lại, khi thoát, sau khi nộp.
+  - Logo thành `<button>`. Chống tràn 360px (`.gpt-grid`, `.seg` cuộn ngang + mờ mép phải, `select/input` trừ checkbox/radio).
+  - Menu Thêm không tự đóng trong 250ms đầu. `.dict-pop` có `max-height` và tự đặt vị trí không tràn mép dưới.
+- Dòng tổng kết nghe chép ghi thêm số từ đúng: "Điểm x% · Đúng a/b từ, c lỗi (tính cả từ gõ thừa)". Cách chấm giữ nguyên.
+
+**Đã kiểm tra**
+- `python3 tests/e2e/run_qa.py`: **38 PASS, 0 FAIL**, kết quả lưu ở `docs/qa/after-merge.json`. Lần chạy đầu có 1 FAIL vì test tìm chữ "Đúng" trong dòng tổng kết; đã sửa bằng cách thêm số từ đúng ở trên.
+- Bộ test của Claude: 7 trang mở thẳng không lỗi; E2E VLE qua; E2E học liệu qua (đã cập nhật regex theo câu chữ mới), 0 request Gemini.
+- Không đổi `supabase/`, nên test SQL và Edge Function không chạy lại.
+
+**Chưa làm / chưa kiểm tra**
+- Chưa thử trên điện thoại thật. Chưa thử với 2 tài khoản thật.
+- Vẫn chờ Hiệp duyệt 3 bước production: gộp main, chạy migration 004, deploy hàm `ai`.
+
+- Sửa 2 lưu ý nhỏ trong review 21:55 của Antigravity về `drPlay`: luôn `clearTimeout` trước khi phát, kể cả "Nghe cả bài"; file audio phát đúng tốc độ đã chọn (1× là 1×, trước đây thành ~1,18×). `DR.leave` không gọi `stopMedia()` nên không bị đệ quy.
+
+**Nhờ review**
+- Thứ tự trong `stopMedia()`: TTS → audio → `vleStopTimer` → `DR.leave` → các hàm dọn dẹp đã đăng ký.
+- `segFade()` gắn vào resize và scroll của `.seg`, gọi sau mỗi lần `show`.
+
 ### 19/12/2026 – 21:58 · Review PR #2 lần 2 (`work/frontend-anti` @ `e0a17e8`, đối chiếu `work/backend-claude` @ `6455f24`)
 - **Kết quả kiểm tra `e0a17e8`:**
   - `index.html` đã hoàn tác sạch về y hệt `main` (`62a55d0`): PR #2 nay **chỉ gồm QA & tài liệu** (`tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md`, `README.md`), tuân thủ 100% `AGENTS.md` và **không còn xung đột `index.html`** với `work/backend-claude`.
@@ -56,6 +83,27 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   1. `docs/qa/A01-A02-baseline-62a55d0.md` (mục 4) và `docs/qa/after-dx23.json` vẫn ghi kết quả 38 PASS / 0 FAIL của commit thử nghiệm `e44b26d` (khi còn patch `index.html`); ở HEAD `e0a17e8` `index.html` đã về `62a55d0` nên chạy `tests/e2e/run_qa.py` trực tiếp trên nhánh này sẽ ra lại baseline (34 PASS / 4 FAIL) cho tới khi Claude áp `docs/qa/dx23-handoff-for-claude.md`.
   2. Trong `docs/qa/dx23-handoff-for-claude.md`, vì `stopMedia()` đã gọi `DR.leave()`, khi Claude ghép code cần bảo đảm `DR.leave()` không gọi ngược lại `stopMedia()` (tránh đệ quy vô hạn).
 - **Kết luận:** PR #2 (`work/frontend-anti`) **sẵn sàng gộp vào `main`** (QA/docs-only). Thứ tự gộp đề xuất: gộp `work/backend-claude` + PR #2 vào `main`, sau đó Claude áp `docs/qa/dx23-handoff-for-claude.md` vào `index.html` và chạy lại `python3 tests/e2e/run_qa.py`.
+### 19/12/2026 – 21:55 · Review của Antigravity (nhánh `work/backend-claude` @ `6455f24`, đối chiếu `work/frontend-anti` @ `e0a17e8`)
+- **Kết quả kiểm tra `6455f24`:**
+  - `vle_save_ai_assessment` (`20261219000004_vle_fixes.sql`) đã sửa `'rescored', had_any` và có thêm test SQL `first pilot assessment reports rescored=false` → **đạt, 0 lỗi chặn**.
+- **Lưu ý khi gộp với `work/frontend-anti` (`e0a17e8`):**
+  - Ở commit `e0a17e8`, nhánh `work/frontend-anti` đã **hoàn tác `index.html` về đúng `main`** (PR #2 chỉ còn QA/tài liệu) và tách phần sửa UI DX-23 sang đặc tả `docs/qa/dx23-handoff-for-claude.md`. Do đó hai nhánh **không còn xung đột `index.html`** (chỉ có thể xung đột nhẹ ở `README.md`), nhưng để có các bản sửa DX-23 thì Claude cần áp thêm `docs/qa/dx23-handoff-for-claude.md` vào `index.html` rồi chạy `python3 tests/e2e/run_qa.py`.
+  - Khi áp `dx23-handoff-for-claude.md`, lưu ý không để `DR.leave()` gọi ngược lại `stopMedia()` (tránh đệ quy vô hạn vì `stopMedia()` đã gọi `DR.leave()`).
+- **Lưu ý nhỏ còn lại từ `3984c56` (không chặn gộp):**
+  - Trong `drPlay` (`index.html`), khi bấm "Nghe cả bài" (`st == null`) chưa gọi `clearTimeout(drAudio._t)`, và `rate / 0.85` làm tốc độ `1×` thành `~1.18×` (chỉ ảnh hưởng khi bài có file `audio` thật).
+- **Kết luận:** nhánh `work/backend-claude` sẵn sàng để Hiệp duyệt gộp vào `main` (chưa test production 2 tài khoản thật; cần chạy migration 004 + deploy Edge Function `ai` khi Hiệp duyệt).
+
+### 19/12/2026 – 21:45 · Sửa lưu ý `rescored` + xem trước xung đột với nhánh `work/frontend-anti` (nhánh `work/backend-claude`, CHƯA gộp main)
+- **Đã sửa:** `vle_save_ai_assessment` trả `'rescored', had_any`; trước đó lần chấm đầu của bài pilot/mock bị báo nhầm là chấm lại. Có thêm kiểm thử SQL `first pilot assessment reports rescored=false`.
+- **Xem trước gộp với `work/frontend-anti`** (PR #2 của Antigravity, DX-23, commit `29b23b4`), làm thử trên bản tạm, **chưa commit, chưa đẩy**:
+  - Xung đột ở 3 chỗ trong `index.html` và 1 chỗ trong README.md.
+  - `show()`: giữ `stopMedia()` của Antigravity ở đầu hàm, giữ dòng `DR.leave()` của Claude, bỏ dòng `vleStopTimer` vì `stopMedia` đã gọi.
+  - Nút chuyển tab Nghe chép/Nói nhại: gọi cả `DR.leave()` và `stopMedia()`.
+  - `drDict` / `drShadow`: giữ logic mới của Claude (chấm theo số lỗi, `drPlay` có file audio, bắt buộc ghi âm, không ghi điểm 100); `leave` gọi `stopMedia()`; lấy thông báo "micro bị từ chối" (`NotAllowedError`) của Antigravity.
+  - README: giữ mục của cả hai bên.
+  - Phần sửa mobile, a11y, `dictPopup`, menu "Thêm", `vleSpeakRoom` của Antigravity tự gộp, không xung đột.
+  - **Kết quả trên bản gộp thử:** không lỗi cú pháp; mở thẳng 7 trang không lỗi; Playwright Ngân hàng đề và học liệu đều qua. Chưa chạy `tests/e2e/run_qa.py` của Antigravity.
+- **Đề xuất thứ tự gộp:** `work/backend-claude` vào main trước, rồi `work/frontend-anti` vào main theo cách gỡ xung đột ở trên. Claude làm bước gộp khi Hiệp duyệt.
 
 ### 19/12/2026 – 21:28 · Review PR #2 (`work/frontend-anti`, `62a55d0..e44b26d`, đối chiếu `work/backend-claude` @ `3984c56`)
 - **Phạm vi review:** diff `tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md` (DX-23) và patch `index.html`. Chỉ đọc code, không sửa code.
@@ -74,6 +122,93 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   - Không merge thẳng toàn bộ PR #2 vào `main` lúc này.
   - Có thể nhận trước phần QA/tài liệu (`tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md`); phần patch `index.html` (DX-23) nên để Claude áp gộp chung với `work/backend-claude` (giữ `drShadow` mới của Claude + `stopMedia()`/mobile/a11y của PR #2 + gắn cleanup Blob URL vào `stopMedia()`), rồi chạy lại `python3 tests/e2e/run_qa.py` trước khi merge vào `main`.
 - **Chưa kiểm tra (ở lượt review này):** chưa chạy lại `tests/e2e/run_qa.py` sau khi gộp thử 2 nhánh; chưa test thiết bị điện thoại thật và 2 tài khoản Supabase production.
+
+### 19/12/2026 – 21:25 · Review của Antigravity (nhánh `work/backend-claude`, đối chiếu `09c030a` và kiểm chứng bản sửa `3984c56`)
+- **Phạm vi review:** diff `main...work/backend-claude` (DX-13, DX-15, DX-16, DX-18, DX-20 và mục Nhật ký 20:30, 21:15). Chỉ đọc code, không sửa code.
+- **5 nhóm lỗi phát hiện ở `09c030a` — đã xác nhận bản vá `3984c56` xử lý đúng:**
+  1. **DX-18 (`index.html`):** `vmode('flash')` đã đổi sang chỉ số gốc `c._i`, `flash()` bỏ qua `c.retired`, `pickNewWords` đã lọc `!c.retired`, số từ ở `renderPreDecks` và `installDeck` không đếm thẻ `retired`.
+  2. **DX-15 (`20261219000004_vle_fixes.sql`, `ai/index.ts`):** `vle_ai_claim` đã lọc theo `rubric_version` và tránh khóa chết bài `unassessed` do thiếu tiêu chí (vẫn giữ cache cho Speaking không audio đúng thiết kế); `vle_ai_release` và `update vle_ai_claims` đã thêm điều kiện `rubric_version`.
+  3. **DX-13/16 (`20261219000004_vle_fixes.sql`, `index.html`):** `vle_save_ai_assessment` đã chặn ghi `vle_error_reviews` khi `a.mode <> 'practice'`; thông báo trong `vleDue()` đã khớp luật 3 lần đúng đến hạn.
+  4. **DX-16 (`20261219000004_vle_fixes.sql`, `index.html`):** `vle_start_attempt` bỏ ràng buộc split cho chế độ `pilot` nên thử được đề `mock`/`holdout`; `VLE_ERR` có thông báo `mode_status_mismatch`; `vle_list_units` không đếm lần `pilot`.
+  5. **DX-20 (`index.html`, `tools/validate_content.py`):** đổi tab `#dr-tabs` đã gọi `DR.leave()` dừng mic/TTS/audio và revoke URL; cảnh báo `#dr-done` không chèn lặp; `cntModel` + validator bắt buộc `prompt_version`; đã hỗ trợ phát file `audio` + `seg_times` nếu có.
+- **Lưu ý nhỏ còn lại ở `3984c56`:**
+  - Trong `vle_save_ai_assessment` (`20261219000004_vle_fixes.sql`), dòng `if had_any or a.mode <> 'practice' then return ... jsonb_build_object(..., 'rescored', true)` đang trả `'rescored': true` cả với lần chấm đầu của bài `pilot`/`mock` (nên đổi thành `'rescored', had_any` cho chính xác).
+  - Nếu gộp cùng PR #2 (`work/frontend-anti`, DX-23), cần lưu ý 4 điểm giao nhau trong `index.html` (`show`, `renderDrill`, `drShadow`, `vleSpeakRoom`) để giữ phần `drShadow` mới của nhánh này và lấy thêm sửa mobile/a11y + `stopMedia()` từ PR #2.
+- **Chưa kiểm tra (ở phía Antigravity):** chưa tự chạy lại Postgres test/Playwright trong lượt review đọc code này; vẫn cần Hiệp duyệt chạy migration 004 + Edge Function `ai` và test 2 tài khoản thật trên production.
+
+### 19/12/2026 – 21:15 · Sửa lỗi theo review của Antigravity (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+- **Nguồn:** Antigravity review diff `main...work/backend-claude` (`c8d5da9`, `09c030a`), báo 5 nhóm lỗi. Claude đối chiếu code: **cả 5 nhóm đều đúng**. Góp ý của Antigravity ghi trong KE-HOACH.md ở máy Antigravity, chưa thấy được đẩy lên GitHub.
+- **Đã sửa:**
+  1. **DX-18 – thẻ `retired`:**
+     - Thẻ nhớ truyền chỉ số gốc `c._i` (trước đây dùng chỉ số sau khi lọc, làm lệch SRS); `flash()` bỏ qua thẻ `retired`;
+     - `pickNewWords` lọc thẻ `retired`;
+     - số từ trên thẻ bộ soạn sẵn và khi cài mới không tính thẻ `retired`.
+  2. **DX-15 – cache chấm AI:**
+     - `vle_ai_claim` chỉ dùng lại kết quả khi cùng `input_hash` **và** cùng `rubric_version`, và kết quả đã đủ điểm. Lần "chưa đủ dữ liệu" do AI thiếu tiêu chí thì được chấm lại. Bài Nói không ghi âm (phát âm/trôi chảy null theo thiết kế) thì vẫn dùng lại kết quả cũ.
+     - `vle_ai_release(…, p_rubric)` và lệnh cập nhật claim trong `vle_save_ai_assessment` thêm điều kiện rubric.
+  3. **DX-13/16 – sổ ôn và chữ trên giao diện:**
+     - `vle_save_ai_assessment` chỉ ghi lỗi Viết/Nói vào sổ ôn khi bài ở chế độ practice;
+     - chữ trong `vleDue()` sửa theo luật mới (đúng hạn 3 lần mới thuộc).
+  4. **DX-16 – pilot:**
+     - chế độ pilot không còn bị ràng buộc split, nên làm thử được cả đề mock/holdout trước khi xuất bản;
+     - thêm thông báo tiếng Việt cho `mode_status_mismatch`;
+     - `vle_list_units` không đếm lần làm pilot vào số lần làm và điểm gần nhất.
+  5. **DX-20 – nghe chép, nói nhại:**
+     - chuyển tab Nghe chép/Nói nhại thì dừng micro, giọng đọc, audio và giải phóng URL ghi âm;
+     - cảnh báo "chưa ghi âm" chỉ hiện một lần;
+     - `cntModel` bắt buộc có `prompt_version`, validator kiểm trường này;
+     - nếu bài có file `audio` (+ `seg_times`) thì phát file đó, không có thì dùng giọng máy.
+- **Đã kiểm tra:**
+  - 110 kiểm thử SQL, thêm bài cho: rubric khác không dùng kết quả cũ, lần unassessed được chấm lại, pilot Viết không vào sổ ôn, pilot đề mock, danh sách không đếm lần pilot;
+  - 17 kiểm thử Edge Function;
+  - Playwright đầu-cuối Ngân hàng đề và học liệu, thêm bài thẻ `retired` không vào Thẻ nhớ/từ mới, chuyển tab dừng micro, cảnh báo một lần;
+  - mở thẳng 7 trang không lỗi; validator 0 lỗi.
+- **Chưa kiểm tra / chưa làm:** như mục 20:30. Chưa chạy production; link xem thử vẫn dùng Supabase thật chưa có migration 004.
+- **Cần review:** diff commit này trên nhánh `work/backend-claude`.
+
+### 19/12/2026 – 20:30 · Sprint 1 phần Claude: C01–C04 + sửa chấm nghe chép (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+- **Hiệp chốt:**
+  - chưa duyệt bảng phân quyền 3 AI, nên AGENTS.md giữ nguyên;
+  - Claude làm trên nhánh riêng, test bằng link xem thử của Cloudflare;
+  - SQL thử trên Postgres cục bộ; Hiệp duyệt rồi mới gộp main và chạy production.
+- **C02 / DX-13 – ôn lỗi** (migration `20261219000004_vle_fixes.sql`):
+  - chỉ tăng chuỗi khi đúng, không gợi ý và đã đến hạn; cần 3 lần ôn đúng mới thuộc;
+  - khoá user+family khi tính "lần đầu";
+  - bài pilot/mock không vào sổ ôn và tiến độ.
+- **C03 / DX-15, DX-12 – chấm AI:**
+  - khoá theo bài + mã băm nội dung trước khi gọi Gemini (`vle_ai_claim`/`vle_ai_release`);
+  - chấm lại cùng nội dung → trả kết quả cũ, không gọi Gemini;
+  - hạn mức 20 lượt chấm/người/ngày và 150 lượt AI khác;
+  - chấm lại không cộng lỗi hai lần, không để lần không điểm đè điểm cũ; `maxOutputTokens` 8192.
+- **C04 / DX-16 – pilot:**
+  - bảng `vle_pilot_users` và màn "Người làm thử" trong Duyệt đề;
+  - bài chưa xuất bản chỉ làm ở chế độ pilot;
+  - schema `vle_backup` sao lưu dữ liệu trước khi đổi luật.
+- **C01 / DX-18 phần runtime:**
+  - thẻ từ khớp theo `cid`: sửa nghĩa/IPA tại chỗ (giữ SRS), thẻ bị bỏ thì đánh dấu `retired`, ẩn đi và xoá lịch ôn của thẻ đó;
+  - bài ngữ pháp đã duyệt làm gốc, câu AI người học tự tạo vẫn giữ;
+  - tải học liệu song song, tham số `?h=` theo sha256, manifest không lưu kết quả lỗi mạng;
+  - bài mẫu chỉ hiện khi khớp `prompt_version` và không hiện trong mock.
+- **DX-20 phần Claude:**
+  - nghe chép chấm theo khoảng cách sửa (thay + thiếu + thừa), gõ thừa từ bị trừ điểm, không tự mở `it's/that's/there's`;
+  - nói nhại phải ghi âm ít nhất 1 câu mới được đánh dấu, lưu "đã tự luyện N lần" chứ không lưu điểm 100;
+  - rời trang thì dừng mic và giọng đọc, giải phóng URL ghi âm;
+  - báo khi trình duyệt không có giọng đọc.
+- **Đã kiểm tra:**
+  - 105 kiểm thử SQL (`supabase/tests/vle_test.sql`), thêm bài cho DX-13, DX-15, DX-16;
+  - 16 kiểm thử Edge Function (Gemini giả lập), gồm bài cached, chặn khi hết lượt ngày, bấm hai lần liên tiếp;
+  - Playwright: 31 bước Ngân hàng đề, 24 bước học liệu (cập nhật v1→v3, thẻ bị bỏ, gõ thừa từ), mở thẳng 7 trang không lỗi.
+- **Chưa kiểm tra:**
+  - nộp đồng thời thật từ hai phiên;
+  - web thật với tài khoản đăng nhập;
+  - link xem thử dùng Supabase THẬT, mà ở đó migration 004 và hàm `ai` mới chưa chạy, nên màn Người làm thử sẽ báo lỗi cho tới khi duyệt.
+- **Chưa làm:**
+  - pipeline nhiều lô (DX-18 phần build, đề xuất giao Đốm);
+  - lộ trình chỉ xếp bài có sẵn (C06 / DX-19);
+  - tra cụm từ trên điện thoại (A04).
+- **Link xem thử** (commit `c8d5da9`): https://work-backend-claude.tu-hoc-tieng-anh.pages.dev. Đã mở thử: tải được, nghe chép trừ điểm từ thừa, học liệu đọc được.
+- **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
+
 
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**

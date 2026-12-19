@@ -110,6 +110,7 @@ for f in man['banks'].get('model', []):
     for pid, v in d['answers'].items():
         where = f'{f["path"]}#{pid}'; chk_prov(v.get('provenance'), where)
         if pid not in vle_ids: F(f'{where}: không khớp ID đề VLE')
+        if not isinstance(v.get('prompt_version'), int): F(f'{where}: thiếu prompt_version')
         for k in ('outline_vi', 'phrases', 'checklist_vi', 'B1', 'B2'):
             if not v.get(k): F(f'{where}: thiếu {k}')
         for lv in ('B1', 'B2'):
