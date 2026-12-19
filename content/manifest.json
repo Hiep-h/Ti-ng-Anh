@@ -1,0 +1,67 @@
+{
+ "type": "content-manifest",
+ "v": 1,
+ "built_at": "2026-12-19",
+ "banks": {
+  "vocab": [
+   {
+    "path": "vocab/b1-education-01.json",
+    "sha256": "ebfa86ed95bc9fef0e56b13b76d04f1cb35705bedea4ebf3c42f96d0196d8c8d",
+    "bytes": 28335
+   }
+  ],
+  "grammar": [
+   {
+    "path": "grammar/b1-ppps.json",
+    "sha256": "844990ee3c119e1f026bbb578747d7eda19ef1cc2bcbdb0a8a00d25221c1013c",
+    "bytes": 12704
+   }
+  ],
+  "model": [
+   {
+    "path": "model/vle-lo1.json",
+    "sha256": "ec46ce21038e756fd8cdd6f0f9dc1ddb5340593c18b6d94f9ac43fd670d7f595",
+    "bytes": 18384
+   }
+  ],
+  "dictation": [
+   {
+    "path": "dictation/lo1.json",
+    "sha256": "434fb2ecceb6e93238a6db4ecdb3de257a81773eb3fa3fffb7ef7647c87f2778",
+    "bytes": 5177
+   }
+  ],
+  "shadowing": [
+   {
+    "path": "shadowing/lo1.json",
+    "sha256": "b5d01acd6aedd12505eaf3b90c31d885e4fb8a131ab0919b7edfa1124c82aa26",
+    "bytes": 5112
+   }
+  ],
+  "dictionary": [
+   {
+    "path": "dict/index.json",
+    "sha256": "a63e4245a7dc89ff09c1b5f95f97b0ab973e20772514ed16056c4dc4e63e8a12",
+    "bytes": 4090
+   }
+  ],
+  "curriculum": [
+   {
+    "path": "curriculum/a1-b2.json",
+    "sha256": "e1dec543641fa657b7246aab47fd27ab59fc80b5973b86bcb2516f28e7291bab",
+    "bytes": 27166
+   }
+  ]
+ },
+ "counts": {
+  "vocab_cards": 52,
+  "grammar_lessons": 1,
+  "grammar_exercises": 30,
+  "model_prompts": 5,
+  "model_answers": 10,
+  "dictation": 5,
+  "shadowing": 5,
+  "dictionary_forms": 117,
+  "curriculum_units": 48
+ }
+}

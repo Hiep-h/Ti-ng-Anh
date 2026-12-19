@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Kiểm định học liệu tĩnh trong content/ trước khi phát hành.
+Chạy: python3 tools/validate_content.py   → in lỗi (FAIL) và cảnh báo (WARN); thoát mã 1 nếu có lỗi.
+Chỉ kiểm cấu trúc, tính nhất quán, đáp án và nguồn gốc; KHÔNG thay thế việc người duyệt đọc lại nội dung."""
+import json, hashlib, os, re, sys
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); C = os.path.join(ROOT, 'content')
+fails, warns = [], []
+def F(m): fails.append(m)
+def W(m): warns.append(m)
+def load(rel): return json.load(open(os.path.join(C, rel)))
+LEVELS = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'}
+REL_TYPES = {'đồng nghĩa', 'trái nghĩa', 'cùng họ', 'liên quan'}
+PROV_KEYS = {'source_id', 'rights', 'license', 'original_or_adapted', 'status', 'checked_at', 'references'}
+STATUS = {'draft', 'reviewed', 'pilot', 'published', 'retired'}
+norm = lambda s: re.sub(r"[^a-z0-9' ]+", ' ', s.lower().replace('’', "'")).split()
+def chk_prov(p, where):
+    if not isinstance(p, dict): return F(f'{where}: thiếu provenance')
+    miss = PROV_KEYS - set(p)
+    if miss: F(f'{where}: provenance thiếu {sorted(miss)}')
+    if p.get('status') not in STATUS: F(f'{where}: status không hợp lệ {p.get("status")}')
+    if p.get('rights') not in ('original', 'licensed', 'public-domain', 'open-license'): F(f'{where}: rights chưa rõ')
+
+man = load('manifest.json')
+html = open(os.path.join(ROOT, 'index.html')).read()
+gram_ids = set(re.findall(r"\['([a-z][0-9]-[a-z0-9-]+)','", html[html.index('const GRAM={'):html.index('const gramFind')]))
+topics = set(re.findall(r"'([^']+)'", re.search(r"topic:\[(.*?)\]", html).group(1)))
+vle_ids = {'R001','R002','R003','R004'} | {f'{s}{p}-0{i}' for s in 'WS' for p in '123' for i in range(1, 6)}
+
+# manifest: hash và đường dẫn
+for bank, lst in man['banks'].items():
+    for f in lst:
+        p = os.path.join(C, f['path'])
+        if not os.path.exists(p): F(f'manifest: thiếu file {f["path"]}'); continue
+        b = open(p, 'rb').read()
+        if hashlib.sha256(b).hexdigest() != f['sha256']: F(f'manifest: hash sai {f["path"]}')
+
+card_ids = {}
+# 1. Vocabulary
+for f in man['banks'].get('vocab', []):
+    d = load(f['path']); chk_prov(d.get('provenance'), f['path'])
+    if d.get('lvl') not in LEVELS: F(f'{f["path"]}: lvl')
+    if d.get('topic') not in topics: W(f'{f["path"]}: topic "{d.get("topic")}" không có trong TOPICS của web')
+    keys = set()
+    for c in d['cards']:
+        cid = c.get('id', '?'); where = f'{f["path"]}#{cid}'
+        for k in ('id', 'w', 'pos', 'lvl', 'ipa', 'vi', 'def', 'ex', 'ex_vi'):
+            if not c.get(k): F(f'{where}: thiếu {k}')
+        if cid in card_ids: F(f'{where}: trùng id với {card_ids[cid]}')
+        card_ids[cid] = f['path']
+        key = (c['w'].lower(), c['pos'], c['def'].lower())
+        if key in keys: F(f'{where}: trùng lemma+pos+nghĩa')
+        keys.add(key)
+        if c.get('lvl') not in LEVELS: F(f'{where}: lvl')
+        if not re.fullmatch(r'/[^/\s][^/]*/', c.get('ipa', '')): F(f'{where}: IPA phải nằm giữa / /')
+        if re.search(r'[A-Zgr](?=[^/]*/$)', c.get('ipa', '')[1:]) and 'ɡ' not in c['ipa'] and re.search(r'g', c['ipa']): W(f'{where}: IPA dùng chữ g thường thay vì ɡ')
+        stem = norm(c['w'])[0][:max(3, len(norm(c['w'])[0]) - 3)]
+        if not any(t.startswith(stem) for t in norm(c['ex'])): F(f'{where}: câu ví dụ không chứa từ "{c["w"]}"')
+        if len(c['ex'].split()) > 25: W(f'{where}: ví dụ dài')
+        if not 2 <= len(c.get('col', [])) <= 4: W(f'{where}: col nên 2–4 cụm')
+        for r in c.get('rel', []):
+            if r.get('type') not in REL_TYPES: F(f'{where}: rel.type "{r.get("type")}"')
+        if not 1 <= len(c.get('rel', [])) <= 4: W(f'{where}: rel nên 1–4 mục')
+
+# 2–3. Grammar + exercises
+EX_TYPES = {'mcq', 'type', 'error', 'order', 'rewrite', 'trans'}
+for f in man['banks'].get('grammar', []):
+    g = load(f['path']); chk_prov(g.get('provenance'), f['path']); gid = g.get('id')
+    if gid not in gram_ids: F(f'{f["path"]}: id {gid} không có trong GRAM')
+    for k in ('intro_vi', 'form', 'usage', 'notes_vi', 'mistakes', 'exercises'):
+        if not g.get(k): F(f'{f["path"]}: thiếu {k}')
+    ex = g.get('exercises', []); ids = set(); qs = set()
+    if len(ex) < 30: W(f'{f["path"]}: mới có {len(ex)}/30 câu')
+    for e in ex:
+        where = f'{f["path"]}#{e.get("id")}'
+        if e.get('id') in ids: F(f'{where}: trùng id')
+        ids.add(e.get('id'))
+        t = e.get('type')
+        if t not in EX_TYPES: F(f'{where}: type'); continue
+        if not e.get('explain_vi'): F(f'{where}: thiếu explain_vi')
+        key = (t, e.get('q') or str(e.get('answer')))
+        if key in qs: F(f'{where}: câu trùng')
+        qs.add(key)
+        if t == 'mcq':
+            o = e.get('options', [])
+            if len(o) != 4 or len(set(o)) != 4: F(f'{where}: cần 4 phương án khác nhau')
+            if not isinstance(e.get('answer'), int) or not 0 <= e['answer'] <= 3: F(f'{where}: answer 0–3')
+            if '_____' not in e['q']: F(f'{where}: thiếu chỗ trống _____')
+        if t == 'type':
+            if e['q'].count('_____') != 1: F(f'{where}: điền từ cần đúng 1 chỗ trống')
+            if not e.get('answer'): F(f'{where}: thiếu đáp án')
+        if t == 'error':
+            o = e.get('options', [])
+            if len(o) != 4: F(f'{where}: cần 4 phần gạch chân')
+            for part in o:
+                if part not in e['q']: F(f'{where}: phần "{part}" không có nguyên văn trong câu')
+            if not isinstance(e.get('answer'), int) or not e.get('fix'): F(f'{where}: thiếu answer/fix')
+        if t == 'order':
+            a = e['answer'] if isinstance(e['answer'], str) else e['answer'][0]
+            if not 3 <= len(a.split()) <= 18: F(f'{where}: câu sắp xếp 3–18 từ')
+            if not e.get('vi'): W(f'{where}: thiếu nghĩa tiếng Việt')
+        if t in ('rewrite', 'trans'):
+            if not isinstance(e.get('answer'), list) or not e['answer']: F(f'{where}: cần danh sách đáp án chấp nhận')
+    # đáp án MCQ trải đều
+    pos = [e['answer'] for e in ex if e.get('type') == 'mcq']
+    if pos and max(pos.count(i) for i in range(4)) > max(3, len(pos) * 0.6): W(f'{f["path"]}: đáp án MCQ dồn vào một vị trí {pos}')
+
+# 4. Model answers
+for f in man['banks'].get('model', []):
+    d = load(f['path'])
+    for pid, v in d['answers'].items():
+        where = f'{f["path"]}#{pid}'; chk_prov(v.get('provenance'), where)
+        if pid not in vle_ids: F(f'{where}: không khớp ID đề VLE')
+        for k in ('outline_vi', 'phrases', 'checklist_vi', 'B1', 'B2'):
+            if not v.get(k): F(f'{where}: thiếu {k}')
+        for lv in ('B1', 'B2'):
+            n = len(re.findall(r"[A-Za-z’']+", v.get(lv, '')))
+            mins = {'writing1': 120, 'writing2': 250}.get(f"{v['skill']}{v['part']}")
+            if mins and n < mins: F(f'{where}.{lv}: {n} từ < {mins}')
+            if mins and n > mins * 1.6: W(f'{where}.{lv}: {n} từ, dài so với yêu cầu')
+        if v['skill'] == 'speaking' and v['part'] == 2 and not all(o.split()[-1].lower() in (v['B1'] + v['B2']).lower() for o in ['a campus tour', 'a team game', 'a question-and-answer session']):
+            W(f'{where}: bài Part 2 chưa nhắc đủ 3 lựa chọn')
+
+# 5. Dictation
+for f in man['banks'].get('dictation', []):
+    for x in load(f['path'])['items']:
+        where = f'{f["path"]}#{x["id"]}'; chk_prov(x.get('provenance'), where)
+        if x.get('level') not in LEVELS: F(f'{where}: level')
+        if x.get('topic') not in topics: W(f'{where}: topic ngoài TOPICS')
+        for i, s in enumerate(x['segments']):
+            n = len(s.split())
+            lim = {'A1': 12, 'A2': 16, 'B1': 20, 'B2': 24}.get(x['level'], 24)
+            if n > lim: F(f'{where}: đoạn {i+1} dài {n} từ > {lim}')
+        for k, alts in (x.get('accept') or {}).items():
+            if not k.isdigit() or int(k) >= len(x['segments']): F(f'{where}: accept key {k}')
+            for a in alts:
+                if a == x['segments'][int(k)]: W(f'{where}: accept trùng câu gốc')
+# 6. Shadowing
+for f in man['banks'].get('shadowing', []):
+    for x in load(f['path'])['items']:
+        where = f'{f["path"]}#{x["id"]}'; chk_prov(x.get('provenance'), where)
+        words = sum(len(s['text'].replace('|', ' ').split()) for s in x['segments'])
+        secs = words / 2.3
+        lo, hi = {'A1': (8, 60), 'A2': (10, 60), 'B1': (15, 90), 'B2': (15, 90)}[x['level']]
+        if not lo <= secs <= hi: W(f'{where}: ước tính {secs:.0f}s ngoài khoảng {lo}–{hi}s')
+        for s in x['segments']:
+            for st in s.get('stress', []):
+                if st.lower() not in s['text'].lower(): F(f'{where}: từ nhấn "{st}" không có trong câu')
+# 7. Dictionary
+for f in man['banks'].get('dictionary', []):
+    d = load(f['path'])
+    for form, ids in d['entries'].items():
+        for i in ids:
+            if i not in card_ids: F(f'{f["path"]}: "{form}" trỏ tới mục không tồn tại {i}')
+    for cid in card_ids:
+        if not any(cid in v for v in d['entries'].values()): F(f'{f["path"]}: mục {cid} chưa có trong từ điển')
+# 8. Curriculum
+for f in man['banks'].get('curriculum', []):
+    d = load(f['path']); ids = [u['id'] for u in d['units']]
+    if len(ids) != len(set(ids)): F(f'{f["path"]}: trùng id đơn vị')
+    for u in d['units']:
+        if u['grammar_id'] not in gram_ids: F(f'{f["path"]}#{u["id"]}: grammar_id không có trong GRAM')
+        if u['vocab_topic'] not in topics: F(f'{f["path"]}#{u["id"]}: vocab_topic')
+        for p in u['prerequisites']:
+            if p not in ids or ids.index(p) >= ids.index(u['id']): F(f'{f["path"]}#{u["id"]}: tiên quyết sai {p}')
+
+for m in warns: print('WARN', m)
+for m in fails: print('FAIL', m)
+print(f'Kết quả: {len(fails)} lỗi, {len(warns)} cảnh báo. Số lượng: {json.dumps(man.get("counts"), ensure_ascii=False)}')
+sys.exit(1 if fails else 0)
