@@ -39,6 +39,25 @@ Tài liệu kỹ thuật cho phần "Ngân hàng đề" (menu **Thêm → Ngân 
 - Kết quả AI được kiểm lại ở SQL: tên tiêu chí theo kỹ năng, điểm kẹp 0–10, lỗi nào mà `original` không có trong lời người học thì bị bỏ, điểm tổng chỉ tính khi đủ tiêu chí. Bài Nói không có ghi âm thì phát âm và trôi chảy là `null`, trạng thái `unassessed`. Tối đa 5 lần chấm mỗi bài.
 - Ghi âm: bucket riêng tư `vle-audio`, chỉ WAV, tối đa 10 MB, mỗi người chỉ đọc/ghi/xoá được thư mục `<user_id>/` của mình. Chỉ lưu khi người học đánh dấu đồng ý. Nghe lại qua signed URL hết hạn sau 2 phút.
 
+## 3b. Luật bổ sung ở migration 004 (DX-13, DX-15/12, DX-16)
+
+- **Ôn lỗi (DX-13), chỉ cho bài ở chế độ practice:**
+  - Câu sai → hẹn ôn sau 1 ngày, chuỗi đúng về 0.
+  - Đúng, không gợi ý và **đã đến hạn** → chuỗi +1: lần 1 hẹn +3 ngày, lần 2 hẹn +7 ngày, lần 3 thì coi là thuộc.
+  - Đúng trước hạn hoặc có gợi ý → không tăng chuỗi, giữ ngày hẹn.
+  - "Lần đầu không trợ giúp" chỉ tính ở chế độ practice/diagnostic.
+  - Khi nộp bài, server khoá theo người dùng + family (`pg_advisory_xact_lock`) để hai bài nộp cùng lúc không cùng được tính là lần đầu. Phần này chưa thử với hai phiên thật chạy song song.
+- **Chấm AI một lần (DX-15) và hạn mức (DX-12):**
+  - Trước khi gọi Gemini, Edge Function xin khoá qua `vle_ai_claim`, theo bài + mã băm nội dung (bài viết, ghi âm) + rubric. Kết quả: `cached` (đã chấm đúng nội dung này, không gọi lại), `busy` (đang chấm, dưới 3 phút), `quota` (hết lượt ngày), hoặc `go`. Gemini lỗi thì nhả khoá (`vle_ai_release`) để chấm lại được.
+  - Hạn mức mặc định: 20 lượt chấm Viết/Nói mỗi người mỗi ngày (`VLE_ASSESS_DAILY_CAP`) và 150 lượt AI khác (`AI_GENERAL_DAILY_CAP`), tính theo giờ Việt Nam.
+  - Chấm lại cùng bài không cộng lỗi lần hai; lần chấm không ra điểm không thay điểm hợp lệ đã có; mọi lần chấm vẫn lưu trong `vle_assessments`.
+  - Phần chấm bài dùng `maxOutputTokens` 8192.
+- **Pilot (DX-16):**
+  - Bảng `vle_pilot_users`; quản trị thêm hoặc bỏ người ở Duyệt đề → Người làm thử.
+  - Người thử thấy bài trạng thái Thử nghiệm và chỉ làm được ở chế độ `pilot`. Bài đã xuất bản thì không làm ở chế độ pilot.
+  - Lần làm pilot không vào sổ ôn và không tính vào tiến độ.
+- **Sao lưu:** migration 004 tạo bản sao dữ liệu vle_* trong schema `vle_backup` (`*_20261219`) trước khi đổi luật.
+
 ## 4. Dữ liệu đã nhập
 
 Seed `002_vle_seed.sql` (giữ ngoài repo vì có đáp án):

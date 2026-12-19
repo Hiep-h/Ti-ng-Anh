@@ -806,6 +806,7 @@ function show(v){
   if(v==='bank') renderBank();
   if(v==='vle') renderVle();
   if(v==='drill') renderDrill();
+  if(v!=='drill'){try{DR&&DR.leave&&DR.leave();}catch(e){}}
   if(v!=='vle'){try{vleStopTimer();}catch(e){}}
   if(v==='home') renderHome();
   if(v==='tips') renderAnchors();
@@ -2119,7 +2120,7 @@ function studyBox(){const w=$('#v-study-wrap');w.style.display='block';w.scrollI
 async function openDeck(id){
   const meta=state.decks.find(d=>d.id===id),box=studyBox();box.innerHTML=spin('Đang mở…');
   const doc=await getDoc('deck_'+id);if(!doc){box.innerHTML='<p class="mute">Không tải được bộ từ.</p>';return}
-  curDeck=meta;curCards=doc.cards.map((c,i)=>Object.assign(c,{_d:id,_i:i}));
+  curDeck=meta;curCards=doc.cards.map((c,i)=>Object.assign(c,{_d:id,_i:i})).filter(c=>!c.retired);
   box.innerHTML=`<div class="row" style="justify-content:space-between"><h2 style="margin:0">${esc(meta.topic)} <span class="tag">${meta.lvl}</span></h2><button class="btn ghost sm" id="v-close">Đóng</button></div>
   <div class="seg" style="margin:12px 0"><button data-m="list" class="on">Danh sách</button><button data-m="flash">Thẻ nhớ</button><button data-m="quiz">Luyện tập</button></div><div id="v-mode"></div>
   <div class="row" style="margin-top:14px">${needsEnrich(curCards)?'<button class="btn ghost sm" id="v-rel">Bổ sung từ liên quan và dịch câu</button>':''}<button class="btn ghost sm" id="v-anki">Copy sang Anki</button><button class="btn ghost sm" id="v-del">Xoá bộ</button></div><div id="v-msg"></div>`;
@@ -3119,7 +3120,9 @@ async function openGram(id){
   let L=await getDoc('gram_'+id);
   const B=await cntGram(id);let preTag='';
   if(B){preTag='<p class="mute">Bài soạn sẵn, mở không cần AI. '+cntTag(B.provenance)+'</p>';
-    if(!L||!L.intro_vi)L=clone(B);else{const k=e=>e.type+'|'+(e.q||'')+'|'+[].concat(e.answer).join('/');const have=new Set((L.exercises||[]).map(k));L.exercises=(L.exercises||[]).concat(B.exercises.filter(e=>!have.has(k(e))));}}
+    /* bài đã duyệt làm gốc (lý thuyết + câu có id theo phiên bản mới nhất); câu AI người học tự tạo (không id) được giữ, câu trùng nội dung bị bỏ */
+    const k=e=>e.type+'|'+(e.q||'')+'|'+[].concat(e.answer).join('/'),bid=new Set(B.exercises.map(e=>e.id)),bk=new Set(B.exercises.map(k));
+    const own=((L&&L.exercises)||[]).filter(e=>!e.id&&!bk.has(k(e))&&!bid.has(e.id));L=Object.assign(clone(B),{exercises:clone(B.exercises).concat(own)});}
   const draw=()=>{
     $('#g-body').innerHTML=`${preTag}<p>${esc(L.intro_vi||'')}</p>
       ${(L.form||[]).length?`<h4>Công thức</h4><div class="tw"><table>${L.form.map(f=>`<tr><td style="white-space:nowrap"><b>${esc(f.label)}</b></td><td><span class="en">${esc(f.pattern)}</span></td></tr>`).join('')}</table></div>`:''}
@@ -3232,7 +3235,7 @@ async function pickNewWords(lv,n,exclude){
   }
   return out;
 }
-async function cardsOf(pairs){const out=[];for(const [d,i] of pairs||[]){const doc=await getDoc('deck_'+d);if(doc&&doc.cards[i])out.push(Object.assign({},doc.cards[i],{_d:d,_i:i}));}return out;}
+async function cardsOf(pairs){const out=[];for(const [d,i] of pairs||[]){const doc=await getDoc('deck_'+d);if(doc&&doc.cards[i]&&!doc.cards[i].retired)out.push(Object.assign({},doc.cards[i],{_d:d,_i:i}));}return out;}
 function prevDay(){const D=dl(),t=todayKey();const ks=Object.keys(D.days).filter(k=>k<t&&(((D.days[k].words||[]).length)||D.days[k].gram)).sort();return ks.length?[ks[ks.length-1],D.days[ks[ks.length-1]]]:null;}
 function streak(){const D=dl();let n=0;const d=new Date();
   for(let k=0;k<400;k++){const key=todayKey(d),p=D.days[key];const ok=p&&p.complete;if(ok)n++;else if(k>0)break;d.setDate(d.getDate()-1);}return n;}
@@ -3556,7 +3559,7 @@ async function fillVocabTask(d,i){
   const x=d.tasks[i];d.vw=d.vw||{};if((d.vw[i]||[]).length)return d.vw[i];
   const n=Math.max(x.n||0,wpd(x.level)),picked=[];const ex=new Set((d.words||[]).map(w=>w.join(':')));
   for(const dk of state.decks.filter(z=>z.lvl===x.level&&z.cat==='topic'&&z.topic===x.topic)){const doc=await getDoc('deck_'+dk.id);if(!doc)continue;const s=state.srs[dk.id]||{};
-    doc.cards.forEach((c,j)=>{if(picked.length<n&&!s[j]&&!ex.has(dk.id+':'+j))picked.push([dk.id,j]);});}
+    doc.cards.forEach((c,j)=>{if(picked.length<n&&!c.retired&&!s[j]&&!ex.has(dk.id+':'+j))picked.push([dk.id,j]);});}
   if(picked.length){d.vw[i]=picked;d.words=(d.words||[]).concat(picked);save();}
   return picked;
 }
@@ -3789,7 +3792,7 @@ const VLE_ERR={auth_required:'Bạn cần đăng nhập.',unit_not_available:'B�
   unknown_question:'Câu hỏi không thuộc bài này.',duplicate_question:'Một câu bị gửi hai lần.',empty_response:'Bài viết đang trống.',text_too_long:'Bài quá dài.',bad_audio_key:'File ghi âm không hợp lệ.',
   admin_only:'Chỉ người quản trị dùng được mục này.',bad_transition:'Không chuyển trạng thái kiểu này được (phải đi lần lượt: nháp → phản biện → thử nghiệm → xuất bản).',
   busy:'Gemini đang quá tải, thử lại sau ít phút.',quota:'AI chung đã hết lượt miễn phí hôm nay, thử lại sau.',timeout:'AI chấm quá lâu, thử lại.',too_many:'Bài này đã chấm đủ 5 lần.',notallowed:'AI chung của web chỉ dành cho chủ web.',
-  bad_ai_output:'AI trả kết quả lỗi, thử chấm lại.',save_failed:'Không lưu được kết quả chấm.'};
+  bad_ai_output:'AI trả kết quả lỗi, thử chấm lại.',daily_cap:'Hôm nay bạn đã dùng hết lượt chấm AI. Bài vẫn được lưu, mai chấm tiếp được.',busy_grading:'Bài này đang được chấm, chờ một chút rồi tải lại trang.',save_failed:'Không lưu được kết quả chấm.'};
 const vleMsg=e=>{const m=String(e&&(e.message||e.error||e)||'');const k=Object.keys(VLE_ERR).find(k=>m.includes(k));return k?VLE_ERR[k]:(m||'Có lỗi, thử lại.');};
 const vleNum=x=>x==null?'—':(+x).toFixed(2).replace('.',',');
 const vleDate=s=>s?new Date(s).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
@@ -3891,7 +3894,7 @@ function vleWriteRoom(a){
     <label for="vle-txt" class="mute">Bài viết của bạn${u.target_words?' (ít nhất '+u.target_words+' từ)':''}</label>
     <textarea id="vle-txt" class="vle-txt" spellcheck="false" placeholder="Viết bằng tiếng Anh…">${esc(txt)}</textarea>
     <div class="row" style="justify-content:space-between;margin-top:8px"><span class="mute" id="vle-wc" aria-live="polite"></span><button class="btn" id="vle-sub">Nộp và chấm</button></div><div id="vle-msg"></div></div>`;
-  vleClock(a);cntModel(u.id).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML=modelHTML(v,false);});const ta=$('#vle-txt'),wcEl=$('#vle-wc');
+  vleClock(a);cntModel(u.id,a.unit_version,a.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML=modelHTML(v,false);});const ta=$('#vle-txt'),wcEl=$('#vle-wc');
   const upd=()=>{const n=wc(ta.value);wcEl.textContent=n+' từ'+(u.target_words&&n<u.target_words?' · còn thiếu '+(u.target_words-n):'');try{localStorage.setItem(vleDraftKey(a.attempt_id),ta.value);}catch(e){}};ta.oninput=upd;upd();
   $('#vle-out').onclick=()=>{vleStopTimer();vleList();};
   const send=async()=>{const b=$('#vle-sub');b.disabled=true;$('#vle-msg').innerHTML=spin('Đang nộp…');
@@ -3904,7 +3907,7 @@ async function vleGrade(id,audio){
   let err='';
   try{const{data,error}=await supa.functions.invoke('ai',{body:Object.assign({vle_attempt:id},audio?{audio}:{})});
     if(error){let b={};try{b=await error.context.json();}catch(e){}const st=error.context&&error.context.status;err=b.error||(st===503?'busy':st===429?'quota':st===504?'timeout':error.message);}
-    else if(!data||!data.result)err='bad_ai_output';}catch(e){err=e.message||'network';}
+    else if(!data||(!data.result&&!data.cached))err='bad_ai_output';}catch(e){err=e.message||'network';}
   await vleReview(id,true,err);
 }
 
@@ -3933,7 +3936,7 @@ function vleSpeakRoom(a){
     <label class="vle-ck"><input type="checkbox" id="vle-keep"> Lưu bản ghi vào tài khoản để nghe lại sau (chỉ bạn nghe được; xoá được ở tab Tiến độ). Không đánh dấu thì bản ghi chỉ gửi đi chấm, không lưu.</label>
     <details class="vle-ck"><summary class="mute">Không ghi âm được? Gõ lại những gì bạn nói</summary><textarea id="vle-txt" class="vle-txt" style="min-height:110px" placeholder="Không có ghi âm thì AI không chấm phát âm và độ trôi chảy, nên không có điểm tổng."></textarea></details>
     <div class="row" style="margin-top:10px"><button class="btn" id="vle-sub" disabled>Nộp và chấm</button></div><div id="vle-msg"></div></div>`;
-  vleClock(a);cntModel(u.id).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML=modelHTML(v,false);});const rb=$('#vle-rec'),rst=$('#vle-rst'),sub=$('#vle-sub'),ta=$('#vle-txt');
+  vleClock(a);cntModel(u.id,a.unit_version,a.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML=modelHTML(v,false);});const rb=$('#vle-rec'),rst=$('#vle-rst'),sub=$('#vle-sub'),ta=$('#vle-txt');
   const can=()=>{sub.disabled=!(blob||ta.value.trim());};ta.oninput=can;
   $('#vle-out').onclick=()=>{vleStopTimer();vleList();};
   rb.onclick=async()=>{
@@ -3977,7 +3980,7 @@ async function vleReview(id,fresh,gradeErr){
   }
   h+='</div>';box.innerHTML=h;$('#vle-back').onclick=vleList;
   const rg=$('#vle-regrade');if(rg)rg.onclick=()=>vleGrade(id);
-  if(!r.questions&&!r.locked)cntModel(r.unit_id).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML='<h3>Bài mẫu và dàn ý</h3>'+modelHTML(v,true);});
+  if(!r.questions&&!r.locked)cntModel(r.unit_id,r.unit_version,r.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML='<h3>Bài mẫu và dàn ý</h3>'+modelHTML(v,true);});
   const ab=$('#vle-aud');if(ab)ab.onclick=async()=>{const{data,error}=await supa.storage.from('vle-audio').createSignedUrl(r.response.audio_object_key,120);$('#vle-audp').innerHTML=error?`<div class="note">Không mở được bản ghi.</div>`:`<audio controls autoplay src="${esc(/^https?:/.test(data.signedUrl)?data.signedUrl:SUPA_URL+'/storage/v1'+data.signedUrl)}" style="width:100%"></audio>`;};
   if(fresh)box.scrollIntoView({block:'start'});
 }
@@ -4047,11 +4050,12 @@ async function vleAdmin(){
   const list=all.filter(u=>(!A.status||u.status===A.status)&&(!A.skill||u.skill===A.skill));
   box.innerHTML=`<div class="panel"><h2>Quy trình duyệt</h2><p class="mute" style="margin:0">Bản nháp → Đã phản biện (đọc mù, kiểm tra đáp án, nhiễu, bằng chứng) → Thử nghiệm (vài người làm thử) → Xuất bản (người học thấy). Nội dung một phiên bản không sửa được: muốn sửa thì tạo phiên bản mới và duyệt lại. Bài nghe phải có file audio trước khi thử nghiệm.</p></div>
     <div class="row vle-filt"><div class="seg" id="va-st">${[['','Tất cả ('+all.length+')'],['draft','Nháp ('+cnt('draft')+')'],['reviewed','Đã phản biện ('+cnt('reviewed')+')'],['pilot','Thử nghiệm ('+cnt('pilot')+')'],['published','Xuất bản ('+cnt('published')+')']].map(([k,l])=>`<button data-k="${k}" class="${A.status===k?'on':''}">${l}</button>`).join('')}</div>
-    <select id="va-sk"><option value="">Mọi kỹ năng</option>${Object.entries(VLE_SK).map(([k,l])=>`<option value="${k}" ${A.skill===k?'selected':''}>${l}</option>`).join('')}</select><button class="btn ghost sm" id="va-ref">Chủ đề hay gặp (kho tham chiếu)</button></div>
+    <button class="btn ghost sm" id="va-pil">Người làm thử</button><select id="va-sk"><option value="">Mọi kỹ năng</option>${Object.entries(VLE_SK).map(([k,l])=>`<option value="${k}" ${A.skill===k?'selected':''}>${l}</option>`).join('')}</select><button class="btn ghost sm" id="va-ref">Chủ đề hay gặp (kho tham chiếu)</button></div>
     <div id="va-list">${list.map(u=>`<div class="vle-row"><div><div class="vle-t">${esc(u.id)} · ${esc(vleTitle(u))} <span class="tag">${VLE_ST[u.status]}</span></div><div class="mute">${VLE_SK[u.skill]}${u.part?' · Phần '+u.part:''} · ${esc(u.topic)} · v${u.version}${u.skill==='listening'&&u.audio_status!=='ready'?' · chưa có audio':''}</div></div><button class="btn ghost sm" data-u="${esc(u.id)}" data-v="${u.version}">Mở</button></div>`).join('')||'<p class="mute">Không có bài.</p>'}</div>`;
   box.querySelectorAll('#va-st button').forEach(b=>b.onclick=()=>{A.status=b.dataset.k;vleAdmin();});
   $('#va-sk').onchange=e=>{A.skill=e.target.value;vleAdmin();};
   $('#va-ref').onclick=()=>vleAdminRef();
+  $('#va-pil').onclick=()=>vleAdminPilot();
   box.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>vleAdminUnit(b.dataset.u,+b.dataset.v));
 }
 async function vleAdminUnit(id,ver){
@@ -4072,6 +4076,18 @@ async function vleAdminUnit(id,ver){
   box.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>{const to=b.dataset.to,go=async()=>{try{await vleRpc('vle_admin_set_status',{p_id:id,p_version:ver,p_status:to,p_note:$('#va-note').value});vleAdminUnit(id,ver);}catch(e){$('#va-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
     to==='published'?confirmBox('Xuất bản bài này? Người học sẽ thấy và điểm được lưu theo phiên bản này.','Xuất bản',go):go();});
 }
+async function vleAdminPilot(){
+  const box=$('#vle-body');box.innerHTML=spin('Đang tải…');let list=[],err='';
+  try{list=await vleRpc('vle_admin_pilot_list');}catch(e){err=vleMsg(e);}
+  box.innerHTML=`<div class="panel"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Người làm thử (pilot)</h2><button class="btn ghost sm" id="va-back">Về danh sách</button></div>
+    <p class="mute">Người trong danh sách thấy và làm được bài ở trạng thái Thử nghiệm. Lần làm thử không vào sổ ôn lỗi và không tính vào tiến độ. Họ phải đã có tài khoản trên web.</p>
+    ${err?`<div class="note">${esc(err)}</div>`:''}<div class="row"><label class="mute" for="va-em">Email</label><input id="va-em" type="email" style="min-width:220px"><button class="btn sm" id="va-add">Thêm</button></div><div id="va-pmsg"></div>
+    <ul>${list.map(e=>`<li>${esc(e)} <button class="btn ghost sm" data-rm="${esc(e)}">Bỏ</button></li>`).join('')||'<li class="mute">Chưa có ai.</li>'}</ul></div>`;
+  $('#va-back').onclick=vleAdmin;
+  const go=async(em,on)=>{try{await vleRpc('vle_admin_pilot',{p_email:em,p_on:on});vleAdminPilot();}catch(e){$('#va-pmsg').innerHTML=`<div class="note">${esc(/user_not_found/.test(e.message)?'Không có tài khoản nào dùng email này.':vleMsg(e))}</div>`;}};
+  $('#va-add').onclick=()=>{const em=$('#va-em').value.trim();if(em)go(em,true);};
+  box.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>go(b.dataset.rm,false));
+}
 async function vleAdminRef(sk){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải kho tham chiếu…');let d;
   try{d=await vleRpc('vle_admin_reference',{p_skill:sk||null});}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
@@ -4087,31 +4103,35 @@ async function vleAdminRef(sk){
    content/manifest.json liệt kê 8 ngân hàng: vocab, grammar (+ bài tập), model, dictation, shadowing, dictionary, curriculum.
    Web chỉ đọc file tĩnh cùng tên miền; không gọi Gemini để tạo, tra hay xếp lịch. Bản "pilot" hiện nhãn Thử nghiệm. */
 var CNT={man:null,cache:{},SHOW:['pilot','published']};
-async function cnt(rel){if(!CNT)throw new Error('not ready');if(CNT.cache[rel])return CNT.cache[rel];const r=await fetch('content/'+rel+'?b='+encodeURIComponent((CNT.man&&CNT.man.built_at)||BUILD));if(!r.ok)throw new Error('content '+rel);return CNT.cache[rel]=await r.json();}
-async function cntMan(){if(!CNT)return {banks:{},counts:{}};if(CNT.man)return CNT.man;try{CNT.man=await cnt('manifest.json');}catch(e){CNT.man={banks:{},counts:{}};}return CNT.man;}
+async function cnt(rel,h){if(!CNT)throw new Error('not ready');if(CNT.cache[rel])return CNT.cache[rel];const r=await fetch('content/'+rel+'?h='+encodeURIComponent(h||BUILD));if(!r.ok)throw new Error('content '+rel);return CNT.cache[rel]=await r.json();}
+/* manifest luôn hỏi lại máy chủ (no-cache); lỗi mạng thì không lưu kết quả rỗng để lần sau thử lại */
+async function cntMan(){if(!CNT)return {banks:{},counts:{}};if(CNT.man)return CNT.man;try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;CNT.man=await r.json();}catch(e){return {banks:{},counts:{}};}return CNT.man;}
 const cntOk=p=>!p||CNT.SHOW.includes(p.status);
 const cntTag=p=>p&&p.status==='pilot'?'<span class="tag" title="Học liệu đang thử nghiệm, báo lỗi nếu thấy sai">Thử nghiệm</span>':'';
-async function cntList(bank){const m=await cntMan();const out=[];for(const f of (m.banks[bank]||[])){try{out.push(await cnt(f.path));}catch(e){}}return out;}
+async function cntList(bank){const m=await cntMan();return (await Promise.all((m.banks[bank]||[]).map(f=>cnt(f.path,(f.sha256||'').slice(0,12)).catch(()=>null)))).filter(Boolean);}
 /* Ngữ pháp */
 async function cntGram(id){for(const g of await cntList('grammar'))if(g.id===id&&cntOk(g.provenance))return g;return null;}
 /* Từ vựng: cài bộ soạn sẵn thành bộ của người học (id cố định c-<deck>), cập nhật chỉ thêm thẻ mới ở cuối nên giữ nguyên tiến độ SRS */
 async function cntDecks(){return (await cntList('vocab')).filter(d=>cntOk(d.provenance));}
 async function installDeck(d){
-  const id='c-'+d.id,meta=state.decks.find(x=>x.id===id),strip=c=>{const o=stripCard(c);o.cid=c.id;return o;};
-  if(meta){const doc=await getDoc('deck_'+id)||{cards:[]};const have=new Set(doc.cards.map(c=>c.cid));const add=d.cards.filter(c=>!have.has(c.id)).map(strip);
-    if(add.length||meta.cv!==d.version){doc.cards=doc.cards.concat(add);await putDoc('deck_'+id,doc);meta.n=doc.cards.length;meta.cv=d.version;save();}return {id,added:add.length};}
-  await putDoc('deck_'+id,{cards:d.cards.map(strip)});
-  state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.length};
+  /* Thẻ khớp theo cid (id ổn định): sửa nghĩa/IPA tại chỗ (giữ chỉ số SRS), thẻ mới nối cuối, thẻ bị bỏ thì đánh dấu retired và xoá lịch ôn của thẻ đó */
+  const id='c-'+d.id,meta=state.decks.find(x=>x.id===id),strip=c=>{const o=stripCard(c);o.cid=c.id;if(c.retired)o.retired=true;return o;};
+  if(meta){const doc=await getDoc('deck_'+id)||{cards:[]};const pos={};doc.cards.forEach((c,i)=>{if(c.cid)pos[c.cid]=i;});let add=0,upd=0;const S=state.srs[id]||{};
+    for(const c of d.cards){const i=pos[c.id];if(i==null){if(!c.retired){doc.cards.push(strip(c));add++;}}else{const o=strip(c);if(JSON.stringify(o)!==JSON.stringify(doc.cards[i])){doc.cards[i]=o;upd++;if(o.retired)delete S[i];}}}
+    const ids=new Set(d.cards.map(c=>c.id));doc.cards.forEach((c,i)=>{if(c.cid&&!ids.has(c.cid)&&!c.retired){c.retired=true;delete S[i];upd++;}});
+    if(add||upd||meta.cv!==d.version){await putDoc('deck_'+id,doc);meta.n=doc.cards.filter(c=>!c.retired).length;meta.cv=d.version;save();}return {id,added:add,updated:upd};}
+  await putDoc('deck_'+id,{cards:d.cards.filter(c=>!c.retired).map(strip)});
+  state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.filter(c=>!c.retired).length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.length,updated:0};
 }
 async function renderPreDecks(){
   const el=$('#v-pre');if(!el||!CNT)return;const ds=await cntDecks();
   if(!ds.length){el.innerHTML='';return;}
   el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p><div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.n<d.cards.length?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
   el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{const d=ds.find(x=>x.id===b.dataset.pre);const r=await installDeck(d);renderVocab();openDeck(r.id);});
 }
 /* Bài mẫu Viết/Nói theo ID đề */
-async function cntModel(pid){for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance))return v;}return null;}
+async function cntModel(pid,ver,mode){if(mode==='mock')return null;for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance)&&(!ver||!v.prompt_version||+v.prompt_version===+ver))return v;}return null;}
 function modelHTML(v,full){
   let h=`<details class="vle-ck"><summary>Dàn ý gợi ý</summary><ul>${v.outline_vi.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>
     <details class="vle-ck"><summary>Cụm từ dùng được</summary><p>${v.phrases.map(x=>`<span class="tag" style="margin:2px">${esc(x)}</span>`).join(' ')}</p></details>
@@ -4151,14 +4171,18 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelect
 /* ---------- Nghe chép (dictation) và Nói nhại (shadowing) ---------- */
 var DR={tab:'dict',lv:''};
 function drSpeak(t,rate){if(window.speechSynthesis){sayEn(t,rate||+($('#dr-rate')&&$('#dr-rate').value)||0.85);}}
-const CONTR={"don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot","won't":"will not","isn't":"is not","aren't":"are not","wasn't":"was not","haven't":"have not","hasn't":"has not","i'm":"i am","you're":"you are","we're":"we are","they're":"they are","it's":"it is","i've":"i have","you've":"you have","we've":"we have","i'll":"i will","let's":"let us","that's":"that is","there's":"there is","couldn't":"could not","shouldn't":"should not","wouldn't":"would not"};
-function drNorm(s){return String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/can not/g,'cannot').split(/\s+/).map(w=>w.replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,'')).filter(Boolean).flatMap(w=>(CONTR[w]||w).split(' '));}
-/* So khớp từng từ (LCS) để chỉ ra từ thiếu, thừa, sai */
-function drDiff(ref,got){const a=drNorm(ref),b=drNorm(got),n=a.length,m=b.length,L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
-  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
-  const out=[];let i=0,j=0;while(i<n&&j<m){if(a[i]===b[j]){out.push(['ok',a[i]]);i++;j++;}else if(L[i+1][j]>=L[i][j+1]){out.push(['miss',a[i]]);i++;}else{out.push(['extra',b[j]]);j++;}}
-  while(i<n)out.push(['miss',a[i++]]);while(j<m)out.push(['extra',b[j++]]);return {ok:L[0][0],total:n,out};}
-function drBest(seg,alts,got){let best=drDiff(seg,got);for(const a of alts||[]){const d=drDiff(a,got);if(d.ok/d.total>best.ok/best.total)best=d;}return best;}
+/* chỉ mở rộng viết tắt không mơ hồ (it's/that's/there's có thể là is hoặc has nên giữ nguyên) */
+const CONTR={"don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot","won't":"will not","isn't":"is not","aren't":"are not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not","hadn't":"had not","i'm":"i am","you're":"you are","we're":"we are","they're":"they are","i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will","we'll":"we will","let's":"let us","couldn't":"could not","shouldn't":"should not","wouldn't":"would not"};
+function drNorm(s){return String(s).slice(0,600).toLowerCase().replace(/[’‘]/g,"'").replace(/can not/g,'cannot').split(/\s+/).map(w=>w.replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,'')).filter(Boolean).flatMap(w=>(CONTR[w]||w).split(' '));}
+/* Khoảng cách sửa theo từ: lỗi = thay + thiếu + thừa; điểm = 1 − lỗi/số từ câu gốc (không âm). Gõ thêm từ thừa bị trừ điểm. */
+function drDiff(ref,got){const a=drNorm(ref),b=drNorm(got),n=a.length,m=b.length,D=Array.from({length:n+1},(_,i)=>{const r=new Array(m+1).fill(0);r[0]=i;return r;});
+  for(let j=0;j<=m;j++)D[0][j]=j;
+  for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)D[i][j]=Math.min(D[i-1][j-1]+(a[i-1]===b[j-1]?0:1),D[i-1][j]+1,D[i][j-1]+1);
+  const out=[];let i=n,j=m;
+  while(i>0||j>0){if(i>0&&j>0&&D[i][j]===D[i-1][j-1]+(a[i-1]===b[j-1]?0:1)){out.unshift(a[i-1]===b[j-1]?['ok',a[i-1]]:['sub',a[i-1],b[j-1]]);i--;j--;}
+    else if(i>0&&D[i][j]===D[i-1][j]+1){out.unshift(['miss',a[i-1]]);i--;}else{out.unshift(['extra',b[j-1]]);j--;}}
+  const err=D[n][m];return {err,total:n,ok:Math.max(0,n-err),score:n?Math.max(0,1-err/n):0,out};}
+function drBest(seg,alts,got){let best=drDiff(seg,got);for(const a of alts||[]){const d=drDiff(a,got);if(d.err<best.err)best=d;}return best;}
 async function renderDrill(){
   const box=$('#dr-body');if(!box||!DR)return;box.innerHTML=spin('Đang tải…');
   const tabs=$('#dr-tabs');tabs.innerHTML=[['dict','Nghe chép'],['shadow','Nói nhại']].map(([k,l])=>`<button data-t="${k}" class="${DR.tab===k?'on':''}">${l}</button>`).join('');
@@ -4169,11 +4193,11 @@ async function renderDrill(){
   const list=items.filter(x=>!DR.lv||x.level===DR.lv);
   box.innerHTML=`<div class="row vle-filt"><div class="seg" id="dr-lv">${[['','Tất cả']].concat(lvls.map(l=>[l,l])).map(([k,l])=>`<button data-k="${k}" class="${DR.lv===k?'on':''}">${l}</button>`).join('')}</div></div>
     <p class="mute">${DR.tab==='dict'?'Nghe từng câu rồi gõ lại. Web so từng từ, không cần AI. Giọng đọc là giọng máy của trình duyệt.':'Nghe từng câu, nhại theo đúng nhịp (nghỉ ở dấu |, nhấn từ in đậm), ghi âm rồi tự nghe lại để so. Web không chấm phát âm.'}</p>
-    ${list.map(x=>`<div class="vle-row"><div><div class="vle-t">${esc(x.title)} ${cntTag(x.provenance)}</div><div class="mute">${esc(x.level)} · ${esc(x.topic)} · ${x.segments.length} câu${done[x.id]?' · '+(DR.tab==='dict'?'tốt nhất '+done[x.id].best+'%':'đã luyện'):''}</div></div><button class="btn sm" data-dr="${esc(x.id)}">Luyện</button></div>`).join('')}`;
+    ${list.map(x=>`<div class="vle-row"><div><div class="vle-t">${esc(x.title)} ${cntTag(x.provenance)}</div><div class="mute">${esc(x.level)} · ${esc(x.topic)} · ${x.segments.length} câu${done[x.id]?' · '+(DR.tab==='dict'?'tốt nhất '+done[x.id].best+'%':'đã tự luyện '+(done[x.id].n||1)+' lần (không chấm phát âm)'):''}</div></div><button class="btn sm" data-dr="${esc(x.id)}">Luyện</button></div>`).join('')}`;
   box.querySelectorAll('#dr-lv button').forEach(b=>b.onclick=()=>{DR.lv=b.dataset.k;renderDrill();});
   box.querySelectorAll('[data-dr]').forEach(b=>b.onclick=()=>{const x=items.find(i=>i.id===b.dataset.dr);DR.tab==='dict'?drDict(x):drShadow(x);});
 }
-function drHead(x){return `<div class="row" style="justify-content:space-between"><div><div class="mute">${esc(x.level)} · ${esc(x.topic)}</div><h2 style="margin:4px 0 0">${esc(x.title)}</h2></div><div class="row"><label class="mute">Tốc độ <select id="dr-rate"><option value="0.7">0,7×</option><option value="0.85" selected>0,85×</option><option value="1">1×</option></select></label><button class="btn ghost sm" id="dr-back">Danh sách</button></div></div>`;}
+function drHead(x){return `${'speechSynthesis' in window?'':'<div class="note">Trình duyệt này không có giọng đọc tiếng Anh nên nút ▶ sẽ im lặng. Thử Chrome, Edge hoặc Safari.</div>'}<div class="row" style="justify-content:space-between"><div><div class="mute">${esc(x.level)} · ${esc(x.topic)}</div><h2 style="margin:4px 0 0">${esc(x.title)}</h2></div><div class="row"><label class="mute">Tốc độ <select id="dr-rate"><option value="0.7">0,7×</option><option value="0.85" selected>0,85×</option><option value="1">1×</option></select></label><button class="btn ghost sm" id="dr-back">Danh sách</button></div></div>`;}
 function drDict(x){
   const box=$('#dr-body');
   box.innerHTML=`<div class="panel">${drHead(x)}${x.segments.map((s,i)=>`<div class="q"><div class="row"><button class="btn ghost sm" data-play="${i}" aria-label="Nghe câu ${i+1}">▶ Câu ${i+1}</button></div><label class="mute" for="dr-in-${i}">Gõ lại câu ${i+1}</label><input id="dr-in-${i}" class="dr-in" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%"><div id="dr-res-${i}" aria-live="polite"></div></div>`).join('')}
@@ -4181,22 +4205,24 @@ function drDict(x){
   $('#dr-back').onclick=renderDrill;
   box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drSpeak(x.segments[+b.dataset.play]));
   $('#dr-all').onclick=()=>drSpeak(x.segments.join(' '));
-  $('#dr-check').onclick=()=>{let ok=0,tot=0;x.segments.forEach((s,i)=>{const got=$('#dr-in-'+i).value;const d=drBest(s,(x.accept||{})[i],got);ok+=d.ok;tot+=d.total;
-      $('#dr-res-'+i).innerHTML=`<p class="dr-text">${d.out.map(([t,w])=>t==='ok'?esc(w):t==='miss'?`<span class="dr-miss" title="thiếu">${esc(w)}</span>`:`<s class="dr-extra" title="thừa hoặc sai">${esc(w)}</s>`).join(' ')}</p><p class="mute">Câu đúng: ${esc(s)}</p>`;});
-    const pct=Math.round(100*ok/Math.max(1,tot));state.drill=state.drill||{};const prev=state.drill[x.id];state.drill[x.id]={best:Math.max(pct,prev?prev.best:0),last:pct,t:Date.now()};save();
-    $('#dr-sum').innerHTML=`<p>Đúng <b>${ok}/${tot}</b> từ (${pct}%). <span class="mute">Từ gạch dưới là bạn bỏ sót; từ gạch ngang là thừa hoặc nghe nhầm.</span></p>${(x.gloss||[]).length?`<p class="mute">Từ cần chú ý: ${x.gloss.map(g=>esc(g.w)+' – '+esc(g.vi)).join('; ')}</p>`:''}`;};
+  $('#dr-check').onclick=()=>{let ok=0,tot=0,err=0;x.segments.forEach((s,i)=>{const got=$('#dr-in-'+i).value;const d=drBest(s,(x.accept||{})[i],got);ok+=d.ok;tot+=d.total;err+=d.err;
+      $('#dr-res-'+i).innerHTML=`<p class="dr-text">${d.out.map(([t,w,g])=>t==='ok'?esc(w):t==='miss'?`<span class="dr-miss" title="thiếu">${esc(w)}</span>`:t==='sub'?`<s class="dr-extra" title="bạn gõ">${esc(g)}</s> <span class="dr-miss" title="đúng là">${esc(w)}</span>`:`<s class="dr-extra" title="thừa">${esc(w)}</s>`).join(' ')}</p><p class="mute">Câu đúng: ${esc(s)}</p>`;});
+    const pct=Math.max(0,Math.round(100*(1-err/Math.max(1,tot))));state.drill=state.drill||{};const prev=state.drill[x.id];state.drill[x.id]={best:Math.max(pct,prev?prev.best:0),last:pct,t:Date.now()};save();
+    $('#dr-sum').innerHTML=`<p>Điểm <b>${pct}%</b> · ${err} lỗi trên ${tot} từ. <span class="mute">Từ gạch dưới đỏ là từ đúng bạn bỏ sót hoặc gõ sai; từ gạch ngang là từ bạn gõ thừa hoặc nhầm.</span></p>${(x.gloss||[]).length?`<p class="mute">Từ cần chú ý: ${x.gloss.map(g=>esc(g.w)+' – '+esc(g.vi)).join('; ')}</p>`:''}`;};
 }
 function drShadow(x){
-  const box=$('#dr-body');const recs={};
+  const box=$('#dr-body');const urls=[];let recorded=0;
   const fmt=s=>esc(s.text).split(' ').map(w=>{const bare=w.replace(/[^A-Za-z-]/g,'').toLowerCase();return w==='|'?'<span class="dr-pause" aria-label="ngắt">|</span>':(s.stress||[]).some(t=>t.toLowerCase().split(' ').includes(bare))?`<b>${w}</b>`:w;}).join(' ');
   box.innerHTML=`<div class="panel">${drHead(x)}${x.tip_vi?`<p class="note">${esc(x.tip_vi)}</p>`:''}${x.segments.map((s,i)=>`<div class="q"><p class="dr-text" style="font-size:18px">${fmt(s)}</p><div class="row"><button class="btn ghost sm" data-play="${i}">▶ Nghe</button><button class="btn ghost sm" data-rec="${i}">● Ghi âm</button><span id="dr-pl-${i}"></span></div></div>`).join('')}
     <div class="row" style="margin-top:12px"><button class="btn" id="dr-done">Đã luyện xong</button></div></div>`;
-  $('#dr-back').onclick=()=>{vleStopTimer&&vleStopTimer();renderDrill();};
+  const leave=()=>{try{vleStopTimer();}catch(e){}urls.forEach(u=>URL.revokeObjectURL(u));try{speechSynthesis.cancel();}catch(e){}};
+  $('#dr-back').onclick=()=>{leave();renderDrill();};DR.leave=leave;
   box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drSpeak(x.segments[+b.dataset.play].text.replace(/\|/g,',')));
   box.querySelectorAll('[data-rec]').forEach(b=>b.onclick=async()=>{const i=b.dataset.rec;
-    if(VLE.rec&&b.textContent.startsWith('■')){const r=VLE.rec;VLE.rec=null;const blob=await r.stop();b.textContent='● Ghi lại';$('#dr-pl-'+i).innerHTML=`<audio controls src="${URL.createObjectURL(blob)}"></audio>`;return;}
+    if(VLE.rec&&b.textContent.startsWith('■')){const r=VLE.rec;VLE.rec=null;const blob=await r.stop();b.textContent='● Ghi lại';const u=URL.createObjectURL(blob);urls.push(u);recorded++;$('#dr-pl-'+i).innerHTML=`<audio controls src="${u}"></audio>`;return;}
     if(VLE.rec)return;try{VLE.rec=await vleRecStart();b.textContent='■ Dừng';}catch(e){$('#dr-pl-'+i).innerHTML='<span class="mute">Không mở được micro.</span>';}});
-  $('#dr-done').onclick=()=>{state.drill=state.drill||{};state.drill[x.id]={best:100,t:Date.now(),shadow:true};save();renderDrill();};
+  $('#dr-done').onclick=()=>{if(!recorded){$('#dr-done').insertAdjacentHTML('afterend','<span class="mute" style="margin-left:8px">Ghi âm ít nhất một câu rồi tự nghe lại trước khi đánh dấu.</span>');return;}
+    state.drill=state.drill||{};state.drill[x.id]={practiced:true,n:((state.drill[x.id]||{}).n||0)+1,t:Date.now()};save();leave();renderDrill();};
 }
 
 /* ---------- Lộ trình bằng quy tắc từ Curriculum Bank (không gọi AI) ---------- */

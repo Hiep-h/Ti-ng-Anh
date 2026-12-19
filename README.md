@@ -48,6 +48,48 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 20:30 · Sprint 1 phần Claude: C01–C04 + sửa chấm nghe chép (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+- **Hiệp chốt:**
+  - chưa duyệt bảng phân quyền 3 AI, nên AGENTS.md giữ nguyên;
+  - Claude làm trên nhánh riêng, test bằng link xem thử của Cloudflare;
+  - SQL thử trên Postgres cục bộ; Hiệp duyệt rồi mới gộp main và chạy production.
+- **C02 / DX-13 – ôn lỗi** (migration `20261219000004_vle_fixes.sql`):
+  - chỉ tăng chuỗi khi đúng, không gợi ý và đã đến hạn; cần 3 lần ôn đúng mới thuộc;
+  - khoá user+family khi tính "lần đầu";
+  - bài pilot/mock không vào sổ ôn và tiến độ.
+- **C03 / DX-15, DX-12 – chấm AI:**
+  - khoá theo bài + mã băm nội dung trước khi gọi Gemini (`vle_ai_claim`/`vle_ai_release`);
+  - chấm lại cùng nội dung → trả kết quả cũ, không gọi Gemini;
+  - hạn mức 20 lượt chấm/người/ngày và 150 lượt AI khác;
+  - chấm lại không cộng lỗi hai lần, không để lần không điểm đè điểm cũ; `maxOutputTokens` 8192.
+- **C04 / DX-16 – pilot:**
+  - bảng `vle_pilot_users` và màn "Người làm thử" trong Duyệt đề;
+  - bài chưa xuất bản chỉ làm ở chế độ pilot;
+  - schema `vle_backup` sao lưu dữ liệu trước khi đổi luật.
+- **C01 / DX-18 phần runtime:**
+  - thẻ từ khớp theo `cid`: sửa nghĩa/IPA tại chỗ (giữ SRS), thẻ bị bỏ thì đánh dấu `retired`, ẩn đi và xoá lịch ôn của thẻ đó;
+  - bài ngữ pháp đã duyệt làm gốc, câu AI người học tự tạo vẫn giữ;
+  - tải học liệu song song, tham số `?h=` theo sha256, manifest không lưu kết quả lỗi mạng;
+  - bài mẫu chỉ hiện khi khớp `prompt_version` và không hiện trong mock.
+- **DX-20 phần Claude:**
+  - nghe chép chấm theo khoảng cách sửa (thay + thiếu + thừa), gõ thừa từ bị trừ điểm, không tự mở `it's/that's/there's`;
+  - nói nhại phải ghi âm ít nhất 1 câu mới được đánh dấu, lưu "đã tự luyện N lần" chứ không lưu điểm 100;
+  - rời trang thì dừng mic và giọng đọc, giải phóng URL ghi âm;
+  - báo khi trình duyệt không có giọng đọc.
+- **Đã kiểm tra:**
+  - 105 kiểm thử SQL (`supabase/tests/vle_test.sql`), thêm bài cho DX-13, DX-15, DX-16;
+  - 16 kiểm thử Edge Function (Gemini giả lập), gồm bài cached, chặn khi hết lượt ngày, bấm hai lần liên tiếp;
+  - Playwright: 31 bước Ngân hàng đề, 24 bước học liệu (cập nhật v1→v3, thẻ bị bỏ, gõ thừa từ), mở thẳng 7 trang không lỗi.
+- **Chưa kiểm tra:**
+  - nộp đồng thời thật từ hai phiên;
+  - web thật với tài khoản đăng nhập;
+  - link xem thử dùng Supabase THẬT, mà ở đó migration 004 và hàm `ai` mới chưa chạy, nên màn Người làm thử sẽ báo lỗi cho tới khi duyệt.
+- **Chưa làm:**
+  - pipeline nhiều lô (DX-18 phần build, đề xuất giao Đốm);
+  - lộ trình chỉ xếp bài có sẵn (C06 / DX-19);
+  - tra cụm từ trên điện thoại (A04).
+- **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
+
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**
   - thêm mục Nhật ký này, bổ sung thư mục `content/`, `content-src/`, `tools/` vào phần Thư mục;

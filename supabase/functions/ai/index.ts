@@ -19,12 +19,12 @@ const SUPA = Deno.env.get("SUPABASE_URL") || "";
 type GemOut = { text: string; model: string; finish: string } | { error: string; detail?: string };
 
 // Gọi Gemini lần lượt qua các model: 429 hết lượt → model sau; 503/500 quá tải → chờ rồi thử lại 1 lần; 404 → bỏ qua.
-async function gemini(key: string, parts: unknown[], schema: unknown, t0: number, temperature = 0.8): Promise<GemOut> {
+async function gemini(key: string, parts: unknown[], schema: unknown, t0: number, temperature = 0.8, maxTokens = 32768): Promise<GemOut> {
   const models = [...new Set(`${Deno.env.get("GEMINI_MODELS") || DEFAULT_MODELS},${EXTRA}`.split(",").map((s) => s.trim()).filter(Boolean))];
   let last = "busy";
   const call = async (m: string, think: boolean) => {
     const t1 = Date.now();
-    const gen: Record<string, unknown> = { temperature, maxOutputTokens: 32768 };
+    const gen: Record<string, unknown> = { temperature, maxOutputTokens: maxTokens };
     if (think) gen.thinkingConfig = { thinkingLevel: "low" };
     if (schema && typeof schema === "object") { gen.responseMimeType = "application/json"; gen.responseSchema = schema; gen.temperature = Math.min(temperature, 0.4); }
     try {
@@ -129,6 +129,13 @@ function assessPrompt(ctx: { skill: string; part: number | null; unit: Record<st
     task, `Lời nói của người học (bản chữ từ trình duyệt, có thể sai):\n<<<\n${ctx.response_text ?? ""}\n>>>`].join("\n\n");
 }
 
+async function sha256(s: string) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+const ASSESS_CAP = Number(Deno.env.get("VLE_ASSESS_DAILY_CAP") || 20);   // lượt chấm Viết/Nói mỗi người mỗi ngày
+const GENERAL_CAP = Number(Deno.env.get("AI_GENERAL_DAILY_CAP") || 150); // lượt AI khác (soạn đề, chấm kiểu cũ) dùng key chung
+
 function b64(buf: ArrayBuffer) {
   const bytes = new Uint8Array(buf); let s = "";
   for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
@@ -155,16 +162,27 @@ async function vleAssess(userId: string, attemptId: string, audio: { mime?: stri
     audioPart = { mime: "audio/wav", data: audio.data }; // chỉ gửi đi chấm, không lưu
   }
   const names = speaking ? SPEAKING_CRITERIA : WRITING_CRITERIA;
+  // DX-15: khoá trước khi gọi Gemini theo bài + nội dung + rubric; cùng nội dung đã chấm thì trả kết quả cũ, đang chấm thì báo bận
+  const rubric = `vle-rubric-v1-${ctx.skill}`;
+  const hash = await sha256([ctx.skill, ctx.response_text || "", ctx.audio_object_key || "", audioPart ? await sha256(audioPart.data) : ""].join("|"));
+  const cl = await rpc("vle_ai_claim", { p_user: userId, p_attempt: attemptId, p_hash: hash, p_rubric: rubric, p_cap: ASSESS_CAP });
+  if (!cl.ok) { console.log("claim", cl.status, JSON.stringify(cl.body)); return json({ error: "server" }, 500); }
+  const act = cl.body?.action;
+  if (act === "cached") return json({ cached: true });
+  if (act === "busy") return json({ error: "busy_grading" }, 409);
+  if (act === "quota") return json({ error: "daily_cap", cap: ASSESS_CAP }, 429);
+  if (act !== "go") return json({ error: "notfound" }, 404);
+  const fail = async (body: Record<string, unknown>, status: number) => { await rpc("vle_ai_release", { p_user: userId, p_attempt: attemptId, p_hash: hash }); return json(body, status); };
   const parts: unknown[] = [{ text: assessPrompt(ctx, !!audioPart) }];
   if (audioPart) parts.push({ inline_data: { mime_type: audioPart.mime, data: audioPart.data } });
-  const g = await gemini(key, parts, assessSchema(names, speaking), t0, 0.3);
-  if ("error" in g) return json({ error: g.error, detail: g.detail }, errStatus(g.error));
+  const g = await gemini(key, parts, assessSchema(names, speaking), t0, 0.3, 8192);
+  if ("error" in g) return await fail({ error: g.error, detail: g.detail }, errStatus(g.error));
   let out: unknown;
-  try { out = JSON.parse(g.text); } catch { return json({ error: "bad_ai_output" }, 502); }
-  if (!out || typeof out !== "object" || !Array.isArray((out as { criteria?: unknown }).criteria)) return json({ error: "bad_ai_output" }, 502);
+  try { out = JSON.parse(g.text); } catch { return await fail({ error: "bad_ai_output" }, 502); }
+  if (!out || typeof out !== "object" || !Array.isArray((out as { criteria?: unknown }).criteria)) return await fail({ error: "bad_ai_output" }, 502);
   // Server SQL kiểm lại tên tiêu chí, kẹp điểm 0–10, bỏ lỗi không trích đúng lời người học và tự tính điểm tổng
-  const sv = await rpc("vle_save_ai_assessment", { p_user: userId, p_attempt: attemptId, p_result: out, p_model: g.model, p_has_audio: !!audioPart });
-  if (!sv.ok) { console.log("save", sv.status, JSON.stringify(sv.body)); return json({ error: "save_failed" }, 500); }
+  const sv = await rpc("vle_save_ai_assessment", { p_user: userId, p_attempt: attemptId, p_result: out, p_model: g.model, p_has_audio: !!audioPart, p_input_hash: hash });
+  if (!sv.ok) { console.log("save", sv.status, JSON.stringify(sv.body)); return await fail({ error: "save_failed" }, 500); }
   return json({ result: sv.body, model: g.model });
 }
 
@@ -197,6 +215,11 @@ Deno.serve(async (req) => {
 
   const prompt = String(body.prompt || "").slice(0, 80000);
   if (!prompt) return json({ error: "bad" }, 400);
+  // DX-12: hạn mức mỗi ngày cho key chung (bảng chưa có thì bỏ qua để không chặn nhầm)
+  if (user?.id) {
+    const q = await rpc("vle_ai_quota", { p_user: user.id, p_kind: "general", p_cap: GENERAL_CAP });
+    if (q.ok && q.body && q.body.ok === false) return json({ error: "daily_cap", cap: GENERAL_CAP }, 429);
+  }
   // Ảnh trang tài liệu (base64 JPEG/PNG) hoặc ghi âm bài nói (WAV), tối đa 20 tệp
   const images = (Array.isArray(body.images) ? body.images : [])
     .filter((i) => i && typeof i.data === "string" && /^(image\/(jpeg|png|webp)|audio\/(wav|mpeg|mp3|ogg|flac|aac))$/.test(String(i.mime)))
