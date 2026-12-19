@@ -48,6 +48,41 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:55 · Bộ đệm học liệu theo revision + luyện TOEIC soạn sẵn tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- **Bộ đệm 3 lớp cho mọi ngân hàng học liệu** (`cnt`, `cntMan`, `cntPrune`), không gọi API nào:
+  1. bộ nhớ trong phiên, khoá theo `đường dẫn + ?h=sha`;
+  2. **Cache Storage** (`tuhoc-content-v1`): còn sau khi tắt trình duyệt, dùng được khi mất mạng;
+  3. HTTP cache qua `_headers` (file học liệu 1 năm, `manifest.json` luôn `no-cache`).
+- **Quản lý phiên bản bằng `content_revision`:**
+  - `manifest.json` luôn được hỏi lại khi mở web. Revision khác lần trước (lưu `cnt-rev` trong localStorage) thì dọn mọi file trong Cache Storage không còn khớp `path + sha` của manifest mới. File không đổi vẫn giữ.
+  - URL file gắn sha nên không bao giờ đọc nhầm bản cũ.
+  - Web để mở lâu: quay lại tab sau 10 phút thì hỏi lại manifest.
+- **Mất mạng:** dùng manifest lần trước (`cnt-man` trong localStorage), bộ đề/bài đã mở vẫn làm được. Bài chưa từng mở thì báo "Không tải được bộ đề. Kiểm tra mạng rồi thử lại." 30 giây sau thử mạng lại.
+- **Luyện TOEIC soạn sẵn** (trên đầu trang TOEIC, các bài AI soạn vẫn giữ ở dưới):
+  - Danh mục lấy từ catalog trong manifest (`part`, `level`, `title`, `count`); lọc theo Part 2–7. Mở trang và đổi Part không tải bộ đề nào.
+  - Bấm bộ nào chỉ tải đúng file bộ đó. Bộ đề được đổi sang dạng `mcqRoom` sẵn có:
+    - Part 2: mỗi câu hỏi là một đoạn nghe, phương án hiện chữ;
+    - Part 3/4: hội thoại hoặc bài nói đọc bằng giọng máy, transcript chỉ hiện sau khi nộp;
+    - Part 5: câu đơn; Part 6/7: hiện đoạn văn.
+  - Lời giải kèm câu "Căn cứ" trích từ bài. Điểm lưu `state.toeicSets[id] = {last, best, v, t}`; bộ đã cập nhật phiên bản thì ghi chú "(bộ đã cập nhật)".
+  - Chỉ hiện bộ `split: practice`. Ghi rõ đây là bài tự soạn theo dạng TOEIC, không phải đề ETS, không quy đổi điểm.
+
+**Đã kiểm tra** (E2E mới `e2e_toeic.js`, màn 390×844 giả lập điện thoại, 26 ca PASS):
+- Khởi động tải 0 bộ TOEIC; mở trang TOEIC và đổi Part tải 0 bộ; mở 1 bộ tải đúng 1 file.
+- Nghe ẩn transcript đến khi nộp; nộp đúng hết lưu `3/3`, đúng phiên bản.
+- Tải lại trang, mở lại cùng bộ: **0 request mạng** (lấy từ Cache Storage), manifest vẫn được hỏi lại.
+- Mất mạng: danh mục vẫn hiện, bộ đã mở vẫn làm được, bộ chưa mở báo lỗi rõ ràng.
+- Đổi revision (giả lập 1 bộ đổi sha): bản cũ bị dọn khỏi Cache Storage, file không đổi vẫn giữ, bộ đó tải lại bằng URL sha mới, `cnt-rev` cập nhật.
+- Part 2/4/5/6/7 mở được, không tràn ngang ở 390px. 0 request Gemini.
+- Các bộ cũ: E2E học liệu PASS, E2E VLE PASS, 7 trang mở thẳng không lỗi, `run_qa.py` 38/38.
+
+**Chưa làm / chưa kiểm tra**
+- Chưa thử trên điện thoại thật.
+- Phần nghe vẫn dùng giọng máy trình duyệt, Part 2 chưa đọc to các phương án (đề thật đọc cả phương án).
+- Giao diện là bản dùng được, dựng từ các thành phần có sẵn. Phần trình bày (A05) nhờ Antigravity chỉnh nếu cần.
+
 ### 19/12/2026 – 23:40 · Gộp lô 8–9 của Đốm (nhánh `work/backend-claude`, CHƯA gộp main)
 
 **Đã làm**

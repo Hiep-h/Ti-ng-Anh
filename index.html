@@ -728,7 +728,8 @@ select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
     <p class="lead">Sau khi có VSTEP: 6–10 tuần học chiến thuật Part 1–7 và luyện đề ETS, rồi 4–6 tuần cho Speaking & Writing nếu cần. Điểm TOEIC có hạn 2 năm, nên thi gần lúc xin việc.</p>
   </div></div>
   <div class="wrap">
-    <div class="sec"><h2>Luyện dạng bài TOEIC</h2><p>Chấm theo thang ETS (ước lượng).</p><div class="grid" id="toeic-cards"></div></div>
+    <div class="sec" id="toeic-bank"></div>
+    <div class="sec"><h2>Luyện dạng bài TOEIC bằng AI</h2><p>AI soạn đề mới mỗi lần (cần kết nối AI). Chấm theo thang ETS (ước lượng).</p><div class="grid" id="toeic-cards"></div></div>
     <div class="panel">
       <h2>Cấu trúc đề</h2>
       <div class="tw"><table>
@@ -817,6 +818,7 @@ function show(v){
   if(v==='vocab') renderVocab();
   if(v==='bank') renderBank();
   if(v==='vle') renderVle();
+  if(v==='toeic') renderToeicBank();
   if(v==='drill') renderDrill();
   if(v==='home') renderHome();
   if(v==='tips') renderAnchors();
@@ -4125,10 +4127,35 @@ async function vleAdminRef(sk){
 /* ================= HỌC LIỆU SOẠN SẴN (content/, không cần AI) =================
    content/manifest.json liệt kê 8 ngân hàng: vocab, grammar (+ bài tập), model, dictation, shadowing, dictionary, curriculum.
    Web chỉ đọc file tĩnh cùng tên miền; không gọi Gemini để tạo, tra hay xếp lịch. Bản "pilot" hiện nhãn Thử nghiệm. */
-var CNT={man:null,cache:{},SHOW:['pilot','published']};
-async function cnt(rel,h){if(!CNT)throw new Error('not ready');if(CNT.cache[rel])return CNT.cache[rel];const r=await fetch('content/'+rel+'?h='+encodeURIComponent(h||BUILD));if(!r.ok)throw new Error('content '+rel);return CNT.cache[rel]=await r.json();}
-/* manifest luôn hỏi lại máy chủ (no-cache); lỗi mạng thì không lưu kết quả rỗng để lần sau thử lại */
-async function cntMan(){if(!CNT)return {banks:{},counts:{}};if(CNT.man)return CNT.man;try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;CNT.man=await r.json();}catch(e){return {banks:{},counts:{}};}return CNT.man;}
+var CNT={man:null,manAt:0,cache:{},SHOW:['pilot','published']};
+/* Bộ đệm 3 lớp, không gọi API nào:
+   1) bộ nhớ trong phiên; 2) Cache Storage của trình duyệt (còn sau khi tắt máy, dùng được khi mất mạng);
+   3) HTTP cache (_headers: file học liệu cache 1 năm). URL file luôn kèm ?h=<sha256 rút gọn> lấy từ manifest,
+   nên học liệu đổi là URL đổi, không bao giờ đọc nhầm bản cũ. */
+const CNT_CS='tuhoc-content-v1';
+const cntCS=()=>{try{return window.caches&&location.protocol!=='file:'?caches.open(CNT_CS):null;}catch(e){return null;}};
+async function cnt(rel,h){if(!CNT)throw new Error('not ready');const key=rel+'?h='+encodeURIComponent(h||BUILD);if(CNT.cache[key])return CNT.cache[key];
+  const url='content/'+key;let r=null,c=null;
+  try{c=await cntCS();if(c)r=await c.match(url);}catch(e){c=null;r=null;}
+  if(!r){r=await fetch(url);if(!r.ok)throw new Error('content '+rel);if(c){try{await c.put(url,r.clone());}catch(e){}}}
+  return CNT.cache[key]=await r.json();}
+/* manifest luôn hỏi lại máy chủ (no-cache). Có bản mới (content_revision đổi) thì dọn các file cũ trong Cache Storage.
+   Mất mạng: dùng manifest lần trước (localStorage) để mở được học liệu đã tải; 30 giây sau thử mạng lại. */
+async function cntMan(){if(!CNT)return {banks:{},counts:{}};
+  if(CNT.man&&!(CNT.man._offline&&Date.now()-CNT.manAt>30000))return CNT.man;
+  let m=null;
+  try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;m=await r.json();try{localStorage.setItem('cnt-man',JSON.stringify(m));}catch(e){}}
+  catch(e){try{m=JSON.parse(localStorage.getItem('cnt-man')||'null');}catch(_){m=null;}if(!m)return {banks:{},counts:{}};m._offline=true;}
+  CNT.man=m;CNT.manAt=Date.now();if(!m._offline)cntPrune(m);return m;}
+async function cntPrune(m){try{
+  let old=null;try{old=localStorage.getItem('cnt-rev');}catch(e){}if(old&&old===m.content_revision)return;
+  const c=await cntCS();if(c){const keep=new Set();Object.values(m.banks||{}).forEach(l=>l.forEach(f=>keep.add('content/'+f.path+'?h='+encodeURIComponent((f.sha256||'').slice(0,12)))));
+    for(const req of await c.keys()){const u=new URL(req.url);if(!keep.has(u.pathname.replace(/^\//,'').replace(/^.*?(content\/)/,'$1')+u.search))await c.delete(req);}}
+  Object.keys(CNT.cache).forEach(k=>{const [rel,q]=k.split('?h=');const f=Object.values(m.banks||{}).flat().find(x=>x.path===rel);if(!f||decodeURIComponent(q)!==(f.sha256||'').slice(0,12))delete CNT.cache[k];});
+  try{localStorage.setItem('cnt-rev',m.content_revision||'');}catch(e){}
+}catch(e){}}
+/* Web mở lâu (để trên điện thoại cả ngày): quay lại tab sau 10 phút thì hỏi lại manifest để nhận học liệu mới */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&CNT&&CNT.man&&Date.now()-CNT.manAt>600000){CNT.man=null;}});
 const cntOk=p=>!p||CNT.SHOW.includes(p.status);
 const cntTag=p=>p&&p.status==='pilot'?'<span class="tag" title="Học liệu đang thử nghiệm, báo lỗi nếu thấy sai">Thử nghiệm</span>':'';
 /* Tải lười: manifest có tóm tắt từng file (id, cấp độ, chủ đề, số mục, trạng thái) nên liệt kê không cần tải file.
@@ -4321,8 +4348,50 @@ async function cntVocabFor(x){
 }
 
 
+/* ================= TOEIC soạn sẵn (content/toeic, không cần AI) =================
+   Danh mục lấy từ manifest (part, level, title, count) nên mở trang không tải bộ đề nào; bấm bộ nào tải đúng file đó (có bộ đệm). */
+const TOEIC_PARTS={2:'Part 2 · Hỏi – đáp',3:'Part 3 · Hội thoại',4:'Part 4 · Bài nói ngắn',5:'Part 5 · Điền câu',6:'Part 6 · Điền đoạn',7:'Part 7 · Đọc hiểu'};
+async function toeicCatalog(){return (await cntEntries('toeic')).filter(e=>e.id&&e.part&&e.split==='practice');}
+async function renderToeicBank(){
+  const el=$('#toeic-bank');if(!el||!CNT)return;
+  let cat=[];try{cat=await toeicCatalog();}catch(e){}
+  if(!cat.length){el.innerHTML='';return;}
+  const parts=[...new Set(cat.map(e=>e.part))].sort();let pt=+state.toeicPart;if(!parts.includes(pt))pt=parts[0];
+  const done=state.toeicSets||{},list=cat.filter(e=>e.part===pt);
+  el.innerHTML=`<h2>Luyện TOEIC soạn sẵn</h2><p class="mute" style="margin-top:0">${cat.length} bộ, ${cat.reduce((a,e)=>a+(e.count||0),0)} câu tự soạn theo dạng bài TOEIC (không phải đề ETS, không quy đổi điểm). Chấm ngay trên máy, không cần AI.${[2,3,4].includes(pt)?' Phần nghe dùng giọng đọc của trình duyệt.':''}</p>
+    <div class="seg" role="group" aria-label="Chọn Part" style="margin-bottom:10px">${parts.map(p=>`<button type="button" data-tp="${p}" class="${p===pt?'on':''}" aria-pressed="${p===pt}">P${p} · ${cat.filter(e=>e.part===p).length}</button>`).join('')}</div>
+    <h3 style="margin:4px 0 8px">${esc(TOEIC_PARTS[pt]||('Part '+pt))}</h3>
+    <div class="grid">${list.map(e=>{const d=done[e.id];const stale=d&&d.v!==e.version;
+      return `<div class="tcard" style="--sk:var(--c-${[2,3,4].includes(e.part)?'listen':'read'})"><div class="thumb">${IC[[2,3,4].includes(e.part)?'listen':'read']||''}<span class="lab">P${e.part} · ${esc(e.level)}</span></div><div class="body"><h3>${esc(e.title)} ${cntTag({status:'pilot'})}</h3><p>${e.count} câu${d?` · lần trước ${d.last}${stale?' (bộ đã cập nhật)':''}`:''}</p><button class="go" data-ts="${esc(e.id)}">${d?'Làm lại':'Làm bài'}</button></div></div>`;}).join('')}</div>`;
+  el.querySelectorAll('[data-tp]').forEach(b=>b.onclick=()=>{state.toeicPart=+b.dataset.tp;save();renderToeicBank();});
+  el.querySelectorAll('[data-ts]').forEach(b=>b.onclick=()=>openToeicSet(b.dataset.ts));
+  try{segFade();}catch(e){}
+}
+/* Đổi bộ đề sang dạng mcqRoom đang dùng cho đề AI: nghe có lines (đọc bằng giọng máy), đọc có text */
+function toeicToPart(x){
+  const ex=q=>(q.explain_vi||'')+((q.evidence||[]).length?` Căn cứ: “${q.evidence.map(v=>v.quote).join(' … ')}”`:'');
+  const qs=x.items.map(q=>({q:q.q,options:q.options,answer:q.answer,explain_vi:ex(q)}));
+  if(x.part===2)return {title:x.title,lines:x.items.map((q,i)=>({speaker:'N',text:`Number ${i+1}. ${q.q}`})),
+    questions:x.items.map((q,i)=>({q:`Câu ${i+1}: nghe câu hỏi số ${i+1}, chọn câu đáp phù hợp nhất.`,options:q.options,answer:q.answer,explain_vi:`Câu hỏi: “${q.q}”. `+ex(q)}))};
+  if(x.part===3||x.part===4){const lines=[];(x.sources||[]).forEach((s,k)=>{if(k)lines.push({speaker:'N',text:(x.part===3?'Conversation ':'Talk ')+(k+1)+'.'});
+      (s.turns||[{speaker:'N',text:s.text||''}]).forEach(t=>lines.push({speaker:t.speaker||'N',text:t.text}));});
+    return {title:x.title,lines,questions:qs};}
+  const text=x.part===5?'Chọn đáp án đúng nhất để hoàn thành mỗi câu.':(x.sources||[]).map(s=>(s.title?s.title+'\n\n':'')+(s.text||'')).join('\n\n────────\n\n');
+  return {title:x.title,text,questions:qs};
+}
+async function openToeicSet(id){
+  const e=(await toeicCatalog()).find(z=>z.id===id);const body=openRoom('TOEIC '+(e?('Part '+e.part+': '+e.title):id));
+  body.innerHTML=spin('Đang mở bộ đề…');
+  let x=null;try{x=e&&await cntFile(e);}catch(er){x=null;}
+  if(!x||!Array.isArray(x.items)||x.split!=='practice'){body.innerHTML='<div class="pane">Không tải được bộ đề. Kiểm tra mạng rồi thử lại.</div>';return;}
+  const lab='TOEIC P'+x.part+': '+x.title,done=doneFor({score:'toeic',label:lab});
+  mcqRoom(body,[toeicToPart(x)],{minutes:Math.max(3,Math.ceil(x.items.length*(x.part>=5?0.6:0.8))),onDone:(c,t)=>{
+    state.toeicSets=state.toeicSets||{};const o=state.toeicSets[x.id]||{};state.toeicSets[x.id]={last:`${c}/${t}`,best:Math.max(o.best||0,Math.round(c/t*100)),v:x.version,t:Date.now()};save();
+    try{renderToeicBank();}catch(er){}return done(c,t);}});
+}
+
 /* trang mở thẳng bằng #drill / #vocab: vẽ lại sau khi mọi khai báo đã sẵn sàng */
-if($('#v-drill').classList.contains('on'))renderDrill();if($('#v-vocab').classList.contains('on'))renderPreDecks();
+if($('#v-drill').classList.contains('on'))renderDrill();if($('#v-vocab').classList.contains('on'))renderPreDecks();if($('#v-toeic').classList.contains('on'))renderToeicBank();
 </script>
 </body>
 </html>
