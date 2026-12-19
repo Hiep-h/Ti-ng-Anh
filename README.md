@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:45 · Đưa lên main (Hiệp đã duyệt): học liệu lô 2–9, loader tải lười, bộ đệm theo revision, luyện TOEIC soạn sẵn
+
+- Gộp `work/backend-claude` @ `33176c5` vào main (không xung đột), cập nhật lại `BUILD`.
+- Gồm các mục nhật ký từ 22:55 tới 23:55 bên dưới: contract Sprint 2, học liệu lô 2–9 của Đốm, loader tải lười, `_headers`, sửa tự công nhận đúng, bộ đệm theo `content_revision`, trang luyện TOEIC soạn sẵn.
+- **Không đụng Supabase** (không có migration hay Edge Function mới).
+- Kiểm trước khi gộp: `validate_content.py` 0 lỗi; E2E học liệu, VLE, TOEIC (390px) PASS; `run_qa.py` 38/38; preview Cloudflare đúng cache/tải lười.
+- Kiểm sau khi Cloudflare deploy: xem mục ngay bên trên (nếu có) hoặc báo cáo trong chat.
+- Chưa kiểm tra: điện thoại thật, 2 tài khoản thật.
+
 ### 19/12/2026 – 23:55 · Bộ đệm học liệu theo revision + luyện TOEIC soạn sẵn tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
 
 **Đã làm**
