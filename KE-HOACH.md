@@ -121,6 +121,38 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Công sức ước lượng: vừa
 - Rủi ro: chưa kiểm tra billing/quota thật; cap của web không thay giới hạn billing của nhà cung cấp; dữ liệu bài làm phải tách user, không dùng nhiều tài khoản để cộng quota.
 
+### DX-13: Sửa điều kiện thuộc bài và độ tin cậy của lần làm đầu
+- Người đề xuất: ChatGPT, 19/12/2026 (review VLE)
+- Vấn đề: `vle_submit_attempt` (migration backend dòng 179–209) cộng consecutive_correct kể cả khi có hint, không kiểm tra due_at; làm lại ngay 2 lần có thể thành mastered. Lần đúng có hint rồi lần đúng không hint cũng có thể thành mastered. Hai attempt cùng family nộp đồng thời có thể cùng first_unassisted vì chỉ khóa từng attempt; hints do client báo, không bảo đảm chống gian lận.
+- Cách làm: chỉ tăng chuỗi ôn khi đúng không trợ giúp và đã đến hạn; đúng có trợ giúp không tăng hoặc reset theo quy tắc đã ghi. Sau 2 lần đúng cách nhau theo lịch mới thuộc; nếu muốn ôn lại sau 7 ngày thì phải có mốc review thứ 3 hoặc giữ lịch duy trì riêng, không hứa ôn +7 ngày rồi loại khỏi due. Khóa theo user+family trong giao dịch trước khi xác định first; tách nhãn retry, assisted, diagnostic và pilot; xác thực mode phía server. Không đưa attempt thử nghiệm/duyệt đề, mock/holdout vào sổ ôn practice. Test nộp đồng thời, hint, ôn trước hạn, retired/version mới; không xóa lịch sử cũ.
+- Lợi ích cho VSTEP/TOEIC: đo khả năng nhớ thật, không bị điểm ảo vì nhớ đáp án; không cần AI.
+- Công sức ước lượng: vừa
+- Rủi ro: chỉ bảo đảm quy tắc server; không thể biết mọi trợ giúp bên ngoài web.
+
+### DX-14: Rubric VLE v2 có tiêu chí riêng và kiểm chứng bằng chứng
+- Người đề xuất: ChatGPT, 19/12/2026 (review VLE)
+- Vấn đề: `assessPrompt` (ai/index.ts 99–129) chỉ có thang chung 0–10, chưa phân biệt mô tả theo từng tiêu chí/Task1/Task2/Part1–3. SQL chọn tiêu chí trùng đầu tiên, chỉ kẹp điểm; kiểm original theo substring nhưng không kiểm evidence của tiêu chí; Speaking lấy transcript do chính model sinh (không phải bằng chứng độc lập). Có WAV chưa đồng nghĩa có đủ tiếng nói đánh giá. Chưa benchmark, nên không thể kết luận công bằng hay tương đương điểm thi.
+- Cách làm: nối tiếp DX-03/04; rubric version mới có descriptors riêng, kiểm đáp ứng từng ý, giọng văn Task1, lập luận Task2, mức độ phát triển ý theo part Speaking. Đếm từ và kiểm thiếu nội dung bằng code; từ chối payload tiêu chí trùng/thiếu/hỏng thay vì âm thầm kẹp; bằng chứng Writing kiểm against text gốc, Speaking hiển thị transcript có thể sai, dùng timestamp/audio cho nhận xét phát âm, chỉ chấm khi audio có lời nói đủ. Nếu transcript-only, không tin transcript do AI tự viết thay chữ đã nộp. Không trừ cùng lỗi nhiều tiêu chí vô căn cứ; không tự quy đổi CEFR; model answer định sẵn theo đề (B1/B2) thay vì sinh lại mỗi lần. Kiểm benchmark độc lập bằng bài được giáo viên chấm, lưu phiên bản, không ghi đè điểm cũ.
+- Lợi ích cho VSTEP/TOEIC: phản hồi cụ thể, nhất quán hơn và ít tốn token.
+- Công sức ước lượng: vừa
+- Rủi ro: không coi AI là giám khảo chính thức; cần dữ liệu đối chứng có quyền sử dụng.
+
+### DX-15: Chấm AI idempotent và không cộng lỗi hai lần khi chấm lại
+- Người đề xuất: ChatGPT, 19/12/2026 (review VLE)
+- Vấn đề: `vleAssess` kiểm n_assessments trước request Gemini (138–168), SQL khóa và giới hạn 5 kết quả đã lưu sau request; gọi đồng thời hoặc lỗi lưu có thể tốn nhiều request. `vle_save_ai_assessment` (331–341) cộng lại các lỗi của cùng bài mỗi lần chấm, ghi đè estimated_score bằng kết quả cuối, có thể mất điểm hợp lệ nếu lần sau unassessed. maxOutputTokens=32768 và fallback nhiều model.
+- Cách làm: triển khai DX-12 với claim/lease theo attempt+rubric+input hash trước khi gọi, trả kết quả đã lưu khi bấm lại, retry có TTL và ngân sách toàn chuỗi; giới hạn request/ngày/user và kích thước, output phù hợp. Chấm lại chủ động là phiên bản assessment riêng, phân biệt điểm được chọn và mọi lần chấm; thống kê lỗi một lần theo bài/loại lỗi hoặc cập nhật delta hợp lệ, lưu lịch sử. Không cho lần unassessed thay thế điểm đã đủ bằng chứng mặc định. Test double tap, timeout, retry, lỗi AI/schema, audio im lặng, quota. Không tự gọi Gemini khi mở kết quả.
+- Lợi ích cho VSTEP/TOEIC: giảm quota, không thổi phồng lỗi, không mất điểm khi lỗi mạng.
+- Công sức ước lượng: vừa
+- Rủi ro: không log nội dung cá nhân/key/audio; giữ chấm cũ và khi hết quota vẫn lưu bài pending.
+
+### DX-16: Hoàn thành vòng pilot thật và phát hành học liệu theo lô
+- Người đề xuất: ChatGPT, 19/12/2026 (review README/VLE)
+- Vấn đề: 43 bài đều draft, 14 Listening thiếu audio; `vle_start_attempt` chỉ cho admin mở draft/reviewed/pilot, nên learner thường không thể pilot dù docs hướng dẫn vài người làm thử. Production chưa có lần làm end-to-end đã đăng nhập; chưa có benchmark và mock.
+- Cách làm: ưu tiên sửa luồng pilot với whitelist nhóm thử, test đăng nhập 2 tài khoản riêng trên mobile, lưu nháp, nộp, xem đáp án, ôn, sync, mic/consent và lỗi quota thật. Duyệt mù 4 bài Reading trước; duyệt prompt và model answer Writing/Speaking, thử chấm vài bài có consent; tạo audio cố định từ script 14 bài Nghe, nghe và soát đáp án, nhập version mới rồi pilot. Phát hành practice theo lô; không coi tổng 40/35 câu seed là mock chuẩn nếu chưa đạt blueprint. Thêm manifest/hàm validate trước publish để đảm bảo question/answer ID, audio URL, độ dài, trạng thái; backup seed/schema riêng tư và hướng dẫn restore, rồi export dữ liệu VLE. Gộp tiến độ cũ/mới qua view/adapter đọc trước, không migrate cưỡng bức. Mock 4 kỹ năng sau khi có đủ bài đạt chuẩn; khóa holdout retry/không rò correct/incorrect mỗi câu, chỉ trả điểm khi hoàn tất session. Không đưa đáp án vào file web tĩnh.
+- Lợi ích cho VSTEP/TOEIC: học được ngay, không chạy AI khi luyện; tránh xây thêm chức năng chưa có người thử.
+- Công sức ước lượng: vừa
+- Rủi ro: chưa chạy thử production/rerun 85 SQL và 12 Edge test trong review này; cần Claude/Hiệp xác minh thực tế. Giữ bank vocab/grammar DX-09 và planner DX-10 là ưu tiên song song cho học mỗi ngày.
+
 ## Nên làm
 
 _(Trống.)_
