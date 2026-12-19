@@ -1,0 +1,438 @@
+{
+  "id": "b2-technology-work-05",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Technology & the internet",
+  "cards": [
+    {
+      "id": "credential.n.1",
+      "w": "credential",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/krɪˈdenʃəl/",
+      "accent": "BrE",
+      "vi": "thông tin xác thực",
+      "def": "a piece of information proving a user's identity",
+      "ex": "Never share your login credentials with colleagues.",
+      "ex_vi": "Không chia sẻ thông tin đăng nhập với đồng nghiệp.",
+      "col": [
+        "login credentials",
+        "verify credentials"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "authentication",
+          "type": "liên quan",
+          "vi": "xác thực"
+        }
+      ],
+      "forms": [
+        "credentials"
+      ]
+    },
+    {
+      "id": "authenticate.v.1",
+      "w": "authenticate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɔːˈθentɪkeɪt/",
+      "accent": "BrE",
+      "vi": "xác thực",
+      "def": "to verify the identity of a person or the origin of something",
+      "ex": "The app will authenticate users before granting access.",
+      "ex_vi": "Ứng dụng xác thực người dùng trước khi cấp quyền.",
+      "col": [
+        "authenticate a user",
+        "authenticate a request"
+      ],
+      "fam": "authentication (n)",
+      "rel": [
+        {
+          "w": "verify",
+          "type": "liên quan",
+          "vi": "xác minh"
+        }
+      ],
+      "forms": [
+        "authenticates",
+        "authenticated",
+        "authenticating"
+      ]
+    },
+    {
+      "id": "encrypt.v.1",
+      "w": "encrypt",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪnˈkrɪpt/",
+      "accent": "BrE",
+      "vi": "mã hóa",
+      "def": "to convert information into a code to prevent unauthorised access",
+      "ex": "We encrypt the files before transferring them.",
+      "ex_vi": "Chúng tôi mã hóa tệp trước khi chuyển.",
+      "col": [
+        "encrypt data",
+        "encrypt a file"
+      ],
+      "fam": "encryption (n)",
+      "rel": [
+        {
+          "w": "security",
+          "type": "liên quan",
+          "vi": "bảo mật"
+        }
+      ],
+      "forms": [
+        "encrypts",
+        "encrypted",
+        "encrypting"
+      ]
+    },
+    {
+      "id": "retrieve.v.1",
+      "w": "retrieve",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/rɪˈtriːv/",
+      "accent": "BrE",
+      "vi": "truy xuất, lấy lại",
+      "def": "to obtain information or an item from storage",
+      "ex": "You can retrieve the report from the archive.",
+      "ex_vi": "Bạn có thể lấy lại báo cáo từ kho lưu trữ.",
+      "col": [
+        "retrieve data",
+        "retrieve a file"
+      ],
+      "fam": "retrieval (n)",
+      "rel": [
+        {
+          "w": "recover",
+          "type": "liên quan",
+          "vi": "khôi phục"
+        }
+      ],
+      "forms": [
+        "retrieves",
+        "retrieved",
+        "retrieving"
+      ]
+    },
+    {
+      "id": "restore.v.1",
+      "w": "restore",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/rɪˈstɔː/",
+      "accent": "BrE",
+      "vi": "khôi phục",
+      "def": "to return something to an earlier condition",
+      "ex": "The technician will restore the previous version.",
+      "ex_vi": "Kỹ thuật viên sẽ khôi phục phiên bản trước.",
+      "col": [
+        "restore a backup",
+        "restore access"
+      ],
+      "fam": "restoration (n)",
+      "rel": [
+        {
+          "w": "recover",
+          "type": "liên quan",
+          "vi": "khôi phục"
+        }
+      ],
+      "forms": [
+        "restores",
+        "restored",
+        "restoring"
+      ]
+    },
+    {
+      "id": "integrate.v.1",
+      "w": "integrate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɪntɪɡreɪt/",
+      "accent": "BrE",
+      "vi": "tích hợp",
+      "def": "to combine parts into a functioning whole",
+      "ex": "We will integrate the booking system with the website.",
+      "ex_vi": "Chúng tôi sẽ tích hợp hệ thống đặt chỗ với trang web.",
+      "col": [
+        "integrate systems",
+        "integrate with software"
+      ],
+      "fam": "integration (n)",
+      "rel": [
+        {
+          "w": "combine",
+          "type": "liên quan",
+          "vi": "kết hợp"
+        }
+      ],
+      "forms": [
+        "integrates",
+        "integrated",
+        "integrating"
+      ]
+    },
+    {
+      "id": "synchronise.v.1",
+      "w": "synchronise",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈsɪŋkrənaɪz/",
+      "accent": "BrE",
+      "vi": "đồng bộ hóa",
+      "def": "to make things operate at the same time or match data",
+      "ex": "Please synchronise your calendar before the meeting.",
+      "ex_vi": "Vui lòng đồng bộ lịch trước cuộc họp.",
+      "col": [
+        "synchronise data",
+        "synchronise calendars"
+      ],
+      "fam": "synchronisation (n)",
+      "rel": [
+        {
+          "w": "sync",
+          "type": "liên quan",
+          "vi": "đồng bộ"
+        }
+      ],
+      "forms": [
+        "synchronises",
+        "synchronised",
+        "synchronising",
+        "synchronize",
+        "synchronizes",
+        "synchronized",
+        "synchronizing"
+      ]
+    },
+    {
+      "id": "automate.v.1",
+      "w": "automate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɔːtəmeɪt/",
+      "accent": "BrE",
+      "vi": "tự động hóa",
+      "def": "to make a process operate automatically",
+      "ex": "We intend to automate the monthly reports.",
+      "ex_vi": "Chúng tôi định tự động hóa báo cáo hàng tháng.",
+      "col": [
+        "automate a process",
+        "automate routine tasks"
+      ],
+      "fam": "automation (n)",
+      "rel": [
+        {
+          "w": "automatic",
+          "type": "liên quan",
+          "vi": "tự động"
+        }
+      ],
+      "forms": [
+        "automates",
+        "automated",
+        "automating"
+      ]
+    },
+    {
+      "id": "configure.v.1",
+      "w": "configure",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kənˈfɪɡə/",
+      "accent": "BrE",
+      "vi": "cấu hình",
+      "def": "to arrange settings so that a system works as needed",
+      "ex": "The technician will configure the new router.",
+      "ex_vi": "Kỹ thuật viên sẽ cấu hình bộ định tuyến mới.",
+      "col": [
+        "configure settings",
+        "configure a device"
+      ],
+      "fam": "configuration (n)",
+      "rel": [
+        {
+          "w": "set up",
+          "type": "liên quan",
+          "vi": "thiết lập"
+        }
+      ],
+      "forms": [
+        "configures",
+        "configured",
+        "configuring"
+      ]
+    },
+    {
+      "id": "troubleshoot.v.1",
+      "w": "troubleshoot",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈtrʌbəlʃuːt/",
+      "accent": "BrE",
+      "vi": "tìm và xử lý sự cố",
+      "def": "to identify the cause of a problem and try to fix it",
+      "ex": "Our support team can troubleshoot connection problems.",
+      "ex_vi": "Nhóm hỗ trợ có thể xử lý sự cố kết nối.",
+      "col": [
+        "troubleshoot a system",
+        "troubleshoot technical issues"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "diagnose",
+          "type": "liên quan",
+          "vi": "xác định lỗi"
+        }
+      ],
+      "forms": [
+        "troubleshoots",
+        "troubleshot",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "outage.n.1",
+      "w": "outage",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈaʊtɪdʒ/",
+      "accent": "BrE",
+      "vi": "sự gián đoạn dịch vụ",
+      "def": "a period when a service is unavailable",
+      "ex": "The network outage lasted two hours.",
+      "ex_vi": "Sự cố gián đoạn mạng kéo dài hai giờ.",
+      "col": [
+        "power outage",
+        "network outage"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "downtime",
+          "type": "liên quan",
+          "vi": "thời gian ngừng"
+        }
+      ],
+      "forms": [
+        "outages"
+      ]
+    },
+    {
+      "id": "interface.n.1",
+      "w": "interface",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈɪntəfeɪs/",
+      "accent": "BrE",
+      "vi": "giao diện",
+      "def": "the part of a system through which users interact with it",
+      "ex": "The new interface is easier to navigate.",
+      "ex_vi": "Giao diện mới dễ điều hướng hơn.",
+      "col": [
+        "user interface",
+        "intuitive interface"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "screen",
+          "type": "liên quan",
+          "vi": "màn hình"
+        }
+      ],
+      "forms": [
+        "interfaces"
+      ]
+    },
+    {
+      "id": "compatibility.n.1",
+      "w": "compatibility",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəmˌpætəˈbɪləti/",
+      "accent": "BrE",
+      "vi": "tính tương thích",
+      "def": "the ability of things to work together",
+      "ex": "Check the compatibility of the software before installation.",
+      "ex_vi": "Kiểm tra tính tương thích của phần mềm trước khi cài.",
+      "col": [
+        "software compatibility",
+        "check compatibility"
+      ],
+      "fam": "compatible (adj)",
+      "rel": [
+        {
+          "w": "integration",
+          "type": "liên quan",
+          "vi": "tích hợp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bandwidth.n.1",
+      "w": "bandwidth",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbændwɪdθ/",
+      "accent": "BrE",
+      "vi": "băng thông",
+      "def": "the amount of information a connection can carry in a given time",
+      "ex": "Video meetings require sufficient bandwidth.",
+      "ex_vi": "Họp video cần đủ băng thông.",
+      "col": [
+        "available bandwidth",
+        "network bandwidth"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "connection",
+          "type": "liên quan",
+          "vi": "kết nối"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "protocol.n.1",
+      "w": "protocol",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈprəʊtəkɒl/",
+      "accent": "BrE",
+      "vi": "giao thức",
+      "def": "a set of rules governing communication between systems",
+      "ex": "The new protocol supports secure data transfer.",
+      "ex_vi": "Giao thức mới hỗ trợ truyền dữ liệu an toàn.",
+      "col": [
+        "network protocol",
+        "communication protocol"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "standard",
+          "type": "liên quan",
+          "vi": "tiêu chuẩn"
+        }
+      ],
+      "forms": [
+        "protocols"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

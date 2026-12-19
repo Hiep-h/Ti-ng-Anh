@@ -1,0 +1,387 @@
+{
+  "id": "b1-facilities-04",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Housing & cities",
+  "cards": [
+    {
+      "id": "maintenance.n.1",
+      "w": "maintenance",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈmeɪntənəns/",
+      "accent": "BrE",
+      "vi": "bảo trì",
+      "def": "work done to keep equipment or buildings in good condition",
+      "ex": "The lift is closed for maintenance.",
+      "ex_vi": "Thang máy đóng để bảo trì.",
+      "col": [
+        "routine maintenance",
+        "maintenance work"
+      ],
+      "fam": "maintain (v)",
+      "rel": [
+        {
+          "w": "repair",
+          "type": "liên quan",
+          "vi": "sửa chữa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "technician.n.1",
+      "w": "technician",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/tekˈnɪʃən/",
+      "accent": "BrE",
+      "vi": "kỹ thuật viên",
+      "def": "a person trained to maintain or operate technical equipment",
+      "ex": "A technician will check the heating system.",
+      "ex_vi": "Kỹ thuật viên sẽ kiểm tra hệ thống sưởi.",
+      "col": [
+        "service technician",
+        "qualified technician"
+      ],
+      "fam": "technical (adj)",
+      "rel": [
+        {
+          "w": "engineer",
+          "type": "liên quan",
+          "vi": "kỹ sư"
+        }
+      ],
+      "forms": [
+        "technicians"
+      ]
+    },
+    {
+      "id": "corridor.n.1",
+      "w": "corridor",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkɒrɪdɔː/",
+      "accent": "BrE",
+      "vi": "hành lang",
+      "def": "a passage connecting rooms in a building",
+      "ex": "The meeting room is at the end of the corridor.",
+      "ex_vi": "Phòng họp ở cuối hành lang.",
+      "col": [
+        "main corridor",
+        "long corridor"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hallway",
+          "type": "liên quan",
+          "vi": "hành lang"
+        }
+      ],
+      "forms": [
+        "corridors"
+      ]
+    },
+    {
+      "id": "premises.n.1",
+      "w": "premises",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpremɪsɪz/",
+      "accent": "BrE",
+      "vi": "cơ sở, khuôn viên kinh doanh (danh từ số nhiều)",
+      "def": "land and buildings used by a business",
+      "ex": "Smoking is not permitted on the premises.",
+      "ex_vi": "Không được hút thuốc trong khuôn viên cơ sở.",
+      "col": [
+        "business premises",
+        "on the premises"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "property",
+          "type": "liên quan",
+          "vi": "bất động sản"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "occupant.n.1",
+      "w": "occupant",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɒkjəpənt/",
+      "accent": "BrE",
+      "vi": "người sử dụng hoặc ở trong phòng",
+      "def": "a person who occupies a room or building",
+      "ex": "Each occupant has a separate key.",
+      "ex_vi": "Mỗi người sử dụng phòng có chìa riêng.",
+      "col": [
+        "building occupant",
+        "room occupant"
+      ],
+      "fam": "occupy (v)",
+      "rel": [
+        {
+          "w": "tenant",
+          "type": "liên quan",
+          "vi": "người thuê"
+        }
+      ],
+      "forms": [
+        "occupants"
+      ]
+    },
+    {
+      "id": "tenant.n.1",
+      "w": "tenant",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtenənt/",
+      "accent": "BrE",
+      "vi": "người thuê",
+      "def": "someone who rents a room or property",
+      "ex": "The tenant reported a water leak.",
+      "ex_vi": "Người thuê báo có nước rò rỉ.",
+      "col": [
+        "office tenant",
+        "new tenant"
+      ],
+      "fam": "tenancy (n)",
+      "rel": [
+        {
+          "w": "landlord",
+          "type": "liên quan",
+          "vi": "chủ cho thuê"
+        }
+      ],
+      "forms": [
+        "tenants"
+      ]
+    },
+    {
+      "id": "landlord.n.1",
+      "w": "landlord",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈlændlɔːd/",
+      "accent": "BrE",
+      "vi": "chủ cho thuê",
+      "def": "someone who rents property to other people",
+      "ex": "The landlord agreed to repair the window.",
+      "ex_vi": "Chủ cho thuê đồng ý sửa cửa sổ.",
+      "col": [
+        "private landlord",
+        "contact the landlord"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tenant",
+          "type": "liên quan",
+          "vi": "người thuê"
+        }
+      ],
+      "forms": [
+        "landlords"
+      ]
+    },
+    {
+      "id": "leak.n.1",
+      "w": "leak",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/liːk/",
+      "accent": "BrE",
+      "vi": "chỗ rò rỉ",
+      "def": "a hole or fault through which liquid or gas escapes",
+      "ex": "There is a leak under the sink.",
+      "ex_vi": "Có chỗ rò nước dưới bồn rửa.",
+      "col": [
+        "water leak",
+        "fix a leak"
+      ],
+      "fam": "leak (v)",
+      "rel": [
+        {
+          "w": "pipe",
+          "type": "liên quan",
+          "vi": "ống"
+        }
+      ],
+      "forms": [
+        "leaks"
+      ]
+    },
+    {
+      "id": "ventilation.n.1",
+      "w": "ventilation",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌventɪˈleɪʃən/",
+      "accent": "BrE",
+      "vi": "sự thông gió",
+      "def": "the movement of fresh air through a place",
+      "ex": "The office needs better ventilation.",
+      "ex_vi": "Văn phòng cần thông gió tốt hơn.",
+      "col": [
+        "ventilation system",
+        "adequate ventilation"
+      ],
+      "fam": "ventilate (v)",
+      "rel": [
+        {
+          "w": "airflow",
+          "type": "liên quan",
+          "vi": "luồng khí"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "equipment.n.1",
+      "w": "equipment",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "accent": "BrE",
+      "vi": "thiết bị",
+      "def": "tools or machines needed for an activity",
+      "ex": "Please return the equipment after the workshop.",
+      "ex_vi": "Vui lòng trả thiết bị sau buổi tập huấn.",
+      "col": [
+        "office equipment",
+        "safety equipment"
+      ],
+      "fam": "equip (v)",
+      "rel": [
+        {
+          "w": "tool",
+          "type": "liên quan",
+          "vi": "dụng cụ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "storage.n.1",
+      "w": "storage",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "accent": "BrE",
+      "vi": "việc hoặc nơi lưu trữ",
+      "def": "the keeping of things for later use",
+      "ex": "We need more storage for office supplies.",
+      "ex_vi": "Chúng tôi cần thêm chỗ lưu trữ văn phòng phẩm.",
+      "col": [
+        "storage space",
+        "secure storage"
+      ],
+      "fam": "store (v)",
+      "rel": [
+        {
+          "w": "warehouse",
+          "type": "liên quan",
+          "vi": "kho"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "renovate.v.1",
+      "w": "renovate",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈrenəveɪt/",
+      "accent": "BrE",
+      "vi": "cải tạo",
+      "def": "to repair and improve an old building or room",
+      "ex": "They plan to renovate the reception area.",
+      "ex_vi": "Họ định cải tạo khu lễ tân.",
+      "col": [
+        "renovate an office",
+        "renovate a building"
+      ],
+      "fam": "renovation (n)",
+      "rel": [
+        {
+          "w": "refurbish",
+          "type": "liên quan",
+          "vi": "tân trang"
+        }
+      ],
+      "forms": [
+        "renovates",
+        "renovated",
+        "renovating"
+      ]
+    },
+    {
+      "id": "replace.v.1",
+      "w": "replace",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈpleɪs/",
+      "accent": "BrE",
+      "vi": "thay thế",
+      "def": "to put something new in the place of something else",
+      "ex": "We need to replace the broken lock.",
+      "ex_vi": "Chúng tôi cần thay khóa bị hỏng.",
+      "col": [
+        "replace a part",
+        "replace equipment"
+      ],
+      "fam": "replacement (n)",
+      "rel": [
+        {
+          "w": "repair",
+          "type": "liên quan",
+          "vi": "sửa chữa"
+        }
+      ],
+      "forms": [
+        "replaces",
+        "replaced",
+        "replacing"
+      ]
+    },
+    {
+      "id": "outlet.n.1",
+      "w": "outlet",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈaʊtlet/",
+      "accent": "BrE",
+      "vi": "ổ cắm điện",
+      "def": "a place where a plug can connect to an electricity supply",
+      "ex": "There is a power outlet beside each desk.",
+      "ex_vi": "Có ổ cắm điện cạnh mỗi bàn.",
+      "col": [
+        "power outlet",
+        "electrical outlet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "socket",
+          "type": "liên quan",
+          "vi": "ổ cắm"
+        }
+      ],
+      "forms": [
+        "outlets"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

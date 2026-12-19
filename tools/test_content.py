@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1102)
-            self.assertGreaterEqual(m['counts']['grammar_exercises'], 780)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1292)
+            self.assertGreaterEqual(m['counts']['grammar_exercises'], 1080)
             self.assertGreaterEqual(m['counts']['dictation'], 75)
             self.assertGreaterEqual(m['counts']['shadowing'], 75)
-            self.assertGreaterEqual(m['counts']['grammar_lessons'], 26)
+            self.assertGreaterEqual(m['counts']['grammar_lessons'], 36)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':311,'B2':247}.items():
+            for level, minimum in {'A1':265,'A2':279,'B1':411,'B2':337}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()
@@ -44,6 +44,9 @@ class ContentTests(unittest.TestCase):
                 complete.update(json.loads((out / item['path']).read_text())['answers'])
             registry = json.loads((TOOLS.parent / 'content-src/practice_model_registry.json').read_text())['prompts']
             self.assertEqual(complete, set(registry))
+            lot6_ids = {'b1-rep', 'a2-verbpat', 'b2-passadv', 'b2-verbmean', 'a2-adv', 'b2-relnd', 'b2-cond3', 'b2-compadv', 'b1-quant', 'b2-purpose'}
+            actual_grammar_ids = {json.loads((out / x['path']).read_text())['id'] for x in m['banks']['grammar']}
+            self.assertTrue(lot6_ids <= actual_grammar_ids)
             for item in m['banks']['grammar']:
                 lesson = json.loads((out / item['path']).read_text())
                 exercises = lesson['exercises']

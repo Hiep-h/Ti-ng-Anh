@@ -1,0 +1,362 @@
+{
+  "id": "a2-verbpat",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Một số động từ theo sau bởi to + V, một số theo sau bởi V-ing. Học theo cụm thay vì dịch từng từ.",
+  "form": [
+    {
+      "label": "To-infinitive",
+      "pattern": "want/hope/decide/plan/agree + to V"
+    },
+    {
+      "label": "Gerund",
+      "pattern": "enjoy/avoid/finish/keep/mind + V-ing"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Ý định, quyết định",
+      "en": "We plan to open a new store.",
+      "ex_vi": "Chúng tôi định mở cửa hàng mới."
+    },
+    {
+      "vi": "Sở thích",
+      "en": "She enjoys helping customers.",
+      "ex_vi": "Cô ấy thích giúp khách hàng."
+    },
+    {
+      "vi": "Kết thúc hoạt động",
+      "en": "I finished writing the report.",
+      "ex_vi": "Tôi đã viết xong báo cáo."
+    }
+  ],
+  "notes_vi": [
+    "Like, love, start, begin thường có thể đi với cả hai dạng; không suy rộng quy tắc cho mọi động từ."
+  ],
+  "mistakes": [
+    {
+      "wrong": "He enjoys to cook.",
+      "right": "He enjoys cooking.",
+      "why_vi": "Enjoy + V-ing."
+    },
+    {
+      "wrong": "We decided leave early.",
+      "right": "We decided to leave early.",
+      "why_vi": "Decide + to V."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The manager agreed _____ the schedule.",
+      "options": [
+        "to change",
+        "changing",
+        "changed",
+        "change"
+      ],
+      "answer": 0,
+      "explain_vi": "Agree + to V."
+    },
+    {
+      "type": "mcq",
+      "q": "Please avoid _____ near the entrance.",
+      "options": [
+        "park",
+        "to park",
+        "parked",
+        "parking"
+      ],
+      "answer": 3,
+      "explain_vi": "Avoid + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "Mia hopes _____ a suitable job soon.",
+      "options": [
+        "found",
+        "finding",
+        "find",
+        "to find"
+      ],
+      "answer": 3,
+      "explain_vi": "Hope + to V."
+    },
+    {
+      "type": "mcq",
+      "q": "He finished _____ the forms before lunch.",
+      "options": [
+        "to fill",
+        "filled",
+        "filling",
+        "fill"
+      ],
+      "answer": 2,
+      "explain_vi": "Finish + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "Do you mind _____ the window?",
+      "options": [
+        "opening",
+        "to open",
+        "opened",
+        "open"
+      ],
+      "answer": 0,
+      "explain_vi": "Mind + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "They plan _____ the office next year.",
+      "options": [
+        "moved",
+        "to move",
+        "move",
+        "moving"
+      ],
+      "answer": 1,
+      "explain_vi": "Plan + to V."
+    },
+    {
+      "type": "mcq",
+      "q": "She keeps _____ the same mistake.",
+      "options": [
+        "made",
+        "making",
+        "make",
+        "to make"
+      ],
+      "answer": 1,
+      "explain_vi": "Keep + V-ing."
+    },
+    {
+      "type": "mcq",
+      "q": "I want _____ a receipt, please.",
+      "options": [
+        "get",
+        "got",
+        "to get",
+        "getting"
+      ],
+      "answer": 2,
+      "explain_vi": "Want + to V."
+    },
+    {
+      "type": "type",
+      "q": "We decided _____ (cancel) the meeting.",
+      "answer": [
+        "to cancel"
+      ],
+      "explain_vi": "Decide + to V."
+    },
+    {
+      "type": "type",
+      "q": "I enjoy _____ (learn) new words.",
+      "answer": [
+        "learning"
+      ],
+      "explain_vi": "Enjoy + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "Please avoid _____ (use) this printer.",
+      "answer": [
+        "using"
+      ],
+      "explain_vi": "Avoid + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "He hopes _____ (receive) a reply today.",
+      "answer": [
+        "to receive"
+      ],
+      "explain_vi": "Hope + to V."
+    },
+    {
+      "type": "type",
+      "q": "She finished _____ (check) the list.",
+      "answer": [
+        "checking"
+      ],
+      "explain_vi": "Finish + V-ing."
+    },
+    {
+      "type": "type",
+      "q": "They agreed _____ (share) the cost.",
+      "answer": [
+        "to share"
+      ],
+      "explain_vi": "Agree + to V."
+    },
+    {
+      "type": "type",
+      "q": "Would you mind _____ (wait) here?",
+      "answer": [
+        "waiting"
+      ],
+      "explain_vi": "Mind + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "I enjoy to read at night.",
+      "options": [
+        "I",
+        "at night",
+        "enjoy",
+        "to read"
+      ],
+      "answer": 3,
+      "fix": "reading",
+      "explain_vi": "Enjoy + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "She decided going by train.",
+      "options": [
+        "She",
+        "by train",
+        "decided",
+        "going"
+      ],
+      "answer": 3,
+      "fix": "to go",
+      "explain_vi": "Decide + to V."
+    },
+    {
+      "type": "error",
+      "q": "We hope find a cheaper hotel.",
+      "options": [
+        "We",
+        "find",
+        "a cheaper hotel",
+        "hope"
+      ],
+      "answer": 1,
+      "fix": "to find",
+      "explain_vi": "Hope + to V."
+    },
+    {
+      "type": "error",
+      "q": "He keeps to ask the same question.",
+      "options": [
+        "to ask",
+        "the same question",
+        "He",
+        "keeps"
+      ],
+      "answer": 0,
+      "fix": "asking",
+      "explain_vi": "Keep + V-ing."
+    },
+    {
+      "type": "error",
+      "q": "Please avoid to touch the screen.",
+      "options": [
+        "Please",
+        "the screen",
+        "to touch",
+        "avoid"
+      ],
+      "answer": 2,
+      "fix": "touching",
+      "explain_vi": "Avoid + V-ing."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I hope to see you soon",
+      "vi": "Tôi hy vọng sớm gặp bạn.",
+      "explain_vi": "Hope + to V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She enjoys working with children",
+      "vi": "Cô ấy thích làm việc với trẻ em.",
+      "explain_vi": "Enjoy + V-ing.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They agreed to pay the fee",
+      "vi": "Họ đồng ý trả phí.",
+      "explain_vi": "Agree + to V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We finished preparing the room",
+      "vi": "Chúng tôi chuẩn bị phòng xong.",
+      "explain_vi": "Finish + V-ing.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "We made a decision to take the train.",
+      "hint": "Dùng decided.",
+      "answer": [
+        "We decided to take the train."
+      ],
+      "explain_vi": "Decide + to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "It is my plan to study tonight.",
+      "hint": "Dùng plan.",
+      "answer": [
+        "I plan to study tonight."
+      ],
+      "explain_vi": "Plan + to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "He continues to ask questions.",
+      "hint": "Dùng keeps.",
+      "answer": [
+        "He keeps asking questions."
+      ],
+      "explain_vi": "Keep + V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi muốn đặt một phòng.",
+      "answer": [
+        "I want to book a room."
+      ],
+      "explain_vi": "Want + to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy thích đọc sách.",
+      "answer": [
+        "She enjoys reading books."
+      ],
+      "explain_vi": "Enjoy + V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi quyết định đợi ở đây.",
+      "answer": [
+        "We decided to wait here."
+      ],
+      "explain_vi": "Decide + to V.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}
