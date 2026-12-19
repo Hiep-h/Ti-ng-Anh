@@ -48,6 +48,22 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 22:45 · Đưa lên production (Hiệp đã duyệt): migration 004 + hàm `ai` + gộp `work/backend-claude` vào main
+
+**Đã làm, theo đúng thứ tự**
+1. Chạy `supabase/migrations/20261219000004_vle_fixes.sql` trên Supabase thật (SQL Editor): "Success. No rows returned". Trình soạn thảo cảnh báo "destructive" vì có `drop function` để tạo lại hàm với chữ ký mới. Chọn chạy đúng script đã test, không cho trình soạn thảo tự chèn thêm RLS.
+2. Deploy `supabase/functions/ai/index.ts` bản mới: có khoá chấm một lần, hạn mức theo ngày, mã `busy_grading`/`daily_cap`. Dashboard ghi "Last deployed a few seconds ago". Mở lại tab Code đúng là bản mới.
+3. Gộp `work/backend-claude` (`790b4c9`) vào main, cập nhật lại `BUILD`.
+
+**Đã kiểm tra trên production**
+- Đủ 6 hàm mới (`vle_ai_claim`, `vle_ai_release`, `vle_ai_quota`, `vle_is_pilot`, `vle_admin_pilot`, `vle_admin_pilot_list`). Cột `vle_assessments.input_hash` đã có.
+- 0 bảng `public.vle_*` chưa bật RLS. `anon` và `authenticated` đều không gọi được `vle_ai_claim`; `anon` không đọc được schema `vle_backup`.
+- Bảng sao lưu tạo xong (lúc chạy chưa có lượt làm bài nào, nên 0 dòng). Admin vẫn là 1 tài khoản.
+
+**Chưa kiểm tra**
+- Chưa thử với 2 tài khoản thật: chấm Viết/Nói, bấm chấm 2 lần (lần 2 phải lấy kết quả cũ), hạn mức 20 lượt/ngày.
+- Sau khi Cloudflare deploy xong main, cần mở trang chính kiểm tra số BUILD mới.
+
 ### 19/12/2026 – 22:30 · Ghép main mới (PR #2) + làm DX-23 theo đặc tả của Antigravity (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
 
 **Đã làm**
