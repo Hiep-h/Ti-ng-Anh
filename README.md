@@ -48,6 +48,18 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 21:45 · Sửa lưu ý `rescored` + xem trước xung đột với nhánh `work/frontend-anti` (nhánh `work/backend-claude`, CHƯA gộp main)
+- **Đã sửa:** `vle_save_ai_assessment` trả `'rescored', had_any`; trước đó lần chấm đầu của bài pilot/mock bị báo nhầm là chấm lại. Có thêm kiểm thử SQL `first pilot assessment reports rescored=false`.
+- **Xem trước gộp với `work/frontend-anti`** (PR #2 của Antigravity, DX-23, commit `29b23b4`), làm thử trên bản tạm, **chưa commit, chưa đẩy**:
+  - Xung đột ở 3 chỗ trong `index.html` và 1 chỗ trong README.md.
+  - `show()`: giữ `stopMedia()` của Antigravity ở đầu hàm, giữ dòng `DR.leave()` của Claude, bỏ dòng `vleStopTimer` vì `stopMedia` đã gọi.
+  - Nút chuyển tab Nghe chép/Nói nhại: gọi cả `DR.leave()` và `stopMedia()`.
+  - `drDict` / `drShadow`: giữ logic mới của Claude (chấm theo số lỗi, `drPlay` có file audio, bắt buộc ghi âm, không ghi điểm 100); `leave` gọi `stopMedia()`; lấy thông báo "micro bị từ chối" (`NotAllowedError`) của Antigravity.
+  - README: giữ mục của cả hai bên.
+  - Phần sửa mobile, a11y, `dictPopup`, menu "Thêm", `vleSpeakRoom` của Antigravity tự gộp, không xung đột.
+  - **Kết quả trên bản gộp thử:** không lỗi cú pháp; mở thẳng 7 trang không lỗi; Playwright Ngân hàng đề và học liệu đều qua. Chưa chạy `tests/e2e/run_qa.py` của Antigravity.
+- **Đề xuất thứ tự gộp:** `work/backend-claude` vào main trước, rồi `work/frontend-anti` vào main theo cách gỡ xung đột ở trên. Claude làm bước gộp khi Hiệp duyệt.
+
 ### 19/12/2026 – 21:25 · Review của Antigravity (nhánh `work/backend-claude`, đối chiếu `09c030a` và kiểm chứng bản sửa `3984c56`)
 - **Phạm vi review:** diff `main...work/backend-claude` (DX-13, DX-15, DX-16, DX-18, DX-20 và mục Nhật ký 20:30, 21:15). Chỉ đọc code, không sửa code.
 - **5 nhóm lỗi phát hiện ở `09c030a` — đã xác nhận bản vá `3984c56` xử lý đúng:**

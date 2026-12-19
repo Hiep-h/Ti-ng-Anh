@@ -206,6 +206,7 @@ reset role; set role service_role;
 select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000b', :'pw', '{"criteria":[{"name":"task_fulfillment","score":5},{"name":"organization","score":5},{"name":"vocabulary","score":5},{"name":"grammar","score":5}],"errors":[{"original":"I very happy","correction":"I am very happy","cat":"grammar"}]}', 'gemini-test', false, 'hash-pilot-0000001') as pws \gset
 reset role;
 select pg_temp.ok((select count(*) from vle_error_reviews where user_id='00000000-0000-0000-0000-00000000000b') = 0, 'review fix: pilot writing errors not added to review queue');
+select pg_temp.ok(:'pws'::jsonb->>'rescored' = 'false', 'review fix: first pilot assessment reports rescored=false');
 reset role; insert into vle_units select 'R003',2,family_id,skill,part,topic,'published',public_payload from vle_units where id='R003' and version=1;
 insert into vle_unit_private select 'R003',2,private_payload from vle_unit_private where unit_id='R003' and unit_version=1;
 set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';

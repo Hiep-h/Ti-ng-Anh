@@ -281,7 +281,7 @@ begin
     update vle_ai_claims set status = 'done', updated_at = now() where attempt_id = a.id and input_hash = p_input_hash and rubric_version = 'vle-rubric-v1-' || un.skill;
   end if;
   -- Chấm lại cùng bài không cộng lỗi lần nữa; chỉ bài practice mới vào sổ ôn (pilot/mock/diagnostic thì không)
-  if had_any or a.mode <> 'practice' then return vle_attempt_json(a.id) || jsonb_build_object('criteria', crit, 'feedback', fb, 'rescored', true); end if;
+  if had_any or a.mode <> 'practice' then return vle_attempt_json(a.id) || jsonb_build_object('criteria', crit, 'feedback', fb, 'rescored', had_any); end if;
   -- Gom lỗi tự luận theo nhóm để ôn
   insert into vle_error_reviews (user_id, unit_id, unit_version, question_id, error_tag, error_count, last_attempt_id, due_at, mastery)
   select p_user, a.unit_id, a.unit_version, un.id, un.skill || ':' || c2, count(*), a.id, now() + interval '1 day', 'new'
