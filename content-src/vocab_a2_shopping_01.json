@@ -1,0 +1,706 @@
+{
+  "id": "a2-shopping-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Money & shopping",
+  "cards": [
+    {
+      "id": "shop.n.1",
+      "w": "shop",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ʃɒp/",
+      "accent": "BrE",
+      "vi": "cửa hàng",
+      "def": "a place that sells goods",
+      "ex": "The shop closes at nine.",
+      "ex_vi": "Cửa hàng đóng lúc chín giờ.",
+      "col": [
+        "local shop",
+        "clothes shop"
+      ],
+      "fam": "shop (v)",
+      "rel": [
+        {
+          "w": "store",
+          "type": "liên quan",
+          "vi": "cửa hàng"
+        }
+      ],
+      "forms": [
+        "shops"
+      ]
+    },
+    {
+      "id": "customer.n.1",
+      "w": "customer",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkʌstəmə/",
+      "accent": "BrE",
+      "vi": "khách hàng",
+      "def": "a person who buys goods or services",
+      "ex": "The customer asked about the price.",
+      "ex_vi": "Khách hỏi về giá.",
+      "col": [
+        "regular customer",
+        "customer service"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shopkeeper",
+          "type": "liên quan",
+          "vi": "chủ cửa hàng"
+        }
+      ],
+      "forms": [
+        "customers"
+      ]
+    },
+    {
+      "id": "price.n.1",
+      "w": "price",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/praɪs/",
+      "accent": "BrE",
+      "vi": "giá",
+      "def": "the amount of money needed to buy something",
+      "ex": "What is the price of this jacket?",
+      "ex_vi": "Chiếc áo này giá bao nhiêu?",
+      "col": [
+        "low price",
+        "check the price"
+      ],
+      "fam": "price (v)",
+      "rel": [
+        {
+          "w": "cost",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "prices"
+      ]
+    },
+    {
+      "id": "cost.v.1",
+      "w": "cost",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kɒst/",
+      "accent": "BrE",
+      "vi": "có giá",
+      "def": "to have a particular price",
+      "ex": "How much does this bag cost?",
+      "ex_vi": "Chiếc túi này giá bao nhiêu?",
+      "col": [
+        "cost a lot",
+        "cost less"
+      ],
+      "fam": "cost (n)",
+      "rel": [
+        {
+          "w": "price",
+          "type": "liên quan",
+          "vi": "giá"
+        }
+      ],
+      "forms": [
+        "costs",
+        "cost",
+        "costing"
+      ]
+    },
+    {
+      "id": "cash.n.1",
+      "w": "cash",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kæʃ/",
+      "accent": "BrE",
+      "vi": "tiền mặt",
+      "def": "money in the form of coins and notes",
+      "ex": "Can I pay in cash?",
+      "ex_vi": "Tôi có thể trả bằng tiền mặt không?",
+      "col": [
+        "pay in cash",
+        "carry cash"
+      ],
+      "fam": "cash (v)",
+      "rel": [
+        {
+          "w": "card",
+          "type": "liên quan",
+          "vi": "thẻ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "coin.n.1",
+      "w": "coin",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kɔɪn/",
+      "accent": "BrE",
+      "vi": "tiền xu",
+      "def": "a small piece of metal used as money",
+      "ex": "I found a coin in my pocket.",
+      "ex_vi": "Tôi tìm thấy một đồng xu trong túi.",
+      "col": [
+        "gold coin",
+        "small coin"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "note",
+          "type": "liên quan",
+          "vi": "tờ tiền"
+        }
+      ],
+      "forms": [
+        "coins"
+      ]
+    },
+    {
+      "id": "receipt.n.1",
+      "w": "receipt",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/rɪˈsiːt/",
+      "accent": "BrE",
+      "vi": "biên nhận, hóa đơn",
+      "def": "a document showing that payment has been made",
+      "ex": "Keep the receipt in case you need to return it.",
+      "ex_vi": "Giữ hóa đơn phòng khi cần trả hàng.",
+      "col": [
+        "keep the receipt",
+        "ask for a receipt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "payment",
+          "type": "liên quan",
+          "vi": "thanh toán"
+        }
+      ],
+      "forms": [
+        "receipts"
+      ]
+    },
+    {
+      "id": "discount.n.1",
+      "w": "discount",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdɪskaʊnt/",
+      "accent": "BrE",
+      "vi": "giảm giá",
+      "def": "a reduction in the usual price",
+      "ex": "Students get a discount on tickets.",
+      "ex_vi": "Sinh viên được giảm giá vé.",
+      "col": [
+        "student discount",
+        "offer a discount"
+      ],
+      "fam": "discount (v)",
+      "rel": [
+        {
+          "w": "sale",
+          "type": "liên quan",
+          "vi": "đợt giảm giá"
+        }
+      ],
+      "forms": [
+        "discounts"
+      ]
+    },
+    {
+      "id": "sale.n.1",
+      "w": "sale",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/seɪl/",
+      "accent": "BrE",
+      "vi": "đợt bán giảm giá",
+      "def": "an occasion when goods are sold at reduced prices",
+      "ex": "The shop is having a summer sale.",
+      "ex_vi": "Cửa hàng đang có đợt giảm giá mùa hè.",
+      "col": [
+        "summer sale",
+        "in the sale"
+      ],
+      "fam": "sell (v)",
+      "rel": [
+        {
+          "w": "discount",
+          "type": "liên quan",
+          "vi": "giảm giá"
+        }
+      ],
+      "forms": [
+        "sales"
+      ]
+    },
+    {
+      "id": "cheap.adj.1",
+      "w": "cheap",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/tʃiːp/",
+      "accent": "BrE",
+      "vi": "rẻ",
+      "def": "costing little money",
+      "ex": "This bag is cheap but useful.",
+      "ex_vi": "Chiếc túi này rẻ nhưng hữu ích.",
+      "col": [
+        "cheap tickets",
+        "cheap clothes"
+      ],
+      "fam": "cheaply (adv)",
+      "rel": [
+        {
+          "w": "expensive",
+          "type": "liên quan",
+          "vi": "đắt"
+        }
+      ],
+      "forms": [
+        "cheaper",
+        "cheapest"
+      ]
+    },
+    {
+      "id": "expensive.adj.1",
+      "w": "expensive",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ɪkˈspensɪv/",
+      "accent": "BrE",
+      "vi": "đắt",
+      "def": "costing a lot of money",
+      "ex": "The shoes are too expensive for me.",
+      "ex_vi": "Đôi giày quá đắt đối với tôi.",
+      "col": [
+        "expensive item",
+        "too expensive"
+      ],
+      "fam": "expense (n)",
+      "rel": [
+        {
+          "w": "cheap",
+          "type": "liên quan",
+          "vi": "rẻ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "size.n.1",
+      "w": "size",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/saɪz/",
+      "accent": "BrE",
+      "vi": "cỡ, kích thước",
+      "def": "how large or small something is",
+      "ex": "Do you have this in a larger size?",
+      "ex_vi": "Bạn có mẫu này cỡ lớn hơn không?",
+      "col": [
+        "shoe size",
+        "right size"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "measurement",
+          "type": "liên quan",
+          "vi": "phép đo"
+        }
+      ],
+      "forms": [
+        "sizes"
+      ]
+    },
+    {
+      "id": "fit.v.1",
+      "w": "fit",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/fɪt/",
+      "accent": "BrE",
+      "vi": "vừa vặn",
+      "def": "to be the right size or shape for someone or something",
+      "ex": "These trousers fit me well.",
+      "ex_vi": "Chiếc quần này vừa với tôi.",
+      "col": [
+        "fit perfectly",
+        "fit well"
+      ],
+      "fam": "fit (adj)",
+      "rel": [
+        {
+          "w": "size",
+          "type": "liên quan",
+          "vi": "cỡ"
+        }
+      ],
+      "forms": [
+        "fits",
+        "fitted",
+        "fitting",
+        "fit"
+      ]
+    },
+    {
+      "id": "try-on.v.1",
+      "w": "try on",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/traɪ ɒn/",
+      "accent": "BrE",
+      "vi": "mặc thử",
+      "def": "to put clothing on to check how it looks or fits",
+      "ex": "Can I try on this shirt?",
+      "ex_vi": "Tôi có thể thử chiếc áo này không?",
+      "col": [
+        "try on shoes",
+        "try on a jacket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fit",
+          "type": "liên quan",
+          "vi": "vừa vặn"
+        }
+      ],
+      "forms": [
+        "tries on",
+        "tried on",
+        "trying on"
+      ]
+    },
+    {
+      "id": "order.v.1",
+      "w": "order",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈɔːdə/",
+      "accent": "BrE",
+      "vi": "đặt hàng, gọi món",
+      "def": "to ask for goods or food to be supplied",
+      "ex": "I ordered the book online.",
+      "ex_vi": "Tôi đặt cuốn sách trực tuyến.",
+      "col": [
+        "order online",
+        "order food"
+      ],
+      "fam": "order (n)",
+      "rel": [
+        {
+          "w": "delivery",
+          "type": "liên quan",
+          "vi": "giao hàng"
+        }
+      ],
+      "forms": [
+        "orders",
+        "ordered",
+        "ordering"
+      ]
+    },
+    {
+      "id": "delivery.n.1",
+      "w": "delivery",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈlɪvəri/",
+      "accent": "BrE",
+      "vi": "giao hàng",
+      "def": "the act of taking goods to the person who ordered them",
+      "ex": "The delivery will arrive tomorrow.",
+      "ex_vi": "Đơn giao sẽ đến ngày mai.",
+      "col": [
+        "free delivery",
+        "home delivery"
+      ],
+      "fam": "deliver (v)",
+      "rel": [
+        {
+          "w": "order",
+          "type": "liên quan",
+          "vi": "đơn hàng"
+        }
+      ],
+      "forms": [
+        "deliveries"
+      ]
+    },
+    {
+      "id": "refund.n.1",
+      "w": "refund",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈriːfʌnd/",
+      "accent": "BrE",
+      "vi": "tiền hoàn lại",
+      "def": "money returned after a purchase or payment",
+      "ex": "The shop gave me a refund.",
+      "ex_vi": "Cửa hàng hoàn tiền cho tôi.",
+      "col": [
+        "get a refund",
+        "full refund"
+      ],
+      "fam": "refund (v)",
+      "rel": [
+        {
+          "w": "return",
+          "type": "liên quan",
+          "vi": "trả hàng"
+        }
+      ],
+      "forms": [
+        "refunds"
+      ]
+    },
+    {
+      "id": "exchange.v.1",
+      "w": "exchange",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "accent": "BrE",
+      "vi": "đổi hàng",
+      "def": "to give something and receive another item in return",
+      "ex": "Can I exchange this jacket for a smaller one?",
+      "ex_vi": "Tôi có thể đổi áo này lấy cỡ nhỏ hơn không?",
+      "col": [
+        "exchange an item",
+        "exchange clothes"
+      ],
+      "fam": "exchange (n)",
+      "rel": [
+        {
+          "w": "refund",
+          "type": "liên quan",
+          "vi": "hoàn tiền"
+        }
+      ],
+      "forms": [
+        "exchanges",
+        "exchanged",
+        "exchanging"
+      ]
+    },
+    {
+      "id": "wallet.n.1",
+      "w": "wallet",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈwɒlɪt/",
+      "accent": "BrE",
+      "vi": "ví tiền",
+      "def": "a small folding case for carrying money and cards",
+      "ex": "My wallet is in my bag.",
+      "ex_vi": "Ví ở trong túi của tôi.",
+      "col": [
+        "leather wallet",
+        "lose your wallet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "purse",
+          "type": "liên quan",
+          "vi": "ví"
+        }
+      ],
+      "forms": [
+        "wallets"
+      ]
+    },
+    {
+      "id": "basket.n.1",
+      "w": "basket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbɑːskɪt/",
+      "accent": "BrE",
+      "vi": "giỏ",
+      "def": "a container used for carrying things",
+      "ex": "I put the fruit in my shopping basket.",
+      "ex_vi": "Tôi đặt trái cây vào giỏ mua hàng.",
+      "col": [
+        "shopping basket",
+        "basket of fruit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trolley",
+          "type": "liên quan",
+          "vi": "xe đẩy"
+        }
+      ],
+      "forms": [
+        "baskets"
+      ]
+    },
+    {
+      "id": "market.n.1",
+      "w": "market",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmɑːkɪt/",
+      "accent": "BrE",
+      "vi": "chợ",
+      "def": "a place where people buy and sell goods",
+      "ex": "We go to the market on Sundays.",
+      "ex_vi": "Chúng tôi đi chợ vào Chủ nhật.",
+      "col": [
+        "local market",
+        "street market"
+      ],
+      "fam": "market (v)",
+      "rel": [
+        {
+          "w": "shop",
+          "type": "liên quan",
+          "vi": "cửa hàng"
+        }
+      ],
+      "forms": [
+        "markets"
+      ]
+    },
+    {
+      "id": "sell.v.1",
+      "w": "sell",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/sel/",
+      "accent": "BrE",
+      "vi": "bán",
+      "def": "to give something to someone in return for money",
+      "ex": "They sell fresh flowers here.",
+      "ex_vi": "Họ bán hoa tươi ở đây.",
+      "col": [
+        "sell goods",
+        "sell online"
+      ],
+      "fam": "seller (n) – sale (n)",
+      "rel": [
+        {
+          "w": "buy",
+          "type": "liên quan",
+          "vi": "mua"
+        }
+      ],
+      "forms": [
+        "sells",
+        "sold",
+        "selling"
+      ]
+    },
+    {
+      "id": "buy.v.1",
+      "w": "buy",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/baɪ/",
+      "accent": "BrE",
+      "vi": "mua",
+      "def": "to obtain something by paying money",
+      "ex": "I need to buy a new pen.",
+      "ex_vi": "Tôi cần mua một cây bút mới.",
+      "col": [
+        "buy a ticket",
+        "buy groceries"
+      ],
+      "fam": "buyer (n)",
+      "rel": [
+        {
+          "w": "sell",
+          "type": "liên quan",
+          "vi": "bán"
+        }
+      ],
+      "forms": [
+        "buys",
+        "bought",
+        "buying"
+      ]
+    },
+    {
+      "id": "pay.v.1",
+      "w": "pay",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/peɪ/",
+      "accent": "BrE",
+      "vi": "trả tiền",
+      "def": "to give money in exchange for something",
+      "ex": "I will pay by card.",
+      "ex_vi": "Tôi sẽ trả bằng thẻ.",
+      "col": [
+        "pay by card",
+        "pay in cash"
+      ],
+      "fam": "payment (n)",
+      "rel": [
+        {
+          "w": "cost",
+          "type": "liên quan",
+          "vi": "giá"
+        }
+      ],
+      "forms": [
+        "pays",
+        "paid",
+        "paying"
+      ]
+    },
+    {
+      "id": "save.v.1",
+      "w": "save",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/seɪv/",
+      "accent": "BrE",
+      "vi": "tiết kiệm",
+      "def": "to keep money for future use rather than spending it",
+      "ex": "I save some money each month.",
+      "ex_vi": "Tôi tiết kiệm một ít tiền mỗi tháng.",
+      "col": [
+        "save money",
+        "save for a trip"
+      ],
+      "fam": "savings (n)",
+      "rel": [
+        {
+          "w": "spend",
+          "type": "liên quan",
+          "vi": "tiêu"
+        }
+      ],
+      "forms": [
+        "saves",
+        "saved",
+        "saving"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

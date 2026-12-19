@@ -1,0 +1,397 @@
+{
+  "id": "b2-problem-solving-07",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "anticipate.v.1",
+      "w": "anticipate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ænˈtɪsɪpeɪt/",
+      "accent": "BrE",
+      "vi": "dự đoán trước",
+      "def": "to expect or prepare for something before it happens",
+      "ex": "We anticipate higher demand during the holiday period.",
+      "ex_vi": "Chúng tôi dự đoán nhu cầu cao hơn trong kỳ nghỉ.",
+      "col": [
+        "anticipate demand",
+        "anticipate difficulties"
+      ],
+      "fam": "anticipation (n)",
+      "rel": [
+        {
+          "w": "expect",
+          "type": "liên quan",
+          "vi": "mong đợi"
+        }
+      ],
+      "forms": [
+        "anticipates",
+        "anticipated",
+        "anticipating"
+      ]
+    },
+    {
+      "id": "address.v.1",
+      "w": "address",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈdres/",
+      "accent": "BrE",
+      "vi": "xử lý, giải quyết",
+      "def": "to take action to deal with a problem",
+      "ex": "We need to address the complaints before launching the update.",
+      "ex_vi": "Chúng ta cần giải quyết khiếu nại trước khi phát hành bản cập nhật.",
+      "col": [
+        "address an issue",
+        "address concerns"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "resolve",
+          "type": "liên quan",
+          "vi": "giải quyết"
+        }
+      ],
+      "forms": [
+        "addresses",
+        "addressed",
+        "addressing"
+      ]
+    },
+    {
+      "id": "alleviate.v.1",
+      "w": "alleviate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈliːvieɪt/",
+      "accent": "BrE",
+      "vi": "giảm bớt",
+      "def": "to make a problem or difficulty less severe",
+      "ex": "Extra staff will alleviate pressure on the support team.",
+      "ex_vi": "Thêm nhân viên sẽ giảm áp lực cho nhóm hỗ trợ.",
+      "col": [
+        "alleviate pressure",
+        "alleviate a problem"
+      ],
+      "fam": "alleviation (n)",
+      "rel": [
+        {
+          "w": "ease",
+          "type": "liên quan",
+          "vi": "giảm"
+        }
+      ],
+      "forms": [
+        "alleviates",
+        "alleviated",
+        "alleviating"
+      ]
+    },
+    {
+      "id": "avert.v.1",
+      "w": "avert",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈvɜːt/",
+      "accent": "BrE",
+      "vi": "ngăn chặn",
+      "def": "to prevent something bad from happening",
+      "ex": "Early action helped avert a lengthy delay.",
+      "ex_vi": "Hành động sớm giúp tránh chậm trễ kéo dài.",
+      "col": [
+        "avert a crisis",
+        "avert a disruption"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "prevent",
+          "type": "liên quan",
+          "vi": "ngăn"
+        }
+      ],
+      "forms": [
+        "averts",
+        "averted",
+        "averting"
+      ]
+    },
+    {
+      "id": "eliminate.v.1",
+      "w": "eliminate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪˈlɪmɪneɪt/",
+      "accent": "BrE",
+      "vi": "loại bỏ",
+      "def": "to remove something completely",
+      "ex": "The new procedure aims to eliminate unnecessary steps.",
+      "ex_vi": "Quy trình mới nhằm loại bỏ bước không cần thiết.",
+      "col": [
+        "eliminate errors",
+        "eliminate waste"
+      ],
+      "fam": "elimination (n)",
+      "rel": [
+        {
+          "w": "remove",
+          "type": "liên quan",
+          "vi": "loại bỏ"
+        }
+      ],
+      "forms": [
+        "eliminates",
+        "eliminated",
+        "eliminating"
+      ]
+    },
+    {
+      "id": "enhance.v.1",
+      "w": "enhance",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪnˈhɑːns/",
+      "accent": "BrE",
+      "vi": "nâng cao",
+      "def": "to improve the quality or value of something",
+      "ex": "The new lighting will enhance the customer experience.",
+      "ex_vi": "Ánh sáng mới sẽ nâng cao trải nghiệm khách hàng.",
+      "col": [
+        "enhance efficiency",
+        "enhance quality"
+      ],
+      "fam": "enhancement (n)",
+      "rel": [
+        {
+          "w": "improve",
+          "type": "liên quan",
+          "vi": "cải thiện"
+        }
+      ],
+      "forms": [
+        "enhances",
+        "enhanced",
+        "enhancing"
+      ]
+    },
+    {
+      "id": "optimise.v.1",
+      "w": "optimise",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɒptɪmaɪz/",
+      "accent": "BrE",
+      "vi": "tối ưu hóa",
+      "def": "to make something as effective or useful as possible",
+      "ex": "We plan to optimise the delivery routes.",
+      "ex_vi": "Chúng tôi định tối ưu các tuyến giao hàng.",
+      "col": [
+        "optimise performance",
+        "optimise resources"
+      ],
+      "fam": "optimisation (n)",
+      "rel": [
+        {
+          "w": "improve",
+          "type": "liên quan",
+          "vi": "cải thiện"
+        }
+      ],
+      "forms": [
+        "optimises",
+        "optimised",
+        "optimising",
+        "optimize",
+        "optimizes",
+        "optimized",
+        "optimizing"
+      ]
+    },
+    {
+      "id": "restructure.v.1",
+      "w": "restructure",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌriːˈstrʌktʃə/",
+      "accent": "BrE",
+      "vi": "tái cấu trúc",
+      "def": "to change the organisation of something",
+      "ex": "The company will restructure its customer service division.",
+      "ex_vi": "Công ty sẽ tái cấu trúc bộ phận chăm sóc khách hàng.",
+      "col": [
+        "restructure a department",
+        "restructure operations"
+      ],
+      "fam": "restructuring (n)",
+      "rel": [
+        {
+          "w": "reorganise",
+          "type": "liên quan",
+          "vi": "tổ chức lại"
+        }
+      ],
+      "forms": [
+        "restructures",
+        "restructured",
+        "restructuring"
+      ]
+    },
+    {
+      "id": "simplify.v.1",
+      "w": "simplify",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈsɪmplɪfaɪ/",
+      "accent": "BrE",
+      "vi": "đơn giản hóa",
+      "def": "to make something easier to understand or do",
+      "ex": "The update will simplify the registration process.",
+      "ex_vi": "Bản cập nhật sẽ đơn giản hóa quy trình đăng ký.",
+      "col": [
+        "simplify procedures",
+        "simplify instructions"
+      ],
+      "fam": "simplification (n)",
+      "rel": [
+        {
+          "w": "streamline",
+          "type": "liên quan",
+          "vi": "tinh gọn"
+        }
+      ],
+      "forms": [
+        "simplifies",
+        "simplified",
+        "simplifying"
+      ]
+    },
+    {
+      "id": "safeguard.v.1",
+      "w": "safeguard",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈseɪfɡɑːd/",
+      "accent": "BrE",
+      "vi": "bảo vệ",
+      "def": "to protect something against harm or loss",
+      "ex": "The company introduced measures to safeguard customer data.",
+      "ex_vi": "Công ty đưa ra biện pháp bảo vệ dữ liệu khách hàng.",
+      "col": [
+        "safeguard data",
+        "safeguard interests"
+      ],
+      "fam": "safeguard (n)",
+      "rel": [
+        {
+          "w": "protect",
+          "type": "liên quan",
+          "vi": "bảo vệ"
+        }
+      ],
+      "forms": [
+        "safeguards",
+        "safeguarded",
+        "safeguarding"
+      ]
+    },
+    {
+      "id": "oversee.v.1",
+      "w": "oversee",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌəʊvəˈsiː/",
+      "accent": "BrE",
+      "vi": "giám sát quản lý",
+      "def": "to supervise an activity and ensure it is done properly",
+      "ex": "The supervisor will oversee the installation.",
+      "ex_vi": "Quản lý sẽ giám sát việc lắp đặt.",
+      "col": [
+        "oversee a project",
+        "oversee operations"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "supervise",
+          "type": "liên quan",
+          "vi": "giám sát"
+        }
+      ],
+      "forms": [
+        "oversees",
+        "oversaw",
+        "overseen",
+        "overseeing"
+      ]
+    },
+    {
+      "id": "coordinate.v.1",
+      "w": "coordinate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kəʊˈɔːdɪneɪt/",
+      "accent": "BrE",
+      "vi": "điều phối",
+      "def": "to organise people or activities so they work together",
+      "ex": "Mia will coordinate travel arrangements for the speakers.",
+      "ex_vi": "Mia sẽ điều phối việc đi lại của các diễn giả.",
+      "col": [
+        "coordinate activities",
+        "coordinate a project"
+      ],
+      "fam": "coordination (n)",
+      "rel": [
+        {
+          "w": "organise",
+          "type": "liên quan",
+          "vi": "tổ chức"
+        }
+      ],
+      "forms": [
+        "coordinates",
+        "coordinated",
+        "coordinating"
+      ]
+    },
+    {
+      "id": "suspend.v.1",
+      "w": "suspend",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/səˈspend/",
+      "accent": "BrE",
+      "vi": "tạm đình chỉ",
+      "def": "to stop an activity for a period of time",
+      "ex": "The company decided to suspend deliveries during the storm.",
+      "ex_vi": "Công ty quyết định tạm dừng giao hàng trong bão.",
+      "col": [
+        "suspend a service",
+        "suspend operations"
+      ],
+      "fam": "suspension (n)",
+      "rel": [
+        {
+          "w": "pause",
+          "type": "liên quan",
+          "vi": "tạm dừng"
+        }
+      ],
+      "forms": [
+        "suspends",
+        "suspended",
+        "suspending"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

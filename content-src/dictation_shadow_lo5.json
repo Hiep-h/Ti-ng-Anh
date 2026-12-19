@@ -1,0 +1,1618 @@
+{
+  "dictation": [
+    {
+      "id": "dc-a2-lo5-01",
+      "level": "A2",
+      "topic": "Work & careers",
+      "title": "Visitor badge",
+      "segments": [
+        "Please sign your name at the desk.",
+        "A visitor badge is ready for you.",
+        "Keep the badge on during your visit.",
+        "Return it before you leave the building."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "badge",
+          "vi": "thẻ ra vào"
+        },
+        {
+          "w": "return",
+          "vi": "trả lại"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo5-02",
+      "level": "A2",
+      "topic": "Money & shopping",
+      "title": "Returning a jacket",
+      "segments": [
+        "I bought this jacket on Saturday.",
+        "It is a little too small for me.",
+        "I still have the receipt in my bag.",
+        "Can I exchange it for a larger size?"
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "receipt",
+          "vi": "biên lai"
+        },
+        {
+          "w": "exchange",
+          "vi": "đổi hàng"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo5-03",
+      "level": "A2",
+      "topic": "Travel & tourism",
+      "title": "Bus stop notice",
+      "segments": [
+        "The bus stop has moved to the next street.",
+        "Please follow the blue signs.",
+        "The first bus leaves at seven in the morning.",
+        "You can buy a ticket on the bus."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "bus stop",
+          "vi": "điểm dừng xe buýt"
+        },
+        {
+          "w": "follow",
+          "vi": "đi theo"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo5-04",
+      "level": "A2",
+      "topic": "Work & careers",
+      "title": "A new meeting time",
+      "segments": [
+        "Our team meeting is now at three.",
+        "It is in the small room upstairs.",
+        "Please bring your notebook and a pen.",
+        "See you all after lunch."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "upstairs",
+          "vi": "tầng trên"
+        },
+        {
+          "w": "notebook",
+          "vi": "sổ ghi chép"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo5-05",
+      "level": "A2",
+      "topic": "Food & cooking",
+      "title": "Café order",
+      "segments": [
+        "Your sandwich and soup are ready.",
+        "Please collect them at the counter.",
+        "You can choose a free fruit juice today.",
+        "Enjoy your lunch and thank you for coming."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "counter",
+          "vi": "quầy"
+        },
+        {
+          "w": "collect",
+          "vi": "nhận"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-01",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Agenda change",
+      "segments": [
+        "The budget discussion has been moved to the end of the meeting.",
+        "We will start with a short update from the sales team.",
+        "Please read the revised agenda before arriving.",
+        "The meeting should finish by half past eleven."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "revised",
+          "vi": "đã sửa"
+        },
+        {
+          "w": "agenda",
+          "vi": "chương trình nghị sự"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-02",
+      "level": "B1",
+      "topic": "Business & economy",
+      "title": "Delivery delay",
+      "segments": [
+        "The courier has reported a delay on the main road.",
+        "Your shipment is expected to arrive tomorrow morning instead.",
+        "There is no additional charge for the new delivery time.",
+        "Please contact us if you need to change the address."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "shipment",
+          "vi": "lô hàng"
+        },
+        {
+          "w": "additional charge",
+          "vi": "phí bổ sung"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-03",
+      "level": "B1",
+      "topic": "Money & shopping",
+      "title": "Wrong payment",
+      "segments": [
+        "The payment on your account appears to be higher than the invoice amount.",
+        "We are checking the records with our finance team.",
+        "Please do not make another payment until we contact you.",
+        "We expect to resolve the problem within two working days."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "invoice",
+          "vi": "hóa đơn"
+        },
+        {
+          "w": "resolve",
+          "vi": "giải quyết"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-04",
+      "level": "B1",
+      "topic": "Travel & tourism",
+      "title": "Hotel confirmation",
+      "segments": [
+        "Your room reservation has been confirmed for two nights.",
+        "Breakfast is included in the price of your stay.",
+        "The reception desk is open throughout the night.",
+        "If your arrival time changes, please inform the hotel in advance."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "reservation",
+          "vi": "đặt chỗ"
+        },
+        {
+          "w": "in advance",
+          "vi": "trước"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-05",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Workshop registration",
+      "segments": [
+        "Registration for the workshop closes at noon on Friday.",
+        "Participants should bring a laptop with the latest software installed.",
+        "Lunch will be provided in the training room.",
+        "Please let us know if you have any special dietary requirements."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "registration",
+          "vi": "đăng ký"
+        },
+        {
+          "w": "dietary requirements",
+          "vi": "yêu cầu ăn uống"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-06",
+      "level": "B1",
+      "topic": "Technology & the internet",
+      "title": "System downtime",
+      "segments": [
+        "The online booking system will be unavailable on Sunday morning.",
+        "Our technicians are installing several important security updates.",
+        "Any reservations made earlier will remain in the system.",
+        "Normal service should resume by eleven in the morning."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "unavailable",
+          "vi": "không sử dụng được"
+        },
+        {
+          "w": "resume",
+          "vi": "hoạt động trở lại"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-07",
+      "level": "B1",
+      "topic": "Housing & cities",
+      "title": "Building repair",
+      "segments": [
+        "The lift near the main entrance is currently out of service.",
+        "A technician will inspect it this afternoon.",
+        "Visitors can use the lift at the other end of the corridor.",
+        "We will post another notice when the repairs are complete."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "out of service",
+          "vi": "ngừng hoạt động"
+        },
+        {
+          "w": "corridor",
+          "vi": "hành lang"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-08",
+      "level": "B1",
+      "topic": "Business & economy",
+      "title": "Stock availability",
+      "segments": [
+        "The blue model is temporarily unavailable from our supplier.",
+        "We have ordered more units, which should arrive next week.",
+        "The white model is still in stock at the same price.",
+        "Please let us know if you would prefer to change your order."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "supplier",
+          "vi": "nhà cung cấp"
+        },
+        {
+          "w": "in stock",
+          "vi": "có hàng"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-09",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Job interview",
+      "segments": [
+        "Thank you for applying for the position of office assistant.",
+        "We would like to invite you to an interview next Thursday.",
+        "Please bring a copy of your CV and two references.",
+        "Confirm your availability by replying to this email."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "reference",
+          "vi": "người giới thiệu hoặc thư giới thiệu"
+        },
+        {
+          "w": "availability",
+          "vi": "khả năng có mặt"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo5-10",
+      "level": "B1",
+      "topic": "Communication & language",
+      "title": "Customer feedback",
+      "segments": [
+        "We are collecting feedback about our new telephone booking service.",
+        "The survey should take less than five minutes to complete.",
+        "You can choose not to provide your name.",
+        "Your comments will help us make the service easier to use."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "feedback",
+          "vi": "phản hồi"
+        },
+        {
+          "w": "survey",
+          "vi": "khảo sát"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-01",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Procurement review",
+      "segments": [
+        "The procurement team has received quotations from three potential suppliers.",
+        "Although the lowest price is attractive, delivery reliability remains a major consideration.",
+        "Each proposal will be evaluated against the same set of criteria.",
+        "The final recommendation will be presented to management next Wednesday."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "quotation",
+          "vi": "báo giá"
+        },
+        {
+          "w": "criteria",
+          "vi": "tiêu chí"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-02",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Expense reimbursement",
+      "segments": [
+        "Employees must submit all travel receipts through the online reimbursement system.",
+        "Claims submitted after the monthly deadline will be processed during the following payment cycle.",
+        "Any expense not covered by the policy requires prior written approval.",
+        "Please retain copies of all supporting documents until payment has been confirmed."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "reimbursement",
+          "vi": "hoàn trả chi phí"
+        },
+        {
+          "w": "prior approval",
+          "vi": "phê duyệt trước"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-03",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Contingency planning",
+      "segments": [
+        "The provisional schedule depends on the availability of specialist contractors.",
+        "We have developed a contingency plan in case the installation is delayed.",
+        "Alternative arrangements will be communicated to all affected departments in advance.",
+        "No equipment should be relocated until the safety inspection has been completed."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "provisional",
+          "vi": "tạm định"
+        },
+        {
+          "w": "contingency plan",
+          "vi": "phương án dự phòng"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-04",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Inventory discrepancy",
+      "segments": [
+        "A discrepancy was identified between the inventory records and the physical stock count.",
+        "The warehouse supervisor is investigating whether the difference resulted from a recording error.",
+        "No further adjustments should be made until the cause has been established.",
+        "A summary of the findings will be circulated by the end of the week."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "discrepancy",
+          "vi": "sai lệch"
+        },
+        {
+          "w": "adjustment",
+          "vi": "điều chỉnh"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-05",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Performance review",
+      "segments": [
+        "The annual review will focus on both individual achievements and future development needs.",
+        "Employees are encouraged to provide specific examples of their contributions throughout the year.",
+        "Managers will discuss realistic objectives for the next review period.",
+        "The completed documents will be stored securely by the human resources department."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "contribution",
+          "vi": "đóng góp"
+        },
+        {
+          "w": "objective",
+          "vi": "mục tiêu"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-06",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Warranty conditions",
+      "segments": [
+        "The warranty covers manufacturing defects but excludes damage caused by incorrect installation.",
+        "Customers requesting a replacement must provide proof of purchase and the product serial number.",
+        "Our technical team will assess the reported fault before authorising a repair.",
+        "If the product cannot be repaired, we will discuss suitable alternatives with the customer."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "defect",
+          "vi": "lỗi sản xuất"
+        },
+        {
+          "w": "authorise",
+          "vi": "cho phép chính thức"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-07",
+      "level": "B2",
+      "topic": "Technology & the internet",
+      "title": "Data migration",
+      "segments": [
+        "The migration will be carried out in stages to minimise disruption to daily operations.",
+        "Before the transfer begins, all important files must be backed up securely.",
+        "Staff will receive instructions on how to access the new platform.",
+        "Any unexpected issues should be reported through the designated support channel."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "migration",
+          "vi": "chuyển dữ liệu"
+        },
+        {
+          "w": "designated",
+          "vi": "được chỉ định"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-08",
+      "level": "B2",
+      "topic": "Communication & language",
+      "title": "Policy announcement",
+      "segments": [
+        "Following a consultation with staff, the company has revised its remote working policy.",
+        "The updated guidelines specify which duties can be performed away from the office.",
+        "Requests for exceptions will be assessed on an individual basis.",
+        "The policy will be reviewed after an initial six-month trial."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "consultation",
+          "vi": "tham vấn"
+        },
+        {
+          "w": "exception",
+          "vi": "ngoại lệ"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-09",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Marketing report",
+      "segments": [
+        "The campaign generated considerable interest but resulted in fewer purchases than anticipated.",
+        "The marketing team will analyse customer behaviour to identify potential barriers.",
+        "A revised strategy will focus on clearer product information and a simpler checkout process.",
+        "Results will be monitored over the next quarter to assess the effectiveness of these changes."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "anticipated",
+          "vi": "dự đoán"
+        },
+        {
+          "w": "checkout",
+          "vi": "thanh toán"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo5-10",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Conference arrangements",
+      "segments": [
+        "Due to an unexpected increase in registrations, the conference has been relocated to a larger venue.",
+        "Participants will receive revised travel directions and an updated timetable by email.",
+        "The original programme will remain unchanged except for the closing session.",
+        "Those requiring assistance with accommodation should contact the organising committee directly."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "relocate",
+          "vi": "chuyển địa điểm"
+        },
+        {
+          "w": "organising committee",
+          "vi": "ban tổ chức"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    }
+  ],
+  "shadowing": [
+    {
+      "id": "sh-a2-lo5-01",
+      "level": "A2",
+      "topic": "Work & careers",
+      "title": "Visitor badge — practice",
+      "segments": [
+        {
+          "text": "We welcome visitors at the front desk.",
+          "stress": [
+            "visitors",
+            "front desk"
+          ]
+        },
+        {
+          "text": "Please show your ID and write your name.",
+          "stress": [
+            "ID",
+            "name"
+          ]
+        },
+        {
+          "text": "Then you can collect a badge and wait for your host.",
+          "stress": [
+            "collect",
+            "host"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn vào danh từ chỉ vật và nơi.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo5-02",
+      "level": "A2",
+      "topic": "Money & shopping",
+      "title": "Returning a jacket — practice",
+      "segments": [
+        {
+          "text": "I would like to return these trousers.",
+          "stress": [
+            "return",
+            "trousers"
+          ]
+        },
+        {
+          "text": "They are too long and I have not worn them.",
+          "stress": [
+            "too long",
+            "worn"
+          ]
+        },
+        {
+          "text": "Could you show me another size, please?",
+          "stress": [
+            "another size"
+          ]
+        }
+      ],
+      "tip_vi": "Lên giọng nhẹ ở câu hỏi lịch sự.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo5-03",
+      "level": "A2",
+      "topic": "Travel & tourism",
+      "title": "Bus stop notice — practice",
+      "segments": [
+        {
+          "text": "The station is closed this weekend.",
+          "stress": [
+            "station",
+            "closed"
+          ]
+        },
+        {
+          "text": "Please take the bus from the main entrance.",
+          "stress": [
+            "bus",
+            "main entrance"
+          ]
+        },
+        {
+          "text": "The journey takes about twenty minutes in normal traffic.",
+          "stress": [
+            "twenty minutes"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn giờ và địa điểm.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo5-04",
+      "level": "A2",
+      "topic": "Work & careers",
+      "title": "A new meeting time — practice",
+      "segments": [
+        {
+          "text": "Our training session starts at ten.",
+          "stress": [
+            "training session",
+            "ten"
+          ]
+        },
+        {
+          "text": "Please arrive five minutes early.",
+          "stress": [
+            "five minutes",
+            "early"
+          ]
+        },
+        {
+          "text": "You can leave your bag beside the door and sit anywhere in the room.",
+          "stress": [
+            "bag",
+            "door"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn giờ bắt đầu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo5-05",
+      "level": "A2",
+      "topic": "Food & cooking",
+      "title": "Café order — practice",
+      "segments": [
+        {
+          "text": "Good afternoon and welcome to our café.",
+          "stress": [
+            "afternoon",
+            "café"
+          ]
+        },
+        {
+          "text": "Today's special is chicken soup with bread.",
+          "stress": [
+            "special",
+            "chicken soup"
+          ]
+        },
+        {
+          "text": "Please pay at the counter before you take a seat.",
+          "stress": [
+            "pay",
+            "counter"
+          ]
+        }
+      ],
+      "tip_vi": "Luyện nối phụ âm cuối với nguyên âm đầu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-01",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Agenda change — practice",
+      "segments": [
+        {
+          "text": "Before we begin, let me explain a small change to today's agenda.",
+          "stress": [
+            "change",
+            "agenda"
+          ]
+        },
+        {
+          "text": "The finance team needs more time to prepare its figures, so we will discuss the budget later.",
+          "stress": [
+            "finance team",
+            "budget",
+            "later"
+          ]
+        },
+        {
+          "text": "Please hold your questions until the end of each presentation.",
+          "stress": [
+            "questions",
+            "end",
+            "presentation"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau mệnh đề mở đầu; nhấn thay đổi lịch.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-02",
+      "level": "B1",
+      "topic": "Business & economy",
+      "title": "Delivery delay — practice",
+      "segments": [
+        {
+          "text": "We are writing to let you know about a delay with your order.",
+          "stress": [
+            "delay",
+            "order"
+          ]
+        },
+        {
+          "text": "The courier was unable to reach our warehouse this afternoon because of a road closure.",
+          "stress": [
+            "warehouse",
+            "road closure"
+          ]
+        },
+        {
+          "text": "Your parcel is now scheduled for delivery tomorrow, and we apologise for the inconvenience.",
+          "stress": [
+            "tomorrow",
+            "apologise"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt nhịp sau lý do; nhấn mốc mới.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-03",
+      "level": "B1",
+      "topic": "Money & shopping",
+      "title": "Wrong payment — practice",
+      "segments": [
+        {
+          "text": "Thank you for bringing this payment issue to our attention.",
+          "stress": [
+            "payment issue",
+            "attention"
+          ]
+        },
+        {
+          "text": "We have checked the original invoice and found that an extra item was added by mistake.",
+          "stress": [
+            "original invoice",
+            "extra item",
+            "mistake"
+          ]
+        },
+        {
+          "text": "The difference will be returned to your account within three working days.",
+          "stress": [
+            "difference",
+            "three working days"
+          ]
+        }
+      ],
+      "tip_vi": "Nói rõ âm cuối trong checked và added.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-04",
+      "level": "B1",
+      "topic": "Travel & tourism",
+      "title": "Hotel confirmation — practice",
+      "segments": [
+        {
+          "text": "We are pleased to confirm your reservation at our hotel.",
+          "stress": [
+            "pleased",
+            "reservation"
+          ]
+        },
+        {
+          "text": "Your room will be ready from two in the afternoon, and breakfast is served downstairs.",
+          "stress": [
+            "two",
+            "breakfast",
+            "downstairs"
+          ]
+        },
+        {
+          "text": "If you arrive before check-in, we can store your luggage at reception.",
+          "stress": [
+            "arrive",
+            "store your luggage"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn các dịch vụ chính và giờ.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-05",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Workshop registration — practice",
+      "segments": [
+        {
+          "text": "This workshop is designed for staff who regularly work with customer records.",
+          "stress": [
+            "workshop",
+            "customer records"
+          ]
+        },
+        {
+          "text": "During the morning session, you will learn how to update and search the new database.",
+          "stress": [
+            "morning session",
+            "update",
+            "search"
+          ]
+        },
+        {
+          "text": "Please register by Friday so we can prepare enough training materials for everyone.",
+          "stress": [
+            "register",
+            "Friday",
+            "training materials"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn thứ tự hoạt động và hạn đăng ký.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-06",
+      "level": "B1",
+      "topic": "Technology & the internet",
+      "title": "System downtime — practice",
+      "segments": [
+        {
+          "text": "We are carrying out routine maintenance on the customer portal this weekend.",
+          "stress": [
+            "routine maintenance",
+            "customer portal"
+          ]
+        },
+        {
+          "text": "While the system is offline, customers can still contact our support team by telephone.",
+          "stress": [
+            "offline",
+            "support team",
+            "telephone"
+          ]
+        },
+        {
+          "text": "All existing bookings will remain unchanged, so there is no need to register again.",
+          "stress": [
+            "existing bookings",
+            "unchanged"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn sự tương phản giữa hệ thống và hỗ trợ.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-07",
+      "level": "B1",
+      "topic": "Housing & cities",
+      "title": "Building repair — practice",
+      "segments": [
+        {
+          "text": "Please be aware that one of the lifts is being repaired today.",
+          "stress": [
+            "aware",
+            "lifts",
+            "repaired"
+          ]
+        },
+        {
+          "text": "Until the work is complete, anyone visiting the top floor should use the rear lift.",
+          "stress": [
+            "complete",
+            "top floor",
+            "rear lift"
+          ]
+        },
+        {
+          "text": "Signs have been placed around the entrance to help visitors find the alternative route.",
+          "stress": [
+            "signs",
+            "alternative route"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn chỉ dẫn và lựa chọn thay thế.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-08",
+      "level": "B1",
+      "topic": "Business & economy",
+      "title": "Stock availability — practice",
+      "segments": [
+        {
+          "text": "Unfortunately, the item you requested has sold out at our local branch.",
+          "stress": [
+            "unfortunately",
+            "sold out",
+            "local branch"
+          ]
+        },
+        {
+          "text": "We can order it from another store, although delivery may take a few extra days.",
+          "stress": [
+            "another store",
+            "extra days"
+          ]
+        },
+        {
+          "text": "If you would rather not wait, we can recommend a similar product at the same price.",
+          "stress": [
+            "not wait",
+            "similar product",
+            "same price"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau mệnh đề điều kiện.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-09",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Job interview — practice",
+      "segments": [
+        {
+          "text": "Thank you for taking the time to apply for the advertised position.",
+          "stress": [
+            "apply",
+            "advertised position"
+          ]
+        },
+        {
+          "text": "We have reviewed your application and would like to arrange a short interview next week.",
+          "stress": [
+            "reviewed",
+            "interview",
+            "next week"
+          ]
+        },
+        {
+          "text": "Please contact our office by Tuesday to confirm which time would be most convenient for you.",
+          "stress": [
+            "Tuesday",
+            "confirm",
+            "convenient"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn từ mang thông tin chính, nói nhẹ từ chức năng.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo5-10",
+      "level": "B1",
+      "topic": "Communication & language",
+      "title": "Customer feedback — practice",
+      "segments": [
+        {
+          "text": "We would appreciate your feedback on the service you received this morning.",
+          "stress": [
+            "appreciate",
+            "feedback",
+            "service"
+          ]
+        },
+        {
+          "text": "The short questionnaire asks about waiting times and the clarity of the information provided.",
+          "stress": [
+            "questionnaire",
+            "waiting times",
+            "clarity"
+          ]
+        },
+        {
+          "text": "Your answers will be used to improve our service, not to contact you directly.",
+          "stress": [
+            "improve",
+            "not",
+            "contact"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn mục đích và sự phủ định.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-01",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Procurement review — practice",
+      "segments": [
+        {
+          "text": "When selecting a supplier, we should consider more than the initial purchase price.",
+          "stress": [
+            "selecting",
+            "initial purchase price"
+          ]
+        },
+        {
+          "text": "A supplier with a slightly higher quotation may nevertheless offer better delivery reliability and after-sales support.",
+          "stress": [
+            "higher quotation",
+            "delivery reliability",
+            "after-sales support"
+          ]
+        },
+        {
+          "text": "Our recommendation will therefore reflect the overall value of each proposal rather than cost alone.",
+          "stress": [
+            "therefore",
+            "overall value",
+            "cost alone"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn tương phản higher và better.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-02",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Expense reimbursement — practice",
+      "segments": [
+        {
+          "text": "To avoid delays in reimbursement, please ensure that each claim includes a clear description of the expense.",
+          "stress": [
+            "avoid delays",
+            "reimbursement",
+            "description"
+          ]
+        },
+        {
+          "text": "Receipts that do not show the date or amount may require further verification by the finance department.",
+          "stress": [
+            "date",
+            "amount",
+            "verification"
+          ]
+        },
+        {
+          "text": "Once the claim has been approved, payment will be included in the next scheduled cycle.",
+          "stress": [
+            "approved",
+            "next scheduled cycle"
+          ]
+        }
+      ],
+      "tip_vi": "Luyện âm cuối claims, receipts và ngắt ở mệnh đề Once.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-03",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Contingency planning — practice",
+      "segments": [
+        {
+          "text": "Although the installation is expected to proceed as planned, several factors remain beyond our control.",
+          "stress": [
+            "installation",
+            "as planned",
+            "beyond our control"
+          ]
+        },
+        {
+          "text": "We have therefore arranged alternative working spaces in case the main office is temporarily inaccessible.",
+          "stress": [
+            "therefore",
+            "alternative working spaces",
+            "inaccessible"
+          ]
+        },
+        {
+          "text": "Managers should make sure their teams understand the contingency arrangements before work begins.",
+          "stress": [
+            "managers",
+            "contingency arrangements",
+            "before"
+          ]
+        }
+      ],
+      "tip_vi": "Luyện nhịp ở although và therefore.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-04",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Inventory discrepancy — practice",
+      "segments": [
+        {
+          "text": "During the routine stock inspection, we discovered several inconsistencies in the inventory records.",
+          "stress": [
+            "stock inspection",
+            "inconsistencies",
+            "inventory records"
+          ]
+        },
+        {
+          "text": "Rather than adjusting the figures immediately, we will first investigate whether any recent shipments were recorded incorrectly.",
+          "stress": [
+            "rather than",
+            "investigate",
+            "recorded incorrectly"
+          ]
+        },
+        {
+          "text": "The outcome of that investigation will determine what corrective action is necessary.",
+          "stress": [
+            "outcome",
+            "corrective action"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn rather than và lựa chọn hành động.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-05",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Performance review — practice",
+      "segments": [
+        {
+          "text": "A performance review should provide more than a summary of past achievements.",
+          "stress": [
+            "performance review",
+            "past achievements"
+          ]
+        },
+        {
+          "text": "It is also an opportunity to identify areas where additional training or support could make a meaningful difference.",
+          "stress": [
+            "opportunity",
+            "additional training",
+            "meaningful difference"
+          ]
+        },
+        {
+          "text": "Employees and managers should agree on practical goals that can be reviewed at regular intervals.",
+          "stress": [
+            "practical goals",
+            "regular intervals"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt giữa các ý, nhấn từ thực nghĩa.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-06",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Warranty conditions — practice",
+      "segments": [
+        {
+          "text": "Before authorising a repair under warranty, our technicians need to establish the nature of the fault.",
+          "stress": [
+            "authorising",
+            "warranty",
+            "nature of the fault"
+          ]
+        },
+        {
+          "text": "Damage caused by accidental misuse is normally excluded, whereas defects arising during manufacture are generally covered.",
+          "stress": [
+            "accidental misuse",
+            "excluded",
+            "manufacture",
+            "covered"
+          ]
+        },
+        {
+          "text": "We will explain the available options once the inspection has been completed.",
+          "stress": [
+            "available options",
+            "inspection"
+          ]
+        }
+      ],
+      "tip_vi": "Luyện tương phản excluded và covered.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-07",
+      "level": "B2",
+      "topic": "Technology & the internet",
+      "title": "Data migration — practice",
+      "segments": [
+        {
+          "text": "The move to the new platform has been scheduled in phases to minimise disruption.",
+          "stress": [
+            "scheduled in phases",
+            "minimise disruption"
+          ]
+        },
+        {
+          "text": "During each phase, the technical team will verify that records have been transferred correctly and remain accessible.",
+          "stress": [
+            "verify",
+            "transferred correctly",
+            "accessible"
+          ]
+        },
+        {
+          "text": "Please report any missing information promptly so that problems can be resolved before the next phase begins.",
+          "stress": [
+            "missing information",
+            "promptly",
+            "next phase"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn thứ tự và yêu cầu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-08",
+      "level": "B2",
+      "topic": "Communication & language",
+      "title": "Policy announcement — practice",
+      "segments": [
+        {
+          "text": "The revised policy aims to balance operational requirements with employees' need for flexibility.",
+          "stress": [
+            "revised policy",
+            "operational requirements",
+            "flexibility"
+          ]
+        },
+        {
+          "text": "While some responsibilities require a physical presence, other tasks may be carried out remotely with prior agreement.",
+          "stress": [
+            "physical presence",
+            "remotely",
+            "prior agreement"
+          ]
+        },
+        {
+          "text": "The effectiveness of the arrangements will be evaluated at the end of the trial period.",
+          "stress": [
+            "effectiveness",
+            "evaluated",
+            "trial period"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt ở while và nhấn đối chiếu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-09",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Marketing report — practice",
+      "segments": [
+        {
+          "text": "Although the latest campaign attracted a substantial number of visitors, relatively few completed a purchase.",
+          "stress": [
+            "substantial number",
+            "relatively few",
+            "purchase"
+          ]
+        },
+        {
+          "text": "Our initial findings suggest that some customers abandoned the checkout process because delivery costs were not clearly displayed.",
+          "stress": [
+            "abandoned",
+            "delivery costs",
+            "clearly displayed"
+          ]
+        },
+        {
+          "text": "We will test several improvements before deciding whether to increase the advertising budget.",
+          "stress": [
+            "test",
+            "improvements",
+            "advertising budget"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn although và kết quả ngược kỳ vọng.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo5-10",
+      "level": "B2",
+      "topic": "Work & careers",
+      "title": "Conference arrangements — practice",
+      "segments": [
+        {
+          "text": "In response to higher than expected attendance, we have secured a larger venue for this year's conference.",
+          "stress": [
+            "higher than expected",
+            "larger venue",
+            "conference"
+          ]
+        },
+        {
+          "text": "All presentations will take place as originally scheduled, although the registration area has moved to the ground floor.",
+          "stress": [
+            "originally scheduled",
+            "registration area",
+            "ground floor"
+          ]
+        },
+        {
+          "text": "Please consult the revised information pack before making your travel arrangements.",
+          "stress": [
+            "revised information pack",
+            "travel arrangements"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn thông tin mới thay cho cũ.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    }
+  ]
+}

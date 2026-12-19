@@ -1,0 +1,749 @@
+{
+  "id": "a1-actions-01",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "open.v.1",
+      "w": "open",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ˈəʊpən/",
+      "accent": "BrE",
+      "vi": "mở",
+      "def": "to move something so access is possible",
+      "ex": "Please open the window.",
+      "ex_vi": "Hãy mở cửa sổ.",
+      "col": [
+        "open a door",
+        "open a book"
+      ],
+      "fam": "open (v/adj) – opening (n)",
+      "rel": [
+        {
+          "w": "close",
+          "type": "liên quan",
+          "vi": "đóng"
+        }
+      ],
+      "forms": [
+        "opens",
+        "opened",
+        "opening"
+      ]
+    },
+    {
+      "id": "close.v.1",
+      "w": "close",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/kləʊz/",
+      "accent": "BrE",
+      "vi": "đóng",
+      "def": "to move something so access is blocked",
+      "ex": "Close the door, please.",
+      "ex_vi": "Đóng cửa giúp tôi.",
+      "col": [
+        "close a door",
+        "close a shop"
+      ],
+      "fam": "close (v) – closure (n)",
+      "rel": [
+        {
+          "w": "open",
+          "type": "liên quan",
+          "vi": "mở"
+        }
+      ],
+      "forms": [
+        "closes",
+        "closed",
+        "closing"
+      ]
+    },
+    {
+      "id": "sit.v.1",
+      "w": "sit",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/sɪt/",
+      "accent": "BrE",
+      "vi": "ngồi",
+      "def": "to rest with your weight on your bottom",
+      "ex": "Sit here beside me.",
+      "ex_vi": "Ngồi đây cạnh tôi.",
+      "col": [
+        "sit down",
+        "sit on a chair"
+      ],
+      "fam": "sit (v) – sitting (n)",
+      "rel": [
+        {
+          "w": "stand",
+          "type": "liên quan",
+          "vi": "đứng"
+        }
+      ],
+      "forms": [
+        "sits",
+        "sat",
+        "sitting"
+      ]
+    },
+    {
+      "id": "stand.v.1",
+      "w": "stand",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/stænd/",
+      "accent": "BrE",
+      "vi": "đứng",
+      "def": "to be upright on your feet",
+      "ex": "Please stand near the door.",
+      "ex_vi": "Hãy đứng gần cửa.",
+      "col": [
+        "stand up",
+        "stand still"
+      ],
+      "fam": "stand (v) – standing (n)",
+      "rel": [
+        {
+          "w": "sit",
+          "type": "liên quan",
+          "vi": "ngồi"
+        }
+      ],
+      "forms": [
+        "stands",
+        "stood",
+        "standing"
+      ]
+    },
+    {
+      "id": "come.v.1",
+      "w": "come",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/kʌm/",
+      "accent": "BrE",
+      "vi": "đến",
+      "def": "to move towards a person or place",
+      "ex": "Can you come here?",
+      "ex_vi": "Bạn đến đây được không?",
+      "col": [
+        "come home",
+        "come here"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "go",
+          "type": "liên quan",
+          "vi": "đi"
+        }
+      ],
+      "forms": [
+        "comes",
+        "came",
+        "coming"
+      ]
+    },
+    {
+      "id": "go.v.1",
+      "w": "go",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ɡəʊ/",
+      "accent": "BrE",
+      "vi": "đi",
+      "def": "to move from one place to another",
+      "ex": "I go to school by bus.",
+      "ex_vi": "Tôi đi học bằng xe buýt.",
+      "col": [
+        "go home",
+        "go to work"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "come",
+          "type": "liên quan",
+          "vi": "đến"
+        }
+      ],
+      "forms": [
+        "goes",
+        "went",
+        "gone",
+        "going"
+      ]
+    },
+    {
+      "id": "bring.v.1",
+      "w": "bring",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/brɪŋ/",
+      "accent": "BrE",
+      "vi": "mang đến",
+      "def": "to take something with you towards a place",
+      "ex": "Bring your book to class.",
+      "ex_vi": "Mang sách đến lớp.",
+      "col": [
+        "bring a book",
+        "bring a friend"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "take",
+          "type": "liên quan",
+          "vi": "mang đi"
+        }
+      ],
+      "forms": [
+        "brings",
+        "brought",
+        "bringing"
+      ]
+    },
+    {
+      "id": "take.v.1",
+      "w": "take",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/teɪk/",
+      "accent": "BrE",
+      "vi": "lấy, mang đi",
+      "def": "to carry or move something away",
+      "ex": "Take an umbrella with you.",
+      "ex_vi": "Mang ô theo nhé.",
+      "col": [
+        "take an umbrella",
+        "take a bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bring",
+          "type": "liên quan",
+          "vi": "mang đến"
+        }
+      ],
+      "forms": [
+        "takes",
+        "took",
+        "taken",
+        "taking"
+      ]
+    },
+    {
+      "id": "give.v.1",
+      "w": "give",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ɡɪv/",
+      "accent": "BrE",
+      "vi": "cho",
+      "def": "to let someone have something",
+      "ex": "Please give me a pen.",
+      "ex_vi": "Cho tôi một cây bút.",
+      "col": [
+        "give a gift",
+        "give someone help"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "get",
+          "type": "liên quan",
+          "vi": "nhận"
+        }
+      ],
+      "forms": [
+        "gives",
+        "gave",
+        "given",
+        "giving"
+      ]
+    },
+    {
+      "id": "get.v.1",
+      "w": "get",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ɡet/",
+      "accent": "BrE",
+      "vi": "nhận, có được",
+      "def": "to receive or obtain something",
+      "ex": "I get a message every morning.",
+      "ex_vi": "Tôi nhận tin nhắn mỗi sáng.",
+      "col": [
+        "get a message",
+        "get a ticket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "receive",
+          "type": "liên quan",
+          "vi": "nhận"
+        }
+      ],
+      "forms": [
+        "gets",
+        "got",
+        "gotten",
+        "getting"
+      ]
+    },
+    {
+      "id": "eat.v.1",
+      "w": "eat",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/iːt/",
+      "accent": "BrE",
+      "vi": "ăn",
+      "def": "to put food in your mouth and swallow it",
+      "ex": "We eat dinner at seven.",
+      "ex_vi": "Chúng tôi ăn tối lúc bảy giờ.",
+      "col": [
+        "eat breakfast",
+        "eat an apple"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "drink",
+          "type": "liên quan",
+          "vi": "uống"
+        }
+      ],
+      "forms": [
+        "eats",
+        "ate",
+        "eaten",
+        "eating"
+      ]
+    },
+    {
+      "id": "drink.v.1",
+      "w": "drink",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/drɪŋk/",
+      "accent": "BrE",
+      "vi": "uống",
+      "def": "to swallow a liquid",
+      "ex": "I drink water after running.",
+      "ex_vi": "Tôi uống nước sau khi chạy.",
+      "col": [
+        "drink water",
+        "drink tea"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "eat",
+          "type": "liên quan",
+          "vi": "ăn"
+        }
+      ],
+      "forms": [
+        "drinks",
+        "drank",
+        "drunk",
+        "drinking"
+      ]
+    },
+    {
+      "id": "listen.v.1",
+      "w": "listen",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ˈlɪsən/",
+      "accent": "BrE",
+      "vi": "lắng nghe",
+      "def": "to pay attention to sounds",
+      "ex": "I listen to music every day.",
+      "ex_vi": "Tôi nghe nhạc mỗi ngày.",
+      "col": [
+        "listen to music",
+        "listen carefully"
+      ],
+      "fam": "listen (v) – listener (n) – listening (n)",
+      "rel": [
+        {
+          "w": "hear",
+          "type": "liên quan",
+          "vi": "nghe thấy"
+        }
+      ],
+      "forms": [
+        "listens",
+        "listened",
+        "listening"
+      ]
+    },
+    {
+      "id": "hear.v.1",
+      "w": "hear",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/hɪə/",
+      "accent": "BrE",
+      "vi": "nghe thấy",
+      "def": "to notice a sound with your ears",
+      "ex": "I can hear the birds.",
+      "ex_vi": "Tôi nghe thấy chim.",
+      "col": [
+        "hear a noise",
+        "hear music"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "listen",
+          "type": "liên quan",
+          "vi": "lắng nghe"
+        }
+      ],
+      "forms": [
+        "hears",
+        "heard",
+        "hearing"
+      ]
+    },
+    {
+      "id": "see.v.1",
+      "w": "see",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/siː/",
+      "accent": "BrE",
+      "vi": "nhìn thấy",
+      "def": "to notice something with your eyes",
+      "ex": "I can see the sea.",
+      "ex_vi": "Tôi có thể nhìn thấy biển.",
+      "col": [
+        "see a bird",
+        "see a friend"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "look",
+          "type": "liên quan",
+          "vi": "nhìn"
+        }
+      ],
+      "forms": [
+        "sees",
+        "saw",
+        "seen",
+        "seeing"
+      ]
+    },
+    {
+      "id": "look.v.1",
+      "w": "look",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/lʊk/",
+      "accent": "BrE",
+      "vi": "nhìn",
+      "def": "to direct your eyes towards something",
+      "ex": "Look at this picture.",
+      "ex_vi": "Nhìn bức tranh này.",
+      "col": [
+        "look at",
+        "look outside"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "see",
+          "type": "liên quan",
+          "vi": "nhìn thấy"
+        }
+      ],
+      "forms": [
+        "looks",
+        "looked",
+        "looking"
+      ]
+    },
+    {
+      "id": "speak.v.1",
+      "w": "speak",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/spiːk/",
+      "accent": "BrE",
+      "vi": "nói",
+      "def": "to say words aloud or use a language",
+      "ex": "I speak a little English.",
+      "ex_vi": "Tôi nói được chút tiếng Anh.",
+      "col": [
+        "speak English",
+        "speak slowly"
+      ],
+      "fam": "speak (v) – speaker (n) – speaking (n)",
+      "rel": [
+        {
+          "w": "talk",
+          "type": "liên quan",
+          "vi": "nói chuyện"
+        }
+      ],
+      "forms": [
+        "speaks",
+        "spoke",
+        "spoken",
+        "speaking"
+      ]
+    },
+    {
+      "id": "talk.v.1",
+      "w": "talk",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/tɔːk/",
+      "accent": "BrE",
+      "vi": "nói chuyện",
+      "def": "to communicate with someone using speech",
+      "ex": "We talk after lunch.",
+      "ex_vi": "Chúng tôi nói chuyện sau bữa trưa.",
+      "col": [
+        "talk to a friend",
+        "talk about school"
+      ],
+      "fam": "talk (v/n) – talkative (adj)",
+      "rel": [
+        {
+          "w": "speak",
+          "type": "liên quan",
+          "vi": "nói"
+        }
+      ],
+      "forms": [
+        "talks",
+        "talked",
+        "talking"
+      ]
+    },
+    {
+      "id": "ask.v.1",
+      "w": "ask",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ɑːsk/",
+      "accent": "BrE",
+      "vi": "hỏi",
+      "def": "to request information or help",
+      "ex": "Ask your teacher a question.",
+      "ex_vi": "Hỏi giáo viên một câu.",
+      "col": [
+        "ask a question",
+        "ask for help"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "answer",
+          "type": "liên quan",
+          "vi": "trả lời"
+        }
+      ],
+      "forms": [
+        "asks",
+        "asked",
+        "asking"
+      ]
+    },
+    {
+      "id": "answer.v.1",
+      "w": "answer",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/ˈɑːnsə/",
+      "accent": "BrE",
+      "vi": "trả lời",
+      "def": "to respond to a question or message",
+      "ex": "Please answer my question.",
+      "ex_vi": "Hãy trả lời câu hỏi của tôi.",
+      "col": [
+        "answer a question",
+        "answer the phone"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ask",
+          "type": "liên quan",
+          "vi": "hỏi"
+        }
+      ],
+      "forms": [
+        "answers",
+        "answered",
+        "answering"
+      ]
+    },
+    {
+      "id": "wait.v.1",
+      "w": "wait",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/weɪt/",
+      "accent": "BrE",
+      "vi": "đợi",
+      "def": "to stay until something happens",
+      "ex": "Wait for me here.",
+      "ex_vi": "Đợi tôi ở đây.",
+      "col": [
+        "wait for a bus",
+        "wait here"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stay",
+          "type": "liên quan",
+          "vi": "ở lại"
+        }
+      ],
+      "forms": [
+        "waits",
+        "waited",
+        "waiting"
+      ]
+    },
+    {
+      "id": "start.v.1",
+      "w": "start",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/stɑːt/",
+      "accent": "BrE",
+      "vi": "bắt đầu",
+      "def": "to begin an activity or process",
+      "ex": "The class starts at eight.",
+      "ex_vi": "Lớp bắt đầu lúc tám giờ.",
+      "col": [
+        "start work",
+        "start a lesson"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "finish",
+          "type": "liên quan",
+          "vi": "kết thúc"
+        }
+      ],
+      "forms": [
+        "starts",
+        "started",
+        "starting"
+      ]
+    },
+    {
+      "id": "stop.v.1",
+      "w": "stop",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/stɒp/",
+      "accent": "BrE",
+      "vi": "dừng",
+      "def": "to cease moving or doing something",
+      "ex": "The bus stops here.",
+      "ex_vi": "Xe buýt dừng ở đây.",
+      "col": [
+        "stop a car",
+        "stop talking"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "start",
+          "type": "liên quan",
+          "vi": "bắt đầu"
+        }
+      ],
+      "forms": [
+        "stops",
+        "stopped",
+        "stopping"
+      ]
+    },
+    {
+      "id": "make.v.1",
+      "w": "make",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/meɪk/",
+      "accent": "BrE",
+      "vi": "làm, tạo",
+      "def": "to produce or prepare something",
+      "ex": "I make breakfast every day.",
+      "ex_vi": "Tôi làm bữa sáng mỗi ngày.",
+      "col": [
+        "make breakfast",
+        "make a cake"
+      ],
+      "fam": "make (v) – maker (n)",
+      "rel": [
+        {
+          "w": "create",
+          "type": "liên quan",
+          "vi": "tạo"
+        }
+      ],
+      "forms": [
+        "makes",
+        "made",
+        "making"
+      ]
+    },
+    {
+      "id": "do.v.1",
+      "w": "do",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/duː/",
+      "accent": "BrE",
+      "vi": "làm",
+      "def": "to perform an action or task",
+      "ex": "I do my homework after dinner.",
+      "ex_vi": "Tôi làm bài tập sau bữa tối.",
+      "col": [
+        "do homework",
+        "do housework"
+      ],
+      "fam": "do (v) – doing (n)",
+      "rel": [
+        {
+          "w": "make",
+          "type": "liên quan",
+          "vi": "tạo ra"
+        }
+      ],
+      "forms": [
+        "does",
+        "did",
+        "done",
+        "doing"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A1 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

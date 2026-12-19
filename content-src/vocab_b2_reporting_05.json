@@ -1,0 +1,399 @@
+{
+  "id": "b2-reporting-05",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "subsequent.adj.1",
+      "w": "subsequent",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈsʌbsɪkwənt/",
+      "accent": "BrE",
+      "vi": "tiếp theo, sau đó",
+      "def": "happening after something else",
+      "ex": "The subsequent review identified another issue.",
+      "ex_vi": "Đợt rà soát tiếp theo phát hiện thêm vấn đề.",
+      "col": [
+        "subsequent review",
+        "subsequent changes"
+      ],
+      "fam": "subsequently (adv)",
+      "rel": [
+        {
+          "w": "later",
+          "type": "liên quan",
+          "vi": "sau đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "preliminary.adj.1",
+      "w": "preliminary",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/prɪˈlɪmɪnəri/",
+      "accent": "BrE",
+      "vi": "sơ bộ",
+      "def": "taking place before the main action or final result",
+      "ex": "The preliminary findings are encouraging.",
+      "ex_vi": "Các phát hiện sơ bộ rất đáng khích lệ.",
+      "col": [
+        "preliminary findings",
+        "preliminary estimate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "initial",
+          "type": "liên quan",
+          "vi": "ban đầu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tentative.adj.1",
+      "w": "tentative",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈtentətɪv/",
+      "accent": "BrE",
+      "vi": "tạm thời, chưa chắc chắn",
+      "def": "not final or fully confirmed",
+      "ex": "We have set a tentative date for the launch.",
+      "ex_vi": "Chúng tôi đã đặt ngày ra mắt tạm thời.",
+      "col": [
+        "tentative date",
+        "tentative agreement"
+      ],
+      "fam": "tentatively (adv)",
+      "rel": [
+        {
+          "w": "provisional",
+          "type": "liên quan",
+          "vi": "tạm thời"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "predominantly.adv.1",
+      "w": "predominantly",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/prɪˈdɒmɪnəntli/",
+      "accent": "BrE",
+      "vi": "chủ yếu",
+      "def": "mainly or mostly",
+      "ex": "Our customers are predominantly local businesses.",
+      "ex_vi": "Khách hàng của chúng tôi chủ yếu là doanh nghiệp địa phương.",
+      "col": [
+        "predominantly local",
+        "predominantly online"
+      ],
+      "fam": "predominant (adj)",
+      "rel": [
+        {
+          "w": "mostly",
+          "type": "liên quan",
+          "vi": "chủ yếu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "approximately.adv.1",
+      "w": "approximately",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/əˈprɒksɪmətli/",
+      "accent": "BrE",
+      "vi": "xấp xỉ",
+      "def": "close to but not exactly a particular amount",
+      "ex": "The repair will cost approximately fifty pounds.",
+      "ex_vi": "Việc sửa chữa sẽ tốn khoảng năm mươi bảng.",
+      "col": [
+        "approximately equal",
+        "approximately half"
+      ],
+      "fam": "approximate (adj)",
+      "rel": [
+        {
+          "w": "roughly",
+          "type": "liên quan",
+          "vi": "xấp xỉ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "respectively.adv.1",
+      "w": "respectively",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/rɪˈspektɪvli/",
+      "accent": "BrE",
+      "vi": "lần lượt tương ứng",
+      "def": "in the same order as the things already mentioned",
+      "ex": "Sales rose by five and eight percent in May and June respectively.",
+      "ex_vi": "Doanh số tháng Năm và tháng Sáu tăng lần lượt năm và tám phần trăm.",
+      "col": [
+        "listed respectively",
+        "increased by X and Y respectively"
+      ],
+      "fam": "respective (adj)",
+      "rel": [
+        {
+          "w": "in order",
+          "type": "liên quan",
+          "vi": "theo thứ tự"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "considerably.adv.1",
+      "w": "considerably",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/kənˈsɪdərəbli/",
+      "accent": "BrE",
+      "vi": "đáng kể",
+      "def": "by a large amount",
+      "ex": "Delivery times have improved considerably.",
+      "ex_vi": "Thời gian giao hàng đã cải thiện đáng kể.",
+      "col": [
+        "considerably higher",
+        "improve considerably"
+      ],
+      "fam": "considerable (adj)",
+      "rel": [
+        {
+          "w": "significantly",
+          "type": "liên quan",
+          "vi": "đáng kể"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "marginally.adv.1",
+      "w": "marginally",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/ˈmɑːdʒɪnəli/",
+      "accent": "BrE",
+      "vi": "một chút",
+      "def": "by a very small amount",
+      "ex": "The second quotation is marginally lower.",
+      "ex_vi": "Báo giá thứ hai thấp hơn một chút.",
+      "col": [
+        "marginally higher",
+        "marginally lower"
+      ],
+      "fam": "marginal (adj)",
+      "rel": [
+        {
+          "w": "slightly",
+          "type": "liên quan",
+          "vi": "một chút"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "consequently.adv.1",
+      "w": "consequently",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/ˈkɒnsɪkwəntli/",
+      "accent": "BrE",
+      "vi": "do đó",
+      "def": "as a result of something",
+      "ex": "Demand increased; consequently, we needed more staff.",
+      "ex_vi": "Nhu cầu tăng; do đó chúng tôi cần thêm nhân viên.",
+      "col": [
+        "consequently increased",
+        "consequently reduced"
+      ],
+      "fam": "consequence (n)",
+      "rel": [
+        {
+          "w": "therefore",
+          "type": "liên quan",
+          "vi": "do đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "nevertheless.adv.1",
+      "w": "nevertheless",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/ˌnevəðəˈles/",
+      "accent": "BrE",
+      "vi": "tuy vậy",
+      "def": "despite what has just been mentioned",
+      "ex": "The plan is expensive; nevertheless, it may save time in the long run.",
+      "ex_vi": "Kế hoạch tốn kém; tuy vậy về lâu dài nó có thể tiết kiệm thời gian.",
+      "col": [
+        "nevertheless possible",
+        "nevertheless important"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "however",
+          "type": "liên quan",
+          "vi": "tuy nhiên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "whereas.conj.1",
+      "w": "whereas",
+      "pos": "conj",
+      "lvl": "B2",
+      "ipa": "/weərˈæz/",
+      "accent": "BrE",
+      "vi": "trong khi, trái lại",
+      "def": "used to contrast two situations or facts",
+      "ex": "The old model is heavy, whereas the new one is light.",
+      "ex_vi": "Mẫu cũ nặng, trong khi mẫu mới nhẹ.",
+      "col": [
+        "whereas the former",
+        "whereas the latter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "while",
+          "type": "liên quan",
+          "vi": "trong khi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "hence.adv.1",
+      "w": "hence",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/hens/",
+      "accent": "BrE",
+      "vi": "vì thế",
+      "def": "for this reason",
+      "ex": "The shipment is late, hence the change of schedule.",
+      "ex_vi": "Lô hàng đến muộn, vì thế lịch trình thay đổi.",
+      "col": [
+        "hence the delay",
+        "hence the need"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "therefore",
+          "type": "liên quan",
+          "vi": "do đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "thereby.adv.1",
+      "w": "thereby",
+      "pos": "adv",
+      "lvl": "B2",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "accent": "BrE",
+      "vi": "qua đó, nhờ vậy",
+      "def": "by doing the action just described",
+      "ex": "We automated the checks, thereby reducing errors.",
+      "ex_vi": "Chúng tôi tự động hóa kiểm tra, qua đó giảm sai sót.",
+      "col": [
+        "thereby reducing",
+        "thereby improving"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "as a result",
+          "type": "liên quan",
+          "vi": "kết quả là"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "undergo.v.1",
+      "w": "undergo",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌʌndəˈɡəʊ/",
+      "accent": "BrE",
+      "vi": "trải qua",
+      "def": "to experience a process or change",
+      "ex": "The building will undergo major repairs.",
+      "ex_vi": "Tòa nhà sẽ trải qua đợt sửa chữa lớn.",
+      "col": [
+        "undergo inspection",
+        "undergo a change"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "experience",
+          "type": "liên quan",
+          "vi": "trải qua"
+        }
+      ],
+      "forms": [
+        "undergoes",
+        "underwent",
+        "undergone",
+        "undergoing"
+      ]
+    },
+    {
+      "id": "fluctuate.v.1",
+      "w": "fluctuate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "accent": "BrE",
+      "vi": "dao động",
+      "def": "to rise and fall irregularly",
+      "ex": "Demand tends to fluctuate throughout the year.",
+      "ex_vi": "Nhu cầu có xu hướng dao động trong năm.",
+      "col": [
+        "prices fluctuate",
+        "fluctuate widely"
+      ],
+      "fam": "fluctuation (n)",
+      "rel": [
+        {
+          "w": "vary",
+          "type": "liên quan",
+          "vi": "thay đổi"
+        }
+      ],
+      "forms": [
+        "fluctuates",
+        "fluctuated",
+        "fluctuating"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "id": "a1-poss",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "My, your, his, her, its, our, their đứng trước danh từ. Dùng 's sau người/vật sở hữu số ít; danh từ số nhiều tận cùng s thường chỉ thêm dấu nháy.",
+  "form": [
+    {
+      "label": "Tính từ sở hữu",
+      "pattern": "my/your/his/her/its/our/their + noun"
+    },
+    {
+      "label": "Sở hữu cách số ít",
+      "pattern": "Lan's book; my father's car"
+    },
+    {
+      "label": "Sở hữu cách số nhiều",
+      "pattern": "the students' books; the children's toys"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Sở hữu",
+      "en": "This is my bag.",
+      "ex_vi": "Đây là túi của tôi."
+    },
+    {
+      "vi": "Tên riêng",
+      "en": "This is Hoa's phone.",
+      "ex_vi": "Đây là điện thoại của Hoa."
+    },
+    {
+      "vi": "Nhiều người",
+      "en": "The children's room is upstairs.",
+      "ex_vi": "Phòng của bọn trẻ ở tầng trên."
+    }
+  ],
+  "notes_vi": [
+    "Its chỉ sở hữu, không có dấu nháy; it's = it is/it has.",
+    "Không dùng đồng thời my và a trước cùng một danh từ: my book, không a my book."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She loves she mother.",
+      "right": "She loves her mother.",
+      "why_vi": "Her là tính từ sở hữu."
+    },
+    {
+      "wrong": "The dog wagged it's tail.",
+      "right": "The dog wagged its tail.",
+      "why_vi": "Its mới là sở hữu."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I have a bag. This is _____ bag.",
+      "options": [
+        "I",
+        "mine",
+        "me",
+        "my"
+      ],
+      "answer": 3,
+      "explain_vi": "My + noun."
+    },
+    {
+      "type": "mcq",
+      "q": "Nam has a bike. _____ bike is blue.",
+      "options": [
+        "Her",
+        "He",
+        "His",
+        "Him"
+      ],
+      "answer": 2,
+      "explain_vi": "His chỉ sở hữu của Nam."
+    },
+    {
+      "type": "mcq",
+      "q": "Hoa has a phone. _____ phone is new.",
+      "options": [
+        "She",
+        "Her",
+        "Him",
+        "Hers"
+      ],
+      "answer": 1,
+      "explain_vi": "Her + phone."
+    },
+    {
+      "type": "mcq",
+      "q": "We live here. This is _____ house.",
+      "options": [
+        "our",
+        "we",
+        "us",
+        "ours"
+      ],
+      "answer": 0,
+      "explain_vi": "Our + house."
+    },
+    {
+      "type": "mcq",
+      "q": "They have two cats. _____ cats are white.",
+      "options": [
+        "Them",
+        "Theirs",
+        "Their",
+        "They"
+      ],
+      "answer": 2,
+      "explain_vi": "Their + cats."
+    },
+    {
+      "type": "mcq",
+      "q": "The dog is eating _____ food.",
+      "options": [
+        "it's",
+        "its",
+        "it",
+        "it is"
+      ],
+      "answer": 1,
+      "explain_vi": "Its không dấu nháy."
+    },
+    {
+      "type": "mcq",
+      "q": "This is my _____ car. (one father)",
+      "options": [
+        "fathers",
+        "fathers'",
+        "father",
+        "father's"
+      ],
+      "answer": 3,
+      "explain_vi": "Father's chỉ một người sở hữu."
+    },
+    {
+      "type": "mcq",
+      "q": "These are the _____ books. (many students)",
+      "options": [
+        "students'",
+        "students",
+        "student's",
+        "student"
+      ],
+      "answer": 0,
+      "explain_vi": "Students' số nhiều kết thúc bằng s."
+    },
+    {
+      "type": "type",
+      "q": "I am Lan. _____ (I) sister is Hoa.",
+      "answer": [
+        "My"
+      ],
+      "explain_vi": "My + noun."
+    },
+    {
+      "type": "type",
+      "q": "He is my uncle. _____ (he) name is Minh.",
+      "answer": [
+        "His"
+      ],
+      "explain_vi": "His + name."
+    },
+    {
+      "type": "type",
+      "q": "She is in _____ (she) room.",
+      "answer": [
+        "her"
+      ],
+      "explain_vi": "Her + room."
+    },
+    {
+      "type": "type",
+      "q": "We like _____ (we) school.",
+      "answer": [
+        "our"
+      ],
+      "explain_vi": "Our + school."
+    },
+    {
+      "type": "type",
+      "q": "They forgot _____ (they) keys.",
+      "answer": [
+        "their"
+      ],
+      "explain_vi": "Their + keys."
+    },
+    {
+      "type": "type",
+      "q": "The cat is washing _____ (it) face.",
+      "answer": [
+        "its"
+      ],
+      "explain_vi": "Its + face."
+    },
+    {
+      "type": "type",
+      "q": "This is _____ (Mai) notebook.",
+      "answer": [
+        "Mai's"
+      ],
+      "explain_vi": "Tên riêng + 's."
+    },
+    {
+      "type": "error",
+      "q": "I love me family.",
+      "options": [
+        "I",
+        "family",
+        "love",
+        "me"
+      ],
+      "answer": 3,
+      "fix": "my",
+      "explain_vi": "My + family."
+    },
+    {
+      "type": "error",
+      "q": "She forgot she keys yesterday.",
+      "options": [
+        "she",
+        "forgot",
+        "keys yesterday",
+        "She"
+      ],
+      "answer": 0,
+      "fix": "her",
+      "explain_vi": "Her + noun."
+    },
+    {
+      "type": "error",
+      "q": "The dog likes it's food.",
+      "options": [
+        "likes",
+        "The dog",
+        "it's",
+        "food"
+      ],
+      "answer": 2,
+      "fix": "its",
+      "explain_vi": "Its không dấu nháy."
+    },
+    {
+      "type": "error",
+      "q": "This is Nam book on the table.",
+      "options": [
+        "on the table",
+        "Nam",
+        "This is",
+        "book"
+      ],
+      "answer": 1,
+      "fix": "Nam's",
+      "explain_vi": "Nam's + book."
+    },
+    {
+      "type": "error",
+      "q": "These are we chairs in the classroom.",
+      "options": [
+        "we",
+        "in the classroom",
+        "chairs",
+        "These are"
+      ],
+      "answer": 0,
+      "fix": "our",
+      "explain_vi": "Our + noun."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This is my new phone",
+      "vi": "Đây là điện thoại mới của tôi.",
+      "explain_vi": "My + phone.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Her brother is a doctor",
+      "vi": "Anh cô ấy là bác sĩ.",
+      "explain_vi": "Her + brother.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Lan's book is on the desk",
+      "vi": "Sách của Lan trên bàn.",
+      "explain_vi": "Lan's + book.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Their house is near the park",
+      "vi": "Nhà họ gần công viên.",
+      "explain_vi": "Their + house.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "The bag belongs to Mai.",
+      "hint": "Dùng Mai's bag.",
+      "answer": [
+        "It is Mai's bag.",
+        "It's Mai's bag."
+      ],
+      "explain_vi": "Sở hữu cách.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "This is the car of my father.",
+      "hint": "Dùng father's.",
+      "answer": [
+        "This is my father's car."
+      ],
+      "explain_vi": "Father's + car.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The toys belong to the children.",
+      "hint": "Dùng children's toys.",
+      "answer": [
+        "They are the children's toys.",
+        "They're the children's toys."
+      ],
+      "explain_vi": "Children bất quy tắc, thêm 's.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây là sách của tôi.",
+      "answer": [
+        "This is my book."
+      ],
+      "explain_vi": "My + book.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Mẹ của anh ấy là giáo viên.",
+      "answer": [
+        "His mother is a teacher."
+      ],
+      "explain_vi": "His chỉ sở hữu của he.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi yêu gia đình mình.",
+      "answer": [
+        "We love our family."
+      ],
+      "explain_vi": "Our + family.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

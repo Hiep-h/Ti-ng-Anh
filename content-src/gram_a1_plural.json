@@ -1,0 +1,372 @@
+{
+  "id": "a1-plural",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Danh từ đếm được thường thêm -s ở số nhiều. Một số thêm -es, đổi y thành ies hoặc có dạng bất quy tắc. Hòa hợp số nhiều với are, have, many.",
+  "form": [
+    {
+      "label": "Thông thường",
+      "pattern": "book → books"
+    },
+    {
+      "label": "Tận cùng s/x/sh/ch",
+      "pattern": "box → boxes; watch → watches"
+    },
+    {
+      "label": "Phụ âm + y",
+      "pattern": "city → cities"
+    },
+    {
+      "label": "Bất quy tắc",
+      "pattern": "child → children; man → men; woman → women; foot → feet; tooth → teeth"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Đếm",
+      "en": "I have two books.",
+      "ex_vi": "Tôi có hai cuốn sách."
+    },
+    {
+      "vi": "Người",
+      "en": "Three children are playing.",
+      "ex_vi": "Ba trẻ em đang chơi."
+    },
+    {
+      "vi": "Vật",
+      "en": "The boxes are heavy.",
+      "ex_vi": "Những chiếc hộp nặng."
+    }
+  ],
+  "notes_vi": [
+    "Không thêm s cho children, men, women, feet, teeth.",
+    "Một số danh từ như sheep có số ít và số nhiều giống nhau; rice, milk thường không đếm được."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have two childs.",
+      "right": "I have two children.",
+      "why_vi": "Child bất quy tắc."
+    },
+    {
+      "wrong": "These boxs are heavy.",
+      "right": "These boxes are heavy.",
+      "why_vi": "Box thêm es."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I have three _____.",
+      "options": [
+        "books",
+        "bookes",
+        "book",
+        "book's"
+      ],
+      "answer": 0,
+      "explain_vi": "Three + books."
+    },
+    {
+      "type": "mcq",
+      "q": "She has two _____.",
+      "options": [
+        "child",
+        "children",
+        "childrens",
+        "childs"
+      ],
+      "answer": 1,
+      "explain_vi": "Child → children."
+    },
+    {
+      "type": "mcq",
+      "q": "There are five _____ in the room.",
+      "options": [
+        "box's",
+        "box",
+        "boxes",
+        "boxs"
+      ],
+      "answer": 2,
+      "explain_vi": "Box → boxes."
+    },
+    {
+      "type": "mcq",
+      "q": "Two _____ are waiting outside.",
+      "options": [
+        "womens",
+        "women",
+        "woman",
+        "womans"
+      ],
+      "answer": 1,
+      "explain_vi": "Woman → women."
+    },
+    {
+      "type": "mcq",
+      "q": "These _____ are expensive.",
+      "options": [
+        "watch",
+        "watch's",
+        "watches",
+        "watchs"
+      ],
+      "answer": 2,
+      "explain_vi": "Watch thêm es."
+    },
+    {
+      "type": "mcq",
+      "q": "We visited two _____.",
+      "options": [
+        "cities",
+        "cityes",
+        "citys",
+        "city"
+      ],
+      "answer": 0,
+      "explain_vi": "City → cities."
+    },
+    {
+      "type": "mcq",
+      "q": "The baby has two _____.",
+      "options": [
+        "teeths",
+        "tooths",
+        "tooth",
+        "teeth"
+      ],
+      "answer": 3,
+      "explain_vi": "Tooth → teeth."
+    },
+    {
+      "type": "mcq",
+      "q": "I saw three _____ in the field.",
+      "options": [
+        "sheeps",
+        "sheepes",
+        "sheep's",
+        "sheep"
+      ],
+      "answer": 3,
+      "explain_vi": "Sheep số nhiều vẫn là sheep."
+    },
+    {
+      "type": "type",
+      "q": "There are four _____ (chair) here.",
+      "answer": [
+        "chairs"
+      ],
+      "explain_vi": "Chair thêm s."
+    },
+    {
+      "type": "type",
+      "q": "These _____ (bus) are new.",
+      "answer": [
+        "buses"
+      ],
+      "explain_vi": "Bus thêm es."
+    },
+    {
+      "type": "type",
+      "q": "I have two _____ (foot).",
+      "answer": [
+        "feet"
+      ],
+      "explain_vi": "Foot bất quy tắc."
+    },
+    {
+      "type": "type",
+      "q": "Two _____ (man) work here.",
+      "answer": [
+        "men"
+      ],
+      "explain_vi": "Man → men."
+    },
+    {
+      "type": "type",
+      "q": "The _____ (baby) are sleeping.",
+      "answer": [
+        "babies"
+      ],
+      "explain_vi": "Baby → babies."
+    },
+    {
+      "type": "type",
+      "q": "There are three _____ (dish) on the table.",
+      "answer": [
+        "dishes"
+      ],
+      "explain_vi": "Dish thêm es."
+    },
+    {
+      "type": "type",
+      "q": "I bought two _____ (knife) yesterday.",
+      "answer": [
+        "knives"
+      ],
+      "explain_vi": "Knife → knives."
+    },
+    {
+      "type": "error",
+      "q": "I saw two childs in the park.",
+      "options": [
+        "childs",
+        "in the park",
+        "two",
+        "I saw"
+      ],
+      "answer": 0,
+      "fix": "children",
+      "explain_vi": "Child → children."
+    },
+    {
+      "type": "error",
+      "q": "The three boxs are heavy.",
+      "options": [
+        "heavy",
+        "boxs",
+        "The three",
+        "are"
+      ],
+      "answer": 1,
+      "fix": "boxes",
+      "explain_vi": "Box thêm es."
+    },
+    {
+      "type": "error",
+      "q": "Two woman are talking outside.",
+      "options": [
+        "outside",
+        "are talking",
+        "Two",
+        "woman"
+      ],
+      "answer": 3,
+      "fix": "women",
+      "explain_vi": "Woman → women."
+    },
+    {
+      "type": "error",
+      "q": "We visited three citys last summer.",
+      "options": [
+        "We visited",
+        "last summer",
+        "citys",
+        "three"
+      ],
+      "answer": 2,
+      "fix": "cities",
+      "explain_vi": "City → cities."
+    },
+    {
+      "type": "error",
+      "q": "He has two foots.",
+      "options": [
+        "two",
+        "foots",
+        "He",
+        "has"
+      ],
+      "answer": 1,
+      "fix": "feet",
+      "explain_vi": "Foot → feet."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The children are in the garden",
+      "vi": "Các em nhỏ ở trong vườn.",
+      "explain_vi": "Children là số nhiều.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I have two new books",
+      "vi": "Tôi có hai quyển sách mới.",
+      "explain_vi": "Two + books.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "These boxes are very heavy",
+      "vi": "Những hộp này rất nặng.",
+      "explain_vi": "These + boxes + are.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There are five buses outside",
+      "vi": "Có năm xe buýt bên ngoài.",
+      "explain_vi": "Five + buses.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "There are three books on the desk.",
+      "hint": "Dùng The desk has...",
+      "answer": [
+        "The desk has three books on it."
+      ],
+      "explain_vi": "Giữ số nhiều books.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I have a pair of shoes.",
+      "hint": "Dùng two shoes.",
+      "answer": [
+        "I have two shoes."
+      ],
+      "explain_vi": "A pair gồm hai chiếc.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The two children are outside.",
+      "hint": "Dùng Both children.",
+      "answer": [
+        "Both children are outside."
+      ],
+      "explain_vi": "Both chỉ cả hai.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi có hai người bạn.",
+      "answer": [
+        "I have two friends."
+      ],
+      "explain_vi": "Friend → friends.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Ba đứa trẻ đang chơi.",
+      "answer": [
+        "Three children are playing."
+      ],
+      "explain_vi": "Child → children.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Những chiếc hộp ở trên bàn.",
+      "answer": [
+        "The boxes are on the table.",
+        "Those boxes are on the table."
+      ],
+      "explain_vi": "Box → boxes.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

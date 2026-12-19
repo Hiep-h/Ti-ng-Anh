@@ -1,0 +1,373 @@
+{
+  "id": "b1-deduce",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Must, may, might, could và can't dùng để suy đoán tình trạng ở hiện tại. Chọn theo mức độ chắc chắn và bằng chứng.",
+  "form": [
+    {
+      "label": "Suy luận mạnh",
+      "pattern": "must + V / must be + adjective/noun"
+    },
+    {
+      "label": "Có thể",
+      "pattern": "may/might/could + V"
+    },
+    {
+      "label": "Loại trừ",
+      "pattern": "can't/cannot + V"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Bằng chứng mạnh",
+      "en": "Her coat is here and I can hear her voice. She must be in the office.",
+      "ex_vi": "Áo khoác cô ấy ở đây và tôi nghe giọng cô ấy. Chắc cô ấy đang ở văn phòng."
+    },
+    {
+      "vi": "Chưa chắc",
+      "en": "It might be a problem with the network.",
+      "ex_vi": "Có thể có vấn đề với mạng."
+    },
+    {
+      "vi": "Loại trừ",
+      "en": "That can't be Leo. He is in another country.",
+      "ex_vi": "Không thể là Leo. Anh ấy ở nước khác."
+    }
+  ],
+  "notes_vi": [
+    "Must có thể chỉ nghĩa vụ trong ngữ cảnh khác; mustn't thường là cấm, không phải dạng phủ định suy luận của must. Suy đoán quá khứ học ở modal perfect."
+  ],
+  "mistakes": [
+    {
+      "wrong": "It must to be true.",
+      "right": "It must be true.",
+      "why_vi": "Sau modal không có to."
+    },
+    {
+      "wrong": "She may is at home.",
+      "right": "She may be at home.",
+      "why_vi": "May + be."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The key fits and the label matches. This _____ be the right locker. (strong deduction)",
+      "options": [
+        "must",
+        "can't",
+        "mustn't",
+        "has to be to"
+      ],
+      "answer": 0,
+      "explain_vi": "Must diễn tả suy luận mạnh."
+    },
+    {
+      "type": "mcq",
+      "q": "I am not sure where Dan is. He _____ be in the café. (possibility)",
+      "options": [
+        "has",
+        "might",
+        "mustn't",
+        "doesn't"
+      ],
+      "answer": 1,
+      "explain_vi": "Might chỉ khả năng."
+    },
+    {
+      "type": "mcq",
+      "q": "The tracking record shows the parcel is abroad. It _____ be here now. (impossible)",
+      "options": [
+        "is able to",
+        "must",
+        "can't",
+        "should"
+      ],
+      "answer": 2,
+      "explain_vi": "Can't loại trừ khả năng."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct form: The room may _____ empty.",
+      "options": [
+        "is",
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer": 1,
+      "explain_vi": "May + V."
+    },
+    {
+      "type": "mcq",
+      "q": "Which modal normally expresses prohibition, not negative deduction? You _____ enter this restricted area.",
+      "options": [
+        "may be",
+        "can be",
+        "could be",
+        "mustn't"
+      ],
+      "answer": 3,
+      "explain_vi": "Mustn't = không được phép."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose a possibility: The problem _____ be a loose cable; we need to check.",
+      "options": [
+        "could",
+        "can't to",
+        "must to",
+        "has"
+      ],
+      "answer": 0,
+      "explain_vi": "Could + be chỉ khả năng."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose a strong deduction: He's been working all day and looks exhausted. He _____ be tired.",
+      "options": [
+        "can't",
+        "could to",
+        "mustn't",
+        "must"
+      ],
+      "answer": 3,
+      "explain_vi": "Must be tired."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose correct form: The manager might _____ in a meeting.",
+      "options": [
+        "being",
+        "to be",
+        "be",
+        "is"
+      ],
+      "answer": 2,
+      "explain_vi": "Might + nguyên mẫu."
+    },
+    {
+      "type": "type",
+      "q": "Use must: The lights are on and I hear voices. They _____ (be) inside.",
+      "answer": [
+        "must be"
+      ],
+      "explain_vi": "Suy đoán mạnh."
+    },
+    {
+      "type": "type",
+      "q": "Use might: I am unsure, but she _____ (know) the answer.",
+      "answer": [
+        "might know"
+      ],
+      "explain_vi": "Khả năng chưa chắc."
+    },
+    {
+      "type": "type",
+      "q": "Use can't: This ID says a different name. It _____ (be) mine.",
+      "answer": [
+        "can't be",
+        "cannot be"
+      ],
+      "explain_vi": "Loại trừ."
+    },
+    {
+      "type": "type",
+      "q": "Use may: The delay _____ (last) another hour.",
+      "answer": [
+        "may last"
+      ],
+      "explain_vi": "May + V."
+    },
+    {
+      "type": "type",
+      "q": "Use could: The key _____ (be) in the drawer; let's check.",
+      "answer": [
+        "could be"
+      ],
+      "explain_vi": "Could chỉ khả năng."
+    },
+    {
+      "type": "type",
+      "q": "Use mustn't for prohibition: Visitors _____ (enter) this area.",
+      "answer": [
+        "mustn't enter",
+        "must not enter"
+      ],
+      "explain_vi": "Cấm, không phải suy đoán."
+    },
+    {
+      "type": "type",
+      "q": "Use might: He _____ (work) from home today; I am not sure.",
+      "answer": [
+        "might work",
+        "might be working"
+      ],
+      "explain_vi": "Khả năng hiện tại."
+    },
+    {
+      "type": "error",
+      "q": "It must to be the right address.",
+      "options": [
+        "to be",
+        "the right address",
+        "It",
+        "must"
+      ],
+      "answer": 0,
+      "fix": "be",
+      "explain_vi": "Modal + nguyên mẫu."
+    },
+    {
+      "type": "error",
+      "q": "She might knows the answer.",
+      "options": [
+        "knows",
+        "might",
+        "She",
+        "the answer"
+      ],
+      "answer": 0,
+      "fix": "know",
+      "explain_vi": "Sau might dùng V."
+    },
+    {
+      "type": "error",
+      "q": "The office may is closed.",
+      "options": [
+        "closed",
+        "is",
+        "The office",
+        "may"
+      ],
+      "answer": 1,
+      "fix": "be",
+      "explain_vi": "May + be."
+    },
+    {
+      "type": "error",
+      "q": "He can't to be here now.",
+      "options": [
+        "here now",
+        "He",
+        "can't",
+        "to be"
+      ],
+      "answer": 3,
+      "fix": "be",
+      "explain_vi": "Can't + V."
+    },
+    {
+      "type": "error",
+      "q": "They could works remotely today.",
+      "options": [
+        "could",
+        "They",
+        "works",
+        "remotely today"
+      ],
+      "answer": 2,
+      "fix": "work",
+      "explain_vi": "Could + V."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The office might be closed today",
+      "vi": "Văn phòng có thể đóng hôm nay.",
+      "explain_vi": "Might + be.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "That cannot be my ticket",
+      "vi": "Đó không thể là vé của tôi.",
+      "explain_vi": "Cannot loại trừ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She must be very tired",
+      "vi": "Chắc cô ấy rất mệt.",
+      "explain_vi": "Must suy đoán mạnh.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The problem could be the network",
+      "vi": "Vấn đề có thể là mạng.",
+      "explain_vi": "Could be chỉ khả năng.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "Perhaps the office is closed.",
+      "hint": "Dùng might.",
+      "answer": [
+        "The office might be closed."
+      ],
+      "explain_vi": "Might chỉ khả năng.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I am almost certain that he is at home.",
+      "hint": "Dùng must.",
+      "answer": [
+        "He must be at home."
+      ],
+      "explain_vi": "Must chỉ suy luận mạnh.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "It is impossible that this is our room.",
+      "hint": "Dùng can't.",
+      "answer": [
+        "This can't be our room.",
+        "This cannot be our room."
+      ],
+      "explain_vi": "Can't chỉ sự không thể.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Có lẽ cô ấy đang ở văn phòng.",
+      "answer": [
+        "She may be in the office.",
+        "She might be in the office.",
+        "She could be in the office."
+      ],
+      "explain_vi": "Modal chỉ khả năng.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chắc anh ấy rất mệt.",
+      "answer": [
+        "He must be very tired."
+      ],
+      "explain_vi": "Must suy luận mạnh.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đó không thể là xe của tôi.",
+      "answer": [
+        "That can't be my car.",
+        "That cannot be my car."
+      ],
+      "explain_vi": "Can't loại trừ.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

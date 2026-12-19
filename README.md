@@ -48,6 +48,38 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:30 · Tích hợp học liệu lô 2–7 của Đốm + loader tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- Gộp `work/content-dom` (`ff679f9`). Xung đột `tools/validate_content.py`: giữ kiểm `prompt_version` là số nguyên và kiểm registry/fingerprint của Đốm. Xung đột README: giữ cả hai phía.
+- Build lại `content/`: 1.452 thẻ (A1 265 / A2 279 / B1 488 / B2 420) trong 72 bộ, 48/48 bài ngữ pháp / 1.440 câu, 25 đề / 50 bài mẫu, 100 nghe chép, 100 nói nhại, 3.339 dạng tra từ, 48 đơn vị lộ trình.
+- **Loader tải lười** (trước đây mở Từ vựng hoặc tra 1 từ là tải cả 72 bộ, mở 1 bài ngữ pháp là tải cả 48 bài):
+  - `build_content.py` ghi tóm tắt từng file vào manifest: bộ từ (`id`, `version`, `lvl`, `cat`, `topic`, `n`, `status`), bài ngữ pháp (`id`, `version`, `level`, `n`, `status`). `dict/index.json` thêm `card_deck` (thẻ → bộ).
+  - `validate_content.py` kiểm tóm tắt khớp nội dung file và `card_deck` khớp đúng thẻ ↔ bộ. `test_content.py` thêm 2 ca phá dữ liệu để chắc validator bắt được.
+  - Web: `cntEntries`, `cntDeckMeta`, `cntDeck`. `cntGram` đọc thẳng `grammar/<id>.json`; `dictLookup` chỉ tải bộ chứa từ cần tra; danh sách "Bộ từ soạn sẵn" vẽ từ manifest, có lọc A1/A2/B1/B2 (mặc định theo trình độ người học). Manifest cũ không có tóm tắt vẫn chạy (khi đó tải hết như trước).
+  - Thêm `_headers` cho Cloudflare: file học liệu cache 1 năm (URL luôn kèm `?h=<sha>`, đổi nội dung là đổi URL), `manifest.json` luôn hỏi lại máy chủ. Tra từ trước đây dùng `?h=BUILD`, nay dùng sha của file.
+- Lộ trình (`makePlanLocal`): mỗi đơn vị xoay vòng sang một bộ từ khác cùng trình độ, không lặp mãi bộ đầu tiên. `cntVocabFor` bỏ qua bộ đã học hết và chỉ tải bộ cần dùng.
+- Câu sắp xếp có `grading: self_check_if_variant` (184 câu): xếp khác đáp án thì có nút "Câu mình cũng đúng". Câu viết lại/dịch (288 câu) đã có sẵn cơ chế tự công nhận "Mình dịch đúng".
+
+**Đã kiểm tra**
+- `test_content.py` PASS, `validate_content.py` 0 lỗi / 0 cảnh báo.
+- Đối chiếu 25 bài mẫu với ngân hàng đề trong Postgres cục bộ (nạp đúng file seed đã chạy trên production): 25/25 khớp ID, `prompt_version`, split `practice`, nội dung đề và options/ideas/requirements/follow_up.
+- E2E học liệu (thêm các ca tải lười):
+  - mở Từ vựng tải 0 file bộ từ; thêm 1 bộ tải đúng 1 file; mở 1 bài ngữ pháp tải đúng 1 file;
+  - `dictLookup` chỉ tải 1 bộ;
+  - cả 48 bài ngữ pháp mở được theo id; liệt kê đủ 100 bài nghe chép;
+  - 0 request Gemini, PASS.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` của Antigravity 38/38.
+
+**Chưa làm / chưa kiểm tra**
+- Chưa thử trên điện thoại thật và trên Cloudflare preview (cần xem `_headers` có áp dụng không).
+- Học liệu vẫn ở trạng thái `pilot` (nhãn "Thử nghiệm"), chưa có giáo viên duyệt CEFR/IPA/nghĩa. Nghe/nói vẫn dùng giọng máy trình duyệt.
+- Phần trình bày tự đối chiếu câu mở (A04) và các trường C06 (`available`/`target_id`/`drill`) chưa làm.
+
+**Nhờ review**
+- Antigravity: lọc trình độ ở "Bộ từ soạn sẵn" trên màn 360px; nút "Câu mình cũng đúng".
+- Đốm: `build_content.py` có thêm `META` và `card_deck` (đầu ra thêm trường, không đổi trường cũ).
+
 ### 19/12/2026 – 22:55 · Chốt contract Sprint 2 C05–C07 ↔ A03–A06 (nhánh `work/backend-claude`, chỉ tài liệu)
 
 **Đã làm**
@@ -238,6 +270,81 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - **Link xem thử** (commit `c8d5da9`): https://work-backend-claude.tu-hoc-tieng-anh.pages.dev. Đã mở thử: tải được, nghe chép trừ điểm từ thừa, học liệu đọc được.
 - **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
 
+### 19/12/2026 · Đốm – học liệu tĩnh lô 7 (nhánh work/content-dom)
+- **Hoàn thành mục tiêu ngân hàng ngữ pháp A1–B2:** thêm 12 ID còn thiếu (a1-demo, a1-imp, a1-wh, a2-conj, a2-freq, a2-obj, a2-pp, b1-deduce, b1-ger, b1-tag, b2-art, b2-repq) × 30 = 360 bài tập theo 6 dạng. Tất cả 48 ID curriculum có bài tĩnh tương ứng; mỗi cấp 12 bài. Bổ sung tiểu mục lý thuyết tại b2-futperf (future continuous), b2-modalp (needn't have), b2-relnd (which chỉ toàn mệnh đề), a2-verbpat (need), b1-ger (sau tính từ); bốn bài cũ tăng version, giữ nguyên câu/ID cũ, không sửa tiến độ học viên. Đủ mục tiêu số lượng, không phải toàn bộ mọi điểm ngữ pháp trong CEFR hay chuẩn hóa điểm thi.
+- **160 thẻ từ mới trong 12 deck** (B1 77, B2 83; A1/A2 giữ nguyên). Các nhóm: động từ công sở, cụm động từ/collocations, văn bản và biểu mẫu, kho vận, dịch vụ khách hàng, từ loại, thuật ngữ kinh doanh, liên từ/giới từ trang trọng, phân tích báo cáo. Loại 20 mục trùng ID trong bước soạn, giữ mục cũ. IPA BrE, định nghĩa/ví dụ song ngữ mới, collocation, word family/dạng từ phù hợp; mức CEFR ước tính, thuật ngữ chuyên ngành B2+ chưa hiệu chuẩn. Không sao chép đề ETS hoặc sách.
+- **Hoàn thành mục tiêu nghe/nói:** +25 dictation và +25 shadowing (mỗi ngân hàng A2 5, B1 10, B2 10); tổng mỗi ngân hàng 100 (A1 10, A2 23, B1 35, B2 32). Tình huống công sở, hội nghị, giao dịch, tuyển dụng, vận chuyển, thông báo, hợp đồng và báo cáo. Có glossary, stress và tip. Script tự soạn, dùng TTS trình duyệt; không phải audio người thật hay đánh giá phát âm.
+- **Build nguồn cục bộ:** 1.452 thẻ (A1 265/A2 279/B1 488/B2 420), 48/48 bài ngữ pháp, 1.440/1.440 bài tập, 25 đề/50 mẫu, 100/100 dictation, 100/100 shadowing, 3.339 dạng tra từ, 48 đơn vị khung lộ trình. Revision `9e2a5bd7b3cf5d24c575d08e13067ae741f52bb09900a09336564d3637613812`. Chưa phải production.
+- **Kiểm tra:** build, validator (0 lỗi/0 cảnh báo), test_content, py_compile PASS. Rà nội dung mới, điều chỉnh câu đa nghĩa/mốc thời gian và stress sai; regression test chính xác tập ID A1–B2 khớp với curriculum, ngưỡng mỗi level cho từ và 2 ngân hàng luyện nghe/nói, script không trùng, 6 dạng câu/lesson, đáp án MCQ phân bố đều, build deterministic, hash/count/ID. Tất cả vẫn pilot; cần review giáo viên/IPA/CEFR độc lập.
+- **Tiếp theo:** còn 2.548 thẻ so với mục tiêu 4.000. Ưu tiên từ vựng B1/B2, học liệu TOEIC tự soạn (Part 5/6/7 và Listening theo bối cảnh, không phải đề chính thức; định nghĩa schema/registry trước khi tích hợp) và đề xuất C1/C2 tách biệt. Không cần AI trả phí khi học tĩnh. Claude rebuild `content/`, test cache/SRS, giao diện tự kiểm câu mở, TTS và chấm dictation, kiểm prompt fingerprint/split trước khi hiện mẫu; Anti test mobile. Chỉ sửa `content-src/`, `tools/test_content.py` và README; không merge/deploy hoặc sửa main/index/Supabase.
+- **Lưu ý review của Anti (lô 6, bên dưới):** giữ nguyên nhật ký review; khi gộp main cần giữ kiểm prompt_version, xử lý xung đột README, ưu tiên lazy-load grammar theo ID và dictionary theo deck, UI self_check trước khi phát hành (số deck hiện tăng thêm 12).
+- **Commit:** xem commit chứa mục này trên PR #1.
+
+### 19/12/2026 – 22:50 · Review PR #1 của Antigravity (`work/content-dom` @ `39b8028`, đối chiếu `main` @ `c6d2402`)
+- **Phạm vi & quy chuẩn:** 5 commit (`cf510c3..39b8028`), 108 file chỉ thuộc `content-src/`, `tools/`, `README.md`; không sửa `index.html`, `supabase/` hay `content/` (đúng phân vai). Chỉ đọc/kiểm thử, không sửa code.
+- **Đã chạy kiểm thử lại trên máy độc lập:**
+  - `python3 -m py_compile tools/*.py` → **OK**.
+  - `python3 tools/test_content.py` → **PASS** (build lặp lại giống hệt, kiểm hash/bytes/counts, chống trùng ID, chống prompt version giả).
+  - `python3 tools/build_content.py` + `python3 tools/validate_content.py` → **0 lỗi, 0 cảnh báo** (1.292 thẻ từ A1 265 / A2 279 / B1 411 / B2 337; 36 bài ngữ pháp / 1.080 câu; 25 đề / 50 bài mẫu; 75 dictation; 75 shadowing; 2.963 dạng tra từ; 48 đơn vị curriculum).
+  - Rà toàn kho sau build: 0 trùng `(word, pos)`, 0 thiếu trường bắt buộc, 0 sai định dạng IPA, mọi `cat` hợp lệ với `index.html`, 0 câu MCQ/điền thiếu `_____`, 0 bài tìm lỗi bị lệch đáp án, 0 trùng đề bài tập, 25/25 bài mẫu đều có `prompt_version` (int) khớp `cntModel` trên `main`; toàn bộ ở trạng thái `pilot` (`reviewer: null`), không tự đánh `published`.
+- **4 điểm cần lưu ý khi gộp vào `main` (`c6d2402`) và rebuild `content/`:**
+  1. **2 xung đột merge với `main` (`c6d2402`):** `README.md` (nhật ký) và `tools/validate_content.py` (`main` có thêm 1 dòng kiểm `isinstance(v.get('prompt_version'), int)` ở `3984c56`; khi gộp giữ khối `model_registry` của PR #1 kèm dòng kiểm `prompt_version`).
+  2. **Hiệu năng tải trên mobile 4G khi Claude rebuild `content/` (QUAN TRỌNG):** tổng output là **111 file (~1,17 MB)**, gồm **60 file vocab (~570 KB)** và **36 file grammar (~271 KB)**. Hiện `index.html` trên `main` gọi `cntList('vocab')` (bắn 60 request song song khi tra 1 từ hoặc mở Từ vựng) và `cntList('grammar')` (bắn 36 request song song khi mở 1 bài ngữ pháp). Nên để Claude tối ưu loader lazy-load theo `id` (đọc thẳng `grammar/<id>.json`; `dictLookup` tra map `decks` trong `dict/index.json` để chỉ tải đúng deck chứa từ) trước hoặc ngay lúc rebuild `content/`.
+  3. **216 câu ngữ pháp mở (`rewrite`/`trans`) gắn `grading: "self_check"`:** runtime `index.html` hiện chưa xử lý cờ này, cần hỗ trợ tự đối chiếu ở UI (DX-17 / A04) để không chấm sai đáp án hợp lệ khác mẫu.
+  4. **Duyệt ngôn ngữ & audio:** toàn bộ vẫn là `pilot`, chưa có người duyệt độc lập CEFR/IPA/nghĩa; một số deck lô 5–6 thiên về TOEIC/kỹ thuật (vd. `tolerance = dung sai`); dictation/shadowing vẫn dùng giọng máy trình duyệt.
+- **Kết luận:** PR #1 **sạch về kỹ thuật, 0 lỗi chặn validator/test**, sẵn sàng để Claude gộp (gỡ 2 xung đột nhỏ ở `README.md` và `tools/validate_content.py`), tối ưu loader cho 60 deck / 36 bài ngữ pháp, rồi rebuild `content/` và chạy QA trước khi đẩy production.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 6 (nhánh work/content-dom)
+- **190 thẻ mới trong 13 deck**, toàn bộ B1 (100) và B2 (90), không thêm A1/A2. Chủ đề email nội bộ, bán lẻ & đơn hàng, cơ sở vật chất, sự kiện, giao tiếp công việc, du lịch công tác, marketing, lập kế hoạch, hợp đồng, báo cáo, công nghệ và kiểm soát chất lượng. Ưu tiên cụm từ trong văn bản công việc, collocation và word family phục vụ TOEIC; loại mục đã trùng ID (4 mục ở bước soạn; giữ nguyên từ cũ), giữ schema v1 và ví dụ song ngữ nguyên tác. Nhãn CEFR ước tính theo nghĩa, có thuật ngữ chuyên ngành mở rộng B2+, chưa đối chiếu IPA/EVP độc lập; không phải câu hỏi ETS.
+- **10 bài ngữ pháp còn thiếu/300 câu mới:** A2 `a2-verbpat`, `a2-adv`; B1 `b1-rep`, `b1-quant`; B2 `b2-cond3`, `b2-purpose`, `b2-passadv`, `b2-verbmean`, `b2-relnd`, `b2-compadv`. Các mẫu to V/V-ing, từ loại, lượng từ, bị động, điều kiện hỗn hợp, mục đích/kết quả, rút gọn quan hệ, so sánh giúp học cấu trúc trong ngữ cảnh. Mỗi bài 8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch; cân bằng vị trí MCQ, câu mở có self_check. Giữ nguyên ID cũ và khung lộ trình.
+- **Tổng build nguồn cục bộ:** 1.292 thẻ (A1 265/A2 279/B1 411/B2 337), 36/48 bài ngữ pháp, 1.080/1.440 bài tập, 25 đề/50 mẫu, 75/100 dictation và 75/100 shadowing (không thêm lô này), 2.963 dạng tra từ, 48 đơn vị khung lộ trình. Revision `8c62a2b538f634d70f66199574f776abf6a3a86bac7c1d3f73ea4a00daa36c65`. Không phải số liệu production.
+- **Kiểm tra:** chạy build, validator (0 lỗi/0 cảnh báo), test_content và py_compile; regression guard ngưỡng tổng và theo CEFR + 10 ID mới, kiểm cấu trúc 6 loại câu và cân bằng MCQ, hash/count/ID, build lặp lại. Rà soát câu đa nghĩa, chỉnh ví dụ/giải thích ở nhóm mới. Nội dung vẫn pilot chưa qua giáo viên độc lập.
+- **Còn thiếu 12 ID A1–B2:** a1-demo, a1-imp, a1-wh, a2-conj, a2-freq, a2-obj, a2-pp, b1-deduce, b1-ger, b1-tag, b2-art, b2-repq. Lô sau hoàn thiện 360 câu tương ứng và tiếp tục từ vựng B1/B2, các ngữ cảnh TOEIC và 25 dictation/shadowing còn thiếu; chưa mở rộng curriculum sang C1/C2.
+- **Bàn giao:** chỉ `content-src/`, `tools/test_content.py`, README. Claude rebuild `content/`, xử lý cache/SRS, test câu mở, TTS và UI mobile; Anti kiểm tra độc lập. Không gọi AI lúc học từ/ngữ pháp tĩnh; không sửa main, index.html, Supabase hoặc content/ public trên GitHub; không merge/deploy trước khi Hiệp duyệt.
+- **Commit:** xem commit chứa mục này trong PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 5 (nhánh work/content-dom)
+- **Chuyển trọng tâm B1–B2, chuẩn bị TOEIC:** bổ sung 110 thẻ trong 11 deck (A2 14, B1 37, B2 59; không thêm A1). Các bối cảnh: lễ tân, dịch vụ, vận chuyển, văn phòng, du lịch, chăm sóc khách hàng, tài chính, vận hành, nhân sự và thu mua. Giữ ID cũ, loại 20 mục trùng trong bước soạn. Có IPA BrE, định nghĩa, dịch, ví dụ, collocation, dạng biến đổi, từ liên quan; một số thuật ngữ chuyên ngành là mở rộng B2+, mức CEFR chỉ ước tính, chưa đối chiếu EVP/IPA độc lập. Không phải câu hỏi ETS hoặc dữ liệu trích từ sách.
+- **6 bài/180 bài tập mới:** A1 `a1-prep` (lấp nền còn thiếu), A2 `a2-pastc`, `a2-fut`, B1 `b1-ppc`, B2 `b2-futperf`, `b2-modalp`. 30 câu/bài, 6 dạng như các lô trước; lời giải Việt, đáp án MCQ cân bằng, tự kiểm với câu mở. Giữ nguyên 48 ID lộ trình.
+- **25 dictation + 25 shadowing**: A2 5, B1 10, B2 10 cho mỗi ngân hàng. Tình huống thông báo dịch vụ, họp, email, giao hàng, khách sạn, tuyển dụng, báo cáo, hóa đơn, vận hành. Script nghe/nói riêng, glossary, stress và tip. Audio TTS trình duyệt, không có file âm thanh thu thật.
+- **Build nguồn cục bộ:** 1.102 thẻ (A1 265/A2 279/B1 311/B2 247), 26/48 bài ngữ pháp, 780/1.440 bài tập, 25 đề/50 bài mẫu, 75/100 dictation, 75/100 shadowing, 2,538 dạng tra từ, 48 đơn vị khung lộ trình. Revision `308283ab016f0157db1c3219aa60cd92651ebfb3ec08b43ec4f00c5b7679411b`. Chưa đạt mục tiêu lô 5 ban đầu (600 từ, 12 bài); ưu tiên soát từng mục, chuyển phần còn lại sang lô sau.
+- **Kiểm tra:** build, validate (0 lỗi/0 cảnh báo), test_content (bao gồm ngưỡng từng CEFR, 6 nhóm câu/lesson, phân bố MCQ, kiểm hash/count/ID, build lặp lại) và py_compile. Tất cả pilot, chưa có giáo viên hoặc người bản ngữ thẩm định độc lập.
+- **Lộ trình tiếp:** bổ sung các ID ngữ pháp A1–B2 còn thiếu, ưu tiên B1/B2; mở rộng từ vựng B1–B2 theo các bối cảnh TOEIC công sở, thư tín, du lịch, dịch vụ, quảng cáo, tuyển dụng; sau khi hoàn thành nền B2, thiết kế phần mở rộng B2+/C1 tách biệt, không tự đổi schema CEFR hiện tại. Không quy đổi nhãn CEFR thành điểm TOEIC cá nhân.
+- **Bàn giao:** Claude rebuild `content/`, kiểm giao diện/lộ trình chọn level, SRS/cache, tự kiểm câu mở, TTS và chấm dictation; ưu tiên học tĩnh không gọi API. Anti kiểm thử mobile. Không sửa main, index.html, Supabase hoặc content/ public trên GitHub; không merge/deploy khi Hiệp chưa duyệt.
+- **Commit:** xem commit chứa nhật ký này trên PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 4 (nhánh work/content-dom)
+- **Phạm vi:** nguồn `content-src/`, công cụ `tools/`, nhật ký này. Không sửa `index.html`, Supabase, `content/` public trên GitHub hay main; Claude phụ trách build/tích hợp.
+- **500 thẻ từ mới trong 20 deck:** A1 150 (nhà ở, quần áo, đi lại, động từ sinh hoạt, trường học, mô tả); A2 150 (thói quen, món ăn, công nghệ, thời tiết, cảm xúc, giao thông); B1 100 (nghề nghiệp, môi trường, du lịch, media); B2 100 (xã hội, truyền thông, học thuật, sức khỏe). IPA BrE, nghĩa Việt, định nghĩa Anh, ví dụ song ngữ, collocations, mục liên quan, dạng biến đổi rõ; 228 thẻ có word family tự chọn, các thẻ còn lại để rỗng có chủ đích, không bịa word family. Loại trùng ID với lô trước; không sao chép Destination/Oxford. CEFR là mức mục tiêu ước tính, IPA chưa đối chiếu độc lập.
+- **10 bài ngữ pháp mới (300 câu):** `a1-there`, `a1-art`, `a1-plural`, `a1-poss`, `a1-can`, `a2-comp`, `a2-count`, `a2-modal`, `b1-pastp`, `b1-used`. Mỗi bài 8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch; lời giải Việt. Kiểm ngữ cảnh, cân bằng vị trí đáp án, dùng self_check cho câu mở và trật tự có biến thể (runtime cần hỗ trợ).
+- **10 mẫu Writing mới cho W1-05 và W2-02..05:** khép kín 25/25 đề W/S practice trong registry v1.1, hai mẫu B1/B2 mỗi đề. 2 email mới 148/165 từ; 8 essay mới 287–315 từ (đếm bằng validator, tính cả lời chào/ký tên nếu có). Có dàn ý, cụm từ và checklist riêng. Mẫu tự soạn, không phải đáp án chính thức/điểm CEFR đã xác minh.
+- **20 dictation + 20 shadowing mới**, 5 mỗi mức A1/A2/B1/B2. 4 đoạn nghe/bài, glossary, các biến thể chấp nhận nếu cần; đoạn nói độc lập, stress, ngắt nhịp, tip. Audio dùng TTS trình duyệt, chưa thu âm; khả năng dùng giọng offline tùy thiết bị.
+- **Build cục bộ:** 992 thẻ (A1 265, A2 265, B1 274, B2 188), 20 lesson/600 câu, 25 đề/50 bài mẫu, 50 dictation, 50 shadowing, 2.311 dạng tra từ, 48 đơn vị khung lộ trình. Revision `3a5acac01af65aa92f874505fb475165c056999e3986f9bbeb5d0face26507ac`. Đây là kết quả nguồn, không phải production.
+- **Kiểm tra:** `python3 tools/build_content.py`, `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo), `python3 tools/test_content.py` (PASS), `python3 -m py_compile tools/*.py`. Bổ sung check exact lemma/form trong ví dụ với các thẻ khai báo forms, check chỗ chọn lỗi không trùng/rỗng; regression test đủ 25 ID registry, 6 nhóm câu/lesson, phân bố MCQ, phát hiện ví dụ gắn nhầm từ ngay cả khi hash đúng. Tất cả pilot; không thay thế duyệt giáo viên.
+- **Bàn giao:** Claude cần rebuild `content/` cùng revision mới, test UI với nhiều deck, SRS/cache, tự kiểm câu mở, dictation chấm cả từ thừa. Đối chiếu prompt thật của DB với fingerprint/version/split trước khi hiện bài mẫu; khóa trợ giúp trong mock. Anti test trên mobile. Học liệu dựng sẵn không gọi API trong quy trình học cơ bản. Không merge/deploy trước khi Hiệp duyệt. 
+- **Commit:** commit chứa mục này trên `work/content-dom`; xem PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 3 (nhánh work/content-dom)
+- **Phạm vi:** chỉ `content-src/`, `tools/` và nhật ký này; giữ nguyên `index.html`, Supabase, `content/` trên GitHub và main (Claude phụ trách tích hợp/build public).
+- **400 thẻ mới**, 14 bộ chủ đề: A1 sinh hoạt, gia đình, đồ ăn, thể thao (115); A2 du lịch, sức khỏe, nhà ở, mua sắm (115); B1 công nghệ, giao tiếp, xã hội (84); B2 môi trường, kinh doanh, khoa học-kỹ thuật (86). Mỗi thẻ có nghĩa Việt, định nghĩa Anh tự viết, IPA BrE, ví dụ song ngữ, collocations, từ liên quan, word family nếu phù hợp, dạng biến đổi (gồm một số biến thể AmE). Giữ ID cũ; bỏ các mục đụng ID. Mức CEFR là mục tiêu ước tính theo nghĩa, IPA chưa đối chiếu từ điển độc lập. Đây là học liệu tự soạn, không trích nguyên văn Destination/Oxford.
+- **8 bài/240 câu mới:** `a1-be`, `a1-ps`, `a1-pc`, `a2-past`, `b1-cond12`, `b1-rel`, `b2-wish`, `b2-contrast`. Mỗi bài 8 MCQ (đều 2 đáp án đúng ở từng vị trí), 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại và 3 dịch, có lời giải Việt. Các câu mở có metadata `grading` tự kiểm; UI chưa hỗ trợ. Câu sắp xếp cũng có khả năng nhiều trật tự đúng.
+- **30 model answers mới:** 12 đề Speaking còn lại (Part 1/2/3) và W1-02/03/04, mỗi đề 2 mẫu B1/B2. W1 có 145–168 từ (đếm cả lời chào/ký tên); Part 1 đủ 6 câu, Part 2 nhắc đủ 3 phương án, Part 3 có 2 follow-up. Mẫu viết/nói tự soạn, chưa hiệu chuẩn điểm thật.
+- **20 dictation + 20 shadowing mới**, 5 mỗi mức A1/A2/B1/B2; metadata TTS trình duyệt, chưa có audio thu âm. Mỗi dictation có 4 đoạn ngắn + glossary; shadowing có script riêng, stress, nhịp ngắt và tip Việt.
+- **Registry practice:** `content-src/practice_model_registry.json` lưu snapshot 25 đề W/S từ bộ tài liệu công khai VSTEP-Learning-Engine-v1.1.zip của dự án, chỉ split practice. Builder/validator kiểm ID, phiên bản, prompt, options/ideas/requirements/follow-up và SHA-256 fingerprint; không dùng dữ liệu holdout. Snapshot chưa đối chiếu DB đã deploy; Claude phải kiểm ID/version/split/prompt thật khi hiển thị và không cho lộ mẫu khi thi mock. Còn 5 đề W (W1-05, W2-02..05) chưa có mẫu.
+- **Build cục bộ:** 492 thẻ (A1 115/A2 115/B1 174/B2 88), 10 bài ngữ pháp/300 bài tập; 20 đề/40 bài mẫu; 30 dictation, 30 shadowing; 1.177 dạng tra từ; 48 đơn vị lộ trình giữ nguyên, không phải 48 bài đã soạn. Tất cả học liệu nguồn là pilot; chưa phát hành production. Revision `b65cefe2d614b3444bc826523294f9dcf6cb4b65ea248a0ef53ab8bae79d5bac`.
+- **Kiểm tra:** `python3 tools/build_content.py`; `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo); `python3 tools/test_content.py` (PASS: build deterministic, hash/byte/count/ID/file thiếu, prompt version giả có hash đúng vẫn bị từ chối); `python3 -m py_compile tools/*.py`; đối chiếu 6 nhóm câu/lesson và phân bố MCQ, kiểm số từ Writing. Không gọi API trong các bước này. Không thay thế review ngôn ngữ/CEFR của giáo viên.
+- **Claude/Anti review:** chạy 4 lệnh trên trên nhánh tích hợp, build lại `content/` rồi test giao diện mobile; kiểm SRS/version/cache, tự chấm/tự kiểm các câu mở, dictation tính cả từ thừa, prompt fingerprint/split và khóa mẫu/dictionary trong mock. Không cần API cho học liệu tĩnh. Không tự merge khi chưa Hiệp duyệt.
+- **Commit:** commit chứa nhật ký này trên `work/content-dom`; xem SHA trong PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 2 (nhánh work/content-dom)
+- **Phạm vi:** chỉ nguồn `content-src/`, công cụ `tools/` và nhật ký này; không sửa `index.html`, Supabase hay main.
+- **Đã soạn:** 40 thẻ Work & careers (IPA BrE, nghĩa/giải thích Anh–Việt, ví dụ, collocations, word family, related words, dạng biến đổi); bài `b1-pass` gồm lý thuyết + 30 câu (8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch); 5 dictation + 5 shadowing A2–B2. Tất cả tự soạn, không sao chép Destination. Nhãn CEFR ước tính, trạng thái pilot, chưa có giáo viên duyệt độc lập.
+- **Lô 1:** chỉnh nghĩa qualification, phương án PP/PS dễ có hai đáp án, bổ sung ngữ cảnh và cân bằng vị trí lỗi. Thêm metadata `grading: self_check` cho dịch/viết lại vì không thể liệt kê mọi đáp án đúng; runtime chưa xử lý field này.
+- **Công cụ:** tự nhận các lô JSON theo tên; không chạy mã Python từ nguồn từ vựng cũ (đọc literal AST); phát hiện ID trùng, đếm động, manifest SHA-256/bytes/revision, dictionary nhiều deck; giữ schema v1. Validator kiểm thêm count, ID trùng xuyên lô, hash, byte, liên kết dictionary, cấm model split mock/holdout. Quy tắc ID model chỉ kiểm định dạng, chưa đối chiếu registry phiên bản đề thực tế.
+- **Kết quả build thử cục bộ:** 92 thẻ (90 nhãn B1 + 2 B2), 2 bài ngữ pháp/60 câu, 5 đề/10 bài mẫu giữ nguyên, 10 dictation, 10 shadowing, 196 dạng tra từ, 48 đơn vị lộ trình giữ nguyên. Đây là số liệu nguồn sau build, KHÔNG phải web production. 48 đơn vị lộ trình không đồng nghĩa 48 bài lý thuyết đã có.
+- **Kiểm tra:** `python3 tools/build_content.py`, `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo), `python3 tools/test_content.py` (build lặp giống hệt, phát hiện file thiếu, hash lỗi, count sai và trùng ID); `python3 -m py_compile tools/*.py`. Không gọi API, không phụ thuộc thư viện ngoài Python.
+- **Bàn giao Claude:** build/validate/test trên nhánh tích hợp, rebuild `content/`, xử lý cache theo `content_revision` và cập nhật deck không làm mất SRS; tự kiểm cho rewrite/trans (không báo sai chỉ vì khác mẫu), kiểm bài order có nhiều cách đúng, kiểm scoring dictation không bỏ qua từ thừa. Test điện thoại trước khi merge. Audio dùng TTS trình duyệt như lô 1; chưa có audio thu âm. Cần review IPA, mức CEFR, bài giải, bản quyền nguồn tham khảo và UI thực tế. Không merge/deploy ở bước này.
+- **Commit:** commit chứa mục nhật ký này trên nhánh `work/content-dom`; xem SHA trong lịch sử nhánh/PR.
 
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**

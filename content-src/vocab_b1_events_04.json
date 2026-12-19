@@ -1,0 +1,391 @@
+{
+  "id": "b1-events-04",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "seminar.n.1",
+      "w": "seminar",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsemɪnɑː/",
+      "accent": "BrE",
+      "vi": "buổi hội thảo",
+      "def": "a meeting for discussion or training about a topic",
+      "ex": "The seminar will cover customer service.",
+      "ex_vi": "Buổi hội thảo sẽ đề cập dịch vụ khách hàng.",
+      "col": [
+        "training seminar",
+        "attend a seminar"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "workshop",
+          "type": "liên quan",
+          "vi": "buổi tập huấn"
+        }
+      ],
+      "forms": [
+        "seminars"
+      ]
+    },
+    {
+      "id": "conference.n.1",
+      "w": "conference",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkɒnfərəns/",
+      "accent": "BrE",
+      "vi": "hội nghị",
+      "def": "a formal meeting for discussion of a particular subject",
+      "ex": "The conference takes place in June.",
+      "ex_vi": "Hội nghị diễn ra tháng Sáu.",
+      "col": [
+        "annual conference",
+        "conference centre"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "meeting",
+          "type": "liên quan",
+          "vi": "cuộc họp"
+        }
+      ],
+      "forms": [
+        "conferences"
+      ]
+    },
+    {
+      "id": "registration.n.1",
+      "w": "registration",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌredʒɪˈstreɪʃən/",
+      "accent": "BrE",
+      "vi": "việc đăng ký",
+      "def": "the process of entering names on an official list",
+      "ex": "Registration closes on Friday afternoon.",
+      "ex_vi": "Việc đăng ký kết thúc chiều thứ Sáu.",
+      "col": [
+        "online registration",
+        "registration fee"
+      ],
+      "fam": "register (v)",
+      "rel": [
+        {
+          "w": "enrolment",
+          "type": "liên quan",
+          "vi": "ghi danh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "fee.n.1",
+      "w": "fee",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/fiː/",
+      "accent": "BrE",
+      "vi": "lệ phí",
+      "def": "money charged for a service or activity",
+      "ex": "The fee includes all training materials.",
+      "ex_vi": "Lệ phí gồm tất cả tài liệu đào tạo.",
+      "col": [
+        "registration fee",
+        "service fee"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "charge",
+          "type": "liên quan",
+          "vi": "phí"
+        }
+      ],
+      "forms": [
+        "fees"
+      ]
+    },
+    {
+      "id": "speaker.n.1",
+      "w": "speaker",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈspiːkə/",
+      "accent": "BrE",
+      "vi": "diễn giả",
+      "def": "someone who gives a talk to an audience",
+      "ex": "Our first speaker is from the sales department.",
+      "ex_vi": "Diễn giả đầu tiên đến từ phòng kinh doanh.",
+      "col": [
+        "guest speaker",
+        "keynote speaker"
+      ],
+      "fam": "speak (v)",
+      "rel": [
+        {
+          "w": "presenter",
+          "type": "liên quan",
+          "vi": "người trình bày"
+        }
+      ],
+      "forms": [
+        "speakers"
+      ]
+    },
+    {
+      "id": "attendee.n.1",
+      "w": "attendee",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˌtenˈdiː/",
+      "accent": "BrE",
+      "vi": "người tham dự",
+      "def": "someone who is present at an event",
+      "ex": "Every attendee receives a name badge.",
+      "ex_vi": "Mỗi người tham dự nhận thẻ tên.",
+      "col": [
+        "conference attendee",
+        "registered attendee"
+      ],
+      "fam": "attend (v)",
+      "rel": [
+        {
+          "w": "participant",
+          "type": "liên quan",
+          "vi": "người tham gia"
+        }
+      ],
+      "forms": [
+        "attendees"
+      ]
+    },
+    {
+      "id": "handout.n.1",
+      "w": "handout",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈhændaʊt/",
+      "accent": "BrE",
+      "vi": "tài liệu phát tay",
+      "def": "printed information given to people at a meeting or class",
+      "ex": "Please take one handout before sitting down.",
+      "ex_vi": "Vui lòng lấy một tài liệu phát tay trước khi ngồi.",
+      "col": [
+        "training handout",
+        "distribute handouts"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "worksheet",
+          "type": "liên quan",
+          "vi": "phiếu bài tập"
+        }
+      ],
+      "forms": [
+        "handouts"
+      ]
+    },
+    {
+      "id": "refreshment.n.1",
+      "w": "refreshment",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈfreʃmənt/",
+      "accent": "BrE",
+      "vi": "đồ ăn nhẹ, đồ uống giải khát",
+      "def": "a small amount of food or drink served at an event",
+      "ex": "Light refreshments will be served during the break.",
+      "ex_vi": "Đồ ăn nhẹ và đồ uống sẽ được phục vụ trong giờ nghỉ.",
+      "col": [
+        "light refreshments",
+        "serve refreshments"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "snack",
+          "type": "liên quan",
+          "vi": "đồ ăn nhẹ"
+        }
+      ],
+      "forms": [
+        "refreshments"
+      ]
+    },
+    {
+      "id": "session.n.1",
+      "w": "session",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈseʃən/",
+      "accent": "BrE",
+      "vi": "buổi hoạt động",
+      "def": "a period of time devoted to an activity",
+      "ex": "The afternoon session starts at two.",
+      "ex_vi": "Buổi chiều bắt đầu lúc hai giờ.",
+      "col": [
+        "training session",
+        "morning session"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "workshop",
+          "type": "liên quan",
+          "vi": "buổi tập huấn"
+        }
+      ],
+      "forms": [
+        "sessions"
+      ]
+    },
+    {
+      "id": "demonstration.n.1",
+      "w": "demonstration",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌdemənˈstreɪʃən/",
+      "accent": "BrE",
+      "vi": "buổi trình diễn minh họa",
+      "def": "an example showing how something works",
+      "ex": "The demonstration shows how to use the scanner.",
+      "ex_vi": "Buổi minh họa cho thấy cách dùng máy quét.",
+      "col": [
+        "live demonstration",
+        "product demonstration"
+      ],
+      "fam": "demonstrate (v)",
+      "rel": [
+        {
+          "w": "presentation",
+          "type": "liên quan",
+          "vi": "bài trình bày"
+        }
+      ],
+      "forms": [
+        "demonstrations"
+      ]
+    },
+    {
+      "id": "catering.n.1",
+      "w": "catering",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkeɪtərɪŋ/",
+      "accent": "BrE",
+      "vi": "dịch vụ cung cấp đồ ăn",
+      "def": "the business of providing food for events",
+      "ex": "The hotel will handle the catering for our conference.",
+      "ex_vi": "Khách sạn sẽ lo dịch vụ ăn uống cho hội nghị.",
+      "col": [
+        "event catering",
+        "catering service"
+      ],
+      "fam": "cater (v)",
+      "rel": [
+        {
+          "w": "refreshments",
+          "type": "liên quan",
+          "vi": "đồ ăn nhẹ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sign-up.phr.1",
+      "w": "sign up",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˌsaɪn ˈʌp/",
+      "accent": "BrE",
+      "vi": "đăng ký tham gia",
+      "def": "to add your name to a list for an activity",
+      "ex": "Please sign up for the afternoon session.",
+      "ex_vi": "Vui lòng đăng ký buổi chiều.",
+      "col": [
+        "sign up online",
+        "sign up for a course"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "register",
+          "type": "liên quan",
+          "vi": "đăng ký"
+        }
+      ],
+      "forms": [
+        "signs up",
+        "signed up",
+        "signing up"
+      ]
+    },
+    {
+      "id": "name-tag.n.1",
+      "w": "name tag",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈneɪm tæɡ/",
+      "accent": "BrE",
+      "vi": "thẻ tên",
+      "def": "a small label showing a person's name",
+      "ex": "Wear your name tag throughout the event.",
+      "ex_vi": "Hãy đeo thẻ tên suốt sự kiện.",
+      "col": [
+        "wear a name tag",
+        "printed name tag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "badge",
+          "type": "liên quan",
+          "vi": "thẻ nhận diện"
+        }
+      ],
+      "forms": [
+        "name tags"
+      ]
+    },
+    {
+      "id": "feedback-form.n.1",
+      "w": "feedback form",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈfiːdbæk fɔːm/",
+      "accent": "BrE",
+      "vi": "phiếu phản hồi",
+      "def": "a document requesting opinions about an experience",
+      "ex": "Complete the feedback form before leaving.",
+      "ex_vi": "Điền phiếu phản hồi trước khi rời đi.",
+      "col": [
+        "online feedback form",
+        "complete a feedback form"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "survey",
+          "type": "liên quan",
+          "vi": "khảo sát"
+        }
+      ],
+      "forms": [
+        "feedback forms"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "id": "b1-rep",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Tường thuật lời nói bằng said (that) hoặc told + người nghe + (that). Khi động từ tường thuật ở quá khứ và bối cảnh thời gian đã thay đổi, thường lùi thì.",
+  "form": [
+    {
+      "label": "Say",
+      "pattern": "S + said (that) + clause"
+    },
+    {
+      "label": "Tell",
+      "pattern": "S + told + object + (that) + clause"
+    },
+    {
+      "label": "Lùi thì thường gặp",
+      "pattern": "present → past; past → past perfect; will → would; can → could"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Tường thuật lời kể",
+      "en": "Anna said that she was busy.",
+      "ex_vi": "Anna nói rằng cô ấy bận."
+    },
+    {
+      "vi": "Thay đổi góc nhìn",
+      "en": "Ben told me that he would call the next day.",
+      "ex_vi": "Ben nói với tôi rằng anh ấy sẽ gọi ngày hôm sau."
+    }
+  ],
+  "notes_vi": [
+    "Không nhất thiết lùi thì nếu điều nói vẫn đúng hoặc tường thuật ngay. Đổi đại từ và mốc thời gian theo ngữ cảnh, không máy móc."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She told that she was tired.",
+      "right": "She said that she was tired.",
+      "why_vi": "Tell cần người nghe trong mẫu này."
+    },
+    {
+      "wrong": "He said me that he was late.",
+      "right": "He told me that he was late.",
+      "why_vi": "Say không nhận người nghe trực tiếp như tell."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Use backshift: 'I am busy,' Jo said. Jo said she _____ busy.",
+      "options": [
+        "be",
+        "is being",
+        "was",
+        "were"
+      ],
+      "answer": 2,
+      "explain_vi": "Am → was với she."
+    },
+    {
+      "type": "mcq",
+      "q": "Ravi _____ me that he needed help.",
+      "options": [
+        "says to that",
+        "told",
+        "said",
+        "telling"
+      ],
+      "answer": 1,
+      "explain_vi": "Told + me + clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Use backshift: 'I will call,' Kim said. Kim said she _____ call.",
+      "options": [
+        "would",
+        "will",
+        "would to",
+        "shall"
+      ],
+      "answer": 0,
+      "explain_vi": "Will → would."
+    },
+    {
+      "type": "mcq",
+      "q": "Use backshift: 'I can drive,' Lee said. Lee said he _____ drive.",
+      "options": [
+        "could to",
+        "will can",
+        "could",
+        "can to"
+      ],
+      "answer": 2,
+      "explain_vi": "Can → could."
+    },
+    {
+      "type": "mcq",
+      "q": "Yesterday Maya said, 'I will come tomorrow.' Report a week later: Maya said she would come _____.",
+      "options": [
+        "yesterday before",
+        "the following day",
+        "last day",
+        "today now"
+      ],
+      "answer": 1,
+      "explain_vi": "Tomorrow đổi theo thời điểm tường thuật."
+    },
+    {
+      "type": "mcq",
+      "q": "Use backshift: 'We have finished,' they said. They said they _____ finished.",
+      "options": [
+        "has",
+        "have to",
+        "were have",
+        "had"
+      ],
+      "answer": 3,
+      "explain_vi": "Have finished → had finished."
+    },
+    {
+      "type": "mcq",
+      "q": "Nora _____ that the office was closed.",
+      "options": [
+        "said",
+        "told",
+        "told to",
+        "told me to"
+      ],
+      "answer": 0,
+      "explain_vi": "Said + that-clause."
+    },
+    {
+      "type": "mcq",
+      "q": "Use backshift: 'I saw him,' Jo said. Jo said she _____ him.",
+      "options": [
+        "had see",
+        "has saw",
+        "was see",
+        "had seen"
+      ],
+      "answer": 3,
+      "explain_vi": "Past simple → past perfect."
+    },
+    {
+      "type": "type",
+      "q": "Use said: Tom said, 'I am ready.' Tom _____ (that he / be ready), using backshift.",
+      "answer": [
+        "said that he was ready",
+        "said he was ready"
+      ],
+      "explain_vi": "Am → was, I → he."
+    },
+    {
+      "type": "type",
+      "q": "Use backshift: Ana said, 'I work here.' Ana said she _____ (work) there.",
+      "answer": [
+        "worked"
+      ],
+      "explain_vi": "Present simple → past simple."
+    },
+    {
+      "type": "type",
+      "q": "Use backshift: He said, 'I will help.' He said he _____ help.",
+      "answer": [
+        "would"
+      ],
+      "explain_vi": "Will → would."
+    },
+    {
+      "type": "type",
+      "q": "Use told: She _____ (tell) me that she was ill.",
+      "answer": [
+        "told"
+      ],
+      "explain_vi": "Past of tell."
+    },
+    {
+      "type": "type",
+      "q": "Use backshift: Max said, 'I have paid.' Max said he _____ (pay).",
+      "answer": [
+        "had paid"
+      ],
+      "explain_vi": "Present perfect → past perfect."
+    },
+    {
+      "type": "type",
+      "q": "Report next week: 'I called yesterday.' She said she had called _____.",
+      "answer": [
+        "the day before",
+        "the previous day"
+      ],
+      "explain_vi": "Yesterday theo mốc lời nói gốc."
+    },
+    {
+      "type": "type",
+      "q": "Use said or told: The assistant _____ us that the room was ready.",
+      "answer": [
+        "told"
+      ],
+      "explain_vi": "Tell + object."
+    },
+    {
+      "type": "error",
+      "q": "He said me that the train was late.",
+      "options": [
+        "that the train was late",
+        "He",
+        "me",
+        "said"
+      ],
+      "answer": 3,
+      "fix": "told",
+      "explain_vi": "Told + me."
+    },
+    {
+      "type": "error",
+      "q": "She told that she was ready.",
+      "options": [
+        "told",
+        "she was ready",
+        "She",
+        "that"
+      ],
+      "answer": 0,
+      "fix": "said",
+      "explain_vi": "Không có tân ngữ dùng said."
+    },
+    {
+      "type": "error",
+      "q": "Jo told us that she would to return.",
+      "options": [
+        "that she would",
+        "Jo",
+        "to return",
+        "told us"
+      ],
+      "answer": 2,
+      "fix": "return",
+      "explain_vi": "Would + V."
+    },
+    {
+      "type": "error",
+      "q": "The manager said he had wrote the report.",
+      "options": [
+        "said",
+        "he had",
+        "wrote",
+        "The manager"
+      ],
+      "answer": 2,
+      "fix": "written",
+      "explain_vi": "Had + V3."
+    },
+    {
+      "type": "error",
+      "q": "The agent said that they was open.",
+      "options": [
+        "that they",
+        "was",
+        "said",
+        "The agent"
+      ],
+      "answer": 1,
+      "fix": "were",
+      "explain_vi": "They + were."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She told me that she was busy",
+      "vi": "Cô ấy nói với tôi rằng cô ấy bận.",
+      "explain_vi": "Tell + object.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He said that he would call later",
+      "vi": "Anh ấy nói rằng sẽ gọi sau.",
+      "explain_vi": "Would khi lùi thì.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They said they had lost the key",
+      "vi": "Họ nói đã mất chìa khóa.",
+      "explain_vi": "Had lost.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The clerk told us the shop was closed",
+      "vi": "Nhân viên nói với chúng tôi cửa hàng đã đóng cửa.",
+      "explain_vi": "Told us + clause.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "Lina said, 'I am tired.'",
+      "hint": "Tường thuật với backshift.",
+      "answer": [
+        "Lina said that she was tired.",
+        "Lina said she was tired."
+      ],
+      "explain_vi": "I → she; am → was.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Dan told me, 'I can help you.'",
+      "hint": "Tường thuật với backshift.",
+      "answer": [
+        "Dan told me that he could help me.",
+        "Dan told me he could help me."
+      ],
+      "explain_vi": "I → he, you → me, can → could.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The staff said, 'We have checked the list.'",
+      "hint": "Tường thuật với backshift.",
+      "answer": [
+        "The staff said that they had checked the list.",
+        "The staff said they had checked the list."
+      ],
+      "explain_vi": "Have checked → had checked.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy nói với tôi rằng cô ấy sẽ gọi lại.",
+      "answer": [
+        "She told me that she would call back.",
+        "She told me she would call back."
+      ],
+      "explain_vi": "Told me + clause.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Anh ấy nói rằng anh ấy đã làm xong công việc.",
+      "answer": [
+        "He said that he had finished the work.",
+        "He said he had finished the work."
+      ],
+      "explain_vi": "Past perfect trong lời gián tiếp.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Họ nói rằng họ có thể giúp.",
+      "answer": [
+        "They said that they could help.",
+        "They said they could help."
+      ],
+      "explain_vi": "Could diễn tả khả năng tường thuật.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

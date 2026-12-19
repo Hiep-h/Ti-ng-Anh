@@ -1,0 +1,355 @@
+{
+  "source": "VSTEP-Learning-Engine-v1.1.zip / learning-engine/bank/units.public.json (public practice snapshot; not verified against deployed database)",
+  "prompts": {
+    "S1-01": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "prompt_text": "Topic 1: Daily routines\n1. What do you normally do after waking up?\n2. What part of your routine would you like to change?\n3. Do you prefer busy or quiet mornings? Why?\nTopic 2: Transport\n1. How do you usually travel to school or work?\n2. What do you like about this method?\n3. How could transport in your area improve?",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S1-02": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "prompt_text": "Topic 1: Learning\n1. What subject do you enjoy?\n2. How do you review new information?\n3. Would you rather study with friends or alone? Why?\nTopic 2: Hobbies\n1. What do you do in your free time?\n2. How did you start that hobby?\n3. What new activity would you like to try?",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S1-03": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "prompt_text": "Topic 1: Food\n1. What do you usually eat for lunch?\n2. Do you enjoy cooking?\n3. What meal would you recommend to a visitor?\nTopic 2: Technology\n1. What device do you use most?\n2. How does it help you study?\n3. What problem can technology cause?",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S1-04": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "prompt_text": "Topic 1: Local area\n1. What do you like about your neighbourhood?\n2. Where do people go to relax?\n3. What would make the area better?\nTopic 2: Friends\n1. How often do you meet friends?\n2. What do you usually do together?\n3. What qualities make a good friend?",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S1-05": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "prompt_text": "Topic 1: Travel\n1. Where did you last travel?\n2. What do you pack for a journey?\n3. Do you prefer short or long trips? Why?\nTopic 2: Study\n1. When do you study best?\n2. Where do you usually study?\n3. What helps you concentrate?",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S2-01": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "prompt_text": "Your class has one afternoon to welcome new students. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+      "prompt_options": [
+        "a campus tour",
+        "a team game",
+        "a question-and-answer session"
+      ],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S2-02": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "prompt_text": "Your neighbourhood wants to reduce litter. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+      "prompt_options": [
+        "more bins",
+        "a volunteer clean-up",
+        "an awareness campaign"
+      ],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S2-03": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "prompt_text": "A visiting friend has one day in your city. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+      "prompt_options": [
+        "a museum visit",
+        "a food tour",
+        "a park trip"
+      ],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S2-04": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "prompt_text": "Your club needs to raise money for a project. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+      "prompt_options": [
+        "a second-hand market",
+        "a sponsored walk",
+        "a small concert"
+      ],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S2-05": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "prompt_text": "Your study group wants to share notes more effectively. Choose the best option from the three, explain your choice and discuss why the other options are less suitable.",
+      "prompt_options": [
+        "a shared online folder",
+        "weekly face-to-face meetings",
+        "a messaging group"
+      ],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "S3-01": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "prompt_text": "Group projects can help students learn. Develop the topic, using these ideas or your own.",
+      "prompt_options": [],
+      "prompt_ideas": [
+        "sharing ideas",
+        "communication",
+        "problem solving"
+      ],
+      "prompt_requirements": [],
+      "prompt_follow_up": [
+        "What problems can group work create?",
+        "Should individual work still be assessed?"
+      ]
+    },
+    "S3-02": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "prompt_text": "Mobile applications can make everyday life easier. Develop the topic, using these ideas or your own.",
+      "prompt_options": [],
+      "prompt_ideas": [
+        "saving time",
+        "access to information",
+        "communication"
+      ],
+      "prompt_requirements": [],
+      "prompt_follow_up": [
+        "When should people avoid using their phones?",
+        "Can everyone benefit equally from apps?"
+      ]
+    },
+    "S3-03": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "prompt_text": "Public parks improve urban life. Develop the topic, using these ideas or your own.",
+      "prompt_options": [],
+      "prompt_ideas": [
+        "exercise",
+        "social interaction",
+        "green space"
+      ],
+      "prompt_requirements": [],
+      "prompt_follow_up": [
+        "How should cities maintain parks?",
+        "What might discourage people from visiting parks?"
+      ]
+    },
+    "S3-04": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "prompt_text": "Learning new skills is valuable at work. Develop the topic, using these ideas or your own.",
+      "prompt_options": [],
+      "prompt_ideas": [
+        "confidence",
+        "adaptability",
+        "career opportunities"
+      ],
+      "prompt_requirements": [],
+      "prompt_follow_up": [
+        "Who should pay for employee training?",
+        "How can adults find time to learn?"
+      ]
+    },
+    "S3-05": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "prompt_text": "Local festivals are important to communities. Develop the topic, using these ideas or your own.",
+      "prompt_options": [],
+      "prompt_ideas": [
+        "traditions",
+        "local businesses",
+        "social connections"
+      ],
+      "prompt_requirements": [],
+      "prompt_follow_up": [
+        "How can festivals attract young people?",
+        "Can tourism change local traditions?"
+      ]
+    },
+    "W1-01": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "prompt_text": "An English-speaking friend is joining your course and asks for advice. Write an email of at least 120 words. Cover all three points.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [
+        "describe the course schedule",
+        "suggest how to prepare",
+        "offer a way to meet before class"
+      ],
+      "prompt_follow_up": []
+    },
+    "W1-02": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "prompt_text": "You invited a friend to visit, but you need to change your plan. Write an email of at least 120 words. Cover all three points.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [
+        "explain why the plan changed",
+        "suggest a new time and place",
+        "describe what you can do together"
+      ],
+      "prompt_follow_up": []
+    },
+    "W1-03": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "prompt_text": "You borrowed equipment from a community centre and discovered a problem. Write an email of at least 120 words. Cover all three points.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [
+        "describe the item and problem",
+        "explain when you noticed it",
+        "ask what to do next"
+      ],
+      "prompt_follow_up": []
+    },
+    "W1-04": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "prompt_text": "A volunteer coordinator wants feedback about a recent event. Write an email of at least 120 words. Cover all three points.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [
+        "describe your role",
+        "mention one positive experience",
+        "suggest one improvement"
+      ],
+      "prompt_follow_up": []
+    },
+    "W1-05": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "prompt_text": "A friend asks how you use a study application. Write an email of at least 120 words. Cover all three points.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [
+        "describe its main feature",
+        "explain how you use it",
+        "give one practical tip"
+      ],
+      "prompt_follow_up": []
+    },
+    "W2-01": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "prompt_text": "Some people believe all university students should complete a period of volunteer work. To what extent do you agree or disagree? Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "W2-02": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "prompt_text": "Online learning offers flexibility but may reduce interaction. Discuss its advantages and disadvantages and give your opinion. Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "W2-03": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "prompt_text": "Many cities produce increasing amounts of household waste. Explain the causes of this problem and suggest solutions. Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "W2-04": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "prompt_text": "Some people prefer working from home while others prefer working in an office. Discuss both views and give your opinion. Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    },
+    "W2-05": {
+      "prompt_version": 1,
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "prompt_text": "Public transport is often less popular than private vehicles in cities. What are the reasons, and what could encourage more people to use it? Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "prompt_options": [],
+      "prompt_ideas": [],
+      "prompt_requirements": [],
+      "prompt_follow_up": []
+    }
+  }
+}

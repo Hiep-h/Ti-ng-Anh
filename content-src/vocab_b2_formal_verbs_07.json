@@ -1,0 +1,454 @@
+{
+  "id": "b2-formal-verbs-07",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Communication & language",
+  "cards": [
+    {
+      "id": "articulate.v.1",
+      "w": "articulate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɑːˈtɪkjuleɪt/",
+      "accent": "BrE",
+      "vi": "diễn đạt rõ ràng",
+      "def": "to express an idea or feeling clearly",
+      "ex": "She can articulate the team's concerns clearly.",
+      "ex_vi": "Cô ấy có thể diễn đạt rõ các mối lo của nhóm.",
+      "col": [
+        "articulate a concern",
+        "articulate a vision"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "express",
+          "type": "liên quan",
+          "vi": "diễn đạt"
+        }
+      ],
+      "forms": [
+        "articulates",
+        "articulated",
+        "articulating"
+      ]
+    },
+    {
+      "id": "convey.v.1",
+      "w": "convey",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kənˈveɪ/",
+      "accent": "BrE",
+      "vi": "truyền đạt",
+      "def": "to communicate an idea or information",
+      "ex": "The notice must convey the new instructions clearly.",
+      "ex_vi": "Thông báo phải truyền đạt rõ hướng dẫn mới.",
+      "col": [
+        "convey information",
+        "convey a message"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "communicate",
+          "type": "liên quan",
+          "vi": "truyền đạt"
+        }
+      ],
+      "forms": [
+        "conveys",
+        "conveyed",
+        "conveying"
+      ]
+    },
+    {
+      "id": "elaborate.v.1",
+      "w": "elaborate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪˈlæbəreɪt/",
+      "accent": "BrE",
+      "vi": "trình bày thêm chi tiết",
+      "def": "to explain something in greater detail",
+      "ex": "Could you elaborate on the proposed changes?",
+      "ex_vi": "Bạn có thể trình bày thêm chi tiết các thay đổi đề xuất không?",
+      "col": [
+        "elaborate on a point",
+        "elaborate further"
+      ],
+      "fam": "elaboration (n)",
+      "rel": [
+        {
+          "w": "explain",
+          "type": "liên quan",
+          "vi": "giải thích"
+        }
+      ],
+      "forms": [
+        "elaborates",
+        "elaborated",
+        "elaborating"
+      ]
+    },
+    {
+      "id": "emphasise.v.1",
+      "w": "emphasise",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈemfəsaɪz/",
+      "accent": "BrE",
+      "vi": "nhấn mạnh",
+      "def": "to give special importance to something",
+      "ex": "The trainer will emphasise the safety procedures.",
+      "ex_vi": "Người đào tạo sẽ nhấn mạnh quy trình an toàn.",
+      "col": [
+        "emphasise the importance",
+        "emphasise a point"
+      ],
+      "fam": "emphasis (n)",
+      "rel": [
+        {
+          "w": "highlight",
+          "type": "liên quan",
+          "vi": "làm nổi bật"
+        }
+      ],
+      "forms": [
+        "emphasises",
+        "emphasised",
+        "emphasising",
+        "emphasize",
+        "emphasizes",
+        "emphasized",
+        "emphasizing"
+      ]
+    },
+    {
+      "id": "highlight.v.1",
+      "w": "highlight",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈhaɪlaɪt/",
+      "accent": "BrE",
+      "vi": "làm nổi bật",
+      "def": "to draw attention to an important fact",
+      "ex": "The report will highlight the main risks.",
+      "ex_vi": "Báo cáo sẽ làm nổi bật các rủi ro chính.",
+      "col": [
+        "highlight a risk",
+        "highlight findings"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "emphasise",
+          "type": "liên quan",
+          "vi": "nhấn mạnh"
+        }
+      ],
+      "forms": [
+        "highlights",
+        "highlighted",
+        "highlighting"
+      ]
+    },
+    {
+      "id": "identify.v.1",
+      "w": "identify",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/aɪˈdentɪfaɪ/",
+      "accent": "BrE",
+      "vi": "xác định",
+      "def": "to recognise or establish what something is",
+      "ex": "We need to identify the cause of the delay.",
+      "ex_vi": "Chúng ta cần xác định nguyên nhân chậm trễ.",
+      "col": [
+        "identify an issue",
+        "identify a cause"
+      ],
+      "fam": "identification (n)",
+      "rel": [
+        {
+          "w": "detect",
+          "type": "liên quan",
+          "vi": "phát hiện"
+        }
+      ],
+      "forms": [
+        "identifies",
+        "identified",
+        "identifying"
+      ]
+    },
+    {
+      "id": "illustrate.v.1",
+      "w": "illustrate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɪləstreɪt/",
+      "accent": "BrE",
+      "vi": "minh họa",
+      "def": "to make something clear with examples or images",
+      "ex": "The chart will illustrate the change in sales.",
+      "ex_vi": "Biểu đồ sẽ minh họa thay đổi doanh số.",
+      "col": [
+        "illustrate a point",
+        "illustrate with examples"
+      ],
+      "fam": "illustration (n)",
+      "rel": [
+        {
+          "w": "demonstrate",
+          "type": "liên quan",
+          "vi": "minh họa"
+        }
+      ],
+      "forms": [
+        "illustrates",
+        "illustrated",
+        "illustrating"
+      ]
+    },
+    {
+      "id": "indicate.v.1",
+      "w": "indicate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "accent": "BrE",
+      "vi": "chỉ ra",
+      "def": "to show or suggest something",
+      "ex": "The results indicate that demand is increasing.",
+      "ex_vi": "Kết quả chỉ ra nhu cầu đang tăng.",
+      "col": [
+        "indicate a change",
+        "indicate a trend"
+      ],
+      "fam": "indication (n)",
+      "rel": [
+        {
+          "w": "suggest",
+          "type": "liên quan",
+          "vi": "gợi ý"
+        }
+      ],
+      "forms": [
+        "indicates",
+        "indicated",
+        "indicating"
+      ]
+    },
+    {
+      "id": "outline.v.1",
+      "w": "outline",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈaʊtlaɪn/",
+      "accent": "BrE",
+      "vi": "phác thảo, nêu khái quát",
+      "def": "to give the main points of something",
+      "ex": "The director will outline the new strategy.",
+      "ex_vi": "Giám đốc sẽ nêu khái quát chiến lược mới.",
+      "col": [
+        "outline a plan",
+        "outline the objectives"
+      ],
+      "fam": "outline (n)",
+      "rel": [
+        {
+          "w": "summarise",
+          "type": "liên quan",
+          "vi": "tóm tắt"
+        }
+      ],
+      "forms": [
+        "outlines",
+        "outlined",
+        "outlining"
+      ]
+    },
+    {
+      "id": "speculate.v.1",
+      "w": "speculate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈspekjuleɪt/",
+      "accent": "BrE",
+      "vi": "suy đoán",
+      "def": "to form a theory without firm evidence",
+      "ex": "We should not speculate about the cause before the inspection.",
+      "ex_vi": "Chúng ta không nên suy đoán nguyên nhân trước kiểm tra.",
+      "col": [
+        "speculate about a cause",
+        "speculate on the outcome"
+      ],
+      "fam": "speculation (n)",
+      "rel": [
+        {
+          "w": "guess",
+          "type": "liên quan",
+          "vi": "đoán"
+        }
+      ],
+      "forms": [
+        "speculates",
+        "speculated",
+        "speculating"
+      ]
+    },
+    {
+      "id": "substantiate.v.1",
+      "w": "substantiate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/səbˈstænʃieɪt/",
+      "accent": "BrE",
+      "vi": "chứng minh bằng căn cứ",
+      "def": "to support a claim with evidence",
+      "ex": "The team must substantiate its findings with accurate records.",
+      "ex_vi": "Nhóm phải chứng minh phát hiện bằng hồ sơ chính xác.",
+      "col": [
+        "substantiate a claim",
+        "substantiate allegations"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "support",
+          "type": "liên quan",
+          "vi": "chứng minh"
+        }
+      ],
+      "forms": [
+        "substantiates",
+        "substantiated",
+        "substantiating"
+      ]
+    },
+    {
+      "id": "correspond.v.1",
+      "w": "correspond",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌkɒrɪˈspɒnd/",
+      "accent": "BrE",
+      "vi": "tương ứng, khớp",
+      "def": "to agree or match with something",
+      "ex": "The invoice totals correspond with our records.",
+      "ex_vi": "Tổng hóa đơn khớp hồ sơ của chúng tôi.",
+      "col": [
+        "correspond with records",
+        "correspond to a value"
+      ],
+      "fam": "correspondence (n)",
+      "rel": [
+        {
+          "w": "match",
+          "type": "liên quan",
+          "vi": "khớp"
+        }
+      ],
+      "forms": [
+        "corresponds",
+        "corresponded",
+        "corresponding"
+      ]
+    },
+    {
+      "id": "contradict.v.1",
+      "w": "contradict",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌkɒntrəˈdɪkt/",
+      "accent": "BrE",
+      "vi": "mâu thuẫn",
+      "def": "to state or show the opposite of something",
+      "ex": "The new figures contradict our initial estimate.",
+      "ex_vi": "Số liệu mới mâu thuẫn ước tính ban đầu.",
+      "col": [
+        "contradict a claim",
+        "contradict earlier findings"
+      ],
+      "fam": "contradiction (n)",
+      "rel": [
+        {
+          "w": "conflict",
+          "type": "liên quan",
+          "vi": "mâu thuẫn"
+        }
+      ],
+      "forms": [
+        "contradicts",
+        "contradicted",
+        "contradicting"
+      ]
+    },
+    {
+      "id": "imply.v.1",
+      "w": "imply",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪmˈplaɪ/",
+      "accent": "BrE",
+      "vi": "hàm ý",
+      "def": "to suggest something without stating it directly",
+      "ex": "The message seems to imply that the meeting may be postponed.",
+      "ex_vi": "Tin nhắn dường như hàm ý cuộc họp có thể bị hoãn.",
+      "col": [
+        "imply a change",
+        "imply responsibility"
+      ],
+      "fam": "implication (n)",
+      "rel": [
+        {
+          "w": "suggest",
+          "type": "liên quan",
+          "vi": "gợi ý"
+        }
+      ],
+      "forms": [
+        "implies",
+        "implied",
+        "implying"
+      ]
+    },
+    {
+      "id": "infer.v.1",
+      "w": "infer",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪnˈfɜː/",
+      "accent": "BrE",
+      "vi": "suy ra",
+      "def": "to reach a conclusion from evidence",
+      "ex": "We can infer the reason from the customer's comments.",
+      "ex_vi": "Chúng ta có thể suy ra lý do từ nhận xét của khách.",
+      "col": [
+        "infer a meaning",
+        "infer from evidence"
+      ],
+      "fam": "inference (n)",
+      "rel": [
+        {
+          "w": "deduce",
+          "type": "liên quan",
+          "vi": "suy ra"
+        }
+      ],
+      "forms": [
+        "infers",
+        "inferred",
+        "inferring"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

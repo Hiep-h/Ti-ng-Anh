@@ -1,0 +1,390 @@
+{
+  "id": "b1-general-communication-05",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Communication & language",
+  "cards": [
+    {
+      "id": "according-to.prep.1",
+      "w": "according to",
+      "pos": "prep",
+      "lvl": "B1",
+      "ipa": "/əˈkɔːdɪŋ tə/",
+      "accent": "BrE",
+      "vi": "theo thông tin từ",
+      "def": "as stated by someone or something",
+      "ex": "According to the notice, the shop closes at six.",
+      "ex_vi": "Theo thông báo, cửa hàng đóng lúc sáu giờ.",
+      "col": [
+        "according to the report",
+        "according to the schedule"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "report",
+          "type": "liên quan",
+          "vi": "báo cáo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-advance.phr.1",
+      "w": "in advance",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ɪn ədˈvɑːns/",
+      "accent": "BrE",
+      "vi": "trước thời điểm",
+      "def": "before a particular time or event",
+      "ex": "Book your tickets in advance.",
+      "ex_vi": "Hãy đặt vé trước.",
+      "col": [
+        "pay in advance",
+        "book in advance"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "before",
+          "type": "liên quan",
+          "vi": "trước"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-behalf-of.prep.1",
+      "w": "on behalf of",
+      "pos": "prep",
+      "lvl": "B1",
+      "ipa": "/ɒn bɪˈhɑːf əv/",
+      "accent": "BrE",
+      "vi": "thay mặt",
+      "def": "as a representative of another person or group",
+      "ex": "I am writing on behalf of the organising team.",
+      "ex_vi": "Tôi viết thư thay mặt nhóm tổ chức.",
+      "col": [
+        "speak on behalf of",
+        "write on behalf of"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "represent",
+          "type": "liên quan",
+          "vi": "đại diện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "due-to.prep.1",
+      "w": "due to",
+      "pos": "prep",
+      "lvl": "B1",
+      "ipa": "/ˈdjuː tə/",
+      "accent": "BrE",
+      "vi": "do, bởi vì",
+      "def": "because of a particular cause",
+      "ex": "The flight was delayed due to fog.",
+      "ex_vi": "Chuyến bay bị hoãn do sương mù.",
+      "col": [
+        "due to bad weather",
+        "due to unforeseen circumstances"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "because of",
+          "type": "liên quan",
+          "vi": "bởi vì"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-response-to.prep.1",
+      "w": "in response to",
+      "pos": "prep",
+      "lvl": "B1",
+      "ipa": "/ɪn rɪˈspɒns tə/",
+      "accent": "BrE",
+      "vi": "để phản hồi",
+      "def": "as a reaction or reply to something",
+      "ex": "We changed the policy in response to customer feedback.",
+      "ex_vi": "Chúng tôi đổi chính sách để phản hồi ý kiến khách hàng.",
+      "col": [
+        "in response to feedback",
+        "in response to a request"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "respond",
+          "type": "liên quan",
+          "vi": "phản hồi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "as-soon-as-possible.phr.1",
+      "w": "as soon as possible",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/əz suːn əz ˈpɒsəbəl/",
+      "accent": "BrE",
+      "vi": "sớm nhất có thể",
+      "def": "at the earliest time that is possible",
+      "ex": "Please return the form as soon as possible.",
+      "ex_vi": "Vui lòng trả mẫu đơn sớm nhất có thể.",
+      "col": [
+        "reply as soon as possible",
+        "send as soon as possible"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "promptly",
+          "type": "liên quan",
+          "vi": "nhanh chóng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "no-later-than.phr.1",
+      "w": "no later than",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/nəʊ ˈleɪtə ðæn/",
+      "accent": "BrE",
+      "vi": "không muộn hơn",
+      "def": "at or before a specified time",
+      "ex": "Please submit the form no later than Friday.",
+      "ex_vi": "Vui lòng nộp mẫu đơn không muộn hơn thứ Sáu.",
+      "col": [
+        "arrive no later than",
+        "submit no later than"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "deadline",
+          "type": "liên quan",
+          "vi": "hạn chót"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-person.phr.1",
+      "w": "in person",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ɪn ˈpɜːsən/",
+      "accent": "BrE",
+      "vi": "trực tiếp",
+      "def": "with the person physically present",
+      "ex": "You must collect the badge in person.",
+      "ex_vi": "Bạn phải trực tiếp nhận thẻ.",
+      "col": [
+        "meet in person",
+        "apply in person"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "face to face",
+          "type": "liên quan",
+          "vi": "trực tiếp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "by-appointment.phr.1",
+      "w": "by appointment",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/baɪ əˈpɔɪntmənt/",
+      "accent": "BrE",
+      "vi": "theo lịch hẹn",
+      "def": "only after arranging a specific time",
+      "ex": "The office accepts visitors by appointment.",
+      "ex_vi": "Văn phòng tiếp khách theo lịch hẹn.",
+      "col": [
+        "visit by appointment",
+        "available by appointment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "appointment",
+          "type": "liên quan",
+          "vi": "cuộc hẹn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "upon-arrival.phr.1",
+      "w": "upon arrival",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/əˌpɒn əˈraɪvəl/",
+      "accent": "BrE",
+      "vi": "ngay khi đến",
+      "def": "when someone reaches a place",
+      "ex": "Show your ticket upon arrival.",
+      "ex_vi": "Xuất trình vé ngay khi đến.",
+      "col": [
+        "register upon arrival",
+        "pay upon arrival"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "on arrival",
+          "type": "liên quan",
+          "vi": "khi đến"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-writing.phr.1",
+      "w": "in writing",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ɪn ˈraɪtɪŋ/",
+      "accent": "BrE",
+      "vi": "bằng văn bản",
+      "def": "in the form of written words",
+      "ex": "Please confirm the changes in writing.",
+      "ex_vi": "Vui lòng xác nhận thay đổi bằng văn bản.",
+      "col": [
+        "confirm in writing",
+        "request in writing"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "written",
+          "type": "liên quan",
+          "vi": "bằng văn bản"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "as-requested.phr.1",
+      "w": "as requested",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/əz rɪˈkwestɪd/",
+      "accent": "BrE",
+      "vi": "theo yêu cầu",
+      "def": "in accordance with what someone asked for",
+      "ex": "I have attached the invoice as requested.",
+      "ex_vi": "Tôi đã đính kèm hóa đơn theo yêu cầu.",
+      "col": [
+        "send as requested",
+        "provide as requested"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "request",
+          "type": "liên quan",
+          "vi": "yêu cầu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-charge-of.phr.1",
+      "w": "in charge of",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ɪn ˈtʃɑːdʒ əv/",
+      "accent": "BrE",
+      "vi": "phụ trách",
+      "def": "responsible for managing something",
+      "ex": "Mia is in charge of hotel bookings.",
+      "ex_vi": "Mia phụ trách việc đặt phòng khách sạn.",
+      "col": [
+        "be in charge of",
+        "person in charge of"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "responsible",
+          "type": "liên quan",
+          "vi": "chịu trách nhiệm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-schedule.phr.1",
+      "w": "on schedule",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ɒn ˈʃedjuːl/",
+      "accent": "BrE",
+      "vi": "đúng tiến độ",
+      "def": "happening at the planned time",
+      "ex": "The construction project is on schedule.",
+      "ex_vi": "Dự án xây dựng đúng tiến độ.",
+      "col": [
+        "remain on schedule",
+        "complete on schedule"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "delay",
+          "type": "liên quan",
+          "vi": "trì hoãn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "out-of-order.phr.1",
+      "w": "out of order",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/aʊt əv ˈɔːdə/",
+      "accent": "BrE",
+      "vi": "hỏng, không hoạt động",
+      "def": "not working properly",
+      "ex": "The ticket machine is out of order.",
+      "ex_vi": "Máy bán vé bị hỏng.",
+      "col": [
+        "temporarily out of order",
+        "sign marked out of order"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "broken",
+          "type": "liên quan",
+          "vi": "bị hỏng"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

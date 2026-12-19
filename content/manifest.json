@@ -6,22 +6,1366 @@
   "vocab": [
    {
     "path": "vocab/b1-education-01.json",
-    "sha256": "ebfa86ed95bc9fef0e56b13b76d04f1cb35705bedea4ebf3c42f96d0196d8c8d",
-    "bytes": 28335
+    "sha256": "8ae98c3a66ff689d8555a199eb901f7f07151075a2e9d2885aca6640ec21acd1",
+    "bytes": 28344,
+    "id": "b1-education-01",
+    "version": 2,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Education & learning",
+    "n": 52,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-actions-01.json",
+    "sha256": "f3babe69a1af7adae50ee6844fd874a61693a74b803c690a49c5c7976d0709c9",
+    "bytes": 9701,
+    "id": "a1-actions-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-clothes-01.json",
+    "sha256": "ee8e3c798d0271031f8dc1b8d10df0d6b86b80c2e0393188b34305d180685e83",
+    "bytes": 9060,
+    "id": "a1-clothes-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Money & shopping",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-daily-01.json",
+    "sha256": "d681d0a1fb06187b35e9ab04908ac1bf03185e9bb266222b5fbb6294eca85ec5",
+    "bytes": 11706,
+    "id": "a1-daily-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-describe-01.json",
+    "sha256": "7484ee7c1b21a519ef6d04c3b82b1685fdbe85ccbb27a8fd948a59ee33b599c8",
+    "bytes": 9108,
+    "id": "a1-describe-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Feelings & personality",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-family-01.json",
+    "sha256": "cf515a5c0837cb16beb196529ecc43a7e9faf1dbd48391ffbf18948f07cc88aa",
+    "bytes": 11530,
+    "id": "a1-family-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Family & relationships",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-food-01.json",
+    "sha256": "c765d715f82268fbc6131bedb9dfaf0189a40d65a14fa5cb5eb10ea64825307b",
+    "bytes": 11286,
+    "id": "a1-food-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Food & cooking",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-home-01.json",
+    "sha256": "72d8862ba23303fbbf6a4533483975daa46f253a8dcff3f2b1c4bb49455e6ea4",
+    "bytes": 9086,
+    "id": "a1-home-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Housing & cities",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-school-01.json",
+    "sha256": "130e1a7579f60ab61b6ac87758a41255078622e596e5e25fb4e208682c2f085a",
+    "bytes": 9942,
+    "id": "a1-school-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Education & learning",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-sport-01.json",
+    "sha256": "b7ea530149f49b7b685110624c28de12176738d07c214845f6ee2ee913de02f3",
+    "bytes": 10163,
+    "id": "a1-sport-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Sport & leisure",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-travel-01.json",
+    "sha256": "54e6e03311dba7d1c9a5f9f30b8c7a31f8aae6ce681eb9c2b58e6706e795f422",
+    "bytes": 9179,
+    "id": "a1-travel-01",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-feelings-01.json",
+    "sha256": "b91b10547145d6ba0d99baf8217afb4b967983ab65f821b530bdefd89d8f2ae0",
+    "bytes": 10815,
+    "id": "a2-feelings-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Feelings & personality",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-food-01.json",
+    "sha256": "c683790faaa5c6828320676b5033809eb707c889809168a0b11335b542fe1854",
+    "bytes": 10129,
+    "id": "a2-food-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Food & cooking",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-health-01.json",
+    "sha256": "a7d83719d0bf65ee0d9357860ebd28fcfaec938094b8f49a9582987be4bb7cd4",
+    "bytes": 12268,
+    "id": "a2-health-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Health & fitness",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-housing-01.json",
+    "sha256": "2348dbac37f3b4672cbb4fdd94ce9c899e14662a056cd18f881d6dd898656d1b",
+    "bytes": 12357,
+    "id": "a2-housing-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Housing & cities",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-office-02.json",
+    "sha256": "2198a03a90239de85bef3822b632d06b4805f12891a0d2077dde3b487d4c2a2d",
+    "bytes": 4080,
+    "id": "a2-office-02",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 9,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-routine-01.json",
+    "sha256": "2c04a38c7ec4c07f473b52cb13ce532b922ebf68adbc8103d989d0f2b04249dd",
+    "bytes": 10499,
+    "id": "a2-routine-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-services-02.json",
+    "sha256": "145c1cfcf52a22192ea404fed1fb4dea06120bf0e21a484d7b24e1ab22dbdb6a",
+    "bytes": 2460,
+    "id": "a2-services-02",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Money & shopping",
+    "n": 5,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-shopping-01.json",
+    "sha256": "f1ca66db4962ee18e344eeb6bf3eab9236a1c6d716198f875ad87fe209540b8b",
+    "bytes": 10191,
+    "id": "a2-shopping-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Money & shopping",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-technology-01.json",
+    "sha256": "13aadec44912f69c9aacbd21ac77f7d7f0cdfe1789ac5622afee198582d94673",
+    "bytes": 10076,
+    "id": "a2-technology-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Technology & the internet",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-transport-01.json",
+    "sha256": "25de1da8651720897854c08918ba1ee59b8f66b06583b08f4fe180b5c65fab1b",
+    "bytes": 10661,
+    "id": "a2-transport-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-travel-01.json",
+    "sha256": "64aa764de134506f75167311104af81b196423ce81a9e4edcc3d9cbfed123ab6",
+    "bytes": 12080,
+    "id": "a2-travel-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-weather-01.json",
+    "sha256": "3c80692f4e6c3567d53b39783fe00db051ec2752ae1fc2bd6cd46724e15677f7",
+    "bytes": 9574,
+    "id": "a2-weather-01",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Environment & climate",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-business-verbs-07.json",
+    "sha256": "dad5778efe1c5ea84ced1d80b0c6b41500c024fc6b42f68c6698cf1760aca380",
+    "bytes": 5228,
+    "id": "b1-business-verbs-07",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 10,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-collocations-07.json",
+    "sha256": "5fafe248b4c44881e224c0b1d21b6791ce840d0b627b327a35ded8c925354212",
+    "bytes": 7758,
+    "id": "b1-collocations-07",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-communication-01.json",
+    "sha256": "8df1246e5e416a85cce66e80334a6ba830e2b5fc4a4b44da3ef6886eca50fff5",
+    "bytes": 13959,
+    "id": "b1-communication-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Communication & language",
+    "n": 29,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-customer-service-02.json",
+    "sha256": "77516e66d6d87af5033678059dc541ed8bd47329894d12598a1376fe32a4d02a",
+    "bytes": 5660,
+    "id": "b1-customer-service-02",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 11,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-customer-words-08.json",
+    "sha256": "9d65f4052eb9f31e9f32c822282d7012137ffd4cfa32a56d54de2478f8b0e868",
+    "bytes": 5648,
+    "id": "b1-customer-words-08",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 11,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-environment-01.json",
+    "sha256": "072ad93282afe523f6d38fb96e159ee453b30ed21d1c6f63cf2624e92caa069a",
+    "bytes": 11309,
+    "id": "b1-environment-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Environment & climate",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-events-04.json",
+    "sha256": "511b4a475898bcab80ca4830ec6f2021a3f350d20f223d7603f336fcc51488f4",
+    "bytes": 6788,
+    "id": "b1-events-04",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-facilities-04.json",
+    "sha256": "2325f97c8364691c424d4d11692a796cba07481dba8419fd63baa0f6d0309fa3",
+    "bytes": 6553,
+    "id": "b1-facilities-04",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Housing & cities",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-general-communication-05.json",
+    "sha256": "09dd5cbd550f57efbe620bba4478444cd03cb23916ef2a12337d1dd723010b95",
+    "bytes": 6965,
+    "id": "b1-general-communication-05",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Communication & language",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-logistics-01.json",
+    "sha256": "938d7942b0765cb339de448168d2bf964432b854f7da7c9b98cb7587d48aa542",
+    "bytes": 5310,
+    "id": "b1-logistics-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 11,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-logistics-packing-07.json",
+    "sha256": "fabab148cb2317b4fbb236a982cc2121d849562f6aff7b2d7ef391e42ae5a1ef",
+    "bytes": 6574,
+    "id": "b1-logistics-packing-07",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-media-01.json",
+    "sha256": "e354df59132b807fb7dd59bbb714d8cfb7d8d855f81110b2ff462ecfd6b00f5f",
+    "bytes": 11061,
+    "id": "b1-media-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Media & entertainment",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-office-03.json",
+    "sha256": "667e4faf30daa3dd1abe60aa31a3d5cccd4d6f1730b6933f869cdad04ba29e13",
+    "bytes": 4510,
+    "id": "b1-office-03",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 9,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-office-documents-07.json",
+    "sha256": "a379f5ac1035b000fd57378c85638892f8fff9c6571011e20ea71e580aa28777",
+    "bytes": 7122,
+    "id": "b1-office-documents-07",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-office-messages-04.json",
+    "sha256": "e6073206281819519f6005352242fb3e561c2b6a158d15068b9021283a1bc7d5",
+    "bytes": 7227,
+    "id": "b1-office-messages-04",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-retail-orders-04.json",
+    "sha256": "913b5856f7f0545300d3039b61accf6920f049a5c72f055d83f3713e0307e6b8",
+    "bytes": 7019,
+    "id": "b1-retail-orders-04",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Money & shopping",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-society-01.json",
+    "sha256": "5342d7748c4c21b7a759f7ca697c30df87b7fed53237e791341a93d2a6cbe8fe",
+    "bytes": 12436,
+    "id": "b1-society-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Society & social issues",
+    "n": 26,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-tech-01.json",
+    "sha256": "0e7dcf527e6c56c966003dc596d3a596ddda364f37d1ef3f8874687dadda7fec",
+    "bytes": 12874,
+    "id": "b1-tech-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Technology & the internet",
+    "n": 29,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-travel-02.json",
+    "sha256": "e0a4eae8c16fc0172b7255ac258b5b26a7adff5967a4a17194791d7a7ef3cc5d",
+    "bytes": 11267,
+    "id": "b1-travel-02",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-travel-services-03.json",
+    "sha256": "5bfaee164ba9997bf9f9a97f1fe3b89339b165a8476fc28342752dcdc4cc7620",
+    "bytes": 3132,
+    "id": "b1-travel-services-03",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 6,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-01.json",
+    "sha256": "b39769be427c72eb47e5506476c4cb1504da864ead573e510f73376fe0405889",
+    "bytes": 18029,
+    "id": "b1-work-01",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 40,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-02.json",
+    "sha256": "0efd49fae385ac545dcf8f73cfde8756aeed1ca8cea62db171099b3df294f203",
+    "bytes": 11796,
+    "id": "b1-work-02",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-actions-05.json",
+    "sha256": "d24d21b22a2c66835150abaaac1114a13e57b26e1175acde2462d48b17155bbf",
+    "bytes": 7049,
+    "id": "b1-work-actions-05",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-descriptions-07.json",
+    "sha256": "2ccbe80695e82d22cc3021d2bfd7429cf3e6cb709e52c4a52093e68811633114",
+    "bytes": 5765,
+    "id": "b1-work-descriptions-07",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-travel-06.json",
+    "sha256": "d89ae6f97aa6c32d0bf7185691a9def96cb8d8600f1ea3544c3e03d01c073bf6",
+    "bytes": 6544,
+    "id": "b1-work-travel-06",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 13,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-academic-01.json",
+    "sha256": "03c8c2c97bda82bb39f1cf5ae4e2cf56643f361405c438a5d34eb35fe81a8b3c",
+    "bytes": 12821,
+    "id": "b2-academic-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Science & engineering",
+    "n": 26,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-business-01.json",
+    "sha256": "69c518b3d569994fbf3f341d40ea09118e4cb0c713d9fe732131d29f463f0afd",
+    "bytes": 14191,
+    "id": "b2-business-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-business-analysis-08.json",
+    "sha256": "1263036fc894542b4d9868480bee076716e81bfe3b6b8ad3f2788d247d8b9507",
+    "bytes": 7443,
+    "id": "b2-business-analysis-08",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-business-planning-04.json",
+    "sha256": "310ef24f9c70ab23f4ac4ea5e9801dd45778e2b232d7674fcb7dd5ce03155942",
+    "bytes": 7541,
+    "id": "b2-business-planning-04",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-commercial-02.json",
+    "sha256": "ba682358c45309705294e435724fb49ab725a49df338247fe8df93376af126eb",
+    "bytes": 5900,
+    "id": "b2-commercial-02",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-commercial-collocations-07.json",
+    "sha256": "f9b768f52b9c2836848209b7fcc564f3b926f5d1f99bb3f8fa2489120da94f29",
+    "bytes": 8091,
+    "id": "b2-commercial-collocations-07",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-contracts-04.json",
+    "sha256": "047d1cae2ce2f805735db13e1c72ba167797b1372467cd626c2a8ec63c05a859",
+    "bytes": 7665,
+    "id": "b2-contracts-04",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-environment-01.json",
+    "sha256": "f030cf0fcf7d365dc6e6186ac27fb7ca2f7427b23a29c86ff23af8db4fa9e438",
+    "bytes": 15219,
+    "id": "b2-environment-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Environment & climate",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-finance-02.json",
+    "sha256": "01e6f8a784cf38053c4f2bc8773ad05a88e1f45d34937ae72e0e490823147f79",
+    "bytes": 5486,
+    "id": "b2-finance-02",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 11,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-formal-connectors-07.json",
+    "sha256": "a803d24601126f344288736b81acb72acb948f9042b025c49a497ee66b76b1e2",
+    "bytes": 7547,
+    "id": "b2-formal-connectors-07",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Communication & language",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-formal-verbs-07.json",
+    "sha256": "400cbb944e9978ca47feb7bd5b7133a5b37c261ae423e3dd7bd9c9d18b147951",
+    "bytes": 7879,
+    "id": "b2-formal-verbs-07",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Communication & language",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-health-01.json",
+    "sha256": "96b337e0c91655cefea9daad7b3d333c12cae9ab50a68c6e084519b09ea7d0ee",
+    "bytes": 12950,
+    "id": "b2-health-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Health & fitness",
+    "n": 26,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-hr-03.json",
+    "sha256": "e14e4230ab0b081700abce6d619a818e550eee5180d768d3893fd0d019519d20",
+    "bytes": 6375,
+    "id": "b2-hr-03",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-learning-01.json",
+    "sha256": "8cd1e04c8a2c218d782701564e877876ce26a2744fc3d25fb8ab01b7eda20c77",
+    "bytes": 12366,
+    "id": "b2-learning-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Education & learning",
+    "n": 24,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-management-02.json",
+    "sha256": "445e979ce124c9e707a9dcc74d283be819033b77f7be052ae62a99e7ad235be8",
+    "bytes": 6319,
+    "id": "b2-management-02",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-marketing-04.json",
+    "sha256": "72241d44ddf97774933d0f339c2781263d8599d8baaecbec8fbcc45dd000c3f4",
+    "bytes": 8155,
+    "id": "b2-marketing-04",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-media-01.json",
+    "sha256": "c4d3c6409a158123ed0232b8d38c6b2140e05d792915a7da55eb19a57804f05c",
+    "bytes": 12819,
+    "id": "b2-media-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Media & entertainment",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-operations-03.json",
+    "sha256": "7b6a0066de86e04edd6996150e716627b803ffe962847ef64eb1395d5b34ce0b",
+    "bytes": 6167,
+    "id": "b2-operations-03",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-problem-solving-07.json",
+    "sha256": "27e23949a314aa9e3c61cfa364ad351426d5d146ee5c124811faa6f5ef8ebde0",
+    "bytes": 7032,
+    "id": "b2-problem-solving-07",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 13,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-quality-control-06.json",
+    "sha256": "d01e45eb602c7a3f30ab09e84ddf1188e7816d74cfcb571917100ab413276c52",
+    "bytes": 7679,
+    "id": "b2-quality-control-06",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Science & engineering",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-reporting-05.json",
+    "sha256": "56f0eb9512cad19e639c11fdf45084e47314fae293a8a5960a06df4d808f06fd",
+    "bytes": 7296,
+    "id": "b2-reporting-05",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-society-01.json",
+    "sha256": "1034f010fb92751b41390cf80319df7ffd3e7560891735c60fdc51a91be16291",
+    "bytes": 12752,
+    "id": "b2-society-01",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Society & social issues",
+    "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-technology-work-05.json",
+    "sha256": "f716c80dc8ea2903bdf4e247cb350e56057d306fb01c901a87bc0d9cd0f2fc1e",
+    "bytes": 7840,
+    "id": "b2-technology-work-05",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Technology & the internet",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-work-abstract-nouns-07.json",
+    "sha256": "c37e486767c8144490bca8567c26e2015c96998d70c7a8d5769ce33053599ed2",
+    "bytes": 5860,
+    "id": "b2-work-abstract-nouns-07",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 11,
+    "status": "pilot"
    }
   ],
   "grammar": [
    {
+    "path": "grammar/a1-art.json",
+    "sha256": "05a4688526761e944946ff41c347348a11b0d56c76230377195da48df67fcd59",
+    "bytes": 6842,
+    "id": "a1-art",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-be.json",
+    "sha256": "5ca7e332e056d234d3ab7475904e72cddd80c00706f7e2066dcc30df56e0c21b",
+    "bytes": 6068,
+    "id": "a1-be",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-can.json",
+    "sha256": "89900f0c1585fc0dd51987526a3dc1207edc9cff7a991108a5adfd63a31b93fb",
+    "bytes": 6224,
+    "id": "a1-can",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-demo.json",
+    "sha256": "ff69eda0235787ea3649cba8b92f2eb74d0c13608d664e3adf87883c9a9e8601",
+    "bytes": 6561,
+    "id": "a1-demo",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-imp.json",
+    "sha256": "45cb37a8f7ddebc3b550cf249c20771888559ba5a6f0bd0a357b377a3b1a6a2e",
+    "bytes": 6480,
+    "id": "a1-imp",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-pc.json",
+    "sha256": "ff0e121acb2bb294b86b798515fc0ca073ae3ca58b5d4c4d29f5103472719497",
+    "bytes": 6446,
+    "id": "a1-pc",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-plural.json",
+    "sha256": "fa6c710432dbee4752d7e36fd7382e15269553b17319335928c17ed7d4534978",
+    "bytes": 6611,
+    "id": "a1-plural",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-poss.json",
+    "sha256": "f6d64a416c579ac182f73153f46004fabac83bd7d77ee2204a2b9a6ea9202623",
+    "bytes": 6555,
+    "id": "a1-poss",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-prep.json",
+    "sha256": "621afd19b99a18874b431b2fd9837a072c4f7f7778b294a39362c8f6b741bd78",
+    "bytes": 6559,
+    "id": "a1-prep",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-ps.json",
+    "sha256": "fcc3b2e392f74f4ec84c26ff3fc47ee9169bbff387a1637cfaff0b053de70c4f",
+    "bytes": 6459,
+    "id": "a1-ps",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-there.json",
+    "sha256": "15e700353536b55c4caee2544c37a6f592440e619e3947adf73f3715e3b9a70c",
+    "bytes": 7216,
+    "id": "a1-there",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a1-wh.json",
+    "sha256": "38b2797ab74ca048eedb4ccc59592eed1e164dcb5bc6e2f0dd85b6a14e7e26f4",
+    "bytes": 6415,
+    "id": "a1-wh",
+    "version": 1,
+    "level": "A1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-adv.json",
+    "sha256": "f7864769c3ec8e72fe9fc3605e4d20f1cc97c749c6782168cba60b1ad364aad0",
+    "bytes": 6858,
+    "id": "a2-adv",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-comp.json",
+    "sha256": "3cbe215aa6874e03cc74f6707c6f2f23bc0e0198aaaeec23909ce74ce0abf94d",
+    "bytes": 7300,
+    "id": "a2-comp",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-conj.json",
+    "sha256": "f061cf44eb7bc16fb4341d2e67ee13088d3b89a73e877e9e783185683a890ea9",
+    "bytes": 7552,
+    "id": "a2-conj",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-count.json",
+    "sha256": "7f0b162747caa59385f51242c8413193d11949be2fa2a48cd9ee831e47a50cd7",
+    "bytes": 7300,
+    "id": "a2-count",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-freq.json",
+    "sha256": "fd372e1a9adaeb7c1d2eb8eddc3405360cdc340b718f28b3f24faab51a785856",
+    "bytes": 7191,
+    "id": "a2-freq",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-fut.json",
+    "sha256": "96d848abce056fefac6a907b442e5fd3af0902ad189dd5b3b17602843ca3274c",
+    "bytes": 6789,
+    "id": "a2-fut",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-modal.json",
+    "sha256": "abce2e4bfd31a543282d3ed5c3bf4de3d75a6f537710f4029c73e9eecd0ff665",
+    "bytes": 7309,
+    "id": "a2-modal",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-obj.json",
+    "sha256": "0de7d24ec35d6dac9db89301101c1d3148f0a6d2726929d1dbb5146fb2010f77",
+    "bytes": 6540,
+    "id": "a2-obj",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-past.json",
+    "sha256": "44e44aee60448b8a6f50eef043c849a82a8d42e315b444c8e9990f3a287e0b54",
+    "bytes": 6752,
+    "id": "a2-past",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-pastc.json",
+    "sha256": "b064f58457931a73de2d13ea84971f3228689cf9eceaa8ca991e279012f21e99",
+    "bytes": 7233,
+    "id": "a2-pastc",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-pp.json",
+    "sha256": "dfd3ec71d2fed8fed051478491c3c9d2f91bac5840ed4b06a84e6cea70959ad4",
+    "bytes": 7024,
+    "id": "a2-pp",
+    "version": 1,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/a2-verbpat.json",
+    "sha256": "c9a6d15c73530bfd719422d5ae3b3d9f1f23b3cc8371a69082f42ed40555496d",
+    "bytes": 6896,
+    "id": "a2-verbpat",
+    "version": 2,
+    "level": "A2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-cond12.json",
+    "sha256": "ad46ce5f8eb0913f397d388b182ea90544936aca5f086e18e0361ac13bcb414d",
+    "bytes": 8188,
+    "id": "b1-cond12",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-deduce.json",
+    "sha256": "f3d9c2c7b5bd8d1291ef133459cb80acf6b96d0d7b16e7094c937fde1a5e3315",
+    "bytes": 7608,
+    "id": "b1-deduce",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-ger.json",
+    "sha256": "91d5212027c3269d8608034ae3f6ffea65393f08cc1b21b14c4036a673977386",
+    "bytes": 7560,
+    "id": "b1-ger",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-pass.json",
+    "sha256": "d64936cb14d89c77df68183a11f606529612ffcef77c878fb5f9903b032fc7f2",
+    "bytes": 10034,
+    "id": "b1-pass",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-pastp.json",
+    "sha256": "3f88e1b49eb7aade7d5ea9b715ed919caea66dd770370b18e61dbb8f1eb9b409",
+    "bytes": 8041,
+    "id": "b1-pastp",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-ppc.json",
+    "sha256": "b2b8e28ac310da1c577f843eada9dec80517e58fbba7b1a05a2ec62d4e768897",
+    "bytes": 8122,
+    "id": "b1-ppc",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
     "path": "grammar/b1-ppps.json",
-    "sha256": "844990ee3c119e1f026bbb578747d7eda19ef1cc2bcbdb0a8a00d25221c1013c",
-    "bytes": 12704
+    "sha256": "3d64e92ac5f8d2dc5ce1f9edd2f6820f6c1b92002ee7e28eaa50d4f1bb0c65fa",
+    "bytes": 12897,
+    "id": "b1-ppps",
+    "version": 2,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-quant.json",
+    "sha256": "23205b35cb5c214833b5d329307646db6d76e3e34e45e2bbd791b2e71e00dd65",
+    "bytes": 7677,
+    "id": "b1-quant",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-rel.json",
+    "sha256": "ee3fa7ddd585030815a924f43777560cfda9232423965c56dd50cb97d61075c5",
+    "bytes": 7689,
+    "id": "b1-rel",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-rep.json",
+    "sha256": "685e468aefeb56c5f9eed222951bc49ecc3195badac81d15208f3617f708831e",
+    "bytes": 7918,
+    "id": "b1-rep",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-tag.json",
+    "sha256": "1ce83f3c0c25e0d760ef63739bd3deb8fe2adca412102ac7b13e84c94e479a50",
+    "bytes": 7121,
+    "id": "b1-tag",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b1-used.json",
+    "sha256": "f301ff3e124c162122aefd4b076202eb3ef81bdea4cd6913b187c2082fa819a2",
+    "bytes": 7293,
+    "id": "b1-used",
+    "version": 1,
+    "level": "B1",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-art.json",
+    "sha256": "c7820a1758563749cf6683f1bcfbcd14aee6404a501af2051ed87616e386b146",
+    "bytes": 8525,
+    "id": "b2-art",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-compadv.json",
+    "sha256": "4af0f5c5ab742821af87270b98006f860a84e5b50ac0d18bbdd8fb7092988fa6",
+    "bytes": 8497,
+    "id": "b2-compadv",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-cond3.json",
+    "sha256": "b02cf24a36d29c90324d113350f1f730a707d7f069cb1b19f957e795def5c2a4",
+    "bytes": 9197,
+    "id": "b2-cond3",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-contrast.json",
+    "sha256": "a1ee3ade608944abcafc770be1182f41d0becae767a71feeb085ccaee5606fe3",
+    "bytes": 8349,
+    "id": "b2-contrast",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-futperf.json",
+    "sha256": "2d2dabdf1e3f77c146b910444384538a6ebf531523ed73d09c2a7bb63d836979",
+    "bytes": 9082,
+    "id": "b2-futperf",
+    "version": 2,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-modalp.json",
+    "sha256": "3d1f9b7494a594feae4e08c01dd6a369b2bc6a061feb64895b885f045a1b5894",
+    "bytes": 8709,
+    "id": "b2-modalp",
+    "version": 2,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-passadv.json",
+    "sha256": "0732be4b87b49169a418c3290fd18cf861f91cd0c568ad4fe414153b0d937ed8",
+    "bytes": 8369,
+    "id": "b2-passadv",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-purpose.json",
+    "sha256": "729449fc99f0727ef8a674a9c7007e0e2c3312c7c836ed5c8a1ca926edda4961",
+    "bytes": 8260,
+    "id": "b2-purpose",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-relnd.json",
+    "sha256": "46d2a9bf5192c6a9d71fe416af3a9134351610783995495a71a8caf0b913b583",
+    "bytes": 9323,
+    "id": "b2-relnd",
+    "version": 2,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-repq.json",
+    "sha256": "0272e21fa610cdf45645b3b262c48aee3eb31d489e187174dd6e25e1a9b053d7",
+    "bytes": 7921,
+    "id": "b2-repq",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-verbmean.json",
+    "sha256": "c1170470e2660cb9d5a0c53a0687e0a190e51bd030b8af5a7bdb0bb9c2733dde",
+    "bytes": 8292,
+    "id": "b2-verbmean",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
+   },
+   {
+    "path": "grammar/b2-wish.json",
+    "sha256": "c2642314805985558eaccba813e4fee20bdf150d469d4bbbc6dc9eb6806990e8",
+    "bytes": 7973,
+    "id": "b2-wish",
+    "version": 1,
+    "level": "B2",
+    "n": 30,
+    "status": "pilot"
    }
   ],
   "model": [
    {
     "path": "model/vle-lo1.json",
-    "sha256": "ec46ce21038e756fd8cdd6f0f9dc1ddb5340593c18b6d94f9ac43fd670d7f595",
-    "bytes": 18384
+    "sha256": "e8deed9658685fda7ce1d8e7016a17d25ee909efdf32622021d8161d79e581e7",
+    "bytes": 20635
+   },
+   {
+    "path": "model/vle-lo3.json",
+    "sha256": "3a76ae129cf61e2c4788763f4adc352137af57ee95a0649b26cf7a95e2e1f190",
+    "bytes": 47850
+   },
+   {
+    "path": "model/vle-lo4.json",
+    "sha256": "55ec6be4452cf9059667acccea23a6eae70dd2ae2dd0fb8df652cc4a8a278ba0",
+    "bytes": 25407
    }
   ],
   "dictation": [
@@ -29,6 +1373,31 @@
     "path": "dictation/lo1.json",
     "sha256": "434fb2ecceb6e93238a6db4ecdb3de257a81773eb3fa3fffb7ef7647c87f2778",
     "bytes": 5177
+   },
+   {
+    "path": "dictation/lo2.json",
+    "sha256": "d2d1fc35f2a50e4cd80fedcac32901967d99cd9c4206fdab2aa8d5b466345864",
+    "bytes": 4517
+   },
+   {
+    "path": "dictation/lo3.json",
+    "sha256": "f3b84256cc7ec1761259f4576023a44d2dc31467d560f993a30f814dd91c2d30",
+    "bytes": 17057
+   },
+   {
+    "path": "dictation/lo4.json",
+    "sha256": "4e07b080e39d3b05d1134327b36738ceef80907f1ae4e2b624ee1af494e1e53e",
+    "bytes": 16719
+   },
+   {
+    "path": "dictation/lo5.json",
+    "sha256": "2bdf28dbe36fa269ae7419885758cfd7eb644cbc62fa96c7b44b13df133bcf9a",
+    "bytes": 21627
+   },
+   {
+    "path": "dictation/lo7.json",
+    "sha256": "cc74a242db805d8987ae726cf73b0d4323ce9fe608fb928d0379cdd36e88a679",
+    "bytes": 22364
    }
   ],
   "shadowing": [
@@ -36,13 +1405,38 @@
     "path": "shadowing/lo1.json",
     "sha256": "b5d01acd6aedd12505eaf3b90c31d885e4fb8a131ab0919b7edfa1124c82aa26",
     "bytes": 5112
+   },
+   {
+    "path": "shadowing/lo2.json",
+    "sha256": "212405d877f34972faa288ffffae2d1f5ad82199fc917ebad31542668261edb6",
+    "bytes": 5056
+   },
+   {
+    "path": "shadowing/lo3.json",
+    "sha256": "16e6f6fa270833b1f4b7f8c19401bed6d3487fe6a1608de118228af0c47b100e",
+    "bytes": 17996
+   },
+   {
+    "path": "shadowing/lo4.json",
+    "sha256": "c3012e9b07e96bb155370a11bac18f72531104f28625cacda5dca32c897f1866",
+    "bytes": 18264
+   },
+   {
+    "path": "shadowing/lo5.json",
+    "sha256": "4a4a767cf1f8fbdc923b809e440fded0ce1ff6a8759c1126737d4693ab055e58",
+    "bytes": 24648
+   },
+   {
+    "path": "shadowing/lo7.json",
+    "sha256": "6f0ee53529c1977f7a403c444c22eec55328c749d087060f36ed8eb25dc8f949",
+    "bytes": 25771
    }
   ],
   "dictionary": [
    {
     "path": "dict/index.json",
-    "sha256": "a63e4245a7dc89ff09c1b5f95f97b0ab973e20772514ed16056c4dc4e63e8a12",
-    "bytes": 4090
+    "sha256": "f32e024d69e3e183bbc2f5a9bce9163f17aef73df539a072d36db9ab0fbbf699",
+    "bytes": 145144
    }
   ],
   "curriculum": [
@@ -54,14 +1448,21 @@
   ]
  },
  "counts": {
-  "vocab_cards": 52,
-  "grammar_lessons": 1,
-  "grammar_exercises": 30,
-  "model_prompts": 5,
-  "model_answers": 10,
-  "dictation": 5,
-  "shadowing": 5,
-  "dictionary_forms": 117,
+  "vocab_cards": 1452,
+  "grammar_lessons": 48,
+  "grammar_exercises": 1440,
+  "model_prompts": 25,
+  "model_answers": 50,
+  "dictation": 100,
+  "shadowing": 100,
+  "dictionary_forms": 3339,
   "curriculum_units": 48
- }
+ },
+ "vocab_by_level": {
+  "A1": 265,
+  "A2": 279,
+  "B1": 488,
+  "B2": 420
+ },
+ "content_revision": "dd68b7ac2641d3f15ebb580499ada0b089ba18d60dc8f587e891e549560abefe"
 }

@@ -1,0 +1,680 @@
+{
+  "id": "b2-media-01",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Media & entertainment",
+  "cards": [
+    {
+      "id": "coverage.n.1",
+      "w": "coverage",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈkʌvərɪdʒ/",
+      "accent": "BrE",
+      "vi": "mức độ đưa tin",
+      "def": "the reporting of an event or issue by the media",
+      "ex": "The event received extensive media coverage.",
+      "ex_vi": "Sự kiện được truyền thông đưa tin rộng.",
+      "col": [
+        "media coverage",
+        "news coverage"
+      ],
+      "fam": "cover (v) – coverage (n)",
+      "rel": [
+        {
+          "w": "reporting",
+          "type": "liên quan",
+          "vi": "đưa tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "credible.adj.1",
+      "w": "credible",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈkredəbəl/",
+      "accent": "BrE",
+      "vi": "đáng tin",
+      "def": "likely to be believed because it has good evidence or authority",
+      "ex": "The journalist checked several credible sources.",
+      "ex_vi": "Nhà báo kiểm tra vài nguồn đáng tin.",
+      "col": [
+        "credible source",
+        "credible evidence"
+      ],
+      "fam": "credible (adj) – credibility (n) – incredible (adj)",
+      "rel": [
+        {
+          "w": "reliable",
+          "type": "liên quan",
+          "vi": "đáng tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "credibility.n.1",
+      "w": "credibility",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌkredəˈbɪləti/",
+      "accent": "BrE",
+      "vi": "độ tin cậy",
+      "def": "the quality of being trusted or believed",
+      "ex": "Repeated mistakes damaged the outlet's credibility.",
+      "ex_vi": "Lỗi lặp lại làm giảm độ tin cậy của cơ quan báo.",
+      "col": [
+        "establish credibility",
+        "source credibility"
+      ],
+      "fam": "credible (adj) – credibility (n) – incredible (adj)",
+      "rel": [
+        {
+          "w": "trust",
+          "type": "liên quan",
+          "vi": "lòng tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "impartial.adj.1",
+      "w": "impartial",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ɪmˈpɑːʃəl/",
+      "accent": "BrE",
+      "vi": "khách quan, không thiên vị",
+      "def": "not favouring one person or side unfairly",
+      "ex": "The programme aims to provide impartial reporting.",
+      "ex_vi": "Chương trình hướng tới đưa tin khách quan.",
+      "col": [
+        "impartial reporting",
+        "impartial judgement"
+      ],
+      "fam": "impartial (adj) – impartiality (n)",
+      "rel": [
+        {
+          "w": "biased",
+          "type": "liên quan",
+          "vi": "thiên lệch"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "perspective.n.1",
+      "w": "perspective",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/pəˈspektɪv/",
+      "accent": "BrE",
+      "vi": "góc nhìn",
+      "def": "a particular way of considering something",
+      "ex": "The article presents a different perspective.",
+      "ex_vi": "Bài báo đưa ra góc nhìn khác.",
+      "col": [
+        "different perspective",
+        "from a perspective"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "viewpoint",
+          "type": "liên quan",
+          "vi": "quan điểm"
+        }
+      ],
+      "forms": [
+        "perspectives"
+      ]
+    },
+    {
+      "id": "viewpoint.n.1",
+      "w": "viewpoint",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈvjuːpɔɪnt/",
+      "accent": "BrE",
+      "vi": "quan điểm",
+      "def": "a way of thinking about a subject",
+      "ex": "The debate included several viewpoints.",
+      "ex_vi": "Cuộc tranh luận có nhiều quan điểm.",
+      "col": [
+        "alternative viewpoint",
+        "express a viewpoint"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "perspective",
+          "type": "liên quan",
+          "vi": "góc nhìn"
+        }
+      ],
+      "forms": [
+        "viewpoints"
+      ]
+    },
+    {
+      "id": "misleading.adj.1",
+      "w": "misleading",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌmɪsˈliːdɪŋ/",
+      "accent": "BrE",
+      "vi": "gây hiểu lầm",
+      "def": "likely to give a false or incorrect impression",
+      "ex": "The headline was misleading without its context.",
+      "ex_vi": "Tiêu đề gây hiểu lầm khi thiếu ngữ cảnh.",
+      "col": [
+        "misleading claim",
+        "misleading headline"
+      ],
+      "fam": "mislead (v) – misleading (adj)",
+      "rel": [
+        {
+          "w": "accurate",
+          "type": "liên quan",
+          "vi": "chính xác"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "misinformation.n.1",
+      "w": "misinformation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌmɪsɪnfəˈmeɪʃən/",
+      "accent": "BrE",
+      "vi": "thông tin sai lệch",
+      "def": "incorrect information shared regardless of intent",
+      "ex": "Readers should check claims before spreading misinformation.",
+      "ex_vi": "Người đọc cần kiểm tra nhận định trước khi lan tin sai.",
+      "col": [
+        "spread misinformation",
+        "identify misinformation"
+      ],
+      "fam": "inform (v) – information (n) – misinformation (n)",
+      "rel": [
+        {
+          "w": "information",
+          "type": "liên quan",
+          "vi": "thông tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "distort.v.1",
+      "w": "distort",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪˈstɔːt/",
+      "accent": "BrE",
+      "vi": "bóp méo",
+      "def": "to change something so it gives an inaccurate impression",
+      "ex": "Removing the context can distort a quotation.",
+      "ex_vi": "Bỏ ngữ cảnh có thể bóp méo trích dẫn.",
+      "col": [
+        "distort the facts",
+        "distort information"
+      ],
+      "fam": "distort (v) – distortion (n)",
+      "rel": [
+        {
+          "w": "misrepresent",
+          "type": "liên quan",
+          "vi": "trình bày sai"
+        }
+      ],
+      "forms": [
+        "distorts",
+        "distorted",
+        "distorting"
+      ]
+    },
+    {
+      "id": "context.n.1",
+      "w": "context",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈkɒntekst/",
+      "accent": "BrE",
+      "vi": "ngữ cảnh",
+      "def": "the circumstances or information needed to understand something",
+      "ex": "The statement makes more sense in context.",
+      "ex_vi": "Phát biểu dễ hiểu hơn trong ngữ cảnh.",
+      "col": [
+        "historical context",
+        "in context"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "background",
+          "type": "liên quan",
+          "vi": "bối cảnh"
+        }
+      ],
+      "forms": [
+        "contexts"
+      ]
+    },
+    {
+      "id": "editorial.adj.1",
+      "w": "editorial",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌedɪˈtɔːriəl/",
+      "accent": "BrE",
+      "vi": "thuộc biên tập",
+      "def": "relating to decisions about what is published and how",
+      "ex": "The website follows clear editorial standards.",
+      "ex_vi": "Trang web tuân thủ chuẩn biên tập rõ ràng.",
+      "col": [
+        "editorial decision",
+        "editorial standards"
+      ],
+      "fam": "edit (v) – editor (n) – editorial (adj/n)",
+      "rel": [
+        {
+          "w": "editor",
+          "type": "liên quan",
+          "vi": "biên tập viên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "publish.v.1",
+      "w": "publish",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈpʌblɪʃ/",
+      "accent": "BrE",
+      "vi": "xuất bản, đăng",
+      "def": "to make written or other material available to the public",
+      "ex": "The newspaper published a correction.",
+      "ex_vi": "Báo đăng bản đính chính.",
+      "col": [
+        "publish an article",
+        "publish a report"
+      ],
+      "fam": "publish (v) – publication (n) – publisher (n)",
+      "rel": [
+        {
+          "w": "publication",
+          "type": "liên quan",
+          "vi": "ấn phẩm"
+        }
+      ],
+      "forms": [
+        "publishes",
+        "published",
+        "publishing"
+      ]
+    },
+    {
+      "id": "publication.n.1",
+      "w": "publication",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌpʌblɪˈkeɪʃən/",
+      "accent": "BrE",
+      "vi": "ấn phẩm",
+      "def": "a book, magazine or other published work",
+      "ex": "The article appeared in a specialist publication.",
+      "ex_vi": "Bài báo xuất hiện trên ấn phẩm chuyên ngành.",
+      "col": [
+        "academic publication",
+        "online publication"
+      ],
+      "fam": "publish (v) – publication (n) – publisher (n)",
+      "rel": [
+        {
+          "w": "publisher",
+          "type": "liên quan",
+          "vi": "nhà xuất bản"
+        }
+      ],
+      "forms": [
+        "publications"
+      ]
+    },
+    {
+      "id": "circulation.n.1",
+      "w": "circulation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌsɜːkjʊˈleɪʃən/",
+      "accent": "BrE",
+      "vi": "lượng phát hành",
+      "def": "the number of copies of a publication distributed",
+      "ex": "The magazine increased its circulation.",
+      "ex_vi": "Tạp chí tăng lượng phát hành.",
+      "col": [
+        "newspaper circulation",
+        "wide circulation"
+      ],
+      "fam": "circulate (v) – circulation (n)",
+      "rel": [
+        {
+          "w": "readership",
+          "type": "liên quan",
+          "vi": "lượng độc giả"
+        }
+      ],
+      "forms": [
+        "circulations"
+      ]
+    },
+    {
+      "id": "readership.n.1",
+      "w": "readership",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈriːdəʃɪp/",
+      "accent": "BrE",
+      "vi": "độc giả",
+      "def": "the people who regularly read a publication",
+      "ex": "The newsletter has a growing readership.",
+      "ex_vi": "Bản tin có lượng độc giả tăng.",
+      "col": [
+        "target readership",
+        "wide readership"
+      ],
+      "fam": "read (v) – reader (n) – readership (n)",
+      "rel": [
+        {
+          "w": "audience",
+          "type": "liên quan",
+          "vi": "khán giả"
+        }
+      ],
+      "forms": [
+        "readerships"
+      ]
+    },
+    {
+      "id": "subscription.n.1",
+      "w": "subscription",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/səbˈskrɪpʃən/",
+      "accent": "BrE",
+      "vi": "gói đăng ký",
+      "def": "an arrangement providing regular access to a service or publication",
+      "ex": "The magazine offers a monthly subscription.",
+      "ex_vi": "Tạp chí cung cấp gói đăng ký tháng.",
+      "col": [
+        "monthly subscription",
+        "cancel a subscription"
+      ],
+      "fam": "subscribe (v) – subscription (n) – subscriber (n)",
+      "rel": [
+        {
+          "w": "membership",
+          "type": "liên quan",
+          "vi": "tư cách thành viên"
+        }
+      ],
+      "forms": [
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "engagement.n.1",
+      "w": "engagement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈɡeɪdʒmənt/",
+      "accent": "BrE",
+      "vi": "mức độ tương tác",
+      "def": "the degree of involvement or participation in something",
+      "ex": "The discussion increased audience engagement.",
+      "ex_vi": "Thảo luận tăng tương tác khán giả.",
+      "col": [
+        "audience engagement",
+        "online engagement"
+      ],
+      "fam": "engage (v) – engagement (n) – engaging (adj)",
+      "rel": [
+        {
+          "w": "participation",
+          "type": "liên quan",
+          "vi": "tham gia"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "influence.v.1",
+      "w": "influence",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈɪnfluəns/",
+      "accent": "BrE",
+      "vi": "ảnh hưởng",
+      "def": "to affect what someone thinks or how something develops",
+      "ex": "Advertising can influence consumer choices.",
+      "ex_vi": "Quảng cáo có thể ảnh hưởng lựa chọn người tiêu dùng.",
+      "col": [
+        "influence decisions",
+        "influence behaviour"
+      ],
+      "fam": "influence (v/n) – influential (adj)",
+      "rel": [
+        {
+          "w": "affect",
+          "type": "liên quan",
+          "vi": "ảnh hưởng"
+        }
+      ],
+      "forms": [
+        "influences",
+        "influenced",
+        "influencing"
+      ]
+    },
+    {
+      "id": "representation.n.1",
+      "w": "representation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌreprɪzenˈteɪʃən/",
+      "accent": "BrE",
+      "vi": "sự thể hiện, đại diện",
+      "def": "the way a person or group is portrayed or included",
+      "ex": "The film offers thoughtful representation of everyday life.",
+      "ex_vi": "Phim thể hiện đời thường một cách sâu sắc.",
+      "col": [
+        "media representation",
+        "fair representation"
+      ],
+      "fam": "represent (v) – representation (n) – representative (n/adj)",
+      "rel": [
+        {
+          "w": "portrayal",
+          "type": "liên quan",
+          "vi": "sự khắc họa"
+        }
+      ],
+      "forms": [
+        "representations"
+      ]
+    },
+    {
+      "id": "portray.v.1",
+      "w": "portray",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/pɔːˈtreɪ/",
+      "accent": "BrE",
+      "vi": "khắc họa",
+      "def": "to show or describe someone or something in a particular way",
+      "ex": "The documentary portrays life in a small town.",
+      "ex_vi": "Phim tài liệu khắc họa đời sống thị trấn nhỏ.",
+      "col": [
+        "portray a character",
+        "portray accurately"
+      ],
+      "fam": "portray (v) – portrayal (n)",
+      "rel": [
+        {
+          "w": "depict",
+          "type": "liên quan",
+          "vi": "miêu tả"
+        }
+      ],
+      "forms": [
+        "portrays",
+        "portrayed",
+        "portraying"
+      ]
+    },
+    {
+      "id": "narrative.n.1",
+      "w": "narrative",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈnærətɪv/",
+      "accent": "BrE",
+      "vi": "lối kể chuyện",
+      "def": "an account organising events or ideas into a story",
+      "ex": "The film uses a simple narrative.",
+      "ex_vi": "Phim sử dụng lối kể chuyện đơn giản.",
+      "col": [
+        "personal narrative",
+        "historical narrative"
+      ],
+      "fam": "narrate (v) – narrative (n) – narrator (n)",
+      "rel": [
+        {
+          "w": "story",
+          "type": "liên quan",
+          "vi": "câu chuyện"
+        }
+      ],
+      "forms": [
+        "narratives"
+      ]
+    },
+    {
+      "id": "satire.n.1",
+      "w": "satire",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsætaɪə/",
+      "accent": "BrE",
+      "vi": "châm biếm",
+      "def": "the use of humour or irony to criticise something",
+      "ex": "The programme uses satire to discuss social issues.",
+      "ex_vi": "Chương trình dùng châm biếm để nói về vấn đề xã hội.",
+      "col": [
+        "political satire",
+        "social satire"
+      ],
+      "fam": "satire (n) – satirical (adj)",
+      "rel": [
+        {
+          "w": "humour",
+          "type": "liên quan",
+          "vi": "hài hước"
+        }
+      ],
+      "forms": [
+        "satires"
+      ]
+    },
+    {
+      "id": "copyright.n.1",
+      "w": "copyright",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈkɒpiraɪt/",
+      "accent": "BrE",
+      "vi": "bản quyền",
+      "def": "legal protection giving creators control over certain uses of their work",
+      "ex": "The editor checked the copyright permissions.",
+      "ex_vi": "Biên tập viên kiểm tra quyền sử dụng theo bản quyền.",
+      "col": [
+        "copyright protection",
+        "copyright permission"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "license",
+          "type": "liên quan",
+          "vi": "giấy phép"
+        }
+      ],
+      "forms": [
+        "copyrights"
+      ]
+    },
+    {
+      "id": "accessible.adj.1",
+      "w": "accessible",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/əkˈsesəbəl/",
+      "accent": "BrE",
+      "vi": "dễ tiếp cận",
+      "def": "easy for people to reach, use or understand",
+      "ex": "Captions make videos more accessible.",
+      "ex_vi": "Phụ đề giúp video dễ tiếp cận hơn.",
+      "col": [
+        "accessible content",
+        "accessible information"
+      ],
+      "fam": "access (n/v) – accessible (adj) – accessibility (n)",
+      "rel": [
+        {
+          "w": "accessibility",
+          "type": "liên quan",
+          "vi": "khả năng tiếp cận"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "citation.n.1",
+      "w": "citation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/saɪˈteɪʃən/",
+      "accent": "BrE",
+      "vi": "trích dẫn",
+      "def": "a reference identifying the source of information or a quotation",
+      "ex": "The report includes a citation for each major claim.",
+      "ex_vi": "Báo cáo có trích dẫn cho mỗi nhận định chính.",
+      "col": [
+        "provide a citation",
+        "source citation"
+      ],
+      "fam": "cite (v) – citation (n)",
+      "rel": [
+        {
+          "w": "reference",
+          "type": "liên quan",
+          "vi": "tài liệu tham chiếu"
+        }
+      ],
+      "forms": [
+        "citations"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B2 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

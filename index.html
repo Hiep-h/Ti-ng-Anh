@@ -2961,10 +2961,13 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       if(picked.length<toks.length)return;
-      const ok=normA(picked.map(x=>x.t).join(' '))===normA(toks.join(' '));
+      const got=normA(picked.map(x=>x.t).join(' '));const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       build.style.borderColor=ok?'var(--ok)':'var(--red)';
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':`<b style="color:var(--red)">Chưa đúng.</b> Câu đúng: <b>${esc(toks.join(' '))}</b> `)+fmt(it.explain||'');ex.classList.remove('hidden');
+      /* Câu sắp xếp có thể có trật tự khác vẫn đúng (grading self_check_if_variant): cho người học tự đối chiếu */
+      if(!ok&&it.selfCheck){ex.insertAdjacentHTML('beforeend',' <span class="mute">Nếu câu của bạn cũng đúng ngữ pháp và giữ nguyên nghĩa thì có thể tính đúng.</span> <button class="btn ghost sm ex-ovr">Câu mình cũng đúng</button>');
+        q('.ex-ovr').onclick=()=>{score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);opt.onItem&&opt.onItem(it,true);q('.ex-ovr').remove();build.style.borderColor='var(--ok)';};}
       q('.ex-clr').remove();go.textContent=i+1<items.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;go.focus();
     };
   }
@@ -3117,7 +3120,7 @@ const GMODES=[['mix','Trộn tất cả'],['mcq','Trắc nghiệm'],['type','Đi
 function gramItem(e){
   const ex=e.explain_vi||'',ans=[].concat(e.answer||[]).filter(Boolean);
   if(e.type==='error'&&Array.isArray(e.options))return{t:'mcq',q:'Tìm phần SAI trong câu: '+e.q,options:e.options,answer:+e.answer,explain:(e.fix?'Sửa đúng: `'+e.fix+'`. ':'')+ex,review:e.q+(e.fix?' → '+e.fix:''),gt:'error'};
-  if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
+  if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,alts:ans,selfCheck:/self_check/.test(e.grading||''),q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
   if(e.type==='rewrite'&&ans[0])return{t:'free',q:'Viết lại câu, giữ nguyên nghĩa'+(e.hint?` (${e.hint})`:'')+': '+e.q,answer:ans[0],alts:ans,key:'',explain:ex+(ans.length>1?' Cách khác: '+ans.slice(1).join(' / '):''),review:e.q+' → '+ans[0],gt:'rewrite'};
   if(e.type==='trans'&&ans[0])return{t:'free',q:`Dịch sang tiếng Anh: “${e.q}”`,answer:ans[0],alts:ans,key:'',explain:ex+(ans.length>1?' Cách khác: '+ans.slice(1).join(' / '):''),review:e.q+' → '+ans[0],gt:'trans'};
   if(e.type==='type'||!Array.isArray(e.options))return{t:'type',q:e.q,answer:ans,explain:ex,review:e.q,gt:'type'};
@@ -4123,11 +4126,22 @@ async function cnt(rel,h){if(!CNT)throw new Error('not ready');if(CNT.cache[rel]
 async function cntMan(){if(!CNT)return {banks:{},counts:{}};if(CNT.man)return CNT.man;try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;CNT.man=await r.json();}catch(e){return {banks:{},counts:{}};}return CNT.man;}
 const cntOk=p=>!p||CNT.SHOW.includes(p.status);
 const cntTag=p=>p&&p.status==='pilot'?'<span class="tag" title="Học liệu đang thử nghiệm, báo lỗi nếu thấy sai">Thử nghiệm</span>':'';
-async function cntList(bank){const m=await cntMan();return (await Promise.all((m.banks[bank]||[]).map(f=>cnt(f.path,(f.sha256||'').slice(0,12)).catch(()=>null)))).filter(Boolean);}
-/* Ngữ pháp */
-async function cntGram(id){for(const g of await cntList('grammar'))if(g.id===id&&cntOk(g.provenance))return g;return null;}
+/* Tải lười: manifest có tóm tắt từng file (id, cấp độ, chủ đề, số mục, trạng thái) nên liệt kê không cần tải file.
+   Chỉ tải đúng file cần; URL gắn ?h=<sha> nên trình duyệt/CDN giữ được lâu, đổi nội dung thì đổi URL. */
+const cntFile=f=>cnt(f.path,(f.sha256||'').slice(0,12));
+async function cntEntries(bank){const m=await cntMan();return m.banks[bank]||[];}
+async function cntList(bank){return (await Promise.all((await cntEntries(bank)).map(f=>cntFile(f).catch(()=>null)))).filter(Boolean);}
+/* Ngữ pháp: đọc thẳng grammar/<id>.json */
+async function cntGram(id){const f=(await cntEntries('grammar')).find(e=>e.id===id||e.path==='grammar/'+id+'.json');if(!f)return null;
+  try{const g=await cntFile(f);return g&&g.id===id&&cntOk(g.provenance)?g:null;}catch(e){return null;}}
 /* Từ vựng: cài bộ soạn sẵn thành bộ của người học (id cố định c-<deck>), cập nhật chỉ thêm thẻ mới ở cuối nên giữ nguyên tiến độ SRS */
 async function cntDecks(){return (await cntList('vocab')).filter(d=>cntOk(d.provenance));}
+/* Danh sách bộ từ chỉ từ manifest (manifest cũ không có tóm tắt thì mới phải tải hết) */
+async function cntDeckMeta(){const es=await cntEntries('vocab');
+  if(es.length&&es.every(e=>e.id&&e.lvl))return es.filter(e=>cntOk({status:e.status}));
+  return (await cntDecks()).map(d=>({id:d.id,version:d.version,lvl:d.lvl,cat:d.cat,topic:d.topic,n:d.cards.filter(c=>!c.retired).length,status:(d.provenance||{}).status,path:'vocab/'+d.id+'.json',_d:d}));}
+async function cntDeck(id){const es=await cntEntries('vocab');const f=es.find(e=>e.id===id||e.path==='vocab/'+id+'.json');if(!f)return null;
+  try{const d=await cntFile(f);return d&&cntOk(d.provenance)?d:null;}catch(e){return null;}}
 async function installDeck(d){
   /* Thẻ khớp theo cid (id ổn định): sửa nghĩa/IPA tại chỗ (giữ chỉ số SRS), thẻ mới nối cuối, thẻ bị bỏ thì đánh dấu retired và xoá lịch ôn của thẻ đó */
   const id='c-'+d.id,meta=state.decks.find(x=>x.id===id),strip=c=>{const o=stripCard(c);o.cid=c.id;if(c.retired)o.retired=true;return o;};
@@ -4139,11 +4153,19 @@ async function installDeck(d){
   state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.filter(c=>!c.retired).length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.filter(c=>!c.retired).length,updated:0};
 }
 async function renderPreDecks(){
-  const el=$('#v-pre');if(!el||!CNT)return;const ds=await cntDecks();
-  if(!ds.length){el.innerHTML='';return;}
-  el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p><div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.filter(c=>!c.retired).length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
-  el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{const d=ds.find(x=>x.id===b.dataset.pre);const r=await installDeck(d);renderVocab();openDeck(r.id);});
+  const el=$('#v-pre');if(!el||!CNT)return;const all=await cntDeckMeta();
+  if(!all.length){el.innerHTML='';return;}
+  const lvs=['A1','A2','B1','B2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
+  let lv=state.preLvl;if(!lvs.includes(lv)){const g=(P0.test&&P0.test.overall)||P0.daily.level||'B1';lv=lvs.includes(g)?g:lvs[0];}
+  const ds=all.filter(d=>d.lvl===lv);
+  el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">${all.length} bộ, ${all.reduce((a,d)=>a+(d.n||0),0)} từ. Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p>
+    <div class="seg" role="group" aria-label="Chọn trình độ" style="margin-bottom:10px">${lvs.map(l=>`<button type="button" data-plv="${l}" class="${l===lv?'on':''}" aria-pressed="${l===lv}">${l} · ${all.filter(d=>d.lvl===l).length}</button>`).join('')}</div>
+    <div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+  el.querySelectorAll('[data-plv]').forEach(b=>b.onclick=()=>{state.preLvl=b.dataset.plv;save();renderPreDecks();});
+  el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Đang tải…';
+    const d=await cntDeck(b.dataset.pre);if(!d){b.disabled=false;b.textContent='Lỗi mạng, bấm thử lại';return;}
+    const r=await installDeck(d);renderVocab();openDeck(r.id);});
 }
 /* Bài mẫu Viết/Nói theo ID đề */
 async function cntModel(pid,ver,mode){if(mode==='mock')return null;for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance)&&v.prompt_version&&(!ver||+v.prompt_version===+ver))return v;}return null;}
@@ -4156,10 +4178,12 @@ function modelHTML(v,full){
 }
 /* Từ điển: chỉ mục dạng từ → mục từ trong kho từ vựng */
 async function dictLookup(word){
-  const m=await cntMan();if(!(m.banks.dictionary||[]).length)return [];const ix=await cnt(m.banks.dictionary[0].path);
+  const m=await cntMan();if(!(m.banks.dictionary||[]).length)return [];const ix=await cntFile(m.banks.dictionary[0]);
   const k=String(word||'').toLowerCase().replace(/[’]/g,"'").replace(/^[^a-z]+|[^a-z']+$/g,'');
   const ids=ix.entries[k]||ix.entries[k.replace(/'s$/,'')]||[];if(!ids.length)return [];
-  const out=[];for(const d of await cntDecks())for(const c of d.cards)if(ids.includes(c.id))out.push(Object.assign({},c,{_deck:d.id}));return out;
+  const want=ix.card_deck?[...new Set(ids.map(i=>ix.card_deck[i]).filter(Boolean))]:null;
+  const decks=want?(await Promise.all(want.map(cntDeck))).filter(Boolean):await cntDecks();
+  const out=[];for(const d of decks)for(const c of d.cards)if(ids.includes(c.id)&&!c.retired)out.push(Object.assign({},c,{_deck:d.id}));return out;
 }
 function dictLocked(){return typeof VLE!=='undefined'&&VLE.cur&&VLE.cur.mode==='mock'&&$('#vle-sub')&&!$('#vle-sub').disabled;}
 async function dictPopup(word,x,y){
@@ -4260,7 +4284,7 @@ async function makePlanLocal(opts){
   const cur=(await cntList('curriculum'))[0];if(!cur)throw{message:'Chưa tải được Curriculum Bank (cần bản web có tên miền).'};
   let units=cur.units.filter(u=>LVN[u.level]>=lo&&LVN[u.level]<=Math.min(hi,4));
   const todo=units.filter(u=>!(state.gram[u.grammar_id]&&state.gram[u.grammar_id].done));if(todo.length)units=todo;
-  const decks=await cntDecks(),acts=SKILLACTS().map(a=>a[0]);
+  const decks=await cntDeckMeta(),acts=SKILLACTS().map(a=>a[0]);
   const weak=t?['read','listen','write','speak'].map(k=>[k,LVN[(t[k]||{}).level]||9]).sort((a,b)=>a[1]-b[1])[0][0]:null;
   const actFor=(skill,level)=>{const k={reading:'read',listening:'listen',writing:'write',speaking:'speak'}[skill];
     if(LVN[level]<=2){const b={reading:'basic:ar',listening:'basic:al',writing:'basic:aw',speaking:'basic:as'}[skill];if(acts.includes(b))return b;}
@@ -4268,7 +4292,7 @@ async function makePlanLocal(opts){
   const nDays=(opts.dpw||5)*4,mins=opts.minutes||60,startDay=(p.plan&&opts.continue)?p.plan.days.length:0,days=[];
   for(let i=0;i<nDays;i++){
     const u=units[i%units.length],tasks=[];
-    const vl=LVN[u.level]<LVN[lv]?lv:u.level,dk=decks.find(d=>d.lvl===vl)||null;
+    const vl=LVN[u.level]<LVN[lv]?lv:u.level,dc=decks.filter(d=>d.lvl===vl),ui=units.indexOf(u),dk=dc.length?dc[ui%dc.length]:null;
     tasks.push({type:'vocab',level:dk?dk.lvl:vl,topic:dk?dk.topic:u.vocab_topic,n:wpd(vl),min:Math.round(mins*0.25)});
     if(!units.slice(0,i).some(x=>x.grammar_id===u.grammar_id))tasks.push({type:'grammar',id:u.grammar_id,min:Math.round(mins*0.3)});
     const wk=Math.floor(i/(opts.dpw||5));
@@ -4285,8 +4309,9 @@ async function makePlanLocal(opts){
 }
 /* Từ mới cho lộ trình: ưu tiên bộ soạn sẵn; chỉ tạo bằng AI khi người học bấm */
 async function cntVocabFor(x){
-  const decks=await cntDecks();const cand=decks.filter(d=>d.lvl===x.level&&d.topic===x.topic).concat(decks.filter(d=>d.lvl===x.level&&d.topic!==x.topic));
-  for(const d of cand){const r=await installDeck(d);const meta=state.decks.find(m=>m.id===r.id);const s=state.srs[r.id]||{};if(Object.keys(s).length<meta.n){x.topic=d.topic;x.level=d.lvl;save();return true;}}
+  const decks=await cntDeckMeta();const cand=decks.filter(d=>d.lvl===x.level&&d.topic===x.topic).concat(decks.filter(d=>d.lvl===x.level&&d.topic!==x.topic));
+  for(const m of cand){const mine=state.decks.find(z=>z.id==='c-'+m.id);if(mine&&mine.cv===m.version){const s=state.srs[mine.id]||{};if(Object.keys(s).length>=mine.n)continue;}
+    const d=m._d||await cntDeck(m.id);if(!d)continue;const r=await installDeck(d);const meta=state.decks.find(m=>m.id===r.id);const s=state.srs[r.id]||{};if(Object.keys(s).length<meta.n){x.topic=d.topic;x.level=d.lvl;save();return true;}}
   return false;
 }
 

@@ -1,0 +1,371 @@
+{
+  "id": "a2-comp",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "So sánh hơn dùng để đối chiếu hai đối tượng; so sánh nhất nói về mức cao nhất/thấp nhất trong nhóm. Tính từ ngắn thường thêm -er/-est; tính từ dài thường dùng more/most.",
+  "form": [
+    {
+      "label": "So sánh hơn",
+      "pattern": "S + be + adj-er/more adj + than + đối tượng"
+    },
+    {
+      "label": "So sánh nhất",
+      "pattern": "S + be + the + adj-est/most adj + in/of + nhóm"
+    },
+    {
+      "label": "Bất quy tắc",
+      "pattern": "good → better → best; bad → worse → worst"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "So sánh chiều cao",
+      "en": "Lan is taller than Hoa.",
+      "ex_vi": "Lan cao hơn Hoa."
+    },
+    {
+      "vi": "So sánh tính chất",
+      "en": "This room is more comfortable than that one.",
+      "ex_vi": "Phòng này thoải mái hơn phòng kia."
+    },
+    {
+      "vi": "Trong nhóm",
+      "en": "He is the youngest student in the class.",
+      "ex_vi": "Anh ấy là học sinh nhỏ tuổi nhất lớp."
+    }
+  ],
+  "notes_vi": [
+    "Big → bigger → biggest; happy → happier → happiest.",
+    "Không dùng more larger hoặc the most tallest; chỉ một cơ chế tạo so sánh."
+  ],
+  "mistakes": [
+    {
+      "wrong": "This is more cheaper.",
+      "right": "This is cheaper.",
+      "why_vi": "Cheap dùng -er."
+    },
+    {
+      "wrong": "She is the most tall student.",
+      "right": "She is the tallest student.",
+      "why_vi": "Tall dùng -est."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "My brother is _____ than me.",
+      "options": [
+        "tallest",
+        "taller",
+        "tall",
+        "more taller"
+      ],
+      "answer": 1,
+      "explain_vi": "Tall → taller."
+    },
+    {
+      "type": "mcq",
+      "q": "This bag is _____ than that one.",
+      "options": [
+        "more expensive",
+        "most expensive",
+        "expensive",
+        "expensiver"
+      ],
+      "answer": 0,
+      "explain_vi": "Expensive dùng more."
+    },
+    {
+      "type": "mcq",
+      "q": "It is the _____ building in the town.",
+      "options": [
+        "more high",
+        "high",
+        "highest",
+        "higher"
+      ],
+      "answer": 2,
+      "explain_vi": "So sánh nhất high → highest."
+    },
+    {
+      "type": "mcq",
+      "q": "This exercise is _____ than yesterday's.",
+      "options": [
+        "best",
+        "gooder",
+        "better",
+        "good"
+      ],
+      "answer": 2,
+      "explain_vi": "Good → better."
+    },
+    {
+      "type": "mcq",
+      "q": "My new room is _____ than my old one.",
+      "options": [
+        "bigger",
+        "big",
+        "more bigger",
+        "biggest"
+      ],
+      "answer": 0,
+      "explain_vi": "Big gấp đôi g + er."
+    },
+    {
+      "type": "mcq",
+      "q": "Today is the _____ day of the week.",
+      "options": [
+        "hotter",
+        "most hot",
+        "hot",
+        "hottest"
+      ],
+      "answer": 3,
+      "explain_vi": "Hot → hottest."
+    },
+    {
+      "type": "mcq",
+      "q": "The exam was _____ than I expected.",
+      "options": [
+        "bad",
+        "bader",
+        "worst",
+        "worse"
+      ],
+      "answer": 3,
+      "explain_vi": "Bad → worse."
+    },
+    {
+      "type": "mcq",
+      "q": "This is the _____ film I have ever seen.",
+      "options": [
+        "interestinger",
+        "most interesting",
+        "interesting",
+        "more interesting"
+      ],
+      "answer": 1,
+      "explain_vi": "Interesting dài, dùng most."
+    },
+    {
+      "type": "type",
+      "q": "My room is _____ (small) than yours.",
+      "answer": [
+        "smaller"
+      ],
+      "explain_vi": "Small + er."
+    },
+    {
+      "type": "type",
+      "q": "The blue car is _____ (fast) than the red one.",
+      "answer": [
+        "faster"
+      ],
+      "explain_vi": "Fast + er."
+    },
+    {
+      "type": "type",
+      "q": "This is the _____ (easy) question in the test.",
+      "answer": [
+        "easiest"
+      ],
+      "explain_vi": "Easy → easiest."
+    },
+    {
+      "type": "type",
+      "q": "The sofa is _____ (comfortable) than the chair.",
+      "answer": [
+        "more comfortable"
+      ],
+      "explain_vi": "Dùng more với tính từ dài."
+    },
+    {
+      "type": "type",
+      "q": "She is the _____ (good) player on the team.",
+      "answer": [
+        "best"
+      ],
+      "explain_vi": "Good → best."
+    },
+    {
+      "type": "type",
+      "q": "This is the _____ (bad) meal I have had here.",
+      "answer": [
+        "worst"
+      ],
+      "explain_vi": "Bad → worst."
+    },
+    {
+      "type": "type",
+      "q": "The city is _____ (busy) than the village.",
+      "answer": [
+        "busier"
+      ],
+      "explain_vi": "Busy → busier."
+    },
+    {
+      "type": "error",
+      "q": "Today is more colder than yesterday.",
+      "options": [
+        "more colder",
+        "than yesterday",
+        "Today",
+        "is"
+      ],
+      "answer": 0,
+      "fix": "colder",
+      "explain_vi": "Cold dùng -er."
+    },
+    {
+      "type": "error",
+      "q": "This is the most cheap bag here.",
+      "options": [
+        "This is",
+        "the most cheap",
+        "here",
+        "bag"
+      ],
+      "answer": 1,
+      "fix": "the cheapest",
+      "explain_vi": "Cheap → cheapest."
+    },
+    {
+      "type": "error",
+      "q": "That house is biger than mine.",
+      "options": [
+        "than mine",
+        "That house",
+        "is",
+        "biger"
+      ],
+      "answer": 3,
+      "fix": "bigger",
+      "explain_vi": "Big gấp đôi g."
+    },
+    {
+      "type": "error",
+      "q": "She is the goodest singer here.",
+      "options": [
+        "singer",
+        "here",
+        "the goodest",
+        "She is"
+      ],
+      "answer": 2,
+      "fix": "the best",
+      "explain_vi": "Good → best."
+    },
+    {
+      "type": "error",
+      "q": "This book is interestinger than that one.",
+      "options": [
+        "than that one",
+        "This book",
+        "is",
+        "interestinger"
+      ],
+      "answer": 3,
+      "fix": "more interesting",
+      "explain_vi": "Tính từ dài dùng more."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This chair is cheaper than that one",
+      "vi": "Ghế này rẻ hơn ghế kia.",
+      "explain_vi": "Cheaper + than.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She is the tallest in her class",
+      "vi": "Cô ấy cao nhất lớp.",
+      "explain_vi": "The tallest.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "My bag is heavier than yours",
+      "vi": "Túi tôi nặng hơn túi bạn.",
+      "explain_vi": "Heavy → heavier.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This is the best option for us",
+      "vi": "Đây là lựa chọn tốt nhất cho chúng tôi.",
+      "explain_vi": "The best.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "Mai is shorter than Lan.",
+      "hint": "Bắt đầu Lan is...",
+      "answer": [
+        "Lan is taller than Mai."
+      ],
+      "explain_vi": "So sánh ngược: shorter ↔ taller.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "This chair costs less than that chair.",
+      "hint": "Dùng cheaper.",
+      "answer": [
+        "This chair is cheaper than that chair.",
+        "This chair is cheaper than that one."
+      ],
+      "explain_vi": "Costs less = is cheaper.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "No building here is taller than this one.",
+      "hint": "Dùng the tallest (giả sử không có tòa nhà cao bằng).",
+      "answer": [
+        "This is the tallest building here."
+      ],
+      "explain_vi": "So sánh nhất trong nhóm.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Con đường này dài hơn con đường kia.",
+      "answer": [
+        "This road is longer than that road.",
+        "This road is longer than that one."
+      ],
+      "explain_vi": "Long → longer.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây là căn phòng lớn nhất.",
+      "answer": [
+        "This is the biggest room.",
+        "This is the largest room."
+      ],
+      "explain_vi": "So sánh nhất.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chiếc áo này đắt hơn chiếc kia.",
+      "answer": [
+        "This shirt is more expensive than that one.",
+        "This shirt is more expensive than that shirt."
+      ],
+      "explain_vi": "More expensive.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

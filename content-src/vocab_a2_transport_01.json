@@ -1,0 +1,698 @@
+{
+  "id": "a2-transport-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Travel & tourism",
+  "cards": [
+    {
+      "id": "passenger.n.1",
+      "w": "passenger",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpæsɪndʒə/",
+      "accent": "BrE",
+      "vi": "hành khách",
+      "def": "a person travelling in a vehicle but not driving it",
+      "ex": "Passengers waited outside the station.",
+      "ex_vi": "Hành khách đợi ngoài ga.",
+      "col": [
+        "train passenger",
+        "passenger seat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "driver",
+          "type": "liên quan",
+          "vi": "tài xế"
+        }
+      ],
+      "forms": [
+        "passengers"
+      ]
+    },
+    {
+      "id": "route.n.1",
+      "w": "route",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ruːt/",
+      "accent": "BrE",
+      "vi": "tuyến đường",
+      "def": "a way from one place to another",
+      "ex": "This is the shortest route to school.",
+      "ex_vi": "Đây là đường ngắn nhất tới trường.",
+      "col": [
+        "bus route",
+        "plan a route"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "journey",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "routes"
+      ]
+    },
+    {
+      "id": "departure.n.1",
+      "w": "departure",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈpɑːtʃə/",
+      "accent": "BrE",
+      "vi": "sự khởi hành",
+      "def": "the act or time of leaving a place",
+      "ex": "The departure time has changed.",
+      "ex_vi": "Giờ khởi hành đã đổi.",
+      "col": [
+        "departure time",
+        "departure gate"
+      ],
+      "fam": "depart (v) – departure (n)",
+      "rel": [
+        {
+          "w": "arrival",
+          "type": "liên quan",
+          "vi": "sự đến"
+        }
+      ],
+      "forms": [
+        "departures"
+      ]
+    },
+    {
+      "id": "arrival.n.1",
+      "w": "arrival",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/əˈraɪvəl/",
+      "accent": "BrE",
+      "vi": "sự đến",
+      "def": "the act or time of reaching a place",
+      "ex": "We waited near the arrival gate.",
+      "ex_vi": "Chúng tôi đợi gần cửa đến.",
+      "col": [
+        "arrival time",
+        "safe arrival"
+      ],
+      "fam": "arrive (v) – arrival (n)",
+      "rel": [
+        {
+          "w": "departure",
+          "type": "liên quan",
+          "vi": "khởi hành"
+        }
+      ],
+      "forms": [
+        "arrivals"
+      ]
+    },
+    {
+      "id": "board.v.1",
+      "w": "board",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/bɔːd/",
+      "accent": "BrE",
+      "vi": "lên (tàu, xe)",
+      "def": "to get onto a ship, train or plane",
+      "ex": "Passengers can board the plane now.",
+      "ex_vi": "Hành khách có thể lên máy bay.",
+      "col": [
+        "board a plane",
+        "board a train"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "get on",
+          "type": "liên quan",
+          "vi": "lên"
+        }
+      ],
+      "forms": [
+        "boards",
+        "boarded",
+        "boarding"
+      ]
+    },
+    {
+      "id": "get-on.v.1",
+      "w": "get on",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ɡet ɒn/",
+      "accent": "BrE",
+      "vi": "lên xe",
+      "def": "to enter a bus, train or other vehicle",
+      "ex": "We get on the bus here.",
+      "ex_vi": "Chúng tôi lên xe buýt ở đây.",
+      "col": [
+        "get on a bus",
+        "get on a train"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "get off",
+          "type": "liên quan",
+          "vi": "xuống"
+        }
+      ],
+      "forms": [
+        "gets on",
+        "got on",
+        "gotten on",
+        "getting on"
+      ]
+    },
+    {
+      "id": "get-off.v.1",
+      "w": "get off",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ɡet ɒf/",
+      "accent": "BrE",
+      "vi": "xuống xe",
+      "def": "to leave a bus, train or other vehicle",
+      "ex": "Get off at the next stop.",
+      "ex_vi": "Xuống ở bến tiếp theo.",
+      "col": [
+        "get off a bus",
+        "get off at the station"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "get on",
+          "type": "liên quan",
+          "vi": "lên"
+        }
+      ],
+      "forms": [
+        "gets off",
+        "got off",
+        "gotten off",
+        "getting off"
+      ]
+    },
+    {
+      "id": "miss.v.1",
+      "w": "miss",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/mɪs/",
+      "accent": "BrE",
+      "vi": "lỡ",
+      "def": "to fail to catch or attend something",
+      "ex": "I missed the last bus home.",
+      "ex_vi": "Tôi lỡ chuyến xe cuối về nhà.",
+      "col": [
+        "miss a bus",
+        "miss a train"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "catch",
+          "type": "liên quan",
+          "vi": "bắt kịp"
+        }
+      ],
+      "forms": [
+        "misses",
+        "missed",
+        "missing"
+      ]
+    },
+    {
+      "id": "catch.v.1",
+      "w": "catch",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kætʃ/",
+      "accent": "BrE",
+      "vi": "bắt kịp, đón",
+      "def": "to reach a vehicle before it leaves",
+      "ex": "Hurry or we'll miss our chance to catch the train.",
+      "ex_vi": "Nhanh lên kẻo lỡ cơ hội bắt tàu.",
+      "col": [
+        "catch a train",
+        "catch a bus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "miss",
+          "type": "liên quan",
+          "vi": "lỡ"
+        }
+      ],
+      "forms": [
+        "catches",
+        "caught",
+        "catching"
+      ]
+    },
+    {
+      "id": "single-ticket.n.1",
+      "w": "single ticket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsɪŋɡəl ˌtɪkɪt/",
+      "accent": "BrE",
+      "vi": "vé một chiều",
+      "def": "a ticket for a journey in one direction",
+      "ex": "I'd like a single ticket to Oxford.",
+      "ex_vi": "Tôi muốn vé một chiều tới Oxford.",
+      "col": [
+        "buy a single ticket",
+        "single ticket price"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "return ticket",
+          "type": "liên quan",
+          "vi": "vé khứ hồi"
+        }
+      ],
+      "forms": [
+        "single tickets"
+      ]
+    },
+    {
+      "id": "return-ticket.n.1",
+      "w": "return ticket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/rɪˈtɜːn ˌtɪkɪt/",
+      "accent": "BrE",
+      "vi": "vé khứ hồi",
+      "def": "a ticket covering travel to a place and back",
+      "ex": "A return ticket costs six pounds.",
+      "ex_vi": "Vé khứ hồi giá sáu bảng.",
+      "col": [
+        "buy a return ticket",
+        "return ticket price"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "single ticket",
+          "type": "liên quan",
+          "vi": "vé một chiều"
+        }
+      ],
+      "forms": [
+        "return tickets"
+      ]
+    },
+    {
+      "id": "seat.n.1",
+      "w": "seat",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/siːt/",
+      "accent": "BrE",
+      "vi": "ghế, chỗ ngồi",
+      "def": "a place for one person to sit",
+      "ex": "I reserved a window seat.",
+      "ex_vi": "Tôi đặt chỗ ngồi cạnh cửa sổ.",
+      "col": [
+        "window seat",
+        "reserve a seat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "chair",
+          "type": "liên quan",
+          "vi": "ghế"
+        }
+      ],
+      "forms": [
+        "seats"
+      ]
+    },
+    {
+      "id": "reservation.n.1",
+      "w": "reservation",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˌrezəˈveɪʃən/",
+      "accent": "BrE",
+      "vi": "đặt chỗ",
+      "def": "an arrangement to keep a place or service for someone",
+      "ex": "I made a reservation at the hotel.",
+      "ex_vi": "Tôi đặt chỗ khách sạn.",
+      "col": [
+        "make a reservation",
+        "hotel reservation"
+      ],
+      "fam": "reserve (v) – reservation (n)",
+      "rel": [
+        {
+          "w": "booking",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "reservations"
+      ]
+    },
+    {
+      "id": "destination.n.1",
+      "w": "destination",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˌdestɪˈneɪʃən/",
+      "accent": "BrE",
+      "vi": "điểm đến",
+      "def": "a place that someone is travelling to",
+      "ex": "We reached our destination at noon.",
+      "ex_vi": "Chúng tôi tới điểm đến lúc trưa.",
+      "col": [
+        "final destination",
+        "travel destination"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "arrival",
+          "type": "liên quan",
+          "vi": "sự đến"
+        }
+      ],
+      "forms": [
+        "destinations"
+      ]
+    },
+    {
+      "id": "distance.n.1",
+      "w": "distance",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdɪstəns/",
+      "accent": "BrE",
+      "vi": "khoảng cách",
+      "def": "the length of space between two things",
+      "ex": "The distance from school is short.",
+      "ex_vi": "Khoảng cách từ trường ngắn.",
+      "col": [
+        "long distance",
+        "walking distance"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "route",
+          "type": "liên quan",
+          "vi": "tuyến đường"
+        }
+      ],
+      "forms": [
+        "distances"
+      ]
+    },
+    {
+      "id": "vehicle.n.1",
+      "w": "vehicle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈviːɪkəl/",
+      "accent": "BrE",
+      "vi": "phương tiện",
+      "def": "a machine used for transporting people or goods",
+      "ex": "No vehicles can enter this street.",
+      "ex_vi": "Không phương tiện nào được vào phố này.",
+      "col": [
+        "private vehicle",
+        "motor vehicle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "transport",
+          "type": "liên quan",
+          "vi": "giao thông"
+        }
+      ],
+      "forms": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "helmet.n.1",
+      "w": "helmet",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhelmɪt/",
+      "accent": "BrE",
+      "vi": "mũ bảo hiểm",
+      "def": "a hard protective covering worn on the head",
+      "ex": "Always wear a helmet when cycling.",
+      "ex_vi": "Luôn đội mũ bảo hiểm khi đạp xe.",
+      "col": [
+        "bike helmet",
+        "wear a helmet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "head",
+          "type": "liên quan",
+          "vi": "đầu"
+        }
+      ],
+      "forms": [
+        "helmets"
+      ]
+    },
+    {
+      "id": "traffic-light.n.1",
+      "w": "traffic light",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "accent": "BrE",
+      "vi": "đèn giao thông",
+      "def": "a coloured signal that controls traffic",
+      "ex": "Stop at the red traffic light.",
+      "ex_vi": "Dừng khi đèn đỏ.",
+      "col": [
+        "red traffic light",
+        "at the traffic lights"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "crossing",
+          "type": "liên quan",
+          "vi": "nơi qua đường"
+        }
+      ],
+      "forms": [
+        "traffic lights"
+      ]
+    },
+    {
+      "id": "traffic-jam.n.1",
+      "w": "traffic jam",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "accent": "BrE",
+      "vi": "tắc đường",
+      "def": "a situation where vehicles move very slowly or stop",
+      "ex": "We were stuck in a traffic jam.",
+      "ex_vi": "Chúng tôi kẹt xe.",
+      "col": [
+        "heavy traffic jam",
+        "stuck in a traffic jam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "traffic",
+          "type": "liên quan",
+          "vi": "xe cộ"
+        }
+      ],
+      "forms": [
+        "traffic jams"
+      ]
+    },
+    {
+      "id": "parking.n.1",
+      "w": "parking",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "accent": "BrE",
+      "vi": "việc, chỗ đỗ xe",
+      "def": "the act or provision of leaving a vehicle in a place",
+      "ex": "There is free parking near the hotel.",
+      "ex_vi": "Có chỗ đỗ xe miễn phí gần khách sạn.",
+      "col": [
+        "free parking",
+        "parking space"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "car park",
+          "type": "liên quan",
+          "vi": "bãi xe"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "car-park.n.1",
+      "w": "car park",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɑː pɑːk/",
+      "accent": "BrE",
+      "vi": "bãi đỗ xe",
+      "def": "an area or building where cars can be left",
+      "ex": "The car park is behind the station.",
+      "ex_vi": "Bãi xe ở sau ga.",
+      "col": [
+        "public car park",
+        "park in a car park"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "parking",
+          "type": "liên quan",
+          "vi": "đỗ xe"
+        }
+      ],
+      "forms": [
+        "car parks"
+      ]
+    },
+    {
+      "id": "petrol.n.1",
+      "w": "petrol",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpetrəl/",
+      "accent": "BrE",
+      "vi": "xăng",
+      "def": "liquid fuel used in many motor vehicles",
+      "ex": "We need to buy petrol.",
+      "ex_vi": "Chúng tôi cần mua xăng.",
+      "col": [
+        "petrol station",
+        "buy petrol"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fuel",
+          "type": "liên quan",
+          "vi": "nhiên liệu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "repair-shop.n.1",
+      "w": "repair shop",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/rɪˈpeə ʃɒp/",
+      "accent": "BrE",
+      "vi": "tiệm sửa chữa",
+      "def": "a place where damaged objects or vehicles are fixed",
+      "ex": "I took my bike to a repair shop.",
+      "ex_vi": "Tôi mang xe đạp đến tiệm sửa.",
+      "col": [
+        "bike repair shop",
+        "local repair shop"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "repair",
+          "type": "liên quan",
+          "vi": "sửa"
+        }
+      ],
+      "forms": [
+        "repair shops"
+      ]
+    },
+    {
+      "id": "platform-number.n.1",
+      "w": "platform number",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈplætfɔːm ˌnʌmbə/",
+      "accent": "BrE",
+      "vi": "số sân ga",
+      "def": "the number identifying a train departure platform",
+      "ex": "Check the platform number on the screen.",
+      "ex_vi": "Kiểm tra số sân ga trên màn hình.",
+      "col": [
+        "check the platform number",
+        "change the platform number"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "platform",
+          "type": "liên quan",
+          "vi": "sân ga"
+        }
+      ],
+      "forms": [
+        "platform numbers"
+      ]
+    },
+    {
+      "id": "pedestrian.n.1",
+      "w": "pedestrian",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pəˈdestriən/",
+      "accent": "BrE",
+      "vi": "người đi bộ",
+      "def": "someone travelling on foot",
+      "ex": "Pedestrians waited at the crossing.",
+      "ex_vi": "Người đi bộ đợi ở vạch qua đường.",
+      "col": [
+        "pedestrian crossing",
+        "pedestrian area"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "walker",
+          "type": "liên quan",
+          "vi": "người đi bộ"
+        }
+      ],
+      "forms": [
+        "pedestrians"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

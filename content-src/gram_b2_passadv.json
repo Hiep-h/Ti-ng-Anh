@@ -1,0 +1,370 @@
+{
+  "id": "b2-passadv",
+  "version": 1,
+  "level": "B2",
+  "intro_vi": "Ngoài bị động be + V3, có thể dùng cấu trúc tường thuật It is said that..., S is believed to..., và cấu trúc nhờ làm have/get + object + V3.",
+  "form": [
+    {
+      "label": "Bị động tường thuật vô nhân xưng",
+      "pattern": "It + be + reporting verb V3 + that-clause"
+    },
+    {
+      "label": "Bị động tường thuật cá nhân",
+      "pattern": "S + be + reporting verb V3 + to V / to have V3"
+    },
+    {
+      "label": "Nhờ hoặc sắp xếp làm",
+      "pattern": "S + have/get + object + V3"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Ý kiến được tường thuật",
+      "en": "It is believed that the new system is reliable.",
+      "ex_vi": "Người ta tin hệ thống mới đáng tin cậy."
+    },
+    {
+      "vi": "Sự việc đã xảy ra trước lời tường thuật",
+      "en": "The package is believed to have arrived yesterday.",
+      "ex_vi": "Người ta tin gói hàng đã đến hôm qua."
+    },
+    {
+      "vi": "Sắp xếp để người khác làm",
+      "en": "We had the printer repaired last week.",
+      "ex_vi": "Chúng tôi đã cho sửa máy in tuần trước."
+    }
+  ],
+  "notes_vi": [
+    "Have something done cũng có thể diễn tả một sự việc không mong muốn xảy ra với ai (had my wallet stolen). Không phải mọi cấu trúc have + noun + V3 mang nghĩa thuê."
+  ],
+  "mistakes": [
+    {
+      "wrong": "He is said that he works here.",
+      "right": "He is said to work here.",
+      "why_vi": "Mẫu S + is said + to V."
+    },
+    {
+      "wrong": "I had my laptop repair yesterday.",
+      "right": "I had my laptop repaired yesterday.",
+      "why_vi": "Have + object + V3."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "It _____ that the building will reopen next week.",
+      "options": [
+        "is expecting",
+        "has expected",
+        "expects",
+        "is expected"
+      ],
+      "answer": 3,
+      "explain_vi": "It is expected that..."
+    },
+    {
+      "type": "mcq",
+      "q": "The original document is thought _____ in the archive now.",
+      "options": [
+        "being",
+        "to been",
+        "to be",
+        "be"
+      ],
+      "answer": 2,
+      "explain_vi": "Is thought + to V."
+    },
+    {
+      "type": "mcq",
+      "q": "She had her computer _____ by a technician.",
+      "options": [
+        "repair",
+        "repairing",
+        "repaired",
+        "to repair"
+      ],
+      "answer": 2,
+      "explain_vi": "Have object + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "The parcel is believed _____ yesterday.",
+      "options": [
+        "to have arrived",
+        "to arrive tomorrow",
+        "have arrived",
+        "arrived"
+      ],
+      "answer": 0,
+      "explain_vi": "To have + V3 chỉ sự việc trước lời tường thuật."
+    },
+    {
+      "type": "mcq",
+      "q": "We are getting the office _____ this weekend.",
+      "options": [
+        "painting",
+        "painted",
+        "paint",
+        "to paint"
+      ],
+      "answer": 1,
+      "explain_vi": "Get object + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "It _____ that the repairs were completed last month.",
+      "options": [
+        "was reported",
+        "has reporting",
+        "reported",
+        "was reporting"
+      ],
+      "answer": 0,
+      "explain_vi": "It was reported that..."
+    },
+    {
+      "type": "mcq",
+      "q": "The supplier is expected _____ the order tomorrow.",
+      "options": [
+        "to delivering",
+        "delivering",
+        "delivered",
+        "to deliver"
+      ],
+      "answer": 3,
+      "explain_vi": "Is expected + to V."
+    },
+    {
+      "type": "mcq",
+      "q": "I need to have these documents _____ before the meeting.",
+      "options": [
+        "to print",
+        "printed",
+        "print",
+        "printing"
+      ],
+      "answer": 1,
+      "explain_vi": "Have object + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use personal reporting passive: The manager _____ (say / be) on leave today.",
+      "answer": [
+        "is said to be"
+      ],
+      "explain_vi": "Is said + to be."
+    },
+    {
+      "type": "type",
+      "q": "Use impersonal passive: It _____ (believe, present) that demand will increase.",
+      "answer": [
+        "is believed"
+      ],
+      "explain_vi": "It is believed that..."
+    },
+    {
+      "type": "type",
+      "q": "Use have something done: We _____ (have / the lock / replace, past simple) yesterday.",
+      "answer": [
+        "had the lock replaced"
+      ],
+      "explain_vi": "Had + object + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use perfect infinitive: The goods are believed _____ (arrive) last night.",
+      "answer": [
+        "to have arrived"
+      ],
+      "explain_vi": "To have + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use get something done: She wants to _____ (get / her eyes / test).",
+      "answer": [
+        "get her eyes tested"
+      ],
+      "explain_vi": "Get + object + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use personal reporting passive: The train _____ (expect / leave, present) at noon.",
+      "answer": [
+        "is expected to leave"
+      ],
+      "explain_vi": "Is expected + to leave."
+    },
+    {
+      "type": "type",
+      "q": "Use impersonal passive: It _____ (report, past simple) that the system had failed.",
+      "answer": [
+        "was reported"
+      ],
+      "explain_vi": "It was reported that..."
+    },
+    {
+      "type": "error",
+      "q": "The manager is said work abroad.",
+      "options": [
+        "The manager",
+        "work",
+        "abroad",
+        "is said"
+      ],
+      "answer": 1,
+      "fix": "to work",
+      "explain_vi": "Is said + to V."
+    },
+    {
+      "type": "error",
+      "q": "We had the windows clean yesterday.",
+      "options": [
+        "the windows",
+        "had",
+        "We",
+        "clean"
+      ],
+      "answer": 3,
+      "fix": "cleaned",
+      "explain_vi": "Have object + V3."
+    },
+    {
+      "type": "error",
+      "q": "It is believe that the road is closed.",
+      "options": [
+        "believe",
+        "It",
+        "is",
+        "that the road is closed"
+      ],
+      "answer": 0,
+      "fix": "believed",
+      "explain_vi": "Be + V3."
+    },
+    {
+      "type": "error",
+      "q": "The package is thought to has arrived.",
+      "options": [
+        "arrived",
+        "The package",
+        "to has",
+        "is thought"
+      ],
+      "answer": 2,
+      "fix": "to have",
+      "explain_vi": "To have + V3."
+    },
+    {
+      "type": "error",
+      "q": "I will get the printer fix tomorrow.",
+      "options": [
+        "the printer",
+        "will get",
+        "fix",
+        "I"
+      ],
+      "answer": 2,
+      "fix": "fixed",
+      "explain_vi": "Get object + V3."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "It is believed that the road is safe",
+      "vi": "Người ta tin con đường an toàn.",
+      "explain_vi": "Impersonal passive.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We had the office painted last week",
+      "vi": "Chúng tôi đã cho sơn văn phòng tuần trước.",
+      "explain_vi": "Have object + V3.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The parcel is said to have arrived",
+      "vi": "Người ta nói gói hàng đã đến.",
+      "explain_vi": "Personal passive + perfect infinitive.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She is expected to arrive tomorrow",
+      "vi": "Người ta dự kiến cô ấy đến ngày mai.",
+      "explain_vi": "Is expected to arrive.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "People believe that the system is reliable.",
+      "hint": "Dùng It is believed.",
+      "answer": [
+        "It is believed that the system is reliable."
+      ],
+      "explain_vi": "It + be + V3.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "People say that he works remotely.",
+      "hint": "Dùng He is said.",
+      "answer": [
+        "He is said to work remotely."
+      ],
+      "explain_vi": "S + is said + to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "A technician repaired our printer at our request.",
+      "hint": "Dùng had something done.",
+      "answer": [
+        "We had our printer repaired by a technician.",
+        "We had our printer repaired."
+      ],
+      "explain_vi": "Sắp xếp người khác thực hiện.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Người ta dự kiến hội nghị sẽ bắt đầu lúc chín giờ.",
+      "answer": [
+        "The conference is expected to start at nine.",
+        "It is expected that the conference will start at nine."
+      ],
+      "explain_vi": "Reporting passive.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi đã cho sửa cửa tuần trước.",
+      "answer": [
+        "We had the door repaired last week.",
+        "We got the door repaired last week."
+      ],
+      "explain_vi": "Have/get object V3.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Người ta tin rằng cô ấy đã gửi tài liệu hôm qua.",
+      "answer": [
+        "She is believed to have sent the documents yesterday.",
+        "It is believed that she sent the documents yesterday."
+      ],
+      "explain_vi": "Hành động đã hoàn thành trước suy đoán.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}
