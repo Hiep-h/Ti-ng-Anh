@@ -48,6 +48,33 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 21:58 · Review PR #2 lần 2 (`work/frontend-anti` @ `e0a17e8`, đối chiếu `work/backend-claude` @ `6455f24`)
+- **Kết quả kiểm tra `e0a17e8`:**
+  - `index.html` đã hoàn tác sạch về y hệt `main` (`62a55d0`): PR #2 nay **chỉ gồm QA & tài liệu** (`tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md`, `README.md`), tuân thủ 100% `AGENTS.md` và **không còn xung đột `index.html`** với `work/backend-claude`.
+  - Đặc tả mới `docs/qa/dx23-handoff-for-claude.md` đã xử lý đủ 2 góp ý trước: thêm `MEDIA_CLEANUPS` vào `stopMedia()` (revoke Blob URL khi rời trang qua menu, đổi `#dr-tabs`, bấm nộp `vleSpeakRoom`), thu hẹp CSS `select,input:not([type=checkbox]):not([type=radio])`, và chỉ rõ giữ logic `drShadow` + `cntModel` mới của `work/backend-claude`.
+- **2 lưu ý nhỏ (không chặn gộp PR #2):**
+  1. `docs/qa/A01-A02-baseline-62a55d0.md` (mục 4) và `docs/qa/after-dx23.json` vẫn ghi kết quả 38 PASS / 0 FAIL của commit thử nghiệm `e44b26d` (khi còn patch `index.html`); ở HEAD `e0a17e8` `index.html` đã về `62a55d0` nên chạy `tests/e2e/run_qa.py` trực tiếp trên nhánh này sẽ ra lại baseline (34 PASS / 4 FAIL) cho tới khi Claude áp `docs/qa/dx23-handoff-for-claude.md`.
+  2. Trong `docs/qa/dx23-handoff-for-claude.md`, vì `stopMedia()` đã gọi `DR.leave()`, khi Claude ghép code cần bảo đảm `DR.leave()` không gọi ngược lại `stopMedia()` (tránh đệ quy vô hạn).
+- **Kết luận:** PR #2 (`work/frontend-anti`) **sẵn sàng gộp vào `main`** (QA/docs-only). Thứ tự gộp đề xuất: gộp `work/backend-claude` + PR #2 vào `main`, sau đó Claude áp `docs/qa/dx23-handoff-for-claude.md` vào `index.html` và chạy lại `python3 tests/e2e/run_qa.py`.
+
+### 19/12/2026 – 21:28 · Review PR #2 (`work/frontend-anti`, `62a55d0..e44b26d`, đối chiếu `work/backend-claude` @ `3984c56`)
+- **Phạm vi review:** diff `tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md` (DX-23) và patch `index.html`. Chỉ đọc code, không sửa code.
+- **Đánh giá chung:**
+  - Bộ E2E `tests/e2e/run_qa.py` và báo cáo `docs/qa/A01-A02-baseline-62a55d0.md` rất giá trị, tái lập đúng các lỗi mobile/media/a11y; 6 sửa lỗi DX-23 đều gọn, đúng bệnh, không đụng dữ liệu (`vstep-state`, `att_*`, `draft_*`) hay `supabase/`.
+- **Lỗi / điểm cần xử lý trước khi gộp vào `main`:**
+  1. **Rò Blob URL khi rời trang qua thanh menu hoặc đổi tab `#dr-tabs` (`index.html`):** `freeAll()` (`drShadow`) và `freeUrl()` (`vleSpeakRoom`) chỉ chạy khi bấm `#dr-back`, `#dr-done`, `#vle-out` hoặc ghi lại; nếu người dùng rời trang bằng thanh menu (`show(v)`), chuyển tab `#dr-tabs`, hoặc bấm nộp ở `vleSpeakRoom`, `stopMedia()` chỉ pause `<audio>` và hủy `VLE.rec`, chưa gọi `URL.revokeObjectURL`. Cần gắn hook cleanup của từng phòng vào `stopMedia()`.
+  2. **Xung đột trực tiếp với `work/backend-claude` (`3984c56`) ở 4 vị trí trong `index.html`:**
+     - `show(v)`: `stopMedia()` vs `DR.leave()`;
+     - `renderDrill()`: cả hai nhánh đều thêm dừng mic khi đổi `#dr-tabs`;
+     - `drShadow()` *(xung đột nặng nhất)*: PR #2 vẫn giữ `state.drill[x.id]={best:100,t:Date.now(),shadow:true}`, trong khi `work/backend-claude` đã đổi sang `{practiced:true, n}` + yêu cầu ghi âm ≥1 câu và hỗ trợ `audio`/`seg_times`;
+     - `vleSpeakRoom()`: `freeUrl()`/`stopMedia()` sát dòng `cntModel(u.id, a.unit_version, a.mode)`.
+  3. **Nhỏ (CSS):** `select,input{max-width:100%}` áp rộng (gồm cả radio/checkbox, dù không vỡ); `.seg` dùng `overflow-x:auto` hết tràn 360px nhưng thiếu dấu hiệu cuộn ngang ở mép phải.
+  4. **Quy trình `AGENTS.md`:** `AGENTS.md` hiện chưa cho sửa thẳng `index.html` khi chưa có chốt đổi quyền từ Hiệp.
+- **Khuyến nghị gộp:**
+  - Không merge thẳng toàn bộ PR #2 vào `main` lúc này.
+  - Có thể nhận trước phần QA/tài liệu (`tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md`); phần patch `index.html` (DX-23) nên để Claude áp gộp chung với `work/backend-claude` (giữ `drShadow` mới của Claude + `stopMedia()`/mobile/a11y của PR #2 + gắn cleanup Blob URL vào `stopMedia()`), rồi chạy lại `python3 tests/e2e/run_qa.py` trước khi merge vào `main`.
+- **Chưa kiểm tra (ở lượt review này):** chưa chạy lại `tests/e2e/run_qa.py` sau khi gộp thử 2 nhánh; chưa test thiết bị điện thoại thật và 2 tài khoản Supabase production.
+
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**
   - thêm mục Nhật ký này, bổ sung thư mục `content/`, `content-src/`, `tools/` vào phần Thư mục;

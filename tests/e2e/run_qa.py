@@ -1,0 +1,835 @@
+#!/usr/bin/env python3
+"""
+Bộ kiểm thử E2E độc lập cho A01 & A02 (Antigravity QA).
+
+Phạm vi:
+- A01: Regression mở thẳng các trang (#home, #today, #vle, #drill, ...),
+       luồng học cốt lõi với 0 request Gemini, giả lập lỗi 429/503 và mất mạng.
+- A02: Mobile responsive (360 / 390 / 430 px, light + dark mode),
+       điều hướng/nút chết, keyboard/focus accessibility, mic bị từ chối,
+       và hành vi dừng audio/TTS/mic khi thoát hoặc chuyển tab.
+
+Lưu ý:
+- Bộ test dùng Supabase mock cục bộ để kiểm thử hồi quy UI/client lặp lại được.
+- Supabase mock KHÔNG thay thế kiểm thử production với 2 tài khoản thật và RLS thật.
+
+Cách chạy:
+  python3 tests/e2e/run_qa.py
+  python3 tests/e2e/run_qa.py --json docs/qa/last-run.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import functools
+import http.server
+import json
+import os
+import socketserver
+import subprocess
+import sys
+import threading
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+from playwright.sync_api import sync_playwright
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+ALL_VIEWS = [
+    "home", "today", "practice", "vocab", "grammar",
+    "tips", "vle", "drill", "bank", "progress", "toeic", "coach", "gpt",
+]
+
+SUPABASE_MOCK_JS = r"""
+(() => {
+  // Theo dõi lời gọi speechSynthesis và getUserMedia để test A02
+  window.__QA = {
+    ttsSpeak: 0,
+    ttsCancel: 0,
+    micCancel: 0,
+    micDeny: false,
+    aiMode: 'ok', // 'ok' | '429' | '503' | 'network'
+    aiCalls: [],
+    blobsCreated: 0,
+    blobsRevoked: 0,
+  };
+
+  const origCreateObj = URL.createObjectURL.bind(URL);
+  const origRevokeObj = URL.revokeObjectURL.bind(URL);
+  URL.createObjectURL = (b) => { window.__QA.blobsCreated++; return origCreateObj(b); };
+  URL.revokeObjectURL = (u) => { window.__QA.blobsRevoked++; return origRevokeObj(u); };
+
+  // Mock speechSynthesis để kiểm tra speak/cancel ổn định trong headless
+  try {
+    const fakeSynth = {
+      speaking: false,
+      pending: false,
+      paused: false,
+      getVoices: () => [{ name: 'Mock EN', lang: 'en-US', default: true }],
+      speak: (utt) => { window.__QA.ttsSpeak++; fakeSynth.speaking = true; },
+      cancel: () => { window.__QA.ttsCancel++; fakeSynth.speaking = false; },
+      pause: () => { fakeSynth.paused = true; },
+      resume: () => { fakeSynth.paused = false; },
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    };
+    Object.defineProperty(window, 'speechSynthesis', { value: fakeSynth, configurable: true });
+    if (typeof window.SpeechSynthesisUtterance === 'undefined') {
+      window.SpeechSynthesisUtterance = function(t) { this.text = t; this.lang = 'en-US'; this.rate = 1; };
+    }
+  } catch (e) {}
+
+  // Mock mediaDevices.getUserMedia theo cờ __QA.micDeny
+  const fakeMedia = {
+    getUserMedia: async () => {
+      if (window.__QA.micDeny) {
+        const err = new DOMException('Permission denied', 'NotAllowedError');
+        throw err;
+      }
+      const track = { stop: () => { window.__QA.micCancel++; } };
+      return { getTracks: () => [track] };
+    },
+  };
+  try {
+    Object.defineProperty(navigator, 'mediaDevices', { value: fakeMedia, configurable: true });
+  } catch (e) {}
+
+  // Mock AudioContext nhẹ để vleRecStart hoạt động trong headless không có mic thật
+  window.AudioContext = window.webkitAudioContext = function() {
+    this.sampleRate = 16000;
+    this.destination = {};
+    this.createMediaStreamSource = () => ({ connect: () => {}, disconnect: () => {} });
+    this.createScriptProcessor = () => ({
+      connect: () => {},
+      disconnect: () => {},
+      onaudioprocess: null,
+    });
+    this.close = async () => {};
+  };
+
+  // Dữ liệu Supabase mock (chỉ dùng cho test client, không thay thế production)
+  const store = { docs: {}, attempts: {} };
+  const mockUser = { id: 'qa-user-1', email: 'qa@example.test' };
+
+  const units = [
+    {
+      id: 'R1-01', version: 1, skill: 'reading', part: 1, topic: 'Education',
+      title: 'University Library Guide', status: 'published', n_questions: 2,
+      attempts: 0, last_score: null, in_progress: null, audio_status: null,
+    },
+    {
+      id: 'L1-01', version: 1, skill: 'listening', part: 1, topic: 'Campus',
+      title: 'Campus Announcements', status: 'published', n_questions: 2,
+      attempts: 0, last_score: null, in_progress: null, audio_status: 'missing',
+    },
+    {
+      id: 'W1-01', version: 1, skill: 'writing', part: 1, topic: 'Education',
+      title: 'Email about a course', status: 'published', n_questions: 1,
+      attempts: 0, last_score: null, in_progress: null, audio_status: null,
+    },
+    {
+      id: 'S1-01', version: 1, skill: 'speaking', part: 1, topic: 'Daily Life',
+      title: 'Social Interaction', status: 'published', n_questions: 1,
+      attempts: 0, last_score: null, in_progress: null, audio_status: null,
+    },
+  ];
+
+  const unitPayload = {
+    'R1-01': {
+      id: 'R1-01', version: 1, skill: 'reading', part: 1, topic: 'Education',
+      title: 'University Library Guide',
+      text: 'Students who graduated recently can still access the library archive with a visitor card.',
+      questions: [
+        { id: 'q1', q: 'Who can access the archive with a visitor card?', options: ['Recent graduates', 'Only staff', 'High school students', 'Tourists'] },
+        { id: 'q2', q: 'What is required for recent graduates?', options: ['A fee', 'A visitor card', 'A thesis', 'A laptop'] },
+      ],
+    },
+    'W1-01': {
+      id: 'W1-01', version: 1, skill: 'writing', part: 1, topic: 'Education',
+      title: 'Email about a course',
+      prompt: 'Write an email to your friend about an English course you joined.',
+      requirements: ['Say why you joined', 'Describe the teacher'],
+      target_words: 120,
+    },
+    'S1-01': {
+      id: 'S1-01', version: 1, skill: 'speaking', part: 1, topic: 'Daily Life',
+      title: 'Social Interaction',
+      prompt: 'Let us talk about your daily routine and study habits.',
+      requirements: ['Answer clearly in 3-5 sentences'],
+    },
+  };
+
+  const makeTable = (name) => {
+    const q = {
+      _filters: {},
+      select() { return q; },
+      eq(k, v) { q._filters[k] = v; return q; },
+      limit() { return q; },
+      order() { return q; },
+      maybeSingle: async () => {
+        if (name === 'docs') {
+          const val = store.docs[q._filters.key];
+          return { data: val ? { data: val } : null, error: null };
+        }
+        return { data: null, error: null };
+      },
+      upsert: async (row) => {
+        if (name === 'docs' && row && row.key) store.docs[row.key] = row.data;
+        return { data: null, error: null };
+      },
+      delete() {
+        return {
+          eq() { return this; },
+          then: (res) => res({ data: null, error: null }),
+        };
+      },
+      then: (res) => res({ data: [], error: null }),
+    };
+    return q;
+  };
+
+  window.supabase = {
+    createClient: () => ({
+      auth: {
+        getSession: async () => ({ data: { session: { user: mockUser } }, error: null }),
+        onAuthStateChange: () => ({ data: { subscription: { unsubscribe: () => {} } } }),
+        signOut: async () => ({ error: null }),
+      },
+      from: makeTable,
+      storage: {
+        from: () => ({
+          upload: async () => ({ data: { path: 'ok' }, error: null }),
+          createSignedUrl: async () => ({ data: { signedUrl: 'data:audio/wav;base64,UklGRg==' }, error: null }),
+          list: async () => ({ data: [], error: null }),
+          remove: async () => ({ data: [], error: null }),
+        }),
+      },
+      functions: {
+        invoke: async (fn, opts) => {
+          window.__QA.aiCalls.push({ fn, body: opts && opts.body, mode: window.__QA.aiMode });
+          if (window.__QA.aiMode === '429') {
+            return { data: null, error: { message: 'Too Many Requests', context: { status: 429, json: async () => ({ error: 'quota' }) } } };
+          }
+          if (window.__QA.aiMode === '503') {
+            return { data: null, error: { message: 'Service Unavailable', context: { status: 503, json: async () => ({ error: 'busy' }) } } };
+          }
+          if (window.__QA.aiMode === 'network') {
+            throw new TypeError('Failed to fetch');
+          }
+          return { data: { result: { estimated_score: 6.5 } }, error: null };
+        },
+      },
+      rpc: async (fn, args) => {
+        if (window.__QA.rpcOffline && fn !== 'vle_is_admin') {
+          return { data: null, error: { message: 'Failed to fetch' } };
+        }
+        if (fn === 'vle_is_admin') return { data: false, error: null };
+        if (fn === 'vle_list_units') return { data: units, error: null };
+        if (fn === 'vle_review_due') return { data: [], error: null };
+        if (fn === 'vle_progress') return { data: { skills: [], qtypes: [], topics: [], history: [], profile: {} }, error: null };
+        if (fn === 'vle_start_attempt') {
+          const id = 'att-' + args.p_unit_id + '-' + Object.keys(store.attempts).length;
+          const u = unitPayload[args.p_unit_id];
+          const a = {
+            attempt_id: id, unit_id: args.p_unit_id, version: 1,
+            skill: u.skill, mode: args.p_mode || 'practice',
+            status: 'in_progress', started_at: new Date().toISOString(),
+            unit: u,
+          };
+          store.attempts[id] = a;
+          const row = units.find(x => x.id === args.p_unit_id);
+          if (row) row.in_progress = id;
+          return { data: a, error: null };
+        }
+        if (fn === 'vle_get_attempt') {
+          return { data: store.attempts[args.p_id], error: null };
+        }
+        if (fn === 'vle_submit_attempt') {
+          const a = store.attempts[args.p_id];
+          if (a) {
+            a.status = 'submitted';
+            a.submitted_at = new Date().toISOString();
+            a.responses = args.p_responses || [];
+            const row = units.find(x => x.id === a.unit_id);
+            if (row) { row.in_progress = null; row.attempts = (row.attempts || 0) + 1; }
+          }
+          return { data: { ok: true }, error: null };
+        }
+        if (fn === 'vle_attempt_review') {
+          const a = store.attempts[args.p_id];
+          if (!a) return { data: null, error: { message: 'Not found' } };
+          if (a.skill === 'reading') {
+            const ansMap = Object.fromEntries((a.responses || []).map(r => [r.question_id, r.selected_index]));
+            const qs = a.unit.questions.map((q, idx) => ({
+              ...q,
+              answer: idx === 0 ? 0 : 1,
+              selected_index: ansMap[q.id] ?? null,
+              qtype: 'detail',
+              explain_vi: 'Giải thích mẫu.',
+              evidence: [{ paragraph: 1, quote: 'visitor card' }],
+            }));
+            const correct = qs.filter(q => q.selected_index === q.answer).length;
+            return {
+              data: {
+                unit_id: a.unit_id, skill: a.skill, submitted_at: a.submitted_at,
+                first_unassisted: true, is_retry: false, locked: false,
+                raw_correct: correct, raw_total: qs.length,
+                estimated_score: (correct / qs.length) * 10, duration_ms: 15000,
+                unit: a.unit, questions: qs,
+              },
+              error: null,
+            };
+          }
+          const r0 = (a.responses || [])[0] || {};
+          return {
+            data: {
+              unit_id: a.unit_id, skill: a.skill, submitted_at: a.submitted_at,
+              first_unassisted: true, is_retry: false, locked: false,
+              unit: a.unit, response: r0, assessments: [],
+            },
+            error: null,
+          };
+        }
+        return { data: null, error: null };
+      },
+    }),
+  };
+})();
+"""
+
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, format: str, *args: Any) -> None:
+        pass
+
+
+def start_static_server(root: Path) -> tuple[socketserver.TCPServer, int]:
+    handler = functools.partial(QuietHandler, directory=str(root))
+    socketserver.TCPServer.allow_reuse_address = True
+    httpd = socketserver.TCPServer(("127.0.0.1", 0), handler)
+    port = httpd.server_address[1]
+    t = threading.Thread(target=httpd.serve_forever, daemon=True)
+    t.start()
+    return httpd, port
+
+
+def get_git_commit() -> str:
+    try:
+        return subprocess.check_output(
+            ["git", "rev-parse", "--short", "HEAD"], cwd=REPO_ROOT, text=True
+        ).strip()
+    except Exception:
+        return "unknown"
+
+
+class QARunner:
+    def __init__(self, base_url: str) -> None:
+        self.base_url = base_url
+        self.results: list[dict[str, Any]] = []
+        self.findings: list[dict[str, Any]] = []
+
+    def record(self, group: str, name: str, passed: bool, detail: str = "") -> None:
+        status = "PASS" if passed else "FAIL"
+        self.results.append({"group": group, "name": name, "status": status, "detail": detail})
+        icon = "✓" if passed else "✗"
+        print(f"  [{icon}] {group} | {name}" + (f" — {detail}" if detail else ""))
+
+    def finding(self, fid: str, severity: str, title: str, detail: str) -> None:
+        self.findings.append({"id": fid, "severity": severity, "title": title, "detail": detail})
+
+    def new_page(self, browser: Any, viewport: dict[str, int] | None = None, color_scheme: str = "light"):
+        ctx = browser.new_context(
+            viewport=viewport or {"width": 1280, "height": 800},
+            color_scheme=color_scheme,
+        )
+        gemini_reqs: list[str] = []
+        page_errors: list[str] = []
+        console_errors: list[str] = []
+
+        def route_handler(route):
+            url = route.request.url
+            if "generativelanguage.googleapis.com" in url or "/functions/v1/ai" in url:
+                gemini_reqs.append(url)
+                route.abort()
+                return
+            if url.startswith(self.base_url):
+                route.continue_()
+                return
+            # Chặn CDN ngoài (Google Fonts, pdf.js, supabase CDN) để test offline ổn định
+            route.fulfill(status=200, content_type="application/javascript", body="")
+
+        ctx.route("**/*", route_handler)
+        ctx.add_init_script(SUPABASE_MOCK_JS)
+        page = ctx.new_page()
+        page.on("pageerror", lambda err: page_errors.append(str(err)))
+        page.on(
+            "console",
+            lambda msg: console_errors.append(msg.text) if msg.type == "error" else None,
+        )
+        return ctx, page, gemini_reqs, page_errors, console_errors
+
+    def run_all(self) -> int:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            try:
+                self.test_a01_direct_views(browser)
+                self.test_a01_core_zero_gemini(browser)
+                self.test_a01_error_429_503_offline(browser)
+                self.test_a02_mobile_responsive(browser)
+                self.test_a02_nav_and_keyboard(browser)
+                self.test_a02_mic_audio_popup(browser)
+            finally:
+                browser.close()
+
+        failed = [r for r in self.results if r["status"] == "FAIL"]
+        return 1 if failed else 0
+
+    def test_a01_direct_views(self, browser: Any) -> None:
+        for v in ALL_VIEWS:
+            ctx, page, gem, perrs, cerrs = self.new_page(browser)
+            try:
+                page.goto(f"{self.base_url}/index.html#{v}", wait_until="networkidle")
+                page.wait_for_timeout(150)
+                active = page.locator(f"#v-{v}.view.on").count() == 1
+                ok = active and not perrs and not cerrs and len(gem) == 0
+                detail = ""
+                if not ok:
+                    detail = f"active={active}, pageErrors={perrs}, consoleErrors={cerrs}, gemini={len(gem)}"
+                self.record("A01-direct", f"Mở thẳng #{v}", ok, detail)
+            finally:
+                ctx.close()
+
+    def test_a01_core_zero_gemini(self, browser: Any) -> None:
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.goto(f"{self.base_url}/index.html#vocab", wait_until="networkidle")
+            page.wait_for_timeout(200)
+
+            # 1. Vocab: cài bộ từ soạn sẵn 2 lần không nhân bản
+            pre_btn = page.locator("#v-pre [data-pre]").first
+            pre_exists = pre_btn.count() == 1
+            if pre_exists:
+                pre_btn.click()
+                page.wait_for_timeout(150)
+                # Quay lại vocab và kiểm tra deck count
+                page.evaluate("show('vocab')")
+                page.wait_for_timeout(150)
+                pre_btn2 = page.locator("#v-pre [data-pre]").first
+                pre_btn2.click()
+                page.wait_for_timeout(150)
+                deck_count = page.evaluate("state.decks.filter(d => d.id === 'c-b1-education-01').length")
+                card_count = page.evaluate("(async () => (await getDoc('deck_c-b1-education-01')).cards.length)()")
+                self.record(
+                    "A01-core", "Vocab cài 2 lần không nhân bản",
+                    deck_count == 1 and card_count == 52,
+                    f"decks={deck_count}, cards={card_count}",
+                )
+            else:
+                self.record("A01-core", "Vocab hiện bộ từ soạn sẵn", False, "Không thấy nút data-pre")
+
+            # 2. Grammar: mở b1-ppps không cần AI
+            page.evaluate("openGram('b1-ppps')")
+            page.wait_for_timeout(200)
+            g_bank = page.locator("#g-bank").inner_text() if page.locator("#g-bank").count() else ""
+            self.record(
+                "A01-core", "Grammar b1-ppps mở bài soạn sẵn (30 câu)",
+                "30 câu" in g_bank,
+                g_bank,
+            )
+
+            # 3. Today: tạo lộ trình bằng quy tắc (makePlanLocal)
+            page.evaluate("makePlan({goal:'VSTEP bậc 4 (B2)', minutes:60, dpw:5, examDate:'2027-03-01'})")
+            page.wait_for_timeout(200)
+            plan_days = page.evaluate("(P().plan && P().plan.days && P().plan.days.length) || 0")
+            is_local = page.evaluate("!!(P().plan && P().plan.local)")
+            self.record(
+                "A01-core", "Today tạo lộ trình local (makePlanLocal)",
+                plan_days == 20 and is_local,
+                f"days={plan_days}, local={is_local}",
+            )
+
+            # 4. Drill: Dictation + kiểm tra lỗ hổng thêm từ thừa (DX-20)
+            page.evaluate("show('drill')")
+            page.wait_for_timeout(250)
+            dr_btn = page.locator("[data-dr]").first
+            dr_btn.click()
+            page.wait_for_timeout(150)
+            page.locator("#dr-in-0").fill("hello world")
+            page.locator("#dr-check").click()
+            page.wait_for_timeout(100)
+            sum_txt = page.locator("#dr-sum").inner_text()
+            self.record("A01-core", "Drill dictation chấm bằng code", "Đúng" in sum_txt, sum_txt.splitlines()[0] if sum_txt else "")
+
+            # Kiểm tra bug DX-20: chèn từ thừa vẫn 100%
+            extra_score = page.evaluate("(() => { const d = drDiff('I have a book', 'I have a book foo bar baz extra'); return Math.round(100*d.ok/d.total); })()")
+            if extra_score == 100:
+                self.finding(
+                    "QA-01", "P1", "Dictation drDiff chấm 100% dù thêm từ thừa (xác nhận DX-20)",
+                    "drDiff('I have a book', 'I have a book foo bar baz extra') trả về 100% vì chỉ tính matched/total.",
+                )
+
+            # 5. Tra từ dictPopup (từ có và từ không có)
+            page.evaluate("dictPopup('graduated', 100, 100)")
+            page.wait_for_timeout(200)
+            pop_txt = page.locator(".dict-pop").inner_text() if page.locator(".dict-pop").count() else ""
+            has_meaning = "graduate" in pop_txt.lower() and "Lưu vào" in pop_txt
+            page.evaluate("dictPopup('nonexistentxyz', 100, 100)")
+            page.wait_for_timeout(200)
+            miss_txt = page.locator(".dict-pop").inner_text() if page.locator(".dict-pop").count() else ""
+            has_miss = "Chưa có trong từ điển" in miss_txt
+            page.keyboard.press("Escape")
+            self.record("A01-core", "Tra từ dictPopup (có từ + thiếu từ)", has_meaning and has_miss)
+
+            # 6. VLE: Reading full flow (nháp -> thoát -> vào lại -> nộp -> review)
+            page.evaluate("show('vle')")
+            page.wait_for_timeout(250)
+            no_audio_disabled = page.locator(".vle-row button:disabled").filter(has_text="Chờ file nghe").count() == 1
+            page.locator('[data-start="R1-01"]').click()
+            page.wait_for_timeout(200)
+            page.locator('input[name="vq-q1"][value="0"]').check()
+            page.locator("#vle-out").click()
+            page.wait_for_timeout(200)
+            page.locator("[data-resume]").first.click()
+            page.wait_for_timeout(200)
+            draft_kept = page.locator('input[name="vq-q1"][value="0"]').is_checked()
+            page.locator('input[name="vq-q2"][value="1"]').check()
+            page.locator("#vle-sub").click()
+            page.wait_for_timeout(250)
+            review_score = page.locator(".vle-score .big").inner_text() if page.locator(".vle-score .big").count() else ""
+            self.record(
+                "A01-core", "VLE Reading (chặn thiếu audio, giữ nháp, nộp & review)",
+                no_audio_disabled and draft_kept and review_score == "2/2",
+                f"noAudioDisabled={no_audio_disabled}, draftKept={draft_kept}, score={review_score}",
+            )
+
+            # 7. Xác nhận 0 request Gemini và 0 AI invoke trong toàn bộ luồng core
+            ai_invokes = page.evaluate("window.__QA.aiCalls.length")
+            self.record(
+                "A01-zero-ai", "Toàn bộ luồng core phát sinh 0 request Gemini",
+                len(gem) == 0 and ai_invokes == 0 and not perrs,
+                f"geminiHttp={len(gem)}, edgeAiCalls={ai_invokes}, pageErrors={len(perrs)}",
+            )
+        finally:
+            ctx.close()
+
+    def test_a01_error_429_503_offline(self, browser: Any) -> None:
+        for mode, expected_snippet in [
+            ("429", "Chưa chấm được"),
+            ("503", "Chưa chấm được"),
+            ("network", "Chưa chấm được"),
+        ]:
+            ctx, page, gem, perrs, cerrs = self.new_page(browser)
+            try:
+                page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+                page.wait_for_timeout(200)
+                page.locator('[data-start="W1-01"]').click()
+                page.wait_for_timeout(200)
+                # Kiểm tra dàn ý/checklist soạn sẵn (modelHTML) hiện ở Writing
+                has_outline = page.locator("#vle-model details").count() >= 3
+                words = " ".join(["practice"] * 125)
+                page.locator("#vle-txt").fill(words)
+                page.evaluate(f"window.__QA.aiMode = '{mode}'")
+                page.locator("#vle-sub").click()
+                page.wait_for_timeout(300)
+                body_txt = page.locator("#vle-body").inner_text()
+                has_retry = page.locator("#vle-regrade").count() == 1
+                ok = (expected_snippet in body_txt) and has_retry and not perrs
+                self.record(
+                    "A01-fault", f"VLE Writing gặp lỗi {mode} giữ bài + có nút Chấm lại",
+                    ok,
+                    f"outline={has_outline}, retryBtn={has_retry}, pageErrors={len(perrs)}",
+                )
+            finally:
+                ctx.close()
+
+        # Test mất mạng hoàn toàn khi tải content/manifest.json (ghi nhận cache lỗi mạng của cntMan)
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.route("**/content/manifest.json*", lambda route: route.abort())
+            page.goto(f"{self.base_url}/index.html#drill", wait_until="networkidle")
+            page.wait_for_timeout(250)
+            body_txt = page.locator("#dr-body").inner_text()
+            self.record(
+                "A01-fault", "Mất mạng khi tải manifest.json không crash trang #drill",
+                ("Chưa có bài" in body_txt) and not perrs,
+                f"pageErrors={len(perrs)}",
+            )
+            # Kiểm tra cntMan có cache lỗi mạng thành rỗng vĩnh viễn không
+            cached_empty = page.evaluate("CNT.man && Object.keys(CNT.man.banks || {}).length === 0")
+            if cached_empty:
+                self.finding(
+                    "QA-02", "P1", "cntMan() cache lỗi mạng thành manifest rỗng suốt phiên (xác nhận DX-18)",
+                    "Khi fetch content/manifest.json lỗi tạm thời, CNT.man bị gán {banks:{},counts:{}} nên có mạng lại vẫn không tải được học liệu cho tới khi F5.",
+                )
+        finally:
+            ctx.close()
+
+    def test_a02_mobile_responsive(self, browser: Any) -> None:
+        widths = [360, 390, 430]
+        for scheme in ["light", "dark"]:
+            for w in widths:
+                overflows: list[str] = []
+                ctx, page, gem, perrs, cerrs = self.new_page(
+                    browser, viewport={"width": w, "height": 844}, color_scheme=scheme
+                )
+                try:
+                    page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+                    for v in ALL_VIEWS:
+                        page.evaluate(f"show('{v}')")
+                        page.wait_for_timeout(80)
+                        info = page.evaluate("""() => {
+                          const ov = document.documentElement.scrollWidth - window.innerWidth;
+                          if (ov <= 1) return { ov, culprit: '' };
+                          const els = [...document.querySelectorAll('#v-' + location.hash.slice(1) + ' *')];
+                          let worst = null, maxR = window.innerWidth;
+                          for (const el of els) {
+                            const r = el.getBoundingClientRect();
+                            if (r.width > 0 && r.right > maxR + 1) {
+                              maxR = r.right;
+                              worst = el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') + (el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\\s+/).join('.') : '');
+                            }
+                          }
+                          return { ov, culprit: worst || 'unknown' };
+                        }""")
+                        if info["ov"] > 1:
+                            overflows.append(f"#{v}(+{info['ov']}px via {info['culprit']})")
+                    self.record(
+                        "A02-mobile", f"Không tràn ngang {w}px ({scheme})",
+                        len(overflows) == 0 and not perrs,
+                        ", ".join(overflows) if overflows else "0 tràn ngang trên 13 trang",
+                    )
+                    if overflows and scheme == "light":
+                        self.finding(
+                            f"QA-OV-{w}", "P1",
+                            f"Tràn ngang mobile {w}px",
+                            "Các trang tràn ngang (cả light & dark): " + ", ".join(overflows),
+                        )
+                finally:
+                    ctx.close()
+
+    def test_a02_nav_and_keyboard(self, browser: Any) -> None:
+        ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+        try:
+            page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+            page.wait_for_timeout(150)
+
+            # 1. Dropdown Thêm mở/đóng bằng click + ArrowDown + Escape
+            more_btn = page.locator("#more-t")
+            more_btn.click()
+            page.wait_for_timeout(80)
+            expanded = more_btn.get_attribute("aria-expanded") == "true"
+            page.keyboard.press("ArrowDown")
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(80)
+            closed = more_btn.get_attribute("aria-expanded") == "false"
+            focused_back = page.evaluate("document.activeElement && document.activeElement.id === 'more-t'")
+            self.record(
+                "A02-a11y", "Dropdown Thêm hỗ trợ aria-expanded, ArrowDown, Escape trả focus",
+                expanded and closed and focused_back,
+                f"expanded={expanded}, closed={closed}, focusBack={focused_back}",
+            )
+
+            # 2. Mọi nút trong menu chính và menu Thêm đều chuyển đúng view (không nút chết)
+            dead_btns: list[str] = []
+            for v in ["today", "practice", "vocab", "home"]:
+                page.locator(f'#menu button[data-v="{v}"]').click()
+                page.wait_for_timeout(60)
+                if page.locator(f"#v-{v}.view.on").count() != 1:
+                    dead_btns.append(v)
+            for v in ["progress", "toeic", "coach", "grammar", "tips", "vle", "drill", "bank", "gpt"]:
+                more_btn.click()
+                page.wait_for_timeout(80)
+                item = page.locator(f'#more-m button[data-v="{v}"]')
+                if not item.is_visible():
+                    dead_btns.append(f"{v}(menu-not-open)")
+                    continue
+                item.click()
+                page.wait_for_timeout(60)
+                if page.locator(f"#v-{v}.view.on").count() != 1:
+                    dead_btns.append(v)
+            self.record(
+                "A02-nav", "Không có nút chết trên thanh điều hướng mobile 390px",
+                len(dead_btns) == 0,
+                f"dead={dead_btns}" if dead_btns else "13/13 nút hoạt động",
+            )
+            if dead_btns:
+                self.finding(
+                    "QA-NAV", "P1", "Menu Thêm trên mobile không mở hoặc nút không chuyển trang",
+                    f"Các mục lỗi khi mở qua #more-t trên 390px: {dead_btns}",
+                )
+
+            # 3. Kiểm tra accessibility cơ bản: .logo không phải button/a (không focus bằng Tab)
+            logo_focusable = page.evaluate("""() => {
+              const el = document.querySelector('.logo');
+              return el && (el.tagName === 'BUTTON' || el.tagName === 'A' || el.tabIndex >= 0);
+            }""")
+            if not logo_focusable:
+                self.finding(
+                    "QA-03", "P2", "Logo trang chủ là <div> có data-go, không focus được bằng bàn phím",
+                    "index.html:369 dùng <div class=\"logo\" data-go=\"home\"> thay vì <button> hoặc <a href=\"#home\">.",
+                )
+            self.record(
+                "A02-a11y", "Logo trang chủ focus được bằng bàn phím",
+                bool(logo_focusable),
+                f"logoFocusable={logo_focusable}",
+            )
+        finally:
+            ctx.close()
+
+    def test_a02_mic_audio_popup(self, browser: Any) -> None:
+        ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+        try:
+            page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+            page.wait_for_timeout(200)
+
+            # 1. Mic bị từ chối trong VLE Speaking
+            page.evaluate("window.__QA.micDeny = true")
+            page.locator('[data-start="S1-01"]').click()
+            page.wait_for_timeout(200)
+            page.locator("#vle-rec").click()
+            page.wait_for_timeout(150)
+            rst = page.locator("#vle-rst").inner_text()
+            self.record(
+                "A02-mic", "VLE Speaking từ chối mic có thông báo hướng dẫn",
+                ("Cho phép micro" in rst or "gõ lại" in rst),
+                rst,
+            )
+
+            # 2. Mic bị từ chối trong Drill Shadowing
+            page.evaluate("show('drill')")
+            page.wait_for_timeout(200)
+            page.locator('#dr-tabs button[data-t="shadow"]').click()
+            page.wait_for_timeout(200)
+            page.locator("[data-dr]").first.click()
+            page.wait_for_timeout(150)
+            page.locator("[data-rec]").first.click()
+            page.wait_for_timeout(150)
+            dr_mic_msg = page.locator("#dr-pl-0").inner_text()
+            has_mic_guide = "cho phép" in dr_mic_msg.lower()
+            self.record(
+                "A02-mic", "Drill Shadowing từ chối mic có hướng dẫn mở quyền",
+                has_mic_guide,
+                dr_mic_msg,
+            )
+            if not has_mic_guide:
+                self.finding(
+                    "QA-04", "P1", "Drill Shadowing báo lỗi mic quá ngắn, thiếu hướng dẫn mở quyền",
+                    f"index.html:4198 chỉ hiện '{dr_mic_msg}', chưa hướng dẫn bật quyền micro trên trình duyệt điện thoại.",
+                )
+
+            # 3. Kiểm tra dừng mic khi chuyển tab nội bộ #dr-tabs (Shadowing -> Dictation)
+            page.evaluate("window.__QA.micDeny = false; window.__QA.micCancel = 0;")
+            page.locator("[data-rec]").first.click()
+            page.wait_for_timeout(150)
+            recording_active = page.evaluate("!!VLE.rec")
+            page.locator('#dr-tabs button[data-t="dict"]').click()
+            page.wait_for_timeout(150)
+            mic_stopped_on_tab = page.evaluate("window.__QA.micCancel > 0 && !VLE.rec")
+            if recording_active and not mic_stopped_on_tab:
+                self.finding(
+                    "QA-05", "P0", "Đang ghi âm ở Shadowing rồi bấm chuyển tab Nghe chép không dừng micro",
+                    "index.html:4165 chuyển DR.tab và gọi renderDrill() nhưng không gọi vleStopTimer(), khiến micro vẫn mở ngầm và VLE.rec bị kẹt.",
+                )
+            self.record(
+                "A02-audio", "Dừng micro khi đổi tab nội bộ trong #drill",
+                bool(recording_active and mic_stopped_on_tab),
+                f"recordingActive={recording_active}, stoppedOnTabSwitch={mic_stopped_on_tab}",
+            )
+            page.evaluate("vleStopTimer()")
+
+            # 4. Kiểm tra dừng TTS (speechSynthesis.cancel) khi bấm Danh sách hoặc chuyển trang từ #drill
+            page.locator("[data-dr]").first.click()
+            page.wait_for_timeout(150)
+            page.evaluate("window.__QA.ttsSpeak = 0; window.__QA.ttsCancel = 0;")
+            page.locator('[data-play="0"]').click()
+            page.wait_for_timeout(100)
+            cancels_before = page.evaluate("window.__QA.ttsCancel")
+            page.locator("#dr-back").click()
+            page.wait_for_timeout(100)
+            cancels_after_back = page.evaluate("window.__QA.ttsCancel")
+            page.evaluate("show('home')")
+            page.wait_for_timeout(100)
+            cancels_after_nav = page.evaluate("window.__QA.ttsCancel")
+            tts_stopped = cancels_after_back > cancels_before and cancels_after_nav > cancels_after_back
+            if not tts_stopped:
+                self.finding(
+                    "QA-06", "P1", "Audio/TTS không dừng khi bấm 'Danh sách' hoặc rời trang #drill",
+                    "drBack và show() không gọi speechSynthesis.cancel() và không pause các thẻ <audio> đang phát trong view bị ẩn.",
+                )
+            self.record(
+                "A02-audio", "Dừng TTS khi bấm Danh sách và khi rời #drill",
+                bool(tts_stopped),
+                f"cancelsBefore={cancels_before}, afterBack={cancels_after_back}, afterNav={cancels_after_nav}",
+            )
+
+            # 5. Kiểm tra tràn viewport của dictPopup khi bấm gần mép dưới màn hình mobile (390x844)
+            page.evaluate("dictPopup('graduated', 180, 790)")
+            page.wait_for_timeout(200)
+            rect = page.evaluate("""() => {
+              const p = document.querySelector('.dict-pop');
+              if (!p) return null;
+              const r = p.getBoundingClientRect();
+              return { top: r.top, bottom: r.bottom, innerHeight: window.innerHeight };
+            }""")
+            clipped_bottom = bool(rect and rect["bottom"] > rect["innerHeight"])
+            if clipped_bottom:
+                self.finding(
+                    "QA-07", "P1", "Popup tra từ (.dict-pop) bị cắt mất ở mép dưới màn hình mobile",
+                    f"bấm tại y=790 trên màn 844px thì popup kéo xuống bottom={int(rect['bottom'])}px (> 844px).",
+                )
+            self.record(
+                "A02-mobile", "Popup tra từ gần mép dưới 390x844 nằm trọn trong viewport",
+                bool(rect and not clipped_bottom and rect["top"] >= 0),
+                f"rect={rect}, clippedBottom={clipped_bottom}",
+            )
+        finally:
+            ctx.close()
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Chạy bộ E2E QA A01 & A02")
+    parser.add_argument("--json", help="Đường dẫn lưu báo cáo JSON")
+    args = parser.parse_args()
+
+    commit = get_git_commit()
+    httpd, port = start_static_server(REPO_ROOT)
+    base_url = f"http://127.0.0.1:{port}"
+    print(f"=== A01 & A02 QA Baseline | commit={commit} | {base_url} ===")
+    t0 = time.time()
+    runner = QARunner(base_url)
+    try:
+        rc = runner.run_all()
+    finally:
+        httpd.shutdown()
+
+    elapsed = round(time.time() - t0, 2)
+    passed = sum(1 for r in runner.results if r["status"] == "PASS")
+    failed = sum(1 for r in runner.results if r["status"] == "FAIL")
+    print(f"\nKết quả: {passed} PASS, {failed} FAIL, {len(runner.findings)} lỗi/ghi nhận tái lập được ({elapsed}s)")
+    if runner.findings:
+        print("\nCác lỗi/ghi nhận tái lập được:")
+        for f in runner.findings:
+            print(f"  - [{f['id']}][{f['severity']}] {f['title']}: {f['detail']}")
+
+    if args.json:
+        out_path = Path(args.json)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "commit": commit,
+            "run_at": datetime.now(timezone.utc).isoformat(),
+            "elapsed_sec": elapsed,
+            "summary": {"pass": passed, "fail": failed, "findings": len(runner.findings)},
+            "environment": "Playwright Chromium (local static server + Supabase mock; NOT production)",
+            "results": runner.results,
+            "findings": runner.findings,
+        }
+        out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Đã lưu JSON: {out_path}")
+
+    return rc
+
+
+if __name__ == "__main__":
+    sys.exit(main())
