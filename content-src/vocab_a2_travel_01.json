@@ -1,0 +1,837 @@
+{
+  "id": "a2-travel-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Travel & tourism",
+  "cards": [
+    {
+      "id": "journey.n.1",
+      "w": "journey",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdʒɜːni/",
+      "accent": "BrE",
+      "vi": "chuyến đi",
+      "def": "the act of travelling from one place to another",
+      "ex": "The journey took three hours.",
+      "ex_vi": "Chuyến đi mất ba giờ.",
+      "col": [
+        "long journey",
+        "train journey"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trip",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "journeys"
+      ]
+    },
+    {
+      "id": "trip.n.1",
+      "w": "trip",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/trɪp/",
+      "accent": "BrE",
+      "vi": "chuyến đi",
+      "def": "a visit to a place and usually back again",
+      "ex": "We went on a trip to Hue.",
+      "ex_vi": "Chúng tôi đi một chuyến tới Huế.",
+      "col": [
+        "day trip",
+        "school trip"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "journey",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "trips"
+      ]
+    },
+    {
+      "id": "ticket.n.1",
+      "w": "ticket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtɪkɪt/",
+      "accent": "BrE",
+      "vi": "vé",
+      "def": "a document that allows you to travel or enter a place",
+      "ex": "I bought a ticket online.",
+      "ex_vi": "Tôi mua vé trực tuyến.",
+      "col": [
+        "return ticket",
+        "buy a ticket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fare",
+          "type": "liên quan",
+          "vi": "giá vé"
+        }
+      ],
+      "forms": [
+        "tickets"
+      ]
+    },
+    {
+      "id": "station.n.1",
+      "w": "station",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsteɪʃən/",
+      "accent": "BrE",
+      "vi": "nhà ga",
+      "def": "a place where trains or buses stop",
+      "ex": "The station is near my house.",
+      "ex_vi": "Nhà ga gần nhà tôi.",
+      "col": [
+        "train station",
+        "bus station"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "platform",
+          "type": "liên quan",
+          "vi": "sân ga"
+        }
+      ],
+      "forms": [
+        "stations"
+      ]
+    },
+    {
+      "id": "platform.n.1",
+      "w": "platform",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈplætfɔːm/",
+      "accent": "BrE",
+      "vi": "sân ga",
+      "def": "the raised area beside the railway tracks",
+      "ex": "Our train leaves from platform four.",
+      "ex_vi": "Tàu của chúng tôi khởi hành từ sân ga số bốn.",
+      "col": [
+        "station platform",
+        "wait on the platform"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "station",
+          "type": "liên quan",
+          "vi": "nhà ga"
+        }
+      ],
+      "forms": [
+        "platforms"
+      ]
+    },
+    {
+      "id": "airport.n.1",
+      "w": "airport",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈeəpɔːt/",
+      "accent": "BrE",
+      "vi": "sân bay",
+      "def": "a place where planes arrive and leave",
+      "ex": "We met at the airport.",
+      "ex_vi": "Chúng tôi gặp nhau ở sân bay.",
+      "col": [
+        "international airport",
+        "airport bus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "flight",
+          "type": "liên quan",
+          "vi": "chuyến bay"
+        }
+      ],
+      "forms": [
+        "airports"
+      ]
+    },
+    {
+      "id": "flight.n.1",
+      "w": "flight",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/flaɪt/",
+      "accent": "BrE",
+      "vi": "chuyến bay",
+      "def": "a journey in an aircraft",
+      "ex": "My flight leaves at noon.",
+      "ex_vi": "Chuyến bay của tôi khởi hành lúc trưa.",
+      "col": [
+        "book a flight",
+        "direct flight"
+      ],
+      "fam": "fly (v)",
+      "rel": [
+        {
+          "w": "airport",
+          "type": "liên quan",
+          "vi": "sân bay"
+        }
+      ],
+      "forms": [
+        "flights"
+      ]
+    },
+    {
+      "id": "passport.n.1",
+      "w": "passport",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpɑːspɔːt/",
+      "accent": "BrE",
+      "vi": "hộ chiếu",
+      "def": "an official document used to travel between countries",
+      "ex": "Keep your passport somewhere safe.",
+      "ex_vi": "Hãy giữ hộ chiếu ở nơi an toàn.",
+      "col": [
+        "valid passport",
+        "show your passport"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "visa",
+          "type": "liên quan",
+          "vi": "thị thực"
+        }
+      ],
+      "forms": [
+        "passports"
+      ]
+    },
+    {
+      "id": "luggage.n.1",
+      "w": "luggage",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "accent": "BrE",
+      "vi": "hành lý",
+      "def": "bags and cases used when travelling",
+      "ex": "Please put your luggage here.",
+      "ex_vi": "Vui lòng đặt hành lý ở đây.",
+      "col": [
+        "hand luggage",
+        "heavy luggage"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "suitcase",
+          "type": "liên quan",
+          "vi": "va li"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "suitcase.n.1",
+      "w": "suitcase",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsuːtkeɪs/",
+      "accent": "BrE",
+      "vi": "va li",
+      "def": "a case for carrying clothes when travelling",
+      "ex": "My suitcase is heavy.",
+      "ex_vi": "Va li của tôi nặng.",
+      "col": [
+        "pack a suitcase",
+        "large suitcase"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "luggage",
+          "type": "liên quan",
+          "vi": "hành lý"
+        }
+      ],
+      "forms": [
+        "suitcases"
+      ]
+    },
+    {
+      "id": "pack.v.1",
+      "w": "pack",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/pæk/",
+      "accent": "BrE",
+      "vi": "đóng gói hành lý",
+      "def": "to put things into a bag or case",
+      "ex": "I pack my clothes the night before.",
+      "ex_vi": "Tôi xếp quần áo vào tối hôm trước.",
+      "col": [
+        "pack a bag",
+        "pack your suitcase"
+      ],
+      "fam": "packing (n)",
+      "rel": [
+        {
+          "w": "unpack",
+          "type": "liên quan",
+          "vi": "dỡ hành lý"
+        }
+      ],
+      "forms": [
+        "packs",
+        "packed",
+        "packing"
+      ]
+    },
+    {
+      "id": "book.v.1",
+      "w": "book",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/bʊk/",
+      "accent": "BrE",
+      "vi": "đặt chỗ",
+      "def": "to arrange to have a place or service later",
+      "ex": "We need to book a hotel.",
+      "ex_vi": "Chúng tôi cần đặt khách sạn.",
+      "col": [
+        "book a room",
+        "book a ticket"
+      ],
+      "fam": "booking (n)",
+      "rel": [
+        {
+          "w": "reserve",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "books",
+        "booked",
+        "booking"
+      ]
+    },
+    {
+      "id": "hotel.n.1",
+      "w": "hotel",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/həʊˈtel/",
+      "accent": "BrE",
+      "vi": "khách sạn",
+      "def": "a place where people pay to stay overnight",
+      "ex": "Our hotel is next to the beach.",
+      "ex_vi": "Khách sạn của chúng tôi cạnh bãi biển.",
+      "col": [
+        "stay at a hotel",
+        "hotel room"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "guest",
+          "type": "liên quan",
+          "vi": "khách"
+        }
+      ],
+      "forms": [
+        "hotels"
+      ]
+    },
+    {
+      "id": "guest.n.1",
+      "w": "guest",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɡest/",
+      "accent": "BrE",
+      "vi": "khách",
+      "def": "a person visiting or staying somewhere",
+      "ex": "Every guest receives a room key.",
+      "ex_vi": "Mỗi khách nhận chìa khóa phòng.",
+      "col": [
+        "hotel guest",
+        "welcome a guest"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "visitor",
+          "type": "liên quan",
+          "vi": "khách thăm"
+        }
+      ],
+      "forms": [
+        "guests"
+      ]
+    },
+    {
+      "id": "reception.n.1",
+      "w": "reception",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/rɪˈsepʃən/",
+      "accent": "BrE",
+      "vi": "quầy lễ tân",
+      "def": "the place where visitors are first welcomed",
+      "ex": "Ask at reception for a map.",
+      "ex_vi": "Hãy hỏi bản đồ ở quầy lễ tân.",
+      "col": [
+        "hotel reception",
+        "reception desk"
+      ],
+      "fam": "receptionist (n)",
+      "rel": [
+        {
+          "w": "lobby",
+          "type": "liên quan",
+          "vi": "sảnh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "map.n.1",
+      "w": "map",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/mæp/",
+      "accent": "BrE",
+      "vi": "bản đồ",
+      "def": "a drawing showing places and roads",
+      "ex": "I used a map to find the museum.",
+      "ex_vi": "Tôi dùng bản đồ để tìm bảo tàng.",
+      "col": [
+        "city map",
+        "read a map"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "route",
+          "type": "liên quan",
+          "vi": "tuyến đường"
+        }
+      ],
+      "forms": [
+        "maps"
+      ]
+    },
+    {
+      "id": "direction.n.1",
+      "w": "direction",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dəˈrekʃən/",
+      "accent": "BrE",
+      "vi": "hướng đi",
+      "def": "the way that someone or something moves",
+      "ex": "Which direction is the station?",
+      "ex_vi": "Nhà ga ở hướng nào?",
+      "col": [
+        "in this direction",
+        "opposite direction"
+      ],
+      "fam": "direct (v)",
+      "rel": [
+        {
+          "w": "route",
+          "type": "liên quan",
+          "vi": "lộ trình"
+        }
+      ],
+      "forms": [
+        "directions"
+      ]
+    },
+    {
+      "id": "turn.v.1",
+      "w": "turn",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/tɜːn/",
+      "accent": "BrE",
+      "vi": "rẽ",
+      "def": "to change the direction you are moving in",
+      "ex": "Turn left at the next corner.",
+      "ex_vi": "Rẽ trái ở góc tiếp theo.",
+      "col": [
+        "turn left",
+        "turn right"
+      ],
+      "fam": "turn (n)",
+      "rel": [
+        {
+          "w": "corner",
+          "type": "liên quan",
+          "vi": "góc đường"
+        }
+      ],
+      "forms": [
+        "turns",
+        "turned",
+        "turning"
+      ]
+    },
+    {
+      "id": "corner.n.1",
+      "w": "corner",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɔːnə/",
+      "accent": "BrE",
+      "vi": "góc phố",
+      "def": "a place where two streets or sides meet",
+      "ex": "The shop is on the corner.",
+      "ex_vi": "Cửa hàng ở góc phố.",
+      "col": [
+        "on the corner",
+        "around the corner"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "street",
+          "type": "liên quan",
+          "vi": "đường phố"
+        }
+      ],
+      "forms": [
+        "corners"
+      ]
+    },
+    {
+      "id": "museum.n.1",
+      "w": "museum",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/mjuˈziːəm/",
+      "accent": "BrE",
+      "vi": "bảo tàng",
+      "def": "a building displaying objects of interest",
+      "ex": "We visited a museum on Sunday.",
+      "ex_vi": "Chúng tôi thăm bảo tàng vào Chủ nhật.",
+      "col": [
+        "visit a museum",
+        "history museum"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "exhibition",
+          "type": "liên quan",
+          "vi": "triển lãm"
+        }
+      ],
+      "forms": [
+        "museums"
+      ]
+    },
+    {
+      "id": "beach.n.1",
+      "w": "beach",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/biːtʃ/",
+      "accent": "BrE",
+      "vi": "bãi biển",
+      "def": "land beside the sea covered with sand or stones",
+      "ex": "The children played on the beach.",
+      "ex_vi": "Các em chơi trên bãi biển.",
+      "col": [
+        "sandy beach",
+        "go to the beach"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sea",
+          "type": "liên quan",
+          "vi": "biển"
+        }
+      ],
+      "forms": [
+        "beaches"
+      ]
+    },
+    {
+      "id": "tourist.n.1",
+      "w": "tourist",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtʊərɪst/",
+      "accent": "BrE",
+      "vi": "khách du lịch",
+      "def": "someone visiting a place for pleasure",
+      "ex": "Many tourists visit in summer.",
+      "ex_vi": "Nhiều khách du lịch tới vào mùa hè.",
+      "col": [
+        "foreign tourist",
+        "tourist attraction"
+      ],
+      "fam": "tourism (n)",
+      "rel": [
+        {
+          "w": "visitor",
+          "type": "liên quan",
+          "vi": "khách thăm"
+        }
+      ],
+      "forms": [
+        "tourists"
+      ]
+    },
+    {
+      "id": "guide.n.1",
+      "w": "guide",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɡaɪd/",
+      "accent": "BrE",
+      "vi": "hướng dẫn viên",
+      "def": "someone who shows visitors around a place",
+      "ex": "Our guide told us about the old town.",
+      "ex_vi": "Hướng dẫn viên kể về phố cổ.",
+      "col": [
+        "tour guide",
+        "local guide"
+      ],
+      "fam": "guide (v)",
+      "rel": [
+        {
+          "w": "tourist",
+          "type": "liên quan",
+          "vi": "khách du lịch"
+        }
+      ],
+      "forms": [
+        "guides"
+      ]
+    },
+    {
+      "id": "visit.v.1",
+      "w": "visit",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈvɪzɪt/",
+      "accent": "BrE",
+      "vi": "thăm",
+      "def": "to go to a place or person for a while",
+      "ex": "We visit our aunt every summer.",
+      "ex_vi": "Chúng tôi thăm dì mỗi mùa hè.",
+      "col": [
+        "visit a museum",
+        "visit friends"
+      ],
+      "fam": "visit (n) – visitor (n)",
+      "rel": [
+        {
+          "w": "travel",
+          "type": "liên quan",
+          "vi": "đi du lịch"
+        }
+      ],
+      "forms": [
+        "visits",
+        "visited",
+        "visiting"
+      ]
+    },
+    {
+      "id": "travel.v.1",
+      "w": "travel",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈtrævəl/",
+      "accent": "BrE",
+      "vi": "đi lại, du lịch",
+      "def": "to go from one place to another",
+      "ex": "I travel by train when possible.",
+      "ex_vi": "Tôi đi tàu khi có thể.",
+      "col": [
+        "travel abroad",
+        "travel by bus"
+      ],
+      "fam": "travel (n) – traveller (n)",
+      "rel": [
+        {
+          "w": "journey",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "travels",
+        "travelled",
+        "traveling",
+        "travelling",
+        "traveled"
+      ]
+    },
+    {
+      "id": "abroad.adv.1",
+      "w": "abroad",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/əˈbrɔːd/",
+      "accent": "BrE",
+      "vi": "ở nước ngoài",
+      "def": "in or to another country",
+      "ex": "My sister wants to study abroad.",
+      "ex_vi": "Chị tôi muốn học ở nước ngoài.",
+      "col": [
+        "go abroad",
+        "study abroad"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "overseas",
+          "type": "liên quan",
+          "vi": "ở nước ngoài"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "return.v.1",
+      "w": "return",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rɪˈtɜːn/",
+      "accent": "BrE",
+      "vi": "trở về",
+      "def": "to go back to a place",
+      "ex": "We return home on Monday.",
+      "ex_vi": "Chúng tôi về nhà vào thứ Hai.",
+      "col": [
+        "return home",
+        "return to work"
+      ],
+      "fam": "return (n)",
+      "rel": [
+        {
+          "w": "leave",
+          "type": "liên quan",
+          "vi": "rời đi"
+        }
+      ],
+      "forms": [
+        "returns",
+        "returned",
+        "returning"
+      ]
+    },
+    {
+      "id": "delay.n.1",
+      "w": "delay",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈleɪ/",
+      "accent": "BrE",
+      "vi": "sự chậm trễ",
+      "def": "a time when something is later than expected",
+      "ex": "There was a delay at the airport.",
+      "ex_vi": "Có sự chậm trễ tại sân bay.",
+      "col": [
+        "flight delay",
+        "long delay"
+      ],
+      "fam": "delay (v)",
+      "rel": [
+        {
+          "w": "late",
+          "type": "liên quan",
+          "vi": "muộn"
+        }
+      ],
+      "forms": [
+        "delays"
+      ]
+    },
+    {
+      "id": "cancel.v.1",
+      "w": "cancel",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈkænsəl/",
+      "accent": "BrE",
+      "vi": "hủy",
+      "def": "to decide that a planned event will not happen",
+      "ex": "We had to cancel our trip.",
+      "ex_vi": "Chúng tôi phải hủy chuyến đi.",
+      "col": [
+        "cancel a booking",
+        "cancel a flight"
+      ],
+      "fam": "cancellation (n)",
+      "rel": [
+        {
+          "w": "postpone",
+          "type": "liên quan",
+          "vi": "hoãn"
+        }
+      ],
+      "forms": [
+        "cancels",
+        "cancelled",
+        "cancelling",
+        "canceled",
+        "canceling"
+      ]
+    },
+    {
+      "id": "fare.n.1",
+      "w": "fare",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/feə/",
+      "accent": "BrE",
+      "vi": "giá vé",
+      "def": "the money paid for a journey",
+      "ex": "The bus fare is cheap.",
+      "ex_vi": "Giá vé xe buýt rẻ.",
+      "col": [
+        "bus fare",
+        "train fare"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ticket",
+          "type": "liên quan",
+          "vi": "vé"
+        }
+      ],
+      "forms": [
+        "fares"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

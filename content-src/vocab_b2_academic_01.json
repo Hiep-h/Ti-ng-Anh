@@ -1,0 +1,735 @@
+{
+  "id": "b2-academic-01",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Science & engineering",
+  "cards": [
+    {
+      "id": "analyse.v.1",
+      "w": "analyse",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈænəlaɪz/",
+      "accent": "BrE",
+      "vi": "phân tích",
+      "def": "to study the parts or features of something in detail",
+      "ex": "The researchers analysed data from both groups.",
+      "ex_vi": "Các nhà nghiên cứu phân tích dữ liệu hai nhóm.",
+      "col": [
+        "analyse data",
+        "analyse results"
+      ],
+      "fam": "analysis (n) – analytical (adj)",
+      "rel": [
+        {
+          "w": "examine",
+          "type": "liên quan",
+          "vi": "xem xét"
+        }
+      ],
+      "forms": [
+        "analyses",
+        "analysed",
+        "analysing",
+        "analyze",
+        "analyzes",
+        "analyzed",
+        "analyzing"
+      ]
+    },
+    {
+      "id": "assess.v.1",
+      "w": "assess",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈses/",
+      "accent": "BrE",
+      "vi": "đánh giá",
+      "def": "to examine and judge the quality, value or extent of something",
+      "ex": "The team assessed the design before testing it.",
+      "ex_vi": "Nhóm đánh giá thiết kế trước khi thử nghiệm.",
+      "col": [
+        "assess performance",
+        "assess risk"
+      ],
+      "fam": "assessment (n)",
+      "rel": [
+        {
+          "w": "evaluate",
+          "type": "liên quan",
+          "vi": "đánh giá"
+        }
+      ],
+      "forms": [
+        "assesses",
+        "assessed",
+        "assessing"
+      ]
+    },
+    {
+      "id": "assumption.n.1",
+      "w": "assumption",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/əˈsʌmpʃən/",
+      "accent": "BrE",
+      "vi": "giả định",
+      "def": "an idea accepted as true for the purpose of reasoning without proof",
+      "ex": "The calculation depends on one important assumption.",
+      "ex_vi": "Phép tính phụ thuộc một giả định quan trọng.",
+      "col": [
+        "make an assumption",
+        "underlying assumption"
+      ],
+      "fam": "assume (v)",
+      "rel": [
+        {
+          "w": "hypothesis",
+          "type": "liên quan",
+          "vi": "giả thuyết"
+        }
+      ],
+      "forms": [
+        "assumptions"
+      ]
+    },
+    {
+      "id": "bias.n.1",
+      "w": "bias",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbaɪəs/",
+      "accent": "BrE",
+      "vi": "thiên lệch",
+      "def": "a systematic tendency that can affect judgement or measurement",
+      "ex": "The small sample may introduce bias.",
+      "ex_vi": "Mẫu nhỏ có thể gây thiên lệch.",
+      "col": [
+        "reduce bias",
+        "sampling bias"
+      ],
+      "fam": "biased (adj)",
+      "rel": [
+        {
+          "w": "distortion",
+          "type": "liên quan",
+          "vi": "sự sai lệch"
+        }
+      ],
+      "forms": [
+        "biases"
+      ]
+    },
+    {
+      "id": "calculate.v.1",
+      "w": "calculate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈkælkjʊleɪt/",
+      "accent": "BrE",
+      "vi": "tính toán",
+      "def": "to work out a value using mathematics",
+      "ex": "We calculated the average speed of the vehicle.",
+      "ex_vi": "Chúng tôi tính tốc độ trung bình của phương tiện.",
+      "col": [
+        "calculate the cost",
+        "calculate an average"
+      ],
+      "fam": "calculation (n) – calculator (n)",
+      "rel": [
+        {
+          "w": "estimate",
+          "type": "liên quan",
+          "vi": "ước tính"
+        }
+      ],
+      "forms": [
+        "calculates",
+        "calculated",
+        "calculating"
+      ]
+    },
+    {
+      "id": "capacity.n.1",
+      "w": "capacity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəˈpæsəti/",
+      "accent": "BrE",
+      "vi": "dung lượng, công suất",
+      "def": "the maximum amount something can hold or produce",
+      "ex": "The battery has a greater capacity than the old one.",
+      "ex_vi": "Pin có dung lượng lớn hơn pin cũ.",
+      "col": [
+        "storage capacity",
+        "maximum capacity"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "limit",
+          "type": "liên quan",
+          "vi": "giới hạn"
+        }
+      ],
+      "forms": [
+        "capacities"
+      ]
+    },
+    {
+      "id": "component.n.1",
+      "w": "component",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəmˈpəʊnənt/",
+      "accent": "BrE",
+      "vi": "linh kiện, thành phần",
+      "def": "one part of a larger system or object",
+      "ex": "Each component was tested separately.",
+      "ex_vi": "Mỗi linh kiện được thử nghiệm riêng.",
+      "col": [
+        "electronic component",
+        "key component"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "part",
+          "type": "liên quan",
+          "vi": "phần"
+        }
+      ],
+      "forms": [
+        "components"
+      ]
+    },
+    {
+      "id": "conduct.v.1",
+      "w": "conduct",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kənˈdʌkt/",
+      "accent": "BrE",
+      "vi": "tiến hành",
+      "def": "to organise and carry out an activity",
+      "ex": "The class conducted a simple experiment.",
+      "ex_vi": "Lớp tiến hành một thí nghiệm đơn giản.",
+      "col": [
+        "conduct an experiment",
+        "conduct research"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "carry out",
+          "type": "liên quan",
+          "vi": "thực hiện"
+        }
+      ],
+      "forms": [
+        "conducts",
+        "conducted",
+        "conducting"
+      ]
+    },
+    {
+      "id": "consistent.adj.1",
+      "w": "consistent",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/kənˈsɪstənt/",
+      "accent": "BrE",
+      "vi": "nhất quán",
+      "def": "remaining similar or in agreement across situations",
+      "ex": "The test produced consistent results.",
+      "ex_vi": "Thử nghiệm cho kết quả nhất quán.",
+      "col": [
+        "consistent results",
+        "consistent performance"
+      ],
+      "fam": "consistency (n) – consistently (adv)",
+      "rel": [
+        {
+          "w": "reliable",
+          "type": "liên quan",
+          "vi": "đáng tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "constraint.n.1",
+      "w": "constraint",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˈstreɪnt/",
+      "accent": "BrE",
+      "vi": "ràng buộc, hạn chế",
+      "def": "a condition that limits what is possible",
+      "ex": "The main constraint was the size of the device.",
+      "ex_vi": "Ràng buộc chính là kích thước thiết bị.",
+      "col": [
+        "time constraint",
+        "design constraint"
+      ],
+      "fam": "constrain (v)",
+      "rel": [
+        {
+          "w": "limitation",
+          "type": "liên quan",
+          "vi": "hạn chế"
+        }
+      ],
+      "forms": [
+        "constraints"
+      ]
+    },
+    {
+      "id": "detect.v.1",
+      "w": "detect",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪˈtekt/",
+      "accent": "BrE",
+      "vi": "phát hiện",
+      "def": "to discover or notice something that is not immediately obvious",
+      "ex": "The sensor detects changes in temperature.",
+      "ex_vi": "Cảm biến phát hiện thay đổi nhiệt độ.",
+      "col": [
+        "detect a fault",
+        "detect a signal"
+      ],
+      "fam": "detection (n) – detector (n)",
+      "rel": [
+        {
+          "w": "identify",
+          "type": "liên quan",
+          "vi": "xác định"
+        }
+      ],
+      "forms": [
+        "detects",
+        "detected",
+        "detecting"
+      ]
+    },
+    {
+      "id": "estimate.v.1",
+      "w": "estimate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈestɪmeɪt/",
+      "accent": "BrE",
+      "vi": "ước tính",
+      "def": "to calculate an approximate value",
+      "ex": "We estimated the time required for the test.",
+      "ex_vi": "Chúng tôi ước tính thời gian cần cho thử nghiệm.",
+      "col": [
+        "estimate the cost",
+        "estimate the duration"
+      ],
+      "fam": "estimate (n) – estimation (n)",
+      "rel": [
+        {
+          "w": "calculate",
+          "type": "liên quan",
+          "vi": "tính toán"
+        }
+      ],
+      "forms": [
+        "estimates",
+        "estimated",
+        "estimating"
+      ]
+    },
+    {
+      "id": "evaluate.v.1",
+      "w": "evaluate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪˈvæljueɪt/",
+      "accent": "BrE",
+      "vi": "đánh giá",
+      "def": "to judge something using evidence or defined criteria",
+      "ex": "The engineers evaluated several possible designs.",
+      "ex_vi": "Các kỹ sư đánh giá vài thiết kế khả thi.",
+      "col": [
+        "evaluate performance",
+        "evaluate evidence"
+      ],
+      "fam": "evaluation (n)",
+      "rel": [
+        {
+          "w": "assess",
+          "type": "liên quan",
+          "vi": "đánh giá"
+        }
+      ],
+      "forms": [
+        "evaluates",
+        "evaluated",
+        "evaluating"
+      ]
+    },
+    {
+      "id": "evidence.n.1",
+      "w": "evidence",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈevɪdəns/",
+      "accent": "BrE",
+      "vi": "bằng chứng",
+      "def": "information that supports or challenges a claim",
+      "ex": "The evidence does not support the original prediction.",
+      "ex_vi": "Bằng chứng không ủng hộ dự đoán ban đầu.",
+      "col": [
+        "strong evidence",
+        "provide evidence"
+      ],
+      "fam": "evident (adj)",
+      "rel": [
+        {
+          "w": "proof",
+          "type": "liên quan",
+          "vi": "bằng chứng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "hypothesis.n.1",
+      "w": "hypothesis",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/haɪˈpɒθəsɪs/",
+      "accent": "BrE",
+      "vi": "giả thuyết",
+      "def": "a proposed explanation that can be investigated or tested",
+      "ex": "The results supported our hypothesis.",
+      "ex_vi": "Kết quả ủng hộ giả thuyết của chúng tôi.",
+      "col": [
+        "test a hypothesis",
+        "form a hypothesis"
+      ],
+      "fam": "hypothetical (adj)",
+      "rel": [
+        {
+          "w": "assumption",
+          "type": "liên quan",
+          "vi": "giả định"
+        }
+      ],
+      "forms": [
+        "hypotheses"
+      ]
+    },
+    {
+      "id": "measure.v.1",
+      "w": "measure",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈmeʒə/",
+      "accent": "BrE",
+      "vi": "đo lường",
+      "def": "to find the size, amount or degree of something",
+      "ex": "We measured the length of the cable.",
+      "ex_vi": "Chúng tôi đo chiều dài dây cáp.",
+      "col": [
+        "measure temperature",
+        "measure the distance"
+      ],
+      "fam": "measurement (n)",
+      "rel": [
+        {
+          "w": "calculate",
+          "type": "liên quan",
+          "vi": "tính toán"
+        }
+      ],
+      "forms": [
+        "measures",
+        "measured",
+        "measuring"
+      ]
+    },
+    {
+      "id": "monitor.v.1",
+      "w": "monitor",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈmɒnɪtə/",
+      "accent": "BrE",
+      "vi": "theo dõi",
+      "def": "to observe something regularly to check its condition",
+      "ex": "The system monitors power use throughout the day.",
+      "ex_vi": "Hệ thống theo dõi mức dùng điện cả ngày.",
+      "col": [
+        "monitor performance",
+        "monitor changes"
+      ],
+      "fam": "monitoring (n)",
+      "rel": [
+        {
+          "w": "observe",
+          "type": "liên quan",
+          "vi": "quan sát"
+        }
+      ],
+      "forms": [
+        "monitors",
+        "monitored",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "observe.v.1",
+      "w": "observe",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əbˈzɜːv/",
+      "accent": "BrE",
+      "vi": "quan sát",
+      "def": "to watch or notice something carefully",
+      "ex": "Students observed how the material changed when heated.",
+      "ex_vi": "Sinh viên quan sát vật liệu thay đổi khi được làm nóng.",
+      "col": [
+        "observe a change",
+        "observe behaviour"
+      ],
+      "fam": "observation (n)",
+      "rel": [
+        {
+          "w": "monitor",
+          "type": "liên quan",
+          "vi": "theo dõi"
+        }
+      ],
+      "forms": [
+        "observes",
+        "observed",
+        "observing"
+      ]
+    },
+    {
+      "id": "precision.n.1",
+      "w": "precision",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/prɪˈsɪʒən/",
+      "accent": "BrE",
+      "vi": "độ chụm, độ chính xác thao tác",
+      "def": "the degree to which measurements or actions are exact and repeatable",
+      "ex": "The instrument offers better measurement precision.",
+      "ex_vi": "Dụng cụ cho độ chụm phép đo tốt hơn.",
+      "col": [
+        "high precision",
+        "measurement precision"
+      ],
+      "fam": "precise (adj) – precisely (adv)",
+      "rel": [
+        {
+          "w": "accuracy",
+          "type": "liên quan",
+          "vi": "độ đúng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "reliable.adj.1",
+      "w": "reliable",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "accent": "BrE",
+      "vi": "đáng tin cậy",
+      "def": "able to be depended on to work correctly or provide trustworthy information",
+      "ex": "The sensors must be reliable in outdoor conditions.",
+      "ex_vi": "Cảm biến phải đáng tin cậy trong điều kiện ngoài trời.",
+      "col": [
+        "reliable data",
+        "reliable equipment"
+      ],
+      "fam": "reliability (n)",
+      "rel": [
+        {
+          "w": "dependable",
+          "type": "liên quan",
+          "vi": "đáng tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sequence.n.1",
+      "w": "sequence",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsiːkwəns/",
+      "accent": "BrE",
+      "vi": "chuỗi, trình tự",
+      "def": "a set of things arranged in a particular order",
+      "ex": "Follow the correct sequence of steps.",
+      "ex_vi": "Thực hiện đúng trình tự các bước.",
+      "col": [
+        "correct sequence",
+        "sequence of events"
+      ],
+      "fam": "sequential (adj)",
+      "rel": [
+        {
+          "w": "order",
+          "type": "liên quan",
+          "vi": "thứ tự"
+        }
+      ],
+      "forms": [
+        "sequences"
+      ]
+    },
+    {
+      "id": "simulate.v.1",
+      "w": "simulate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈsɪmjʊleɪt/",
+      "accent": "BrE",
+      "vi": "mô phỏng",
+      "def": "to imitate the conditions or behaviour of a system for study or testing",
+      "ex": "The program simulates the movement of a robot.",
+      "ex_vi": "Chương trình mô phỏng chuyển động của robot.",
+      "col": [
+        "simulate conditions",
+        "simulate a system"
+      ],
+      "fam": "simulation (n)",
+      "rel": [
+        {
+          "w": "model",
+          "type": "liên quan",
+          "vi": "mô hình"
+        }
+      ],
+      "forms": [
+        "simulates",
+        "simulated",
+        "simulating"
+      ]
+    },
+    {
+      "id": "variable.n.1",
+      "w": "variable",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈveəriəbəl/",
+      "accent": "BrE",
+      "vi": "biến",
+      "def": "a quantity or factor that can change",
+      "ex": "Only one variable was changed in each test.",
+      "ex_vi": "Chỉ một biến được thay đổi trong mỗi thử nghiệm.",
+      "col": [
+        "control a variable",
+        "independent variable"
+      ],
+      "fam": "vary (v) – variation (n)",
+      "rel": [
+        {
+          "w": "factor",
+          "type": "liên quan",
+          "vi": "yếu tố"
+        }
+      ],
+      "forms": [
+        "variables"
+      ]
+    },
+    {
+      "id": "verify.v.1",
+      "w": "verify",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈverɪfaɪ/",
+      "accent": "BrE",
+      "vi": "xác minh",
+      "def": "to check whether information or a result is correct",
+      "ex": "We verified the result using a second method.",
+      "ex_vi": "Chúng tôi xác minh kết quả bằng phương pháp thứ hai.",
+      "col": [
+        "verify information",
+        "verify a result"
+      ],
+      "fam": "verification (n)",
+      "rel": [
+        {
+          "w": "confirm",
+          "type": "liên quan",
+          "vi": "xác nhận"
+        }
+      ],
+      "forms": [
+        "verifies",
+        "verified",
+        "verifying"
+      ]
+    },
+    {
+      "id": "valid.adj.1",
+      "w": "valid",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈvælɪd/",
+      "accent": "BrE",
+      "vi": "hợp lệ, có căn cứ",
+      "def": "logically sound or appropriate for its purpose",
+      "ex": "The conclusion is valid only under these conditions.",
+      "ex_vi": "Kết luận chỉ hợp lệ trong các điều kiện này.",
+      "col": [
+        "valid conclusion",
+        "valid argument"
+      ],
+      "fam": "validity (n)",
+      "rel": [
+        {
+          "w": "sound",
+          "type": "liên quan",
+          "vi": "có cơ sở"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "prototype.n.1",
+      "w": "prototype",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈprəʊtətaɪp/",
+      "accent": "BrE",
+      "vi": "nguyên mẫu",
+      "def": "an early working model used to test a design",
+      "ex": "The engineers built a prototype before producing the final device.",
+      "ex_vi": "Các kỹ sư chế tạo nguyên mẫu trước khi sản xuất thiết bị cuối cùng.",
+      "col": [
+        "build a prototype",
+        "test a prototype"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "model",
+          "type": "liên quan",
+          "vi": "mô hình"
+        }
+      ],
+      "forms": [
+        "prototypes"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}
