@@ -1,0 +1,978 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p2-b1-response-01",
+      "version": 1,
+      "part": 2,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Everyday workplace responses",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p2-b1-response-01-01",
+          "q": "Where is the registration desk?",
+          "options": [
+            "At nine tomorrow.",
+            "No, I did not register.",
+            "Next to the main entrance."
+          ],
+          "answer": 2,
+          "explain_vi": "Where hỏi địa điểm: cạnh lối vào chính.",
+          "tag": "place"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-02",
+          "q": "When will the new uniforms arrive?",
+          "options": [
+            "From the local supplier.",
+            "They are blue and white.",
+            "Early next week."
+          ],
+          "answer": 2,
+          "explain_vi": "When hỏi thời điểm: đầu tuần tới.",
+          "tag": "time"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-03",
+          "q": "Could you send me the revised schedule?",
+          "options": [
+            "Of course, I'll email it now.",
+            "The schedule is very busy.",
+            "At the conference centre."
+          ],
+          "answer": 0,
+          "explain_vi": "Lời yêu cầu lịch sự; đáp ứng bằng đồng ý gửi.",
+          "tag": "request"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-04",
+          "q": "Who is leading the training session?",
+          "options": [
+            "It lasts two hours.",
+            "Ms Ortega from accounting.",
+            "In the training room."
+          ],
+          "answer": 1,
+          "explain_vi": "Who hỏi người phụ trách.",
+          "tag": "person"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-05",
+          "q": "Do we need to print the report?",
+          "options": [
+            "It has ten pages.",
+            "No, a digital copy is fine.",
+            "The printer is on the left."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu hỏi yes/no về sự cần thiết.",
+          "tag": "yes_no"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-06",
+          "q": "Why was the delivery delayed?",
+          "options": [
+            "At the loading bay.",
+            "The driver had a flat tyre.",
+            "Two packages, please."
+          ],
+          "answer": 1,
+          "explain_vi": "Why hỏi nguyên nhân.",
+          "tag": "reason"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-07",
+          "q": "How much does the replacement cost?",
+          "options": [
+            "Fifty pounds, including tax.",
+            "It arrives on Thursday.",
+            "Yes, it fits the machine."
+          ],
+          "answer": 0,
+          "explain_vi": "How much hỏi giá.",
+          "tag": "price"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-08",
+          "q": "Would you prefer morning or afternoon?",
+          "options": [
+            "Afternoon would suit me better.",
+            "I took a bus this morning.",
+            "The training room is upstairs."
+          ],
+          "answer": 0,
+          "explain_vi": "Lựa chọn giữa buổi sáng và chiều.",
+          "tag": "choice"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-09",
+          "q": "Has anyone booked the small meeting room?",
+          "options": [
+            "We need a whiteboard.",
+            "There are twelve seats.",
+            "I think Nadia reserved it."
+          ],
+          "answer": 2,
+          "explain_vi": "Has anyone hỏi việc đặt phòng đã xảy ra chưa.",
+          "tag": "yes_no"
+        },
+        {
+          "id": "toeic-p2-b1-response-01-10",
+          "q": "Let's take a short break, shall we?",
+          "options": [
+            "Good idea.",
+            "There are three speakers.",
+            "The lift is out of order."
+          ],
+          "answer": 0,
+          "explain_vi": "Lời đề nghị; đáp lại bằng đồng tình.",
+          "tag": "suggestion"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p2-b2-response-01",
+      "version": 1,
+      "part": 2,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Indirect and contextual responses",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p2-b2-response-01-01",
+          "q": "Didn't you submit the invoice yesterday?",
+          "options": [
+            "I'll take the earlier train.",
+            "The printer has two trays.",
+            "It's still awaiting my manager's signature."
+          ],
+          "answer": 2,
+          "explain_vi": "Gián tiếp cho biết chưa nộp vì chờ ký.",
+          "tag": "indirect"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-02",
+          "q": "How are we going to accommodate the extra attendees?",
+          "options": [
+            "We can ask for a larger venue.",
+            "The event registration opened yesterday.",
+            "They're all from the sales department."
+          ],
+          "answer": 0,
+          "explain_vi": "Hỏi giải pháp bố trí thêm người.",
+          "tag": "solution"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-03",
+          "q": "Isn't the supplier supposed to confirm the quotation today?",
+          "options": [
+            "The products are displayed upstairs.",
+            "The price includes delivery.",
+            "I'll follow up with them this afternoon."
+          ],
+          "answer": 2,
+          "explain_vi": "Phản hồi phù hợp về việc xác nhận đang chờ.",
+          "tag": "indirect"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-04",
+          "q": "Why don't we postpone the launch until the website is ready?",
+          "options": [
+            "I reviewed the website on Monday.",
+            "That would give us time for testing.",
+            "The launch venue seats two hundred."
+          ],
+          "answer": 1,
+          "explain_vi": "Lời đề nghị, không phải hỏi lý do theo nghĩa đen.",
+          "tag": "suggestion"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-05",
+          "q": "Who should approve the revised travel expenses?",
+          "options": [
+            "Check with the finance director.",
+            "The travel budget was reduced.",
+            "I travelled by train last time."
+          ],
+          "answer": 0,
+          "explain_vi": "Đáp gián tiếp nêu người có thẩm quyền.",
+          "tag": "person"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-06",
+          "q": "Do you know whether the conference fee includes lunch?",
+          "options": [
+            "I'll check the terms in the registration email.",
+            "Lunch is served in the café.",
+            "The registration deadline is Friday."
+          ],
+          "answer": 0,
+          "explain_vi": "Hỏi thông tin cụ thể; đề xuất kiểm điều khoản.",
+          "tag": "indirect"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-07",
+          "q": "Could you clarify which figures belong in the quarterly report?",
+          "options": [
+            "I ordered a new calculator.",
+            "Use only the figures from April through June.",
+            "The quarter ended recently."
+          ],
+          "answer": 1,
+          "explain_vi": "Làm rõ phạm vi số liệu cần dùng.",
+          "tag": "request"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-08",
+          "q": "The shipment hasn't arrived yet, has it?",
+          "options": [
+            "Not according to the tracking page.",
+            "It's an international conference.",
+            "Yes, the new warehouse is bigger."
+          ],
+          "answer": 0,
+          "explain_vi": "Tag question về trạng thái giao hàng; tracking cho biết chưa.",
+          "tag": "yes_no"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-09",
+          "q": "Would it be possible to extend the warranty?",
+          "options": [
+            "The original invoice is blue.",
+            "The device is on the top shelf.",
+            "Let me check what options we offer."
+          ],
+          "answer": 2,
+          "explain_vi": "Yêu cầu khả năng gia hạn; phản hồi sẽ kiểm lựa chọn.",
+          "tag": "request"
+        },
+        {
+          "id": "toeic-p2-b2-response-01-10",
+          "q": "What prompted the change in our procurement policy?",
+          "options": [
+            "We have a procurement team.",
+            "Several suppliers were missing delivery targets.",
+            "The policy is available online."
+          ],
+          "answer": 1,
+          "explain_vi": "Prompted hỏi nguyên nhân thay đổi.",
+          "tag": "reason"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b1-delivery-01",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Furniture delivery call",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Conversation",
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Good morning, this is Kira from Oakline Furniture. I'm calling about the desks you ordered last week. Our driver will arrive tomorrow at around ten."
+            },
+            {
+              "speaker": "B",
+              "text": "That's fine, but the loading area will be occupied until eleven. Could you arrange a later delivery?"
+            },
+            {
+              "speaker": "A",
+              "text": "Certainly. We can offer a slot at one thirty instead."
+            },
+            {
+              "speaker": "B",
+              "text": "Perfect. I'll ask someone to meet the driver at the rear entrance."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b1-delivery-01-01",
+          "q": "Why is Kira calling?",
+          "options": [
+            "To order office desks.",
+            "To arrange a job interview.",
+            "To discuss a scheduled delivery.",
+            "To report a damaged vehicle."
+          ],
+          "answer": 2,
+          "explain_vi": "Kira gọi về bàn đã đặt và giờ tài xế đến.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "I'm calling about the desks you ordered last week."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-delivery-01-02",
+          "q": "Why does the customer ask for a later delivery?",
+          "options": [
+            "The loading area will be occupied until eleven.",
+            "The desks need to be repaired.",
+            "The driver is on holiday.",
+            "The office opens at one thirty."
+          ],
+          "answer": 0,
+          "explain_vi": "Khu xếp dỡ bị chiếm đến 11 giờ.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "the loading area will be occupied until eleven"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-delivery-01-03",
+          "q": "What time will the driver arrive instead?",
+          "options": [
+            "Eleven.",
+            "One thirty.",
+            "Ten.",
+            "Three thirty."
+          ],
+          "answer": 1,
+          "explain_vi": "Kira đề nghị slot 1:30, khách đồng ý.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "We can offer a slot at one thirty instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b1-workshop-02",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Workshop room booking",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Conversation",
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Hi Ben, have you reserved a room for next Tuesday's workshop? We have twenty-five people registered now."
+            },
+            {
+              "speaker": "B",
+              "text": "I booked Room 6, but it only has twenty seats. Room 9 is larger, although it doesn't have a projector."
+            },
+            {
+              "speaker": "A",
+              "text": "We can borrow a portable projector from the training department."
+            },
+            {
+              "speaker": "B",
+              "text": "Good idea. I'll change the room booking and contact them this afternoon."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b1-workshop-02-01",
+          "q": "What problem does Ben mention?",
+          "options": [
+            "The participants have not registered.",
+            "Room 6 has too few seats.",
+            "The training department is closed.",
+            "The workshop has been cancelled."
+          ],
+          "answer": 1,
+          "explain_vi": "Có 25 người nhưng Room 6 chỉ 20 ghế.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "We have twenty-five people registered now."
+            },
+            {
+              "source_id": "s1",
+              "quote": "it only has twenty seats"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-workshop-02-02",
+          "q": "What solution is proposed?",
+          "options": [
+            "Cancel the workshop.",
+            "Reduce the number of participants.",
+            "Borrow a portable projector.",
+            "Move the workshop online."
+          ],
+          "answer": 2,
+          "explain_vi": "Mượn máy chiếu di động để dùng phòng 9.",
+          "tag": "solution",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "We can borrow a portable projector from the training department."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-workshop-02-03",
+          "q": "What will Ben do this afternoon?",
+          "options": [
+            "Change the room booking and contact the training department.",
+            "Prepare refreshments.",
+            "Repair the projector.",
+            "Register more attendees."
+          ],
+          "answer": 0,
+          "explain_vi": "Ben nêu hai việc sẽ làm.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "I'll change the room booking and contact them this afternoon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b2-account-01",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Invoice correction",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Conversation",
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Hello, I am calling from the accounts team at Reedwell Services. We've received your invoice, but the quoted delivery charge was twenty pounds lower than the amount shown."
+            },
+            {
+              "speaker": "B",
+              "text": "Let me check. The system seems to have applied our standard delivery rate rather than the discounted rate in your agreement."
+            },
+            {
+              "speaker": "A",
+              "text": "That explains it. Could you issue a corrected invoice before Friday? That's when our monthly payment cycle closes."
+            },
+            {
+              "speaker": "B",
+              "text": "Absolutely. I'll send the revised invoice this afternoon and ask our billing team to update your account for future orders."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b2-account-01-01",
+          "q": "What is the caller's concern?",
+          "options": [
+            "The company received the wrong products.",
+            "The payment date was moved earlier.",
+            "The delivery charge is higher than quoted.",
+            "The shipment did not arrive."
+          ],
+          "answer": 2,
+          "explain_vi": "Quoted charge thấp hơn hóa đơn 20 bảng.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "the quoted delivery charge was twenty pounds lower than the amount shown"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-account-01-02",
+          "q": "What caused the discrepancy?",
+          "options": [
+            "The caller had requested express delivery.",
+            "The standard rate was applied instead of the discounted rate.",
+            "A change in the delivery address.",
+            "A duplicate order."
+          ],
+          "answer": 1,
+          "explain_vi": "Hệ thống áp giá chuẩn thay vì giá ưu đãi hợp đồng.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "The system seems to have applied our standard delivery rate rather than the discounted rate in your agreement."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-account-01-03",
+          "q": "Why does the caller request a corrected invoice before Friday?",
+          "options": [
+            "The monthly payment cycle closes on Friday.",
+            "A new agreement begins on Friday.",
+            "The invoice is already overdue.",
+            "The billing team will be unavailable."
+          ],
+          "answer": 0,
+          "explain_vi": "Friday là hạn của chu kỳ thanh toán tháng.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "That's when our monthly payment cycle closes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b2-portal-02",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B2",
+      "title": "System rollout discussion",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Conversation",
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "The pilot version of our customer portal has received positive feedback, but several users reported difficulty locating their previous orders."
+            },
+            {
+              "speaker": "B",
+              "text": "I noticed that too. The order history is currently under account settings, which isn't where most people expect to find it."
+            },
+            {
+              "speaker": "A",
+              "text": "Could we add a direct link on the home page before the wider rollout?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes. It should be a small change, but I'd like to run another usability test to make sure it solves the problem."
+            },
+            {
+              "speaker": "A",
+              "text": "Agreed. Let's keep the launch date provisional until we've reviewed the test results."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b2-portal-02-01",
+          "q": "What difficulty did users report?",
+          "options": [
+            "Finding their previous orders.",
+            "Resetting their passwords.",
+            "Paying for orders.",
+            "Creating new accounts."
+          ],
+          "answer": 0,
+          "explain_vi": "Users khó tìm previous orders.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "several users reported difficulty locating their previous orders"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-portal-02-02",
+          "q": "What change is suggested?",
+          "options": [
+            "Delay all future customer orders.",
+            "Move account settings to another website.",
+            "Add a direct link on the home page.",
+            "Remove the order history."
+          ],
+          "answer": 2,
+          "explain_vi": "Đề xuất link trực tiếp trên homepage.",
+          "tag": "solution",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "add a direct link on the home page before the wider rollout"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-portal-02-03",
+          "q": "What must happen before the launch date is confirmed?",
+          "options": [
+            "Customers must receive an invoice.",
+            "The team must review another usability test.",
+            "The company must recruit more staff.",
+            "The team must choose another portal provider."
+          ],
+          "answer": 1,
+          "explain_vi": "Giữ ngày tạm định đến lúc review kết quả test.",
+          "tag": "inference",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "I'd like to run another usability test to make sure it solves the problem."
+            },
+            {
+              "source_id": "s1",
+              "quote": "Let's keep the launch date provisional until we've reviewed the test results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b1-station-01",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Station announcement",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Announcement",
+          "turns": [
+            {
+              "speaker": "Announcer",
+              "text": "Attention, passengers travelling to Westbrook. The nine fifteen service has been cancelled because of a technical fault. The next train to Westbrook will depart from platform three at nine forty. Tickets for the cancelled service are valid on the later train at no additional cost. If you need to change trains at Westbrook, please speak to a member of staff at the information desk."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b1-station-01-01",
+          "q": "Why was the earlier train cancelled?",
+          "options": [
+            "Because no tickets were sold.",
+            "Because the platform was crowded.",
+            "Because of a technical fault.",
+            "Because of heavy snow."
+          ],
+          "answer": 2,
+          "explain_vi": "Thông báo nêu technical fault.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "cancelled because of a technical fault"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-station-01-02",
+          "q": "Where will the next train depart from?",
+          "options": [
+            "Platform three.",
+            "Platform two.",
+            "Westbrook bus station.",
+            "The information desk."
+          ],
+          "answer": 0,
+          "explain_vi": "Platform three.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "depart from platform three at nine forty"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-station-01-03",
+          "q": "What is stated about tickets for the cancelled train?",
+          "options": [
+            "They must be collected at the desk.",
+            "They can be used on the later train without extra payment.",
+            "They are only valid tomorrow.",
+            "They must be exchanged for a fee."
+          ],
+          "answer": 1,
+          "explain_vi": "Valid on later train at no additional cost.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "Tickets for the cancelled service are valid on the later train at no additional cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b1-shop-02",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Store announcement",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Announcement",
+          "turns": [
+            {
+              "speaker": "Announcer",
+              "text": "Good afternoon, shoppers. For the next thirty minutes, our homeware section is offering a special discount on selected kitchen products. These items are marked with a yellow price label. The offer does not apply to electrical appliances. If you need help finding a product, a staff member is available near aisle five. Please take your purchases to the main checkout on the ground floor."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b1-shop-02-01",
+          "q": "What products are on special offer?",
+          "options": [
+            "Selected kitchen products.",
+            "Office furniture.",
+            "All products in aisle five.",
+            "All electrical appliances."
+          ],
+          "answer": 0,
+          "explain_vi": "Ưu đãi cho selected kitchen products.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "a special discount on selected kitchen products"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-shop-02-02",
+          "q": "How can customers identify discounted items?",
+          "options": [
+            "By a handwritten note.",
+            "By a yellow price label.",
+            "By a free gift.",
+            "By a blue sign."
+          ],
+          "answer": 1,
+          "explain_vi": "Nhãn giá vàng.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "These items are marked with a yellow price label."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-shop-02-03",
+          "q": "Where should customers pay?",
+          "options": [
+            "At a checkout upstairs.",
+            "Near aisle five.",
+            "At the main checkout on the ground floor.",
+            "At the information desk."
+          ],
+          "answer": 2,
+          "explain_vi": "Chỉ dẫn thanh toán ở quầy tầng trệt.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "the main checkout on the ground floor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b2-survey-01",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Customer satisfaction briefing",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Briefing",
+          "turns": [
+            {
+              "speaker": "Presenter",
+              "text": "I'd like to share the main findings of last month's customer satisfaction survey. Customers were generally satisfied with the quality of our products, but ratings for delivery were noticeably lower. In particular, many respondents said that they received little information when orders were delayed. Rather than change our courier immediately, we intend to improve the notifications sent to customers. We will evaluate the effect of this change in our next survey before deciding whether further action is required."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b2-survey-01-01",
+          "q": "What is the main concern identified in the survey?",
+          "options": [
+            "Lack of information about delayed deliveries.",
+            "Product quality.",
+            "The company's opening hours.",
+            "The price of customer surveys."
+          ],
+          "answer": 0,
+          "explain_vi": "Nhiều người ít được thông báo khi hàng bị chậm.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "many respondents said that they received little information when orders were delayed"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-survey-01-02",
+          "q": "What will the company do first?",
+          "options": [
+            "Replace all products.",
+            "Improve notifications to customers.",
+            "Change the courier immediately.",
+            "Stop accepting online orders."
+          ],
+          "answer": 1,
+          "explain_vi": "Improve notifications trước khi đổi courier.",
+          "tag": "solution",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "we intend to improve the notifications sent to customers"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-survey-01-03",
+          "q": "How will the company assess the change?",
+          "options": [
+            "By examining last year's survey alone.",
+            "By reviewing the website design.",
+            "By evaluating results in its next survey.",
+            "By interviewing the courier only."
+          ],
+          "answer": 2,
+          "explain_vi": "Next survey để đánh giá tác động.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "We will evaluate the effect of this change in our next survey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b2-renovation-02",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Facilities update",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Staff message",
+          "turns": [
+            {
+              "speaker": "Manager",
+              "text": "As part of the planned refurbishment, the first-floor meeting rooms will be unavailable for approximately three weeks from Monday. Alternative rooms have been reserved on the third floor, although their seating capacity is slightly lower. Departments expecting more than twenty participants should contact Facilities in advance so that larger spaces can be arranged elsewhere. Existing bookings will be transferred automatically where possible. Please check your calendar before sending invitations, as some meeting times may need to be adjusted."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b2-renovation-02-01",
+          "q": "Why will the first-floor meeting rooms be unavailable?",
+          "options": [
+            "A training conference.",
+            "A planned refurbishment.",
+            "A shortage of furniture.",
+            "A permanent office closure."
+          ],
+          "answer": 1,
+          "explain_vi": "Planned refurbishment.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "As part of the planned refurbishment, the first-floor meeting rooms will be unavailable"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-renovation-02-02",
+          "q": "What is different about the alternative rooms?",
+          "options": [
+            "Their seating capacity is slightly lower.",
+            "They have no electricity.",
+            "They cannot be booked in advance.",
+            "They are all outside the building."
+          ],
+          "answer": 0,
+          "explain_vi": "Sức chứa ít hơn một chút.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "their seating capacity is slightly lower"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-renovation-02-03",
+          "q": "What should departments do if expecting more than twenty participants?",
+          "options": [
+            "Book the first-floor rooms anyway.",
+            "Cancel all their bookings.",
+            "Contact Facilities in advance.",
+            "Reduce the meeting length."
+          ],
+          "answer": 2,
+          "explain_vi": "Liên hệ Facilities trước để bố trí phòng lớn.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "s1",
+              "quote": "Departments expecting more than twenty participants should contact Facilities in advance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

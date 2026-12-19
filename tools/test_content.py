@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1452)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1552)
             self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
             self.assertGreaterEqual(m['counts']['dictation'], 100)
             self.assertGreaterEqual(m['counts']['shadowing'], 100)
             self.assertGreaterEqual(m['counts']['grammar_lessons'], 48)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':488,'B2':420}.items():
+            for level, minimum in {'A1':265,'A2':279,'B1':545,'B2':463}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()
@@ -61,6 +61,10 @@ class ContentTests(unittest.TestCase):
                 scripts = [' '.join(x['segments']) if bank=='dictation'
                            else ' '.join(seg['text'] for seg in x['segments']) for x in drills]
                 self.assertEqual(len(scripts), len(set(scripts)), f'{bank}: duplicate script')
+                if bank == 'shadowing':
+                    lot7 = [x for x in drills if '-lo7-' in x['id']]
+                    self.assertEqual(len(lot7),25)
+                    self.assertTrue(all(any(' | ' in s['text'] for s in x['segments']) for x in lot7))
 
             for item in m['banks']['grammar']:
                 lesson = json.loads((out / item['path']).read_text())
@@ -71,6 +75,22 @@ class ContentTests(unittest.TestCase):
                                      Counter(mcq=8, type=7, error=5, order=4, rewrite=3, trans=3))
                     self.assertEqual(Counter(e['answer'] for e in exercises if e['type']=='mcq'),
                                      Counter({0:2,1:2,2:2,3:2}))
+            a1 = json.loads((out/'grammar/a1-art.json').read_text())
+            b2 = json.loads((out/'grammar/b2-art.json').read_text())
+            self.assertFalse({q['q'] for q in a1['exercises'] if q['type']=='mcq'} &
+                             {q['q'] for q in b2['exercises'] if q['type']=='mcq'})
+            # Catalog, stable IDs, and exact practice coverage.
+            toeic = [json.loads((out / e['path']).read_text()) for e in m['banks']['toeic']]
+            self.assertEqual(len(toeic), 23)
+            self.assertEqual(Counter({part: sum(len(t['items']) for t in toeic if t['part']==part)
+                                      for part in range(2,8)}),
+                             Counter({2:20,3:12,4:12,5:40,6:20,7:23}))
+            self.assertEqual(m['counts']['toeic_questions'], 127)
+            self.assertEqual(len({q['id'] for t in toeic for q in t['items']}), 127)
+            self.assertTrue(all(t['split']=='practice' for t in toeic))
+            all_cards = {c['id']:d['id'] for e in m['banks']['vocab']
+                         for d in [json.loads((out/e['path']).read_text())] for c in d['cards']}
+            self.assertEqual(json.loads((out/'dict/index.json').read_text())['card_decks'], all_cards)
             original = snapshot()
             run('build_content.py')
             self.assertEqual(original, snapshot(), 'rebuild must be deterministic')
@@ -117,6 +137,25 @@ class ContentTests(unittest.TestCase):
             manifest.write_text(json.dumps(m))
             self.assertIn('prompt/version/split', run('validate_content.py', False))
             run('build_content.py')
+            # Corruption with correct manifest hashes must still fail semantic validation.
+            def tamper(bank, path, edit, expected):
+                m = json.loads(manifest.read_text())
+                entry = next(e for e in m['banks'][bank] if e['path']==path)
+                p = out/path
+                d = json.loads(p.read_text())
+                edit(d)
+                p.write_text(json.dumps(d, ensure_ascii=False))
+                entry.update(bytes=p.stat().st_size, sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+                m['content_revision'] = hashlib.sha256(json.dumps(m['banks'], sort_keys=True).encode()).hexdigest()
+                manifest.write_text(json.dumps(m))
+                self.assertIn(expected, run('validate_content.py', False))
+                run('build_content.py')
+            path = next(e['path'] for e in m['banks']['toeic'] if e['part']==3)
+            tamper('toeic',path,lambda d:d['items'][0].update(answer=True),'answer index invalid')
+            tamper('toeic',path,lambda d:d['items'][0]['evidence'][0].update(quote='not in the script'),'evidence not found')
+            tamper('toeic',path,lambda d:d.update(split='mock'),'only practice may be public')
+            tamper('dictionary','dict/index.json',lambda d:d['card_decks'].clear(),'card_decks')
+            tamper('model','model/vle-lo3.json',lambda d:d['answers']['S2-02'].update(prompt_version=True),'số nguyên')
             deck.unlink()
             self.assertIn('thiếu file', run('validate_content.py', False))
             run('build_content.py')

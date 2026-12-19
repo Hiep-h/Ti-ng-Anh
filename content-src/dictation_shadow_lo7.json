@@ -717,7 +717,7 @@
           ]
         },
         {
-          "text": "Please wait near the entrance with your luggage.",
+          "text": "Please wait near the entrance | with your luggage.",
           "stress": [
             "entrance",
             "luggage"
@@ -736,7 +736,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-a2-lo7-02",
@@ -752,7 +753,7 @@
           ]
         },
         {
-          "text": "Today the card machine is out of order, so please pay in cash.",
+          "text": "Today the card machine is out of order | so please pay in cash.",
           "stress": [
             "out of order",
             "cash"
@@ -771,7 +772,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-a2-lo7-03",
@@ -795,7 +797,7 @@
           ]
         },
         {
-          "text": "Please clean your place before going back to your desk.",
+          "text": "Please clean your place | before going back to your desk.",
           "stress": [
             "clean",
             "desk"
@@ -807,7 +809,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-a2-lo7-04",
@@ -822,7 +825,7 @@
           ]
         },
         {
-          "text": "The main entrance is closed today, but the side door is open.",
+          "text": "The main entrance is closed today | but the side door is open.",
           "stress": [
             "main entrance",
             "side door"
@@ -841,7 +844,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-a2-lo7-05",
@@ -864,7 +868,7 @@
           ]
         },
         {
-          "text": "Please let me know if you can come at the new time.",
+          "text": "Please let me know | if you can come at the new time.",
           "stress": [
             "let me know",
             "new time"
@@ -876,7 +880,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-01",
@@ -885,7 +890,7 @@
       "title": "Office induction — practice",
       "segments": [
         {
-          "text": "Your first morning will include a tour of the building and a brief introduction to your team.",
+          "text": "Your first morning will include a tour of the building | and a brief introduction to your team.",
           "stress": [
             "tour",
             "brief introduction",
@@ -913,7 +918,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-02",
@@ -937,7 +943,7 @@
           ]
         },
         {
-          "text": "Once we receive your details, we will arrange delivery to your preferred address.",
+          "text": "Once we receive your details | we will arrange delivery to your preferred address.",
           "stress": [
             "receive",
             "delivery",
@@ -950,7 +956,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-03",
@@ -967,7 +974,7 @@
           ]
         },
         {
-          "text": "Passengers who need to reach Lakeside can take the next train to Central Station and change there.",
+          "text": "Passengers who need to reach Lakeside can take the next train to Central Station | and change there.",
           "stress": [
             "Lakeside",
             "Central Station",
@@ -988,7 +995,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-04",
@@ -1005,7 +1013,7 @@
           ]
         },
         {
-          "text": "The discount applies to full-price items, but it cannot be combined with other promotional offers.",
+          "text": "The discount applies to full-price items | but it cannot be combined with other promotional offers.",
           "stress": [
             "full-price",
             "combined",
@@ -1026,7 +1034,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-05",
@@ -1035,7 +1044,7 @@
       "title": "Leave request — practice",
       "segments": [
         {
-          "text": "If you are planning to take annual leave, please check the team calendar before submitting a request.",
+          "text": "If you are planning to take annual leave | please check the team calendar before submitting a request.",
           "stress": [
             "annual leave",
             "team calendar",
@@ -1063,7 +1072,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-06",
@@ -1080,7 +1090,7 @@
           ]
         },
         {
-          "text": "Until the repair is complete, please use the smaller printer beside the upstairs meeting room.",
+          "text": "Until the repair is complete | please use the smaller printer beside the upstairs meeting room.",
           "stress": [
             "repair",
             "smaller printer",
@@ -1100,7 +1110,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-07",
@@ -1109,7 +1120,7 @@
       "title": "Meeting materials — practice",
       "segments": [
         {
-          "text": "Before tomorrow's meeting, please read the short report in the shared folder.",
+          "text": "Before tomorrow's meeting | please read the short report in the shared folder.",
           "stress": [
             "tomorrow's meeting",
             "short report",
@@ -1137,7 +1148,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-08",
@@ -1153,7 +1165,7 @@
           ]
         },
         {
-          "text": "We can provide a selection of sandwiches and salads, including several vegetarian options.",
+          "text": "We can provide a selection of sandwiches and salads | including several vegetarian options.",
           "stress": [
             "sandwiches",
             "salads",
@@ -1174,7 +1186,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-09",
@@ -1198,7 +1211,7 @@
           ]
         },
         {
-          "text": "If you would like to arrange a viewing, please choose a convenient time on our booking page.",
+          "text": "If you would like to arrange a viewing | please choose a convenient time on our booking page.",
           "stress": [
             "arrange a viewing",
             "convenient time",
@@ -1211,7 +1224,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b1-lo7-10",
@@ -1236,7 +1250,7 @@
           ]
         },
         {
-          "text": "If you have any questions about the options, I would be happy to discuss them with you.",
+          "text": "If you have any questions about the options | I would be happy to discuss them with you.",
           "stress": [
             "questions",
             "options",
@@ -1249,7 +1263,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-01",
@@ -1258,7 +1273,7 @@
       "title": "Contract renewal — practice",
       "segments": [
         {
-          "text": "As your current maintenance agreement is approaching its expiry date, we have prepared a revised proposal for your consideration.",
+          "text": "As your current maintenance agreement is approaching its expiry date | we have prepared a revised proposal for your consideration.",
           "stress": [
             "maintenance agreement",
             "expiry date",
@@ -1287,7 +1302,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-02",
@@ -1296,7 +1312,7 @@
       "title": "Quarterly results — practice",
       "segments": [
         {
-          "text": "Our quarterly results indicate that demand remains strong, particularly among returning customers.",
+          "text": "Our quarterly results indicate that demand remains strong | particularly among returning customers.",
           "stress": [
             "quarterly results",
             "demand",
@@ -1325,7 +1341,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-03",
@@ -1342,7 +1359,7 @@
           ]
         },
         {
-          "text": "Under the revised process, managers will discuss proposed changes with employees before reaching a decision.",
+          "text": "Under the revised process | managers will discuss proposed changes with employees before reaching a decision.",
           "stress": [
             "revised process",
             "proposed changes",
@@ -1363,7 +1380,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-04",
@@ -1380,7 +1398,7 @@
           ]
         },
         {
-          "text": "Rather than releasing the affected products, we will set them aside and examine the relevant production records.",
+          "text": "Rather than releasing the affected products | we will set them aside and examine the relevant production records.",
           "stress": [
             "rather than",
             "affected products",
@@ -1401,7 +1419,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-05",
@@ -1426,7 +1445,7 @@
           ]
         },
         {
-          "text": "We will address those concerns before measuring whether the changes have improved overall satisfaction.",
+          "text": "We will address those concerns | before measuring whether the changes have improved overall satisfaction.",
           "stress": [
             "address",
             "concerns",
@@ -1439,7 +1458,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-06",
@@ -1464,7 +1484,7 @@
           ]
         },
         {
-          "text": "Once the review is complete, staff will receive individual instructions for signing in securely.",
+          "text": "Once the review is complete | staff will receive individual instructions for signing in securely.",
           "stress": [
             "review is complete",
             "individual instructions",
@@ -1477,7 +1497,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-07",
@@ -1494,7 +1515,7 @@
           ]
         },
         {
-          "text": "In addition to a detailed quotation, each proposal should explain how the supplier intends to meet our delivery and support requirements.",
+          "text": "In addition to a detailed quotation | each proposal should explain how the supplier intends to meet our delivery and support requirements.",
           "stress": [
             "detailed quotation",
             "delivery and support",
@@ -1515,7 +1536,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-08",
@@ -1524,7 +1546,7 @@
       "title": "Conference accommodation — practice",
       "segments": [
         {
-          "text": "To assist delegates attending the conference, we have arranged discounted accommodation at three hotels within walking distance of the venue.",
+          "text": "To assist delegates attending the conference | we have arranged discounted accommodation at three hotels within walking distance of the venue.",
           "stress": [
             "delegates",
             "discounted accommodation",
@@ -1553,7 +1575,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-09",
@@ -1578,7 +1601,7 @@
           ]
         },
         {
-          "text": "Any temporary restrictions will be communicated in advance, together with directions to alternative entrances.",
+          "text": "Any temporary restrictions will be communicated in advance | together with directions to alternative entrances.",
           "stress": [
             "temporary restrictions",
             "communicated in advance",
@@ -1591,7 +1614,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     },
     {
       "id": "sh-b2-lo7-10",
@@ -1608,7 +1632,7 @@
           ]
         },
         {
-          "text": "While the practical tasks were generally well received, feedback indicated that some participants needed clearer explanations before attempting them.",
+          "text": "While the practical tasks were generally well received | feedback indicated that some participants needed clearer explanations before attempting them.",
           "stress": [
             "practical tasks",
             "clearer explanations",
@@ -1629,7 +1653,8 @@
         "author": "Đốm (ChatGPT)",
         "status": "pilot",
         "reviewer": null
-      }
+      },
+      "version": 2
     }
   ]
 }

@@ -1,0 +1,391 @@
+{
+  "id": "b1-money-documents-08",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Money & shopping",
+  "cards": [
+    {
+      "id": "bank-transfer.phr.1",
+      "w": "bank transfer",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈbæŋk ˌtrænsfɜː/",
+      "accent": "BrE",
+      "vi": "chuyển khoản ngân hàng",
+      "def": "a movement of money from one bank account to another",
+      "ex": "We accept payment by bank transfer.",
+      "ex_vi": "Chúng tôi chấp nhận thanh toán bằng chuyển khoản ngân hàng.",
+      "col": [
+        "make a bank transfer",
+        "pay by bank transfer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "payment",
+          "type": "liên quan",
+          "vi": "thanh toán"
+        }
+      ],
+      "forms": [
+        "bank transfers"
+      ]
+    },
+    {
+      "id": "payment-method.phr.1",
+      "w": "payment method",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈpeɪmənt ˌmeθəd/",
+      "accent": "BrE",
+      "vi": "phương thức thanh toán",
+      "def": "the way in which money is paid",
+      "ex": "Select your payment method at checkout.",
+      "ex_vi": "Chọn phương thức thanh toán khi tính tiền.",
+      "col": [
+        "preferred payment method",
+        "change payment method"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "card",
+          "type": "liên quan",
+          "vi": "thẻ"
+        }
+      ],
+      "forms": [
+        "payment methods"
+      ]
+    },
+    {
+      "id": "due-date.phr.1",
+      "w": "due date",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈdjuː deɪt/",
+      "accent": "BrE",
+      "vi": "ngày đến hạn",
+      "def": "the date by which something must be paid or completed",
+      "ex": "The due date is printed at the bottom of the invoice.",
+      "ex_vi": "Ngày đến hạn được in ở cuối hóa đơn.",
+      "col": [
+        "payment due date",
+        "extend the due date"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "deadline",
+          "type": "liên quan",
+          "vi": "hạn chót"
+        }
+      ],
+      "forms": [
+        "due dates"
+      ]
+    },
+    {
+      "id": "late-fee.phr.1",
+      "w": "late fee",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈleɪt fiː/",
+      "accent": "BrE",
+      "vi": "phí trễ hạn",
+      "def": "an additional amount charged for paying or acting late",
+      "ex": "The company waived the late fee after the error was found.",
+      "ex_vi": "Công ty miễn phí trễ hạn sau khi phát hiện lỗi.",
+      "col": [
+        "charge a late fee",
+        "pay a late fee"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "penalty",
+          "type": "liên quan",
+          "vi": "khoản phạt"
+        }
+      ],
+      "forms": [
+        "late fees"
+      ]
+    },
+    {
+      "id": "processing-fee.phr.1",
+      "w": "processing fee",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈprəʊsesɪŋ fiː/",
+      "accent": "BrE",
+      "vi": "phí xử lý",
+      "def": "a charge for handling an application or transaction",
+      "ex": "A small processing fee applies to online refunds.",
+      "ex_vi": "Phí xử lý nhỏ áp dụng cho hoàn tiền trực tuyến.",
+      "col": [
+        "processing fee",
+        "waive the processing fee"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "charge",
+          "type": "liên quan",
+          "vi": "phí"
+        }
+      ],
+      "forms": [
+        "processing fees"
+      ]
+    },
+    {
+      "id": "service-charge.phr.1",
+      "w": "service charge",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈsɜːvɪs tʃɑːdʒ/",
+      "accent": "BrE",
+      "vi": "phí dịch vụ",
+      "def": "an additional amount charged for providing a service",
+      "ex": "The bill includes a ten percent service charge.",
+      "ex_vi": "Hóa đơn gồm phí dịch vụ mười phần trăm.",
+      "col": [
+        "include a service charge",
+        "mandatory service charge"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fee",
+          "type": "liên quan",
+          "vi": "phí"
+        }
+      ],
+      "forms": [
+        "service charges"
+      ]
+    },
+    {
+      "id": "total-amount.phr.1",
+      "w": "total amount",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈtəʊtəl əˌmaʊnt/",
+      "accent": "BrE",
+      "vi": "tổng số tiền",
+      "def": "the complete amount to be paid or counted",
+      "ex": "The total amount includes delivery and tax.",
+      "ex_vi": "Tổng số tiền bao gồm giao hàng và thuế.",
+      "col": [
+        "calculate the total amount",
+        "total amount due"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "subtotal",
+          "type": "liên quan",
+          "vi": "tổng phụ"
+        }
+      ],
+      "forms": [
+        "total amounts"
+      ]
+    },
+    {
+      "id": "amount-due.phr.1",
+      "w": "amount due",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/əˌmaʊnt ˈdjuː/",
+      "accent": "BrE",
+      "vi": "số tiền phải trả",
+      "def": "the sum of money that needs to be paid",
+      "ex": "The amount due is shown on the statement.",
+      "ex_vi": "Số tiền phải trả được ghi trên bảng kê.",
+      "col": [
+        "pay the amount due",
+        "total amount due"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "outstanding balance",
+          "type": "liên quan",
+          "vi": "số dư chưa trả"
+        }
+      ],
+      "forms": [
+        "amounts due"
+      ]
+    },
+    {
+      "id": "proof-of-payment.phr.1",
+      "w": "proof of payment",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˌpruːf əv ˈpeɪmənt/",
+      "accent": "BrE",
+      "vi": "chứng từ thanh toán",
+      "def": "evidence that money has been paid",
+      "ex": "Please attach proof of payment to your email.",
+      "ex_vi": "Vui lòng đính kèm chứng từ thanh toán vào email.",
+      "col": [
+        "provide proof of payment",
+        "attach proof of payment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "receipt",
+          "type": "liên quan",
+          "vi": "biên lai"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cash-register.phr.1",
+      "w": "cash register",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈkæʃ ˌredʒɪstə/",
+      "accent": "BrE",
+      "vi": "máy tính tiền",
+      "def": "a machine that records sales and stores money",
+      "ex": "The cashier opened the cash register.",
+      "ex_vi": "Thu ngân mở máy tính tiền.",
+      "col": [
+        "operate a cash register",
+        "cash register receipt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "checkout",
+          "type": "liên quan",
+          "vi": "quầy tính tiền"
+        }
+      ],
+      "forms": [
+        "cash registers"
+      ]
+    },
+    {
+      "id": "price-tag.phr.1",
+      "w": "price tag",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈpraɪs tæɡ/",
+      "accent": "BrE",
+      "vi": "nhãn giá",
+      "def": "a label showing the cost of an item",
+      "ex": "The price tag on the shelf was incorrect.",
+      "ex_vi": "Nhãn giá trên kệ không đúng.",
+      "col": [
+        "check the price tag",
+        "remove a price tag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "label",
+          "type": "liên quan",
+          "vi": "nhãn"
+        }
+      ],
+      "forms": [
+        "price tags"
+      ]
+    },
+    {
+      "id": "saving.n.1",
+      "w": "saving",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈseɪvɪŋ/",
+      "accent": "BrE",
+      "vi": "khoản tiết kiệm được",
+      "def": "an amount of money not spent because a cost is reduced",
+      "ex": "The new plan offers a saving of twenty pounds per month.",
+      "ex_vi": "Gói mới giúp tiết kiệm hai mươi bảng mỗi tháng.",
+      "col": [
+        "cost saving",
+        "make a saving"
+      ],
+      "fam": "save (v)",
+      "rel": [
+        {
+          "w": "discount",
+          "type": "liên quan",
+          "vi": "giảm giá"
+        }
+      ],
+      "forms": [
+        "savings"
+      ]
+    },
+    {
+      "id": "purchase-price.phr.1",
+      "w": "purchase price",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈpɜːtʃəs praɪs/",
+      "accent": "BrE",
+      "vi": "giá mua",
+      "def": "the amount paid to buy something",
+      "ex": "The purchase price includes installation.",
+      "ex_vi": "Giá mua bao gồm lắp đặt.",
+      "col": [
+        "original purchase price",
+        "total purchase price"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cost",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "purchase prices"
+      ]
+    },
+    {
+      "id": "refund-request.phr.1",
+      "w": "refund request",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈriːfʌnd rɪˌkwest/",
+      "accent": "BrE",
+      "vi": "yêu cầu hoàn tiền",
+      "def": "a request to have money returned after a payment",
+      "ex": "We received your refund request this morning.",
+      "ex_vi": "Chúng tôi nhận yêu cầu hoàn tiền của bạn sáng nay.",
+      "col": [
+        "submit a refund request",
+        "process refund requests"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "refund",
+          "type": "liên quan",
+          "vi": "hoàn tiền"
+        }
+      ],
+      "forms": [
+        "refund requests"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

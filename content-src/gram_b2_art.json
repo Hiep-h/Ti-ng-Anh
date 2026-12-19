@@ -1,6 +1,6 @@
 {
   "id": "b2-art",
-  "version": 1,
+  "version": 2,
   "level": "B2",
   "intro_vi": "A/an giới thiệu một cá thể chưa xác định; the chỉ đối tượng xác định, duy nhất hoặc đã được nhắc; không mạo từ khi nói chung về danh từ số nhiều hoặc không đếm được.",
   "form": [
@@ -87,15 +87,15 @@
     },
     {
       "type": "mcq",
-      "q": "We waited for _____ hour.",
+      "q": "The report pointed to _____ unusually high error rate.",
       "options": [
-        "the many",
+        "a",
         "many",
         "an",
-        "a"
+        "No article"
       ],
       "answer": 2,
-      "explain_vi": "Hour bắt đầu bằng nguyên âm."
+      "explain_vi": "Unusually bắt đầu bằng âm nguyên âm /ʌ/; error rate là danh từ đếm được số ít nên dùng an."
     },
     {
       "type": "mcq",
