@@ -54,7 +54,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - Gồm các mục nhật ký từ 22:55 tới 23:55 bên dưới: contract Sprint 2, học liệu lô 2–9 của Đốm, loader tải lười, `_headers`, sửa tự công nhận đúng, bộ đệm theo `content_revision`, trang luyện TOEIC soạn sẵn.
 - **Không đụng Supabase** (không có migration hay Edge Function mới).
 - Kiểm trước khi gộp: `validate_content.py` 0 lỗi; E2E học liệu, VLE, TOEIC (390px) PASS; `run_qa.py` 38/38; preview Cloudflare đúng cache/tải lười.
-- Kiểm sau khi Cloudflare deploy: xem mục ngay bên trên (nếu có) hoặc báo cáo trong chat.
+- Kiểm trang chính sau khi Cloudflare deploy: BUILD `1797698527`; 8 trang (home, today, vocab, grammar, vle, drill, toeic, progress) mở bình thường; mở Từ vựng tải 0 file bộ từ; bộ lọc hiện A1 10 / A2 12 / B1 35 / B2 32 bộ; TOEIC P2 4 / P3 5 / P4 5 / P5 4 / P6 9 / P7 10 bộ.
 - Chưa kiểm tra: điện thoại thật, 2 tài khoản thật.
 
 ### 19/12/2026 – 23:55 · Bộ đệm học liệu theo revision + luyện TOEIC soạn sẵn tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
