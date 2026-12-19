@@ -81,6 +81,46 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Công sức ước lượng: lớn
 - Rủi ro: chưa thấy mã nguồn gốc trong repo; cần Hiệp/Claude xác định cách build; không sửa tay bản build, không đổi stack nếu không cần.
 
+### DX-08: Dùng gói học liệu tương thích vstep-pack thay vì tạo hệ thống kho song song
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: web có import/export `vstep-pack` v1 (`renderPack`, #pk-up; decks, gram, gens, pool). ZIP Learning Engine v1.1 dùng schema khác, seed chưa duyệt; chạy migration mới ngay có thể tạo kho, tiến độ và quyền truy cập trùng.
+- Cách làm: tạo adapter offline từ seed đã review sang vstep-pack; map Reading/Listening sang gen.parts (text/lines/questions), S/W sang pool theo key đúng task; giữ ID ổn định, version, family, trạng thái và metadata nguồn. Không gọi Gemini lúc import. Reference chỉ để lọc chủ đề, không nhập giả làm đề thật. Test import hai lần không trùng, học liệu cũ không mất. Chỉ cân nhắc bảng DB mới khi có yêu cầu bảo mật đáp án/thi nghiêm túc hoặc quy mô lớn.
+- Lợi ích cho VSTEP/TOEIC: nhập học liệu dùng ngay, không phụ thuộc API và không xây lại.
+- Công sức ước lượng: vừa
+- Rủi ro: pool chỉ nhận string hiện tại, metadata có thể mất; key của pool phải đối chiếu mã nguồn, bản draft không mở cho học viên; client-side practice không bảo mật đáp án như thi chính thức.
+
+### DX-09: Điền đầy kho từ vựng và ngữ pháp có sẵn, chuẩn bị bài một lần
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: GRAM đã có 68 mục A1–C2 (48 mục A1–B2), flashcard + 10 dạng bài từ vựng, SRS đã chạy. Nhưng openGram soạn nội dung khi chưa có doc, genDeck và planAct có thể gọi Gemini trong ngày học khi thiếu từ.
+- Cách làm: ưu tiên A1–B2, tạo sẵn lesson theo chính grammar id của GRAM; mỗi lesson có form/usage/notes_vi/mistakes/exercises. Tạo deck theo TOPICS và level/cat với w,pos,ipa,vi,def,ex,ex_vi,col,fam,rel; kiểm định rồi nhập vstep-pack. Không tự gọi AI nếu kho thiếu, cho chọn ôn hoặc báo thiếu học liệu. Dùng array accepted answers + tự kiểm với câu mở, không coi mọi đáp án khác là sai.
+- Lợi ích cho VSTEP/TOEIC: học mỗi ngày ngay lập tức, bài có giải thích, dùng lại cho hai người học.
+- Công sức ước lượng: vừa
+- Rủi ro: độ khó CEFR và nghĩa IPA phải review; không sao chép nguyên từ điển có bản quyền; không ghi đè SRS cũ.
+
+### DX-10: Lộ trình tự động bằng quy tắc và chế độ Không dùng AI
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: đã có planToday/skillFor chạy bằng code, runPT có test tĩnh, nhưng makePlan gọi AI tạo 4 tuần; coachSend và nút cập nhật lộ trình cần AI; planAct tự tạo deck khi thiếu.
+- Cách làm: thêm planner local dùng mục tiêu, thời gian học, kết quả PT, lịch ôn, GRAM chưa thành thạo và đề đã duyệt theo level/qtype. Kế hoạch 2–5 task/ngày, dành thời gian ôn và kỹ năng yếu khi đủ mẫu, lấy từ pack; thiếu dữ liệu ghi rõ. Cho nút chỉnh phút/ngày và ngày thi, tính lại phần tương lai không xóa ngày đã học. Giữ AI coach tùy chọn, không tự gọi. Bật chế độ tiết kiệm: mọi thao tác mặc định zero runtime AI, AI chỉ khi bấm chấm Nói/Viết hoặc yêu cầu rõ.
+- Lợi ích cho VSTEP/TOEIC: lộ trình linh hoạt, học không bị kẹt khi Gemini 429/503.
+- Công sức ước lượng: vừa
+- Rủi ro: PT chỉ ước tính, không khẳng định CEFR; giữ nháp, plan cũ và từng profile.
+
+### DX-11: Công cụ đọc/nghe ngay trong bài, không dùng LLM
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: mcqRoom đã có transcript/bản dịch sau nộp, điều chỉnh tốc độ, nghe đoạn, đánh dấu đúng/sai; chưa thấy công cụ tra từ ngay trong passage, lưu cụm từ và luyện shadowing có hướng dẫn.
+- Cách làm: thêm popup chọn từ sau nộp hoặc practice, lookup trong deck/từ điển nhỏ đã duyệt, phát âm bằng speechSynthesis có sẵn, lưu vào deck cá nhân; không có từ thì lưu chờ bổ sung offline. Thêm highlight/ghi chú và replay từng đoạn kèm transcript sau nộp; luyện nghe-nhắc lại tự ghi âm và tự đối chiếu, không giả chấm phát âm. Khóa các trợ giúp ở mock mode.
+- Lợi ích cho VSTEP/TOEIC: ít đổi tab trên điện thoại, tích lũy từ khi đọc/nghe.
+- Công sức ước lượng: vừa
+- Rủi ro: Web Speech có thể không hoạt động mọi trình duyệt hoặc cần mạng; giới hạn quyền dữ liệu và bản quyền từ điển.
+
+### DX-12: Giới hạn chi phí API và lưu kết quả chấm tránh gọi lại
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: askGPT/aiApi/geminiDirect và Edge Function ai có fallback nhiều model/retry; chưa thấy hạn mức dùng riêng từng user/ngày hoặc chống submit lặp ở server; xem bài mẫu Writing có request riêng dù bài mẫu dùng chung theo đề.
+- Cách làm: thống kê request theo loại và người dùng, hard cap request/token/size và concurrency ở Edge Function cho key chung, giới hạn retry toàn chuỗi và chống nộp trùng bằng attempt id/rubric/model version; cache an toàn theo nội dung và user, không dùng cache chung cho bài cá nhân. Soạn trước bài mẫu và cụm từ theo prompt ID, chỉ chấm bài cá nhân mới bằng Gemini khi người học chọn; dùng copy–dán fallback sẵn có. S/W tự luyện bằng checklist và ghi âm nếu hết quota, để pending thay vì tạo điểm. Với key riêng, khuyến cáo opt-in và giới hạn trên client chỉ mang tính hỗ trợ; không đồng bộ key lên DB mặc định, không ghi log secrets/audio.
+- Lợi ích cho VSTEP/TOEIC: tránh phí bất ngờ, tận dụng miễn phí, vẫn học khi API lỗi.
+- Công sức ước lượng: vừa
+- Rủi ro: chưa kiểm tra billing/quota thật; cap của web không thay giới hạn billing của nhà cung cấp; dữ liệu bài làm phải tách user, không dùng nhiều tài khoản để cộng quota.
+
 ## Nên làm
 
 _(Trống.)_
