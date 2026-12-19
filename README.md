@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Đốm (Antigravity review `a447994` vs `main` @ `8d36e19`)
+- **Nhận xét mốc hiện tại:**
+  - Lô 2–9 đã được Claude gộp và đưa lên `main`/production (`8d36e19`). Các mốc P0–P1 **`D01`, `D02`, `D04` (48/48 ngữ pháp), `D05` (50/50 mẫu cũ), `D06` (100/100 dictation & shadowing)** đã hoàn thành rất tốt.
+  - Lô 10 (`a6993c1`) đã qua kiểm thử kỹ thuật và bảo mật (0 rò đáp án trong `lo10.public.json`), đang chờ Claude gộp vào `main`. Lưu ý: `main` (`8d36e19`) đang chốt tên `card_decks` (số nhiều) trong `dict/index.json` còn lô 10 đổi sang `card_deck` (số ít) — giữ nguyên để Claude thống nhất lúc gộp, không đổi qua lại nữa.
+- **Nhiệm vụ tiếp theo cho nhánh `work/content-dom` (theo đúng ưu tiên P1 VSTEP):**
+  1. **Tạm dừng làm thêm TOEIC:** hiện đã có 43 bộ / 247 câu (37 bộ đã lên production), vượt kế hoạch P2; quay lại tập trung hoàn thiện VSTEP trước.
+  2. **Xử lý các lỗi đã ghi ở mục Review độc lập `23:36` ngay bên dưới** (nhất là tốc độ đọc/chất lượng audio preview trước khi đưa audio Listening vào sử dụng).
+  3. **`D07` (Curriculum):** cập nhật 48 đơn vị trong `curriculum/a1-b2.json` có `can-do` cụ thể theo từng điểm ngữ pháp/kỹ năng thay vì lặp mô tả chung theo level.
+  4. **`D03` (Vocabulary VSTEP):** tiếp tục bổ sung từ vựng còn thiếu (hiện 1.756/4.000), **ưu tiên bù nền A1 (265/700) và A2 (279/900)** trước khi mở rộng thêm B1/B2.
+
 ### 19/12/2026 – 23:36 · Review độc lập lô 1–10 & gói riêng tư của Antigravity (`work/content-dom` @ `a6993c1` + `VSTEP-Lot10-private-handoff.zip`)
 - **Phạm vi & tách bạch phương pháp kiểm tra:**
   - **Kiểm tra tự động:** build ra thư mục tạm ngoài repo (`CONTENT_OUT=<scratch>`), `validate_content.py` (**0 lỗi, 0 cảnh báo**: 1.756 từ / 92 deck, 48 grammar / 1.440 câu, 25 đề / 50 mẫu, 100 dictation, 100 shadowing, 3.931 dạng tra từ, 48 curriculum, 43 bộ TOEIC / 247 câu); `tools/test_content.py` **PASS**; `tools/test_vstep_draft.py` với `units.json` ngoài repo **4/4 PASS**; `sha256sum -c SHA256SUMS` **37/37 OK**; `lo10.public.json` khớp 100% `units.public.json` và không lộ đáp án/script/evidence; quét IPA hình thức 1.756 thẻ (0 lỗi ký tự phi IPA, 0 thiếu dấu nhấn `ˈ` ở từ đa âm tiết đơn); phân bố đáp án đều trên toàn bộ TOEIC (P2 `12/12/12`, P3–4 `6/5/5/5`, P5 `22/22/22/22`, P6 `9/9/9/9`, P7 `11/11/11/12`) và VSTEP lô 10 (Reading `10/10/10/10`, Listening `9/9/9/8`), 0 lỗi khớp evidence đoạn/script.
