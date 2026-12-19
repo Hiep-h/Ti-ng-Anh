@@ -48,6 +48,17 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:35 · Review lô 10 của Antigravity (`work/content-dom` @ `a6993c1`, đối chiếu `work/backend-claude` @ `e55bba4`)
+- **Phạm vi & kiểm thử độc lập:** 13 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `python3 tools/test_vstep_draft.py` **PASS** (3 ran, 1 skipped do gói private nằm ngoài repo), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Bảo mật & đồng bộ với `work/backend-claude` (`e55bba4`):**
+  - Quét toàn bộ `content-src/vstep/lo10.public.json` (28 unit: 4 Reading, 14 Listening, 6 Speaking, 4 Writing; tất cả `split: practice`, `status: draft`): **0 trường nhạy cảm bị lọt** (`answer`, `explain_vi`, `why_vi`, `evidence`, `script`, `transcript`, `private_payload`, `translation_vi` = 0).
+  - Đã đồng bộ hoàn toàn với `work/backend-claude`: đổi `card_decks` → **`card_deck`** trong `dict/index.json` + validator, bổ sung `META` cho `vocab`/`grammar` trong `manifest.json`, giữ nguyên `version` ở catalog TOEIC.
+- **Xác nhận số liệu sau build:** 1.756 thẻ từ (A1 265 / A2 279 / B1 651 / B2 561; **0** trùng `(word, pos)`, **0** sai IPA), 48/48 ngữ pháp (1.440 câu), 25 đề / 50 mẫu, 100 dictation, 100 shadowing, 3.931 dạng tra từ, 43 bộ TOEIC / 247 câu (phân bố đáp án cân bằng đều cả 6 part: P2 `12/12/12`, P3 `6/5/5/5`, P4 `6/5/5/5`, P5 `22/22/22/22`, P6 `9/9/9/9`, P7 `11/11/11/12`); tổng **200 file (~1,77 MB)**.
+- **2 lưu ý nhỏ (không chặn):**
+  1. `content-src/vstep/README.md` mục 2 nhắc tên trường `audio_path` cho Listening VLE — cần đối chiếu thống nhất với tên trường **`unit.audio_key`** (+ `unit.seg_times`) đã chốt trong `docs/qa/sprint2-contract-final.md` (C07) trên `work/backend-claude` khi Claude nối player.
+  2. Gói private (đáp án/seed + 28 MP3) nằm ngoài repo theo đúng quy tắc bảo mật, nên lượt review trên repo chỉ kiểm chứng được public projection; toàn bộ học liệu và audio mới vẫn cần duyệt mù / nghe duyệt độc lập trước khi chuyển `pilot` → `published`.
+- **Kết luận:** lô 10 **sạch về kỹ thuật và bảo mật, 0 lỗi chặn**, đã khớp contract loader với `work/backend-claude`; sẵn sàng bàn giao Claude gộp lô 8–10 và nối adapter TOEIC/VLE audio.
+
 ### 19/12/2026 · Đốm – học liệu tĩnh lô 10 (nhánh work/content-dom)
 - **Ưu tiên VSTEP:** +28 unit mới (4 Reading/40 MCQ; 14 Listening/35 MCQ theo 8+12+15; 6 Speaking, 2 mỗi Part 1/2/3; 4 Writing, 2 mỗi Task 1/2). 1 chuỗi luyện đủ 4 kỹ năng + 5 đề mở bổ sung, chưa phải mock/session 4 kỹ năng. Tự soạn, draft, B1/B2 ước tính. 4 bài đọc 366–433 từ, evidence đúng đoạn; 10 dàn ý/cụm từ/checklist tự kiểm cho Speaking/Writing. Không sửa 43 unit cũ của Supabase.
 - **Bảo mật & bàn giao:** chỉ commit projection không đáp án/script/evidence/giải thích tại [content-src/vstep](content-src/vstep/README.md), không build VLE vào content/. Gói owner-only VSTEP-Lot10-private-handoff.zip bàn giao riêng cho Hiệp (units đầy đủ/schema v1, SQL seed 28 bản nháp, đáp án riêng, guides, blueprint và SHA256). Exporter `tools/vstep_draft.py` giữ khớp VLE hiện tại, chặn xuất đáp án vào repo, seed additive và idempotent nếu payload trùng; gặp ID/version xung đột thì abort. Chưa chạy SQL/staging/production. Không đưa ZIP vào repo hoặc public assets.
