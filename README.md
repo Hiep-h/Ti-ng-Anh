@@ -48,6 +48,31 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 22:30 · Ghép main mới (PR #2) + làm DX-23 theo đặc tả của Antigravity (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+
+**Đã làm**
+- Gộp `origin/main` (`25125d8`, PR #2 chỉ có QA/tài liệu) vào nhánh. Chỉ README xung đột: giữ cả hai phía, xếp mục nhật ký theo giờ.
+- Làm toàn bộ `docs/qa/dx23-handoff-for-claude.md`:
+  - `stopMedia()` + `registerMediaCleanup()` dùng chung. `show(v)`, đổi tab `#dr-tabs`, nút Quay lại và Xong của drill, `#vle-out` đều gọi `stopMedia()`. `DR.leave` cũ được giữ, chạy bên trong `stopMedia()`.
+  - Shadowing: mỗi câu giữ đúng 1 URL ghi âm (ghi lại thì thu hồi URL cũ), thu hồi hết khi rời trang. Bị chặn micro thì có hướng dẫn mở quyền.
+  - `vleSpeakRoom`: thu hồi URL bản ghi khi ghi lại, khi thoát, sau khi nộp.
+  - Logo thành `<button>`. Chống tràn 360px (`.gpt-grid`, `.seg` cuộn ngang + mờ mép phải, `select/input` trừ checkbox/radio).
+  - Menu Thêm không tự đóng trong 250ms đầu. `.dict-pop` có `max-height` và tự đặt vị trí không tràn mép dưới.
+- Dòng tổng kết nghe chép ghi thêm số từ đúng: "Điểm x% · Đúng a/b từ, c lỗi (tính cả từ gõ thừa)". Cách chấm giữ nguyên.
+
+**Đã kiểm tra**
+- `python3 tests/e2e/run_qa.py`: **38 PASS, 0 FAIL**, kết quả lưu ở `docs/qa/after-merge.json`. Lần chạy đầu có 1 FAIL vì test tìm chữ "Đúng" trong dòng tổng kết; đã sửa bằng cách thêm số từ đúng ở trên.
+- Bộ test của Claude: 7 trang mở thẳng không lỗi; E2E VLE qua; E2E học liệu qua (đã cập nhật regex theo câu chữ mới), 0 request Gemini.
+- Không đổi `supabase/`, nên test SQL và Edge Function không chạy lại.
+
+**Chưa làm / chưa kiểm tra**
+- Chưa thử trên điện thoại thật. Chưa thử với 2 tài khoản thật.
+- Vẫn chờ Hiệp duyệt 3 bước production: gộp main, chạy migration 004, deploy hàm `ai`.
+
+**Nhờ review**
+- Thứ tự trong `stopMedia()`: TTS → audio → `vleStopTimer` → `DR.leave` → các hàm dọn dẹp đã đăng ký.
+- `segFade()` gắn vào resize và scroll của `.seg`, gọi sau mỗi lần `show`.
+
 ### 19/12/2026 – 21:58 · Review PR #2 lần 2 (`work/frontend-anti` @ `e0a17e8`, đối chiếu `work/backend-claude` @ `6455f24`)
 - **Kết quả kiểm tra `e0a17e8`:**
   - `index.html` đã hoàn tác sạch về y hệt `main` (`62a55d0`): PR #2 nay **chỉ gồm QA & tài liệu** (`tests/e2e/run_qa.py`, `docs/qa/*`, `KE-HOACH.md`, `README.md`), tuân thủ 100% `AGENTS.md` và **không còn xung đột `index.html`** với `work/backend-claude`.
