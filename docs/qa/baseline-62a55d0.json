@@ -1,0 +1,297 @@
+{
+  "commit": "62a55d0",
+  "run_at": "2026-12-19T12:27:50.079712+00:00",
+  "elapsed_sec": 42.82,
+  "summary": {
+    "pass": 34,
+    "fail": 4,
+    "findings": 9
+  },
+  "environment": "Playwright Chromium (local static server + Supabase mock; NOT production)",
+  "results": [
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #home",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #today",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #practice",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #vocab",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #grammar",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #tips",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #vle",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #drill",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #bank",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #progress",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #toeic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #coach",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #gpt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-core",
+      "name": "Vocab cài 2 lần không nhân bản",
+      "status": "PASS",
+      "detail": "decks=1, cards=52"
+    },
+    {
+      "group": "A01-core",
+      "name": "Grammar b1-ppps mở bài soạn sẵn (30 câu)",
+      "status": "PASS",
+      "detail": "Kho bài này có 30 câu (trắc nghiệm 8, điền dạng đúng 7, tìm lỗi sai 5, sắp xếp câu 4, viết lại câu 3, dịch sang tiếng anh 3)"
+    },
+    {
+      "group": "A01-core",
+      "name": "Today tạo lộ trình local (makePlanLocal)",
+      "status": "PASS",
+      "detail": "days=20, local=True"
+    },
+    {
+      "group": "A01-core",
+      "name": "Drill dictation chấm bằng code",
+      "status": "PASS",
+      "detail": "Đúng 1/37 từ (3%). Từ gạch dưới là bạn bỏ sót; từ gạch ngang là thừa hoặc nghe nhầm."
+    },
+    {
+      "group": "A01-core",
+      "name": "Tra từ dictPopup (có từ + thiếu từ)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-core",
+      "name": "VLE Reading (chặn thiếu audio, giữ nháp, nộp & review)",
+      "status": "PASS",
+      "detail": "noAudioDisabled=True, draftKept=True, score=2/2"
+    },
+    {
+      "group": "A01-zero-ai",
+      "name": "Toàn bộ luồng core phát sinh 0 request Gemini",
+      "status": "PASS",
+      "detail": "geminiHttp=0, edgeAiCalls=0, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi 429 giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi 503 giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi network giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "Mất mạng khi tải manifest.json không crash trang #drill",
+      "status": "PASS",
+      "detail": "pageErrors=0"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 360px (light)",
+      "status": "FAIL",
+      "detail": "#bank(+26px via button), #gpt(+18px via div.panel)"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 390px (light)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 430px (light)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 360px (dark)",
+      "status": "FAIL",
+      "detail": "#bank(+26px via button), #gpt(+18px via div.panel)"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 390px (dark)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 430px (dark)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-a11y",
+      "name": "Dropdown Thêm hỗ trợ aria-expanded, ArrowDown, Escape trả focus",
+      "status": "FAIL",
+      "detail": "expanded=False, closed=True, focusBack=False"
+    },
+    {
+      "group": "A02-nav",
+      "name": "Không có nút chết trên thanh điều hướng mobile 390px",
+      "status": "FAIL",
+      "detail": "dead=['progress(menu-not-open)']"
+    },
+    {
+      "group": "A02-a11y",
+      "name": "Kiểm tra khả năng focus bàn phím của logo (ghi nhận)",
+      "status": "PASS",
+      "detail": "logoFocusable=False"
+    },
+    {
+      "group": "A02-mic",
+      "name": "VLE Speaking từ chối mic có thông báo hướng dẫn",
+      "status": "PASS",
+      "detail": "Không mở được micro. Cho phép micro trong trình duyệt, hoặc gõ lại phần nói ở ô bên dưới."
+    },
+    {
+      "group": "A02-mic",
+      "name": "Drill Shadowing từ chối mic hiển thị thông báo",
+      "status": "PASS",
+      "detail": "Không mở được micro."
+    },
+    {
+      "group": "A02-audio",
+      "name": "Kiểm tra dừng mic khi đổi tab trong #drill (ghi nhận bug nếu false)",
+      "status": "PASS",
+      "detail": "recordingActive=True, stoppedOnTabSwitch=False"
+    },
+    {
+      "group": "A02-audio",
+      "name": "Kiểm tra dừng TTS khi thoát #drill (ghi nhận bug nếu false)",
+      "status": "PASS",
+      "detail": "cancelsBefore=1, afterBack=1, afterNav=1"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Kiểm tra vị trí popup tra từ gần mép dưới 390x844 (ghi nhận)",
+      "status": "PASS",
+      "detail": "rect={'top': 804, 'bottom': 1243.3125, 'innerHeight': 844}, clippedBottom=True"
+    }
+  ],
+  "findings": [
+    {
+      "id": "QA-01",
+      "severity": "P1",
+      "title": "Dictation drDiff chấm 100% dù thêm từ thừa (xác nhận DX-20)",
+      "detail": "drDiff('I have a book', 'I have a book foo bar baz extra') trả về 100% vì chỉ tính matched/total."
+    },
+    {
+      "id": "QA-02",
+      "severity": "P1",
+      "title": "cntMan() cache lỗi mạng thành manifest rỗng suốt phiên (xác nhận DX-18)",
+      "detail": "Khi fetch content/manifest.json lỗi tạm thời, CNT.man bị gán {banks:{},counts:{}} nên có mạng lại vẫn không tải được học liệu cho tới khi F5."
+    },
+    {
+      "id": "QA-OV-360",
+      "severity": "P1",
+      "title": "Tràn ngang mobile 360px",
+      "detail": "Các trang tràn ngang (cả light & dark): #bank(+26px via button), #gpt(+18px via div.panel)"
+    },
+    {
+      "id": "QA-NAV",
+      "severity": "P1",
+      "title": "Menu Thêm trên mobile không mở hoặc nút không chuyển trang",
+      "detail": "Các mục lỗi khi mở qua #more-t trên 390px: ['progress(menu-not-open)']"
+    },
+    {
+      "id": "QA-03",
+      "severity": "P2",
+      "title": "Logo trang chủ là <div> có data-go, không focus được bằng bàn phím",
+      "detail": "index.html:369 dùng <div class=\"logo\" data-go=\"home\"> thay vì <button> hoặc <a href=\"#home\">."
+    },
+    {
+      "id": "QA-04",
+      "severity": "P1",
+      "title": "Drill Shadowing báo lỗi mic quá ngắn, thiếu hướng dẫn mở quyền",
+      "detail": "index.html:4198 chỉ hiện 'Không mở được micro.', chưa hướng dẫn bật quyền micro trên trình duyệt điện thoại."
+    },
+    {
+      "id": "QA-05",
+      "severity": "P0",
+      "title": "Đang ghi âm ở Shadowing rồi bấm chuyển tab Nghe chép không dừng micro",
+      "detail": "index.html:4165 chuyển DR.tab và gọi renderDrill() nhưng không gọi vleStopTimer(), khiến micro vẫn mở ngầm và VLE.rec bị kẹt."
+    },
+    {
+      "id": "QA-06",
+      "severity": "P1",
+      "title": "Audio/TTS không dừng khi bấm 'Danh sách' hoặc rời trang #drill",
+      "detail": "drBack (index.html:4181) và show() (index.html:809) không gọi speechSynthesis.cancel() và không pause các thẻ <audio> đang phát trong view bị ẩn."
+    },
+    {
+      "id": "QA-07",
+      "severity": "P1",
+      "title": "Popup tra từ (.dict-pop) bị cắt mất ở mép dưới màn hình mobile",
+      "detail": "index.html:4133 gán p.style.top=(y+14)+'px' không giới hạn theo innerHeight; bấm tại y=790 trên màn 844px thì popup kéo xuống bottom=1243px (> 844px)."
+    }
+  ]
+}

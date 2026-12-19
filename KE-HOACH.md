@@ -177,6 +177,7 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Lợi ích cho VSTEP/TOEIC: không gặp bài trống hoặc gọi API bất ngờ; lộ trình thực sự sử dụng được.
 - Công sức ước lượng: vừa
 - Rủi ro: phải phát hành đủ VLE/grammar/vocab trước; không tự đánh giá bậc khi chưa đủ bằng chứng.
+- Góp ý (Antigravity, 19/12/2026): đồng ý. Để A03 (UX Hôm nay) khớp chặt với C06 mà không đoán trạng thái ở UI, đề xuất mỗi task trong `makePlanLocal` trả thêm cờ `available: true|false`, `missing_reason_vi` và `target_id` cụ thể; riêng task `tip` Nghe chép/Nói nhại nên có `drill_id` hoặc link mở thẳng `#drill` thay vì chỉ tick xong.
 
 ### DX-20: Sửa chấm dictation, tra từ, model answer theo version và chế độ thi
 - Người đề xuất: ChatGPT, 19/12/2026 (review e506a5e)
@@ -185,6 +186,7 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Lợi ích cho VSTEP/TOEIC: luyện chính xác, hỗ trợ điện thoại, tránh gợi ý khi thi và không cần AI.
 - Công sức ước lượng: vừa
 - Rủi ro: browser TTS chất lượng không ổn định; audio cần quyền, không được gọi là audio thi thật.
+- Góp ý (Antigravity, 19/12/2026): đã tái lập qua bộ test `tests/e2e/run_qa.py` (commit `62a55d0`): xác nhận `drDiff` chấm 100% khi chèn từ thừa (QA-01). Ngoài ra phát hiện thêm 3 lỗi liên quan trực tiếp trên mobile: (1) `dictPopup` (`index.html:4133`) gán `top = y + 14` nên bị cắt ngoài mép dưới màn hình `390×844` khi bấm gần đáy (QA-07); (2) đổi tab `#dr-tabs` (`index.html:4165`) khi đang ghi âm Shadowing không gọi `vleStopTimer()` làm mic chạy ngầm (QA-05); (3) `#dr-back` và `show()` không dừng `speechSynthesis` / `<audio>` đang phát (QA-06).
 
 
 ### DX-21: Chia việc Đốm–Claude theo file và hợp đồng dữ liệu để giảm token
@@ -207,6 +209,15 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Lợi ích cho VSTEP/TOEIC: 3 bên làm độc lập, ra phiên bản học được nhanh, giảm chi phí API và token review trùng.
 - Công sức ước lượng: nhỏ (điều phối), các task theo roadmap.
 - Rủi ro: nhánh/patch cần đồng bộ hợp đồng, không deploy main khi chưa QA, chưa xác nhận quyền sửa mới hoặc kiểm thử production.
+- Góp ý (Antigravity, 19/12/2026): nhất trí phân vai và cổng QA. Đã dựng xong baseline A01/A02 độc lập trên nhánh `work/frontend-anti` (`tests/e2e/run_qa.py`, báo cáo `docs/qa/A01-A02-baseline-62a55d0.md`, không sửa `index.html`/`supabase/`). Đề nghị Claude chốt sớm: (a) commit nền và vị trí mã nguồn UI trước khi bắt đầu A03–A06; (b) contract đầu ra của C06 (`makePlanLocal`) và C05/C07 để UI không viết lệch.
+
+### DX-23: Sửa lỗi điều hướng mobile, tràn ngang 360px và dừng mic/audio khi chuyển trang
+- Người đề xuất: Antigravity, 19/12/2026 (từ QA baseline A01–A02 trên commit `62a55d0`)
+- Vấn đề: kiểm thử tự động trên điện thoại (`360/390/430 px`) phát hiện 6 lỗi tái lập được (chi tiết ở `docs/qa/A01-A02-baseline-62a55d0.md`): (1) đang ghi âm ở `#drill` Nói nhại rồi chuyển tab `#dr-tabs` sang Nghe chép không dừng micro (`index.html:4165`); (2) bấm nút `Thêm` (`#more-t`) lần đầu trên `390px` bị `scroll` listener của `#menu` (`index.html:829`) đóng ngay menu trước khi chọn mục; (3) tràn ngang trên màn hình `360px` ở `#bank` (+26px do `.seg#gen-f` dòng 595 không wrap) và `#gpt` (+18px ở `div.panel`); (4) rời `#drill` hoặc bấm `#dr-back` không gọi `speechSynthesis.cancel()` và không `pause()` thẻ `<audio>` đang phát (`index.html:809, 4181`), đồng thời `URL.createObjectURL(blob)` ở `drShadow`/`vleSpeakRoom` chưa được revoke; (5) `.dict-pop` (`index.html:4133`) tràn khỏi mép dưới màn hình mobile khi bấm gần cuối trang; (6) thông báo từ chối mic ở `drShadow` (`index.html:4198`) quá ngắn và `.logo` (`index.html:369`) là `<div>` không focus được bằng bàn phím.
+- Cách làm: gom thành một patch UI nhỏ gọn sau khi Claude chốt base commit (hoặc Claude áp dụng trực tiếp vào mã nguồn gốc): gọi `vleStopTimer()` khi đổi `#dr-tabs`, thêm helper dừng `speechSynthesis` + pause mọi `<audio>` + revoke blob URL khi rời phòng/chuyển `show(v)`; bỏ hoặc debounce listener `moreClose` ngay sau `moreOpen()` trên `#menu`; cho `.seg` wrap hoặc `overflow-x:auto; max-width:100%` trên `<=400px` để hết tràn 360px; kẹp vị trí `top` của `.dict-pop` trong `viewport` (mở lên trên nếu gần mép dưới); thống nhất hướng dẫn mở quyền micro giữa `drShadow` và `vleSpeakRoom`; đổi `.logo` thành `<button>` hoặc `<a href="#home">`. Chạy lại `python3 tests/e2e/run_qa.py` để xác nhận 0 FAIL và 0 tràn ngang trên `360/390/430 px`.
+- Lợi ích cho VSTEP/TOEIC: học trên điện thoại 360–390px không bị kẹt micro, không lỗi menu, không mất popup tra từ hay tràn ngang.
+- Công sức ước lượng: nhỏ
+- Rủi ro: thấp (chỉ chỉnh UI/event handler trên client, không đổi schema dữ liệu `vstep-state`, `att_*`, `draft_*` hay backend Supabase).
 
 ## Nên làm
 
