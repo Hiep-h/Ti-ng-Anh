@@ -73,13 +73,20 @@ for p in sorted(SRC.glob("gram_*.json")):
         e.setdefault("id", f"{gid}-{i+1:02d}")
     grammar.append(g); files["grammar"].append(w(f"grammar/{gid}.json", g))
 
+model_registry = read_json(SRC / "practice_model_registry.json")["prompts"]
 models = {}
 files["model"] = []
 for p in sorted(SRC.glob("model_*.json")):
     lot = read_json(p); lotid = p.stem.replace("model_","vle-",1).replace("_","-")
     for k,v in lot.items():
         if k in models: raise ValueError(f"duplicate model prompt {k}; replace old record, do not add second public entry")
-        if v.get("split", "practice") != "practice": raise ValueError("private mock/holdout cannot be emitted")
+        if v.get("split") != "practice": raise ValueError("private mock/holdout cannot be emitted")
+        snap = model_registry.get(k)
+        if not snap or snap["split"] != "practice" or any(v.get(field) != expected for field, expected in snap.items()):
+            raise ValueError(f"model {k}: prompt/version/split mismatch with public registry")
+        fingerprint = hashlib.sha256(json.dumps(snap, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+        if v.get("prompt_fingerprint") != fingerprint:
+            raise ValueError(f"model {k}: prompt fingerprint mismatch")
         merge_prov(v, ["ULIS","BC-W","BC-S","CAM-B1","CAM-B2"])
         models[k] = v
     files["model"].append(w(f"model/{lotid}.json", {"id":lotid,"version":1,"answers":lot}))

@@ -24,7 +24,8 @@ man = load('manifest.json')
 html = open(os.path.join(ROOT, 'index.html')).read()
 gram_ids = set(re.findall(r"\['([a-z][0-9]-[a-z0-9-]+)','", html[html.index('const GRAM={'):html.index('const gramFind')]))
 topics = set(re.findall(r"'([^']+)'", re.search(r"topic:\[(.*?)\]", html).group(1)))
-vle_ids = {'R001','R002','R003','R004'} | {f'{s}{p}-0{i}' for s in 'WS' for p in ('12' if s == 'W' else '123') for i in range(1, 6)}
+with open(os.path.join(ROOT, 'content-src', 'practice_model_registry.json'), encoding='utf-8') as f:
+    model_registry = json.load(f)['prompts']
 
 # manifest: hash và đường dẫn
 paths = set()
@@ -70,6 +71,13 @@ for f in man['banks'].get('vocab', []):
         if key in keys: F(f'{where}: trùng lemma+pos+nghĩa')
         keys.add(key)
         if c.get('lvl') not in LEVELS: F(f'{where}: lvl')
+        if not isinstance(c.get('fam'), str): F(f'{where}: fam phải là chuỗi (có thể rỗng)')
+        if c.get('pos') not in {'n','v','adj','adv','phr','phrase','prep','conj','pron','det','interj'}:
+            F(f'{where}: pos không hợp lệ')
+        if 'forms' in c:
+            forms = c['forms']
+            if not isinstance(forms, list) or any(not isinstance(a, str) or not a.strip() for a in forms) or len(forms) != len(set(forms)):
+                F(f'{where}: forms cần danh sách chuỗi không trùng')
         if not re.fullmatch(r'/[^/\s][^/]*/', c.get('ipa', '')): F(f'{where}: IPA phải nằm giữa / /')
         if re.search(r'[A-Zgr](?=[^/]*/$)', c.get('ipa', '')[1:]) and 'ɡ' not in c['ipa'] and re.search(r'g', c['ipa']): W(f'{where}: IPA dùng chữ g thường thay vì ɡ')
         stem = norm(c['w'])[0][:max(3, len(norm(c['w'])[0]) - 3)]
@@ -137,7 +145,11 @@ for f in man['banks'].get('model', []):
         expected_counts['model_answers'] += sum(bool(v.get(lv)) for lv in ('B1', 'B2'))
         if v.get('split', 'practice') != 'practice': F(f'{pid}: không xuất model mock/holdout')
         where = f'{f["path"]}#{pid}'; chk_prov(v.get('provenance'), where)
-        if pid not in vle_ids: F(f'{where}: không khớp ID đề VLE')
+        snap = model_registry.get(pid)
+        if not snap or snap['split'] != 'practice' or any(v.get(k) != val for k, val in snap.items()):
+            F(f'{where}: prompt/version/split không khớp registry practice')
+        elif v.get('prompt_fingerprint') != hashlib.sha256(json.dumps(snap, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest():
+            F(f'{where}: prompt fingerprint sai')
         for k in ('outline_vi', 'phrases', 'checklist_vi', 'B1', 'B2'):
             if not v.get(k): F(f'{where}: thiếu {k}')
         for lv in ('B1', 'B2'):
@@ -145,8 +157,16 @@ for f in man['banks'].get('model', []):
             mins = {'writing1': 120, 'writing2': 250}.get(f"{v['skill']}{v['part']}")
             if mins and n < mins: F(f'{where}.{lv}: {n} từ < {mins}')
             if mins and n > mins * 1.6: W(f'{where}.{lv}: {n} từ, dài so với yêu cầu')
-        if pid == 'S2-01' and not all(o.lower() in (v['B1'] + v['B2']).lower() for o in ['campus tour', 'team game', 'question-and-answer session']):
-            W(f'{where}: bài Part 2 chưa nhắc đủ 3 lựa chọn')
+        if v['skill'] == 'speaking' and v['part'] == 2:
+            options = v.get('prompt_options', [])
+            if len(options) != 3: F(f'{where}: Part 2 cần 3 lựa chọn')
+            for lv in ('B1','B2'):
+                if not all(o.lower() in v[lv].lower() for o in options):
+                    W(f'{where}.{lv}: bài Part 2 chưa nhắc nguyên văn đủ 3 lựa chọn')
+        if v['skill'] == 'speaking' and v['part'] == 1:
+            for lv in ('B1','B2'):
+                if len(re.findall(r'^\s*[123]\. ', v[lv], re.M)) != 6:
+                    F(f'{where}.{lv}: Part 1 cần 6 câu trả lời đánh số')
 
 # 5. Dictation
 for f in man['banks'].get('dictation', []):
