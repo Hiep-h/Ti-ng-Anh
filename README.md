@@ -88,6 +88,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   - pipeline nhiều lô (DX-18 phần build, đề xuất giao Đốm);
   - lộ trình chỉ xếp bài có sẵn (C06 / DX-19);
   - tra cụm từ trên điện thoại (A04).
+- **Link xem thử** (commit `c8d5da9`): https://work-backend-claude.tu-hoc-tieng-anh.pages.dev. Đã mở thử: tải được, nghe chép trừ điểm từ thừa, học liệu đọc được.
 - **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
 
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
