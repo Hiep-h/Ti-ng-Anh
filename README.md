@@ -72,7 +72,8 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` của Antigravity 38/38.
 
 **Chưa làm / chưa kiểm tra**
-- Chưa thử trên điện thoại thật và trên Cloudflare preview (cần xem `_headers` có áp dụng không).
+- Đã kiểm trên Cloudflare preview: file học liệu trả `Cache-Control: public, max-age=31536000, immutable`, manifest trả `no-cache`; mở Từ vựng tải 0 bộ, mở 1 bài ngữ pháp tải 1 file, tra 1 từ tải 1 bộ; lọc trình độ hiện A1 10 / A2 12 / B1 26 / B2 24 bộ.
+- Chưa thử trên điện thoại thật.
 - Học liệu vẫn ở trạng thái `pilot` (nhãn "Thử nghiệm"), chưa có giáo viên duyệt CEFR/IPA/nghĩa. Nghe/nói vẫn dùng giọng máy trình duyệt.
 - Phần trình bày tự đối chiếu câu mở (A04) và các trường C06 (`available`/`target_id`/`drill`) chưa làm.
 
