@@ -172,7 +172,7 @@ async function vleAssess(userId: string, attemptId: string, audio: { mime?: stri
   if (act === "busy") return json({ error: "busy_grading" }, 409);
   if (act === "quota") return json({ error: "daily_cap", cap: ASSESS_CAP }, 429);
   if (act !== "go") return json({ error: "notfound" }, 404);
-  const fail = async (body: Record<string, unknown>, status: number) => { await rpc("vle_ai_release", { p_user: userId, p_attempt: attemptId, p_hash: hash }); return json(body, status); };
+  const fail = async (body: Record<string, unknown>, status: number) => { await rpc("vle_ai_release", { p_user: userId, p_attempt: attemptId, p_hash: hash, p_rubric: rubric }); return json(body, status); };
   const parts: unknown[] = [{ text: assessPrompt(ctx, !!audioPart) }];
   if (audioPart) parts.push({ inline_data: { mime_type: audioPart.mime, data: audioPart.data } });
   const g = await gemini(key, parts, assessSchema(names, speaking), t0, 0.3, 8192);

@@ -2137,7 +2137,7 @@ function vmode(m){
   const el=$('#v-mode');
   if(m==='list'){el.innerHTML=`<div class="tw"><table class="wl">${curCards.map((c,i)=>`<tr><td><a href="#" data-say="${i}">🔊</a> ${esc(c.w)}<div class="mute" style="font-weight:400">${esc(c.pos||'')} ${esc(c.ipa||'')}</div></td><td>${esc(c.vi)}<div class="mute"><i>${esc(c.ex||'')}</i>${c.ex_vi?` – ${esc(c.ex_vi)}`:''}</div>${c.fam?`<div class="mute">${esc(c.fam)}</div>`:''}${relHTML(c)}</td></tr>`).join('')}</table></div>`;
     el.querySelectorAll('[data-say]').forEach(a=>a.onclick=e=>{e.preventDefault();say(curCards[a.dataset.say].w)});}
-  if(m==='flash')flash(curCards.map((c,i)=>[curDeck.id,i]),el);
+  if(m==='flash')flash(curCards.map(c=>[curDeck.id,c._i]),el);
   if(m==='quiz')vpractice(el,curCards);
 }
 function flash(queue,host,onEnd){
@@ -2145,7 +2145,7 @@ function flash(queue,host,onEnd){
   const card=async(did,idx)=>{if(!cache[did]){const d=await getDoc('deck_'+did);cache[did]=d?d.cards:[];}return cache[did][idx];};
   const showC=async()=>{
     if(i>=queue.length){host.innerHTML=`<p><b>Xong ${queue.length} thẻ!</b> Thẻ chưa nhớ sẽ quay lại sớm hơn.</p>`;renderVocab();renderHome();onEnd&&onEnd();return}
-    const [did,idx]=queue[i],c=await card(did,idx);if(!c){i++;return showC();}let f=false;
+    const [did,idx]=queue[i],c=await card(did,idx);if(!c||c.retired){i++;return showC();}let f=false;
     host.innerHTML=`<p class="mute">${i+1}/${queue.length} · chạm thẻ để lật</p><div class="fc" id="fc"><div class="w">${esc(c.w)}</div><div class="ipa">${esc(c.ipa||'')}</div></div>
     <div class="row" style="margin-top:12px;justify-content:center"><button class="btn ghost sm" id="fc-say">🔊 Nghe</button><button class="btn badb sm hidden" id="fc-no">Chưa nhớ</button><button class="btn okb sm hidden" id="fc-yes">Nhớ rồi</button></div>`;
     $('#fc-say').onclick=()=>say(c.w);
@@ -3230,7 +3230,7 @@ async function pickNewWords(lv,n,exclude){
   const out=[],ex=new Set((exclude||[]).map(x=>x.join(':')));
   for(const d of state.decks.filter(d=>d.lvl===lv).slice().reverse()){
     const doc=await getDoc('deck_'+d.id);if(!doc)continue;const s=state.srs[d.id]||{};
-    doc.cards.forEach((c,i)=>{if(out.length<n&&!s[i]&&!ex.has(d.id+':'+i))out.push([d.id,i]);});
+    doc.cards.forEach((c,i)=>{if(out.length<n&&!c.retired&&!s[i]&&!ex.has(d.id+':'+i))out.push([d.id,i]);});
     if(out.length>=n)break;
   }
   return out;
@@ -3792,7 +3792,7 @@ const VLE_ERR={auth_required:'Bạn cần đăng nhập.',unit_not_available:'B�
   unknown_question:'Câu hỏi không thuộc bài này.',duplicate_question:'Một câu bị gửi hai lần.',empty_response:'Bài viết đang trống.',text_too_long:'Bài quá dài.',bad_audio_key:'File ghi âm không hợp lệ.',
   admin_only:'Chỉ người quản trị dùng được mục này.',bad_transition:'Không chuyển trạng thái kiểu này được (phải đi lần lượt: nháp → phản biện → thử nghiệm → xuất bản).',
   busy:'Gemini đang quá tải, thử lại sau ít phút.',quota:'AI chung đã hết lượt miễn phí hôm nay, thử lại sau.',timeout:'AI chấm quá lâu, thử lại.',too_many:'Bài này đã chấm đủ 5 lần.',notallowed:'AI chung của web chỉ dành cho chủ web.',
-  bad_ai_output:'AI trả kết quả lỗi, thử chấm lại.',daily_cap:'Hôm nay bạn đã dùng hết lượt chấm AI. Bài vẫn được lưu, mai chấm tiếp được.',busy_grading:'Bài này đang được chấm, chờ một chút rồi tải lại trang.',save_failed:'Không lưu được kết quả chấm.'};
+  bad_ai_output:'AI trả kết quả lỗi, thử chấm lại.',daily_cap:'Hôm nay bạn đã dùng hết lượt chấm AI. Bài vẫn được lưu, mai chấm tiếp được.',busy_grading:'Bài này đang được chấm, chờ một chút rồi tải lại trang.',mode_status_mismatch:'Bài này chưa xuất bản nên chỉ mở được ở chế độ làm thử (hoặc ngược lại).',save_failed:'Không lưu được kết quả chấm.'};
 const vleMsg=e=>{const m=String(e&&(e.message||e.error||e)||'');const k=Object.keys(VLE_ERR).find(k=>m.includes(k));return k?VLE_ERR[k]:(m||'Có lỗi, thử lại.');};
 const vleNum=x=>x==null?'—':(+x).toFixed(2).replace('.',',');
 const vleDate=s=>s?new Date(s).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
@@ -4001,7 +4001,7 @@ function vleAssessHTML(as,skill){
 async function vleDue(){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải lỗi cần ôn…');let d;
   try{d=await vleRpc('vle_review_due');}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
-  if(!d.length){box.innerHTML='<div class="panel"><p style="margin:0">Không có lỗi nào đến hạn ôn. Câu sai được hẹn ôn lại sau 1 ngày; làm đúng thì giãn ra 3 rồi 7 ngày, đúng 2 lần liên tiếp là thuộc.</p></div>';return;}
+  if(!d.length){box.innerHTML='<div class="panel"><p style="margin:0">Không có lỗi nào đến hạn ôn. Câu sai được hẹn ôn lại sau 1 ngày; làm đúng đúng hạn (không xem gợi ý) thì giãn ra 3 rồi 7 ngày; đúng đúng hạn 3 lần liên tiếp là thuộc. Làm trước hạn hoặc có gợi ý thì không tính.</p></div>';return;}
   const by={};d.forEach(x=>{(by[x.unit_id+'|'+x.unit_version]=by[x.unit_id+'|'+x.unit_version]||[]).push(x);});
   box.innerHTML=`<p class="mute">${d.length} lỗi đến hạn. Làm lại cả bài để ôn; lần làm lại được tính riêng, không cộng vào điểm lần đầu.</p>`+Object.values(by).map(g=>`<div class="panel"><div class="row" style="justify-content:space-between"><div><b>${esc(vleClip(g[0].title||g[0].unit_id))}</b><div class="mute">${VLE_SK[g[0].skill]} · ${g.length} lỗi</div></div>${g[0].retry_ok?`<button class="btn sm" data-retry="${esc(g[0].unit_id)}" data-v="${g[0].unit_version}">Làm lại bài</button>`:'<span class="mute">Bài đã ngừng dùng</span>'}</div>
     <ul class="vle-due">${g.map(x=>`<li>${x.q?esc(x.q):'<i>Bài tự luận</i>'} <span class="tag">${esc(vleTagName(x.error_tag))}</span> <span class="mute">sai ${x.error_count} lần</span></li>`).join('')}</ul></div>`).join('');
@@ -4121,17 +4121,17 @@ async function installDeck(d){
     const ids=new Set(d.cards.map(c=>c.id));doc.cards.forEach((c,i)=>{if(c.cid&&!ids.has(c.cid)&&!c.retired){c.retired=true;delete S[i];upd++;}});
     if(add||upd||meta.cv!==d.version){await putDoc('deck_'+id,doc);meta.n=doc.cards.filter(c=>!c.retired).length;meta.cv=d.version;save();}return {id,added:add,updated:upd};}
   await putDoc('deck_'+id,{cards:d.cards.filter(c=>!c.retired).map(strip)});
-  state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.filter(c=>!c.retired).length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.length,updated:0};
+  state.decks.unshift({id,lvl:d.lvl,cat:d.cat||'topic',topic:d.topic,n:d.cards.filter(c=>!c.retired).length,t:Date.now(),src:'content',cv:d.version});save();return {id,added:d.cards.filter(c=>!c.retired).length,updated:0};
 }
 async function renderPreDecks(){
   const el=$('#v-pre');if(!el||!CNT)return;const ds=await cntDecks();
   if(!ds.length){el.innerHTML='';return;}
   el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p><div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag(d.provenance)}</h3><p>${d.cards.filter(c=>!c.retired).length} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
   el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{const d=ds.find(x=>x.id===b.dataset.pre);const r=await installDeck(d);renderVocab();openDeck(r.id);});
 }
 /* Bài mẫu Viết/Nói theo ID đề */
-async function cntModel(pid,ver,mode){if(mode==='mock')return null;for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance)&&(!ver||!v.prompt_version||+v.prompt_version===+ver))return v;}return null;}
+async function cntModel(pid,ver,mode){if(mode==='mock')return null;for(const f of await cntList('model')){const v=(f.answers||{})[pid];if(v&&cntOk(v.provenance)&&v.prompt_version&&(!ver||+v.prompt_version===+ver))return v;}return null;}
 function modelHTML(v,full){
   let h=`<details class="vle-ck"><summary>Dàn ý gợi ý</summary><ul>${v.outline_vi.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>
     <details class="vle-ck"><summary>Cụm từ dùng được</summary><p>${v.phrases.map(x=>`<span class="tag" style="margin:2px">${esc(x)}</span>`).join(' ')}</p></details>
@@ -4170,7 +4170,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelect
 
 /* ---------- Nghe chép (dictation) và Nói nhại (shadowing) ---------- */
 var DR={tab:'dict',lv:''};
+let drAudio=null;
 function drSpeak(t,rate){if(window.speechSynthesis){sayEn(t,rate||+($('#dr-rate')&&$('#dr-rate').value)||0.85);}}
+/* Phát đoạn i: dùng file audio đã duyệt nếu bài có (x.audio + x.seg_times), không thì đọc bằng giọng máy */
+function drPlay(x,i,text){const rate=+($('#dr-rate')&&$('#dr-rate').value)||0.85;
+  if(x.audio){try{if(!drAudio||drAudio._src!==x.audio){if(drAudio)drAudio.pause();drAudio=new Audio(x.audio);drAudio._src=x.audio;}
+    const st=x.seg_times&&i!=null?x.seg_times[i]:null;drAudio.playbackRate=Math.max(0.7,rate/0.85);drAudio.currentTime=st?st[0]:0;drAudio.play();
+    if(st){clearTimeout(drAudio._t);drAudio._t=setTimeout(()=>drAudio.pause(),(st[1]-st[0])*1000/drAudio.playbackRate);}return;}catch(e){}}
+  drSpeak(text,rate);}
 /* chỉ mở rộng viết tắt không mơ hồ (it's/that's/there's có thể là is hoặc has nên giữ nguyên) */
 const CONTR={"don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot","won't":"will not","isn't":"is not","aren't":"are not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not","hadn't":"had not","i'm":"i am","you're":"you are","we're":"we are","they're":"they are","i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will","we'll":"we will","let's":"let us","couldn't":"could not","shouldn't":"should not","wouldn't":"would not"};
 function drNorm(s){return String(s).slice(0,600).toLowerCase().replace(/[’‘]/g,"'").replace(/can not/g,'cannot').split(/\s+/).map(w=>w.replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,'')).filter(Boolean).flatMap(w=>(CONTR[w]||w).split(' '));}
@@ -4186,7 +4193,7 @@ function drBest(seg,alts,got){let best=drDiff(seg,got);for(const a of alts||[]){
 async function renderDrill(){
   const box=$('#dr-body');if(!box||!DR)return;box.innerHTML=spin('Đang tải…');
   const tabs=$('#dr-tabs');tabs.innerHTML=[['dict','Nghe chép'],['shadow','Nói nhại']].map(([k,l])=>`<button data-t="${k}" class="${DR.tab===k?'on':''}">${l}</button>`).join('');
-  tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>{DR.tab=b.dataset.t;renderDrill();});
+  tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{DR.leave&&DR.leave();}catch(e){}DR.tab=b.dataset.t;renderDrill();});
   const items=[];for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing'))items.push(...(f.items||[]).filter(x=>cntOk(x.provenance)));
   if(!items.length){box.innerHTML='<p class="mute">Chưa có bài. Học liệu chỉ có trên bản web có tên miền (tu-hoc-tieng-anh.pages.dev).</p>';return;}
   const lvls=[...new Set(items.map(x=>x.level))],done=(state.drill||{});
@@ -4202,9 +4209,10 @@ function drDict(x){
   const box=$('#dr-body');
   box.innerHTML=`<div class="panel">${drHead(x)}${x.segments.map((s,i)=>`<div class="q"><div class="row"><button class="btn ghost sm" data-play="${i}" aria-label="Nghe câu ${i+1}">▶ Câu ${i+1}</button></div><label class="mute" for="dr-in-${i}">Gõ lại câu ${i+1}</label><input id="dr-in-${i}" class="dr-in" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%"><div id="dr-res-${i}" aria-live="polite"></div></div>`).join('')}
     <div class="row" style="margin-top:12px"><button class="btn" id="dr-check">Kiểm tra</button><button class="btn ghost" id="dr-all">▶ Nghe cả bài</button></div><div id="dr-sum"></div></div>`;
-  $('#dr-back').onclick=renderDrill;
-  box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drSpeak(x.segments[+b.dataset.play]));
-  $('#dr-all').onclick=()=>drSpeak(x.segments.join(' '));
+  DR.leave=()=>{try{speechSynthesis.cancel();}catch(e){}if(drAudio)drAudio.pause();};
+  $('#dr-back').onclick=()=>{DR.leave();renderDrill();};
+  box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drPlay(x,+b.dataset.play,x.segments[+b.dataset.play]));
+  $('#dr-all').onclick=()=>drPlay(x,null,x.segments.join(' '));
   $('#dr-check').onclick=()=>{let ok=0,tot=0,err=0;x.segments.forEach((s,i)=>{const got=$('#dr-in-'+i).value;const d=drBest(s,(x.accept||{})[i],got);ok+=d.ok;tot+=d.total;err+=d.err;
       $('#dr-res-'+i).innerHTML=`<p class="dr-text">${d.out.map(([t,w,g])=>t==='ok'?esc(w):t==='miss'?`<span class="dr-miss" title="thiếu">${esc(w)}</span>`:t==='sub'?`<s class="dr-extra" title="bạn gõ">${esc(g)}</s> <span class="dr-miss" title="đúng là">${esc(w)}</span>`:`<s class="dr-extra" title="thừa">${esc(w)}</s>`).join(' ')}</p><p class="mute">Câu đúng: ${esc(s)}</p>`;});
     const pct=Math.max(0,Math.round(100*(1-err/Math.max(1,tot))));state.drill=state.drill||{};const prev=state.drill[x.id];state.drill[x.id]={best:Math.max(pct,prev?prev.best:0),last:pct,t:Date.now()};save();
@@ -4215,13 +4223,13 @@ function drShadow(x){
   const fmt=s=>esc(s.text).split(' ').map(w=>{const bare=w.replace(/[^A-Za-z-]/g,'').toLowerCase();return w==='|'?'<span class="dr-pause" aria-label="ngắt">|</span>':(s.stress||[]).some(t=>t.toLowerCase().split(' ').includes(bare))?`<b>${w}</b>`:w;}).join(' ');
   box.innerHTML=`<div class="panel">${drHead(x)}${x.tip_vi?`<p class="note">${esc(x.tip_vi)}</p>`:''}${x.segments.map((s,i)=>`<div class="q"><p class="dr-text" style="font-size:18px">${fmt(s)}</p><div class="row"><button class="btn ghost sm" data-play="${i}">▶ Nghe</button><button class="btn ghost sm" data-rec="${i}">● Ghi âm</button><span id="dr-pl-${i}"></span></div></div>`).join('')}
     <div class="row" style="margin-top:12px"><button class="btn" id="dr-done">Đã luyện xong</button></div></div>`;
-  const leave=()=>{try{vleStopTimer();}catch(e){}urls.forEach(u=>URL.revokeObjectURL(u));try{speechSynthesis.cancel();}catch(e){}};
+  const leave=()=>{try{vleStopTimer();}catch(e){}urls.forEach(u=>URL.revokeObjectURL(u));urls.length=0;try{speechSynthesis.cancel();}catch(e){}if(drAudio)drAudio.pause();};
   $('#dr-back').onclick=()=>{leave();renderDrill();};DR.leave=leave;
-  box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drSpeak(x.segments[+b.dataset.play].text.replace(/\|/g,',')));
+  box.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>drPlay(x,+b.dataset.play,x.segments[+b.dataset.play].text.replace(/\|/g,',')));
   box.querySelectorAll('[data-rec]').forEach(b=>b.onclick=async()=>{const i=b.dataset.rec;
     if(VLE.rec&&b.textContent.startsWith('■')){const r=VLE.rec;VLE.rec=null;const blob=await r.stop();b.textContent='● Ghi lại';const u=URL.createObjectURL(blob);urls.push(u);recorded++;$('#dr-pl-'+i).innerHTML=`<audio controls src="${u}"></audio>`;return;}
     if(VLE.rec)return;try{VLE.rec=await vleRecStart();b.textContent='■ Dừng';}catch(e){$('#dr-pl-'+i).innerHTML='<span class="mute">Không mở được micro.</span>';}});
-  $('#dr-done').onclick=()=>{if(!recorded){$('#dr-done').insertAdjacentHTML('afterend','<span class="mute" style="margin-left:8px">Ghi âm ít nhất một câu rồi tự nghe lại trước khi đánh dấu.</span>');return;}
+  $('#dr-done').onclick=()=>{if(!recorded){if(!$('#dr-done-w'))$('#dr-done').insertAdjacentHTML('afterend','<span class="mute" id="dr-done-w" style="margin-left:8px">Ghi âm ít nhất một câu rồi tự nghe lại trước khi đánh dấu.</span>');return;}
     state.drill=state.drill||{};state.drill[x.id]={practiced:true,n:((state.drill[x.id]||{}).n||0)+1,t:Date.now()};save();leave();renderDrill();};
 }
 

@@ -58,9 +58,9 @@ begin
       'title', coalesce(un.public_payload->>'title', left(un.public_payload->>'prompt', 90)),
       'n_questions', coalesce(jsonb_array_length(un.public_payload->'questions'), 0),
       'audio_status', un.public_payload->>'audio_status',
-      'attempts', (select count(*) from vle_attempts a where a.user_id = u and a.unit_id = un.id and a.status in ('submitted','graded')),
+      'attempts', (select count(*) from vle_attempts a where a.user_id = u and a.unit_id = un.id and a.status in ('submitted','graded') and a.mode <> 'pilot'),
       'last_score', (select a.estimated_score from vle_attempts a where a.user_id = u and a.unit_id = un.id
-                     and a.status in ('submitted','graded') order by a.submitted_at desc limit 1),
+                     and a.status in ('submitted','graded') and a.mode <> 'pilot' order by a.submitted_at desc limit 1),
       'in_progress', (select a.id from vle_attempts a where a.user_id = u and a.unit_id = un.id and a.unit_version = un.version
                       and a.status = 'in_progress' order by a.started_at desc limit 1)) x
     from vle_units un join vle_families f on f.family_id = un.family_id
@@ -95,8 +95,9 @@ begin
   -- bài chưa xuất bản chỉ làm ở chế độ pilot (không vào sổ ôn, không tính tiến độ); bài đã xuất bản không làm ở chế độ pilot
   if un.status <> 'published' and p_mode <> 'pilot' then raise exception 'mode_status_mismatch'; end if;
   if un.status = 'published' and p_mode = 'pilot' then raise exception 'mode_status_mismatch'; end if;
-  if sp in ('mock','holdout') and p_mode <> 'mock' then raise exception 'mode_split_mismatch'; end if;
-  if sp = 'practice' and p_mode = 'mock' then raise exception 'mode_split_mismatch'; end if;
+  -- pilot không bị ràng buộc split (để làm thử được cả đề mock/holdout trước khi xuất bản); bài đã xuất bản thì theo split
+  if p_mode <> 'pilot' and sp in ('mock','holdout') and p_mode <> 'mock' then raise exception 'mode_split_mismatch'; end if;
+  if p_mode <> 'pilot' and sp = 'practice' and p_mode = 'mock' then raise exception 'mode_split_mismatch'; end if;
   if un.skill = 'listening' and coalesce(un.public_payload->>'audio_status', 'missing') <> 'ready' then
     raise exception 'audio_missing';
   end if;
@@ -277,10 +278,10 @@ begin
     update vle_attempts set status = 'graded', grading_status = gs, estimated_score = est, scoring_version = 'rubric-v1' where id = a.id;
   end if;
   if p_input_hash is not null then
-    update vle_ai_claims set status = 'done', updated_at = now() where attempt_id = a.id and input_hash = p_input_hash;
+    update vle_ai_claims set status = 'done', updated_at = now() where attempt_id = a.id and input_hash = p_input_hash and rubric_version = 'vle-rubric-v1-' || un.skill;
   end if;
-  -- Chấm lại cùng bài không cộng lỗi lần nữa
-  if had_any then return vle_attempt_json(a.id) || jsonb_build_object('criteria', crit, 'feedback', fb, 'rescored', true); end if;
+  -- Chấm lại cùng bài không cộng lỗi lần nữa; chỉ bài practice mới vào sổ ôn (pilot/mock/diagnostic thì không)
+  if had_any or a.mode <> 'practice' then return vle_attempt_json(a.id) || jsonb_build_object('criteria', crit, 'feedback', fb, 'rescored', true); end if;
   -- Gom lỗi tự luận theo nhóm để ôn
   insert into vle_error_reviews (user_id, unit_id, unit_version, question_id, error_tag, error_count, last_attempt_id, due_at, mastery)
   select p_user, a.unit_id, a.unit_version, un.id, un.skill || ':' || c2, count(*), a.id, now() + interval '1 day', 'new'
@@ -358,7 +359,13 @@ declare a vle_attempts; c vle_ai_claims; used int; asm jsonb;
 begin
   select * into a from vle_attempts where id = p_attempt and user_id = p_user for update;
   if not found then return jsonb_build_object('action', 'notfound'); end if;
-  select to_jsonb(s) into asm from vle_assessments s where s.attempt_id = a.id and s.input_hash = p_hash order by created_at desc limit 1;
+  -- Chỉ dùng lại kết quả cùng nội dung + cùng rubric và đã chấm đủ. Lần "chưa đủ dữ liệu" do AI thiếu tiêu chí thì cho chấm lại;
+  -- riêng bài Nói không ghi âm (phát âm/trôi chảy null theo thiết kế, các tiêu chí khác đủ) thì dùng lại.
+  select to_jsonb(s) into asm from vle_assessments s where s.attempt_id = a.id and s.input_hash = p_hash and s.rubric_version = p_rubric
+    and (s.estimated_score is not null or (coalesce((s.feedback->>'has_audio')::boolean, false) = false
+         and not exists (select 1 from jsonb_array_elements(s.criteria) cr where cr->>'name' not in ('pronunciation','fluency') and cr->'score' = 'null'::jsonb)
+         and exists (select 1 from jsonb_array_elements(s.criteria) cr where cr->>'name' = 'pronunciation')))
+    order by created_at desc limit 1;
   if asm is not null then return jsonb_build_object('action', 'cached'); end if;
   select * into c from vle_ai_claims where attempt_id = a.id and input_hash = p_hash and rubric_version = p_rubric;
   if found and c.status = 'pending' and c.updated_at > now() - interval '3 minutes' then return jsonb_build_object('action', 'busy'); end if;
@@ -370,9 +377,11 @@ begin
   on conflict (user_id, day, kind) do update set n = vle_ai_usage.n + 1;
   return jsonb_build_object('action', 'go', 'used', coalesce(used, 0) + 1);
 end $$;
-create or replace function public.vle_ai_release(p_user uuid, p_attempt uuid, p_hash text) returns void
+drop function if exists public.vle_ai_release(uuid,uuid,text);
+create or replace function public.vle_ai_release(p_user uuid, p_attempt uuid, p_hash text, p_rubric text) returns void
 language sql volatile security definer set search_path = public as $$
-  update vle_ai_claims set status = 'failed', updated_at = now() where attempt_id = p_attempt and user_id = p_user and input_hash = p_hash and status = 'pending'
+  update vle_ai_claims set status = 'failed', updated_at = now()
+  where attempt_id = p_attempt and user_id = p_user and input_hash = p_hash and rubric_version = p_rubric and status = 'pending'
 $$;
 -- Hạn mức cho các yêu cầu AI chung (soạn đề, chấm kiểu cũ) dùng key của web
 create or replace function public.vle_ai_quota(p_user uuid, p_kind text, p_cap integer) returns jsonb
@@ -408,7 +417,7 @@ begin
 end $$;
 
 -- ---------- Quyền ----------
-revoke execute on function public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text),
+revoke execute on function public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text,text),
   public.vle_ai_quota(uuid,text,integer), public.vle_admin_pilot(text,boolean), public.vle_admin_pilot_list(),
   public.vle_save_ai_assessment(uuid,uuid,jsonb,text,boolean,text), public.vle_list_units(text,integer,text,boolean),
   public.vle_start_attempt(text,integer,text,text,boolean), public.vle_submit_attempt(uuid,jsonb,integer), public.vle_progress()
@@ -416,7 +425,7 @@ revoke execute on function public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,
 grant execute on function public.vle_is_pilot(), public.vle_admin_pilot(text,boolean), public.vle_admin_pilot_list(),
   public.vle_list_units(text,integer,text,boolean), public.vle_start_attempt(text,integer,text,text,boolean),
   public.vle_submit_attempt(uuid,jsonb,integer), public.vle_progress() to authenticated;
-grant execute on function public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text),
+grant execute on function public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text,text),
   public.vle_ai_quota(uuid,text,integer), public.vle_save_ai_assessment(uuid,uuid,jsonb,text,boolean,text) to service_role;
 
 commit;

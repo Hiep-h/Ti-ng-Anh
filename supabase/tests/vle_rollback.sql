@@ -5,7 +5,7 @@ drop policy if exists vle_audio_owner_select on storage.objects;
 drop policy if exists vle_audio_owner_insert on storage.objects;
 drop policy if exists vle_audio_owner_delete on storage.objects;
 delete from storage.buckets where id = 'vle-audio' and not exists (select 1 from storage.objects where bucket_id = 'vle-audio');
-drop function if exists public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text),
+drop function if exists public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text,text), public.vle_ai_release(uuid,uuid,text),
   public.vle_ai_quota(uuid,text,integer), public.vle_admin_pilot(text,boolean), public.vle_admin_pilot_list(),
   public.vle_save_ai_assessment(uuid,uuid,jsonb,text,boolean,text);
 drop table if exists public.vle_ai_claims, public.vle_ai_usage, public.vle_pilot_users;

@@ -48,6 +48,36 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 21:15 · Sửa lỗi theo review của Antigravity (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
+- **Nguồn:** Antigravity review diff `main...work/backend-claude` (`c8d5da9`, `09c030a`), báo 5 nhóm lỗi. Claude đối chiếu code: **cả 5 nhóm đều đúng**. Góp ý của Antigravity ghi trong KE-HOACH.md ở máy Antigravity, chưa thấy được đẩy lên GitHub.
+- **Đã sửa:**
+  1. **DX-18 – thẻ `retired`:**
+     - Thẻ nhớ truyền chỉ số gốc `c._i` (trước đây dùng chỉ số sau khi lọc, làm lệch SRS); `flash()` bỏ qua thẻ `retired`;
+     - `pickNewWords` lọc thẻ `retired`;
+     - số từ trên thẻ bộ soạn sẵn và khi cài mới không tính thẻ `retired`.
+  2. **DX-15 – cache chấm AI:**
+     - `vle_ai_claim` chỉ dùng lại kết quả khi cùng `input_hash` **và** cùng `rubric_version`, và kết quả đã đủ điểm. Lần "chưa đủ dữ liệu" do AI thiếu tiêu chí thì được chấm lại. Bài Nói không ghi âm (phát âm/trôi chảy null theo thiết kế) thì vẫn dùng lại kết quả cũ.
+     - `vle_ai_release(…, p_rubric)` và lệnh cập nhật claim trong `vle_save_ai_assessment` thêm điều kiện rubric.
+  3. **DX-13/16 – sổ ôn và chữ trên giao diện:**
+     - `vle_save_ai_assessment` chỉ ghi lỗi Viết/Nói vào sổ ôn khi bài ở chế độ practice;
+     - chữ trong `vleDue()` sửa theo luật mới (đúng hạn 3 lần mới thuộc).
+  4. **DX-16 – pilot:**
+     - chế độ pilot không còn bị ràng buộc split, nên làm thử được cả đề mock/holdout trước khi xuất bản;
+     - thêm thông báo tiếng Việt cho `mode_status_mismatch`;
+     - `vle_list_units` không đếm lần làm pilot vào số lần làm và điểm gần nhất.
+  5. **DX-20 – nghe chép, nói nhại:**
+     - chuyển tab Nghe chép/Nói nhại thì dừng micro, giọng đọc, audio và giải phóng URL ghi âm;
+     - cảnh báo "chưa ghi âm" chỉ hiện một lần;
+     - `cntModel` bắt buộc có `prompt_version`, validator kiểm trường này;
+     - nếu bài có file `audio` (+ `seg_times`) thì phát file đó, không có thì dùng giọng máy.
+- **Đã kiểm tra:**
+  - 110 kiểm thử SQL, thêm bài cho: rubric khác không dùng kết quả cũ, lần unassessed được chấm lại, pilot Viết không vào sổ ôn, pilot đề mock, danh sách không đếm lần pilot;
+  - 17 kiểm thử Edge Function;
+  - Playwright đầu-cuối Ngân hàng đề và học liệu, thêm bài thẻ `retired` không vào Thẻ nhớ/từ mới, chuyển tab dừng micro, cảnh báo một lần;
+  - mở thẳng 7 trang không lỗi; validator 0 lỗi.
+- **Chưa kiểm tra / chưa làm:** như mục 20:30. Chưa chạy production; link xem thử vẫn dùng Supabase thật chưa có migration 004.
+- **Cần review:** diff commit này trên nhánh `work/backend-claude`.
+
 ### 19/12/2026 – 20:30 · Sprint 1 phần Claude: C01–C04 + sửa chấm nghe chép (nhánh `work/backend-claude`, CHƯA gộp main, CHƯA chạy production)
 - **Hiệp chốt:**
   - chưa duyệt bảng phân quyền 3 AI, nên AGENTS.md giữ nguyên;

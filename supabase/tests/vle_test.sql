@@ -166,12 +166,16 @@ select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000a', :'w1', '{"
 select pg_temp.ok(:'as3'::jsonb->>'estimated_score' = '6.25' and (:'as3'::jsonb->>'rescored')::boolean, 'unassessed re-score keeps previous valid score');
 select pg_temp.ok((select sum(error_count) from vle_error_reviews where error_tag like 'writing:%') = :werr, 're-score does not add errors again');
 select pg_temp.ok((select count(*) from vle_assessments where attempt_id = :'w1') = 2, 'every assessment kept as history');
-select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-second-0000001', 'r1')->>'action' = 'cached', 'same input → cached, no Gemini call');
+select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-second-0000001', 'vle-rubric-v1-writing')->>'action' = 'go', 'review fix: unassessed (AI thiếu tiêu chí) → được chấm lại, không kẹt cached');
+select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000a', :'w1', '{"criteria":[{"name":"task_fulfillment","score":7},{"name":"organization","score":7},{"name":"vocabulary","score":7},{"name":"grammar","score":7}]}', 'gemini-test', false, 'hash-second-0000001') as as4 \gset
+select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-second-0000001', 'vle-rubric-v1-writing')->>'action' = 'cached', 'same input + same rubric, đủ điểm → cached, no Gemini call');
+select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-second-0000001', 'vle-rubric-v2-writing')->>'action' = 'go', 'review fix: rubric khác → không dùng kết quả cũ');
+select vle_ai_release('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-second-0000001', 'vle-rubric-v2-writing');
 select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-third-00000001', 'r1')->>'action' = 'go', 'new input → go');
 select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-third-00000001', 'r1')->>'action' = 'busy', 'double tap while grading → busy');
-select vle_ai_release('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-third-00000001');
+select vle_ai_release('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-third-00000001', 'r1');
 select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-third-00000001', 'r1')->>'action' = 'go', 'after failure can retry');
-select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-fourth-0000001', 'r1', 2)->>'action' = 'quota', 'daily cap → quota');
+select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000a', :'w1', 'hash-fourth-0000001', 'r1', 3)->>'action' = 'quota', 'daily cap → quota');
 select pg_temp.ok(vle_ai_claim('00000000-0000-0000-0000-00000000000b', :'w1', 'hash-fourth-0000001', 'r1')->>'action' = 'notfound', 'claim checks owner');
 select pg_temp.ok((vle_ai_quota('00000000-0000-0000-0000-00000000000a','general',1)->>'ok')::boolean and not (vle_ai_quota('00000000-0000-0000-0000-00000000000a','general',1)->>'ok')::boolean, 'general AI cap');
 reset role;
@@ -189,6 +193,23 @@ select pg_temp.ok(t_err($$select vle_start_attempt('R001',1,'pilot','idem-b-0010
 select (vle_start_attempt('R003',1,'pilot','idem-b-0011')->>'attempt_id') as pb \gset
 select vle_submit_attempt(:'pb', '[]') as pbr \gset
 select pg_temp.ok((select count(*) from vle_error_reviews) = 0 and jsonb_array_length(vle_progress()->'history') = 0 and not (:'pbr'::jsonb->>'first_unassisted')::boolean, 'pilot attempt not in review queue or progress');
+reset role; set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000ad';
+select vle_admin_set_status('W1-02',1,'reviewed'); select vle_admin_set_status('W1-02',1,'pilot');
+reset role; insert into vle_families values ('test-mock','mock') on conflict do nothing;
+insert into vle_units select 'TM1',1,'test-mock',skill,part,topic,'pilot',public_payload from vle_units where id='R004';
+insert into vle_unit_private select 'TM1',1,private_payload from vle_unit_private where unit_id='R004';
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok(t_err($$select vle_start_attempt('TM1',1,'pilot','idem-b-0012')$$) = 'NO_ERROR', 'review fix: pilot user can trial a mock-split unit before publish');
+select (vle_start_attempt('W1-02',1,'pilot','idem-b-0013')->>'attempt_id') as pw \gset
+select vle_submit_attempt(:'pw', '[{"question_id":"W1-02","response_text":"I very happy to write"}]') as pwr \gset
+reset role; set role service_role;
+select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000b', :'pw', '{"criteria":[{"name":"task_fulfillment","score":5},{"name":"organization","score":5},{"name":"vocabulary","score":5},{"name":"grammar","score":5}],"errors":[{"original":"I very happy","correction":"I am very happy","cat":"grammar"}]}', 'gemini-test', false, 'hash-pilot-0000001') as pws \gset
+reset role;
+select pg_temp.ok((select count(*) from vle_error_reviews where user_id='00000000-0000-0000-0000-00000000000b') = 0, 'review fix: pilot writing errors not added to review queue');
+reset role; insert into vle_units select 'R003',2,family_id,skill,part,topic,'published',public_payload from vle_units where id='R003' and version=1;
+insert into vle_unit_private select 'R003',2,private_payload from vle_unit_private where unit_id='R003' and unit_version=1;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok((select (x->>'attempts')::int = 0 and x->'last_score' = 'null'::jsonb from jsonb_array_elements(vle_list_units()) x where x->>'id' = 'R003'), 'review fix: pilot attempts not counted in list after publish');
 reset role;
 select pg_temp.ok((select count(*) from vle_backup.attempts_20261219) >= 0, 'backup tables exist');
 -- 9. Đề thi thử giữ kín (holdout) không lộ đáp án
@@ -214,7 +235,7 @@ select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-000
   and (select count(*) from vle_responses where user_id='00000000-0000-0000-0000-00000000000a') = 0
   and (select count(*) from vle_assessments where user_id='00000000-0000-0000-0000-00000000000a') = 0
   and (select count(*) from vle_error_reviews where user_id='00000000-0000-0000-0000-00000000000a') = 0, 'A data gone');
-select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-0000-0000-0000-00000000000b') = 2, 'B data kept');
+select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-0000-0000-0000-00000000000b') = 4, 'B data kept');
 delete from auth.users where id='00000000-0000-0000-0000-00000000000b';
 select pg_temp.ok((select count(*) from vle_attempts) = 0, 'deleting account cascades learning data');
 select 'ALL VLE TESTS PASSED' as result;
