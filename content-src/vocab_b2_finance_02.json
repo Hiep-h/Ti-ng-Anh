@@ -1,0 +1,318 @@
+{
+  "id": "b2-finance-02",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "accrue.v.1",
+      "w": "accrue",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/əˈkruː/",
+      "accent": "BrE",
+      "vi": "tích lũy, phát sinh dần",
+      "def": "to increase over time, especially money or benefits",
+      "ex": "Interest will accrue on the unpaid balance.",
+      "ex_vi": "Lãi sẽ phát sinh trên số dư chưa trả.",
+      "col": [
+        "accrue interest",
+        "accrue benefits"
+      ],
+      "fam": "accrual (n)",
+      "rel": [
+        {
+          "w": "accumulate",
+          "type": "liên quan",
+          "vi": "tích lũy"
+        }
+      ],
+      "forms": [
+        "accrues",
+        "accrued",
+        "accruing"
+      ]
+    },
+    {
+      "id": "deduction.n.1",
+      "w": "deduction",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˈdʌkʃən/",
+      "accent": "BrE",
+      "vi": "khoản khấu trừ",
+      "def": "an amount taken away from a total",
+      "ex": "The payslip shows a deduction for tax.",
+      "ex_vi": "Phiếu lương ghi khoản khấu trừ thuế.",
+      "col": [
+        "tax deduction",
+        "salary deduction"
+      ],
+      "fam": "deduct (v)",
+      "rel": [
+        {
+          "w": "withholding",
+          "type": "liên quan",
+          "vi": "khấu lưu"
+        }
+      ],
+      "forms": [
+        "deductions"
+      ]
+    },
+    {
+      "id": "margin.n.1",
+      "w": "margin",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈmɑːdʒɪn/",
+      "accent": "BrE",
+      "vi": "biên lợi nhuận",
+      "def": "the difference between revenue and cost, often expressed as a percentage",
+      "ex": "The company improved its profit margin this quarter.",
+      "ex_vi": "Công ty cải thiện biên lợi nhuận quý này.",
+      "col": [
+        "profit margin",
+        "gross margin"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "profit",
+          "type": "liên quan",
+          "vi": "lợi nhuận"
+        }
+      ],
+      "forms": [
+        "margins"
+      ]
+    },
+    {
+      "id": "turnover.n.1",
+      "w": "turnover",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈtɜːnəʊvə/",
+      "accent": "BrE",
+      "vi": "doanh thu",
+      "def": "the total value of sales made by a business in a given period",
+      "ex": "Annual turnover increased by ten percent.",
+      "ex_vi": "Doanh thu năm tăng mười phần trăm.",
+      "col": [
+        "annual turnover",
+        "total turnover"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "revenue",
+          "type": "liên quan",
+          "vi": "doanh thu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "exempt.adj.1",
+      "w": "exempt",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ɪɡˈzempt/",
+      "accent": "BrE",
+      "vi": "được miễn",
+      "def": "not required to obey a particular rule or payment",
+      "ex": "Some small orders are exempt from this charge.",
+      "ex_vi": "Một số đơn nhỏ được miễn khoản phí này.",
+      "col": [
+        "exempt from tax",
+        "exempt from a fee"
+      ],
+      "fam": "exemption (n)",
+      "rel": [
+        {
+          "w": "waiver",
+          "type": "liên quan",
+          "vi": "sự miễn trừ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "waive.v.1",
+      "w": "waive",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/weɪv/",
+      "accent": "BrE",
+      "vi": "miễn, từ bỏ quyền yêu cầu",
+      "def": "to decide not to demand something that is normally required",
+      "ex": "We agreed to waive the cancellation fee.",
+      "ex_vi": "Chúng tôi đồng ý miễn phí hủy.",
+      "col": [
+        "waive a fee",
+        "waive a requirement"
+      ],
+      "fam": "waiver (n)",
+      "rel": [
+        {
+          "w": "exempt",
+          "type": "liên quan",
+          "vi": "miễn"
+        }
+      ],
+      "forms": [
+        "waives",
+        "waived",
+        "waiving"
+      ]
+    },
+    {
+      "id": "incur.v.1",
+      "w": "incur",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪnˈkɜː/",
+      "accent": "BrE",
+      "vi": "gánh chịu, phát sinh",
+      "def": "to become subject to a cost or loss",
+      "ex": "Late payments may incur additional charges.",
+      "ex_vi": "Thanh toán muộn có thể phát sinh phí bổ sung.",
+      "col": [
+        "incur costs",
+        "incur a penalty"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "expense",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "incurs",
+        "incurred",
+        "incurring"
+      ]
+    },
+    {
+      "id": "exceed.v.1",
+      "w": "exceed",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪkˈsiːd/",
+      "accent": "BrE",
+      "vi": "vượt quá",
+      "def": "to be greater than a particular number or limit",
+      "ex": "The repair cost must not exceed the approved amount.",
+      "ex_vi": "Chi phí sửa chữa không được vượt số tiền đã duyệt.",
+      "col": [
+        "exceed a limit",
+        "exceed expectations"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "limit",
+          "type": "liên quan",
+          "vi": "giới hạn"
+        }
+      ],
+      "forms": [
+        "exceeds",
+        "exceeded",
+        "exceeding"
+      ]
+    },
+    {
+      "id": "disbursement.n.1",
+      "w": "disbursement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪsˈbɜːsmənt/",
+      "accent": "BrE",
+      "vi": "khoản giải ngân",
+      "def": "payment of money from a fund",
+      "ex": "The disbursement was recorded in the ledger.",
+      "ex_vi": "Khoản giải ngân được ghi vào sổ cái.",
+      "col": [
+        "fund disbursement",
+        "disbursement of funds"
+      ],
+      "fam": "disburse (v)",
+      "rel": [
+        {
+          "w": "payment",
+          "type": "liên quan",
+          "vi": "thanh toán"
+        }
+      ],
+      "forms": [
+        "disbursements"
+      ]
+    },
+    {
+      "id": "ledger.n.1",
+      "w": "ledger",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈledʒə/",
+      "accent": "BrE",
+      "vi": "sổ cái kế toán",
+      "def": "a book or digital record containing financial accounts",
+      "ex": "The accountant checked the ledger for errors.",
+      "ex_vi": "Kế toán kiểm tra lỗi trong sổ cái.",
+      "col": [
+        "general ledger",
+        "ledger entry"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "account",
+          "type": "liên quan",
+          "vi": "tài khoản"
+        }
+      ],
+      "forms": [
+        "ledgers"
+      ]
+    },
+    {
+      "id": "reconcile.v.1",
+      "w": "reconcile",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈrekənsaɪl/",
+      "accent": "BrE",
+      "vi": "đối chiếu cho khớp",
+      "def": "to check and make financial records agree",
+      "ex": "We reconcile bank statements every month.",
+      "ex_vi": "Chúng tôi đối chiếu sao kê ngân hàng mỗi tháng.",
+      "col": [
+        "reconcile accounts",
+        "reconcile balances"
+      ],
+      "fam": "reconciliation (n)",
+      "rel": [
+        {
+          "w": "verify",
+          "type": "liên quan",
+          "vi": "xác minh"
+        }
+      ],
+      "forms": [
+        "reconciles",
+        "reconciled",
+        "reconciling"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}
