@@ -17,7 +17,7 @@ def validate_set(s):
     need(type(part) is int and part in (2,3,4,5,6,7), "part must be 2–7")
     need(isinstance(sid,str) and bool(re.fullmatch(r"toeic-p[2-7]-[a-z0-9-]+",sid)) and
          sid.startswith(f"toeic-p{part}-"), "invalid set ID or part")
-    need(type(s.get("version")) is int and s["version"] == 1, "version must be 1")
+    need(type(s.get("version")) is int and s["version"] >= 1, "version must be a positive integer")
     need(s.get("split") == "practice", "only practice may be public")
     need(s.get("level") in ("B1","B2"), "level must be B1 or B2 (estimated)")
     need(nonempty(s.get("title")), "missing title")

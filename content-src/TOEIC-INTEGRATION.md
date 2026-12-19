@@ -10,7 +10,7 @@ python3 tools/validate_content.py
 python3 tools/test_content.py
 ```
 
-- Đọc `content/manifest.json`, giữ nguyên schema v1 và các bank cũ. `banks.toeic` mới là mảng entry gồm path, sha256, bytes, id, part, level, title, count, split. Lọc catalog theo part/level, tải đúng path dưới content/ khi bắt đầu bài. Không tải cả 23 set.
+- Đọc `content/manifest.json`, giữ nguyên schema v1 và các bank cũ. `banks.toeic` mới là mảng entry gồm path, sha256, bytes, id, part, level, title, count, split, version (thêm từ lô 9). Lọc catalog theo part/level, tải đúng path dưới content/ khi bắt đầu bài. Không tải cả kho (37 bộ sau lô 9).
 - Mỗi set có id, version (integer), part, skill, level, title, split=practice, audio_mode (tts hoặc null), sources, items. Item gồm id, q, options, answer (index 0-based), explain_vi, tag; Part 6 có blank (1–4); Part 3/4/6/7 có evidence (mảng source_id, quote nguyên văn). Sources có id, title, turns (speaker, text) cho Listening, hoặc text cho Reading.
 - Không dùng id hoặc đường dẫn từ đầu vào tùy ý; chỉ chọn từ manifest. Dùng content_revision hoặc hash để tránh dùng mẫu cũ sau update. Nếu cache cũ thiếu banks.toeic, hiển thị chưa có kho, không gọi AI sinh đề. Không dùng bank này làm đề VSTEP.
 - Ngân hàng từ điển: `dict/index.json` giữ entries[form] -> danh sách card ID, decks[deckID] -> đường dẫn tương đối, thêm card_decks[cardID] -> deckID. Chỉ fetch các deck cần thiết. Nếu map chưa có (bản cũ), fallback an toàn theo cơ chế hiện tại. Với grammar chỉ fetch `grammar/<id>.json` sau khi kiểm path có trong manifest. Không tải cả ngân hàng trên mobile.
@@ -28,7 +28,7 @@ python3 tools/test_content.py
 
 - Luyện nghe: dùng SpeechSynthesis hiện sẵn trong trình duyệt; không tích hợp API TTS trả phí. Kiểm tra hỗ trợ và en voice; nếu không có audio, cho xem script ở chế độ đọc hỗ trợ, không ghi như kết quả nghe chuẩn. Dừng TTS khi rời bài; tránh tự playback khi resume; transcript hiện sau nộp hoặc tự chọn chế độ hỗ trợ. 
 - Chấm offline `selectedIndex === item.answer`, trả số đúng/tổng, giải thích tiếng Việt, hiển thị evidence tương ứng sau nộp. Không quy đổi 10–990, không khẳng định CEFR qua số đúng. Nếu UI shuffle options phải remap đáp án; Part 2 không shuffle độc lập với audio. 
-- Lưu bài dở, selectedIndex theo ID + version, điểm lần đầu/làm lại, thời gian, lỗi sai theo tag, chế độ TTS/hỗ trợ. Định danh phiên học `toeic:<set-id>:v<version>`, lưu tách VSTEP; Claude chọn adapter tiến độ hiện có thay vì tự thêm schema. Không lưu đáp án vào lịch sử trước khi nộp. Không thêm Gemini call.
+- Lưu bài dở, selectedIndex theo ID + version, điểm lần đầu/làm lại, thời gian, lỗi sai theo tag, chế độ TTS/hỗ trợ. Định danh phiên học `toeic:<set-id>:v<version>`, lưu tách VSTEP; Claude chọn adapter tiến độ hiện có thay vì tự thêm schema. Không lưu đáp án vào lịch sử trước khi nộp. Từ lô 9, sáu set Part 3/4 lô 8 có version 2 do đổi thứ tự phương án, giữ nguyên câu hỏi và đáp án đúng theo nội dung. Nếu version của bài dở khác version mới, giữ bản dở theo snapshot cũ hoặc cho người học bắt đầu lại có thông báo; tuyệt đối không áp dụng selectedIndex cũ vào thứ tự mới. Với catalog cũ thiếu version, lấy version từ set đã tải. Không thêm Gemini call.
 - Part 1 chưa có ảnh hợp lệ; Part 3/4 hiện chưa có graphic-based questions và audio thật; Part 7 có single/double/triple ở quy mô mini. Chưa có bộ mock 200 câu, điểm chuẩn hóa, Speaking & Writing TOEIC. Không gọi kho này là full test.
 
 ## Các bước duyệt trước phát hành

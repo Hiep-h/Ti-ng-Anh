@@ -183,7 +183,7 @@ manifest["counts"].update(toeic_sets=len(toeic), toeic_questions=sum(len(x["item
 # Additive lightweight metadata: clients can filter the catalog before fetching a set.
 for f, item in zip(manifest["banks"]["toeic"], toeic):
     f.update(id=item["id"], part=item["part"], level=item["level"], title=item["title"],
-             count=len(item["items"]), split=item["split"])
+             count=len(item["items"]), split=item["split"], version=item["version"])
 manifest["vocab_by_level"] = dict(sorted(Counter(c["lvl"] for c in cards).items()))
 manifest["content_revision"] = hashlib.sha256(json.dumps(manifest["banks"], sort_keys=True).encode()).hexdigest()
 # Keep v1 keys; revision is additive. Clean stale builder outputs, not unrelated assets.

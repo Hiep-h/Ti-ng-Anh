@@ -240,6 +240,7 @@ for f in man['banks'].get('curriculum', []):
 
 # 9. TOEIC: public practice only; exact source excerpts and catalog consistency.
 toeic_seen, toeic_qids, toeic_prompts = set(), set(), set()
+toeic_positions = {part: [0,0,0,0] for part in (3,4)}
 for f in man['banks'].get('toeic', []):
     d = load(f['path'])
     where = f['path']
@@ -251,15 +252,21 @@ for f in man['banks'].get('toeic', []):
     toeic_seen.add(d['id'])
     expected_counts['toeic_sets'] += 1
     expected_counts['toeic_questions'] += len(d['items'])
-    if f['path'] != f"toeic/{d['id']}.json" or any(f.get(k)!=d[k] for k in ('id','part','level','title','split')) or f.get('count')!=len(d['items']):
+    if f['path'] != f"toeic/{d['id']}.json" or any(f.get(k)!=d[k] for k in ('id','part','level','title','split','version')) or f.get('count')!=len(d['items']):
         F(f'{where}: TOEIC catalog metadata sai')
     for q in d['items']:
+        if d['part'] in toeic_positions: toeic_positions[d['part']][q['answer']] += 1
         if q['id'] in toeic_qids: F(f"{where}: trùng TOEIC question ID {q['id']}")
         toeic_qids.add(q['id'])
         if d['part'] in (2,5):
             prompt = norm_words(q['q'])
             if prompt in toeic_prompts: F(f"{where}: trùng TOEIC prompt {q['id']}")
             toeic_prompts.add(prompt)
+# Each three-question mini set cannot cover four answer slots. Check the whole
+# Part 3/4 bank to avoid systematically omitting one position.
+for part, positions in toeic_positions.items():
+    if sum(positions) >= 12 and (min(positions)==0 or max(positions)*2>sum(positions)):
+        F(f'TOEIC Part {part}: phân bố đáp án thiếu hoặc lệch vị trí {positions}')
 if man.get('counts') != expected_counts:
     F(f'manifest: counts không khớp {expected_counts}')
 if man.get('vocab_by_level', levels) != levels: F('manifest: vocab_by_level không khớp')

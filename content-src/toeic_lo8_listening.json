@@ -268,7 +268,7 @@
     },
     {
       "id": "toeic-p3-b1-delivery-01",
-      "version": 1,
+      "version": 2,
       "part": 3,
       "skill": "listening",
       "level": "B1",
@@ -323,12 +323,12 @@
           "id": "toeic-p3-b1-delivery-01-02",
           "q": "Why does the customer ask for a later delivery?",
           "options": [
-            "The loading area will be occupied until eleven.",
+            "The office opens at one thirty.",
             "The desks need to be repaired.",
             "The driver is on holiday.",
-            "The office opens at one thirty."
+            "The loading area will be occupied until eleven."
           ],
-          "answer": 0,
+          "answer": 3,
           "explain_vi": "Khu xếp dỡ bị chiếm đến 11 giờ.",
           "tag": "reason",
           "evidence": [
@@ -361,7 +361,7 @@
     },
     {
       "id": "toeic-p3-b1-workshop-02",
-      "version": 1,
+      "version": 2,
       "part": 3,
       "skill": "listening",
       "level": "B1",
@@ -398,11 +398,11 @@
           "q": "What problem does Ben mention?",
           "options": [
             "The participants have not registered.",
-            "Room 6 has too few seats.",
+            "The workshop has been cancelled.",
             "The training department is closed.",
-            "The workshop has been cancelled."
+            "Room 6 has too few seats."
           ],
-          "answer": 1,
+          "answer": 3,
           "explain_vi": "Có 25 người nhưng Room 6 chỉ 20 ghế.",
           "tag": "detail",
           "evidence": [
@@ -458,7 +458,7 @@
     },
     {
       "id": "toeic-p3-b2-account-01",
-      "version": 1,
+      "version": 2,
       "part": 3,
       "skill": "listening",
       "level": "B2",
@@ -496,10 +496,10 @@
           "options": [
             "The company received the wrong products.",
             "The payment date was moved earlier.",
-            "The delivery charge is higher than quoted.",
-            "The shipment did not arrive."
+            "The shipment did not arrive.",
+            "The delivery charge is higher than quoted."
           ],
-          "answer": 2,
+          "answer": 3,
           "explain_vi": "Quoted charge thấp hơn hóa đơn 20 bảng.",
           "tag": "detail",
           "evidence": [
@@ -652,7 +652,7 @@
     },
     {
       "id": "toeic-p4-b1-station-01",
-      "version": 1,
+      "version": 2,
       "part": 4,
       "skill": "listening",
       "level": "B1",
@@ -695,12 +695,12 @@
           "id": "toeic-p4-b1-station-01-02",
           "q": "Where will the next train depart from?",
           "options": [
-            "Platform three.",
+            "The information desk.",
             "Platform two.",
             "Westbrook bus station.",
-            "The information desk."
+            "Platform three."
           ],
-          "answer": 0,
+          "answer": 3,
           "explain_vi": "Platform three.",
           "tag": "detail",
           "evidence": [
@@ -733,7 +733,7 @@
     },
     {
       "id": "toeic-p4-b1-shop-02",
-      "version": 1,
+      "version": 2,
       "part": 4,
       "skill": "listening",
       "level": "B1",
@@ -777,11 +777,11 @@
           "q": "How can customers identify discounted items?",
           "options": [
             "By a handwritten note.",
-            "By a yellow price label.",
+            "By a blue sign.",
             "By a free gift.",
-            "By a blue sign."
+            "By a yellow price label."
           ],
-          "answer": 1,
+          "answer": 3,
           "explain_vi": "Nhãn giá vàng.",
           "tag": "detail",
           "evidence": [
@@ -814,7 +814,7 @@
     },
     {
       "id": "toeic-p4-b2-survey-01",
-      "version": 1,
+      "version": 2,
       "part": 4,
       "skill": "listening",
       "level": "B2",
@@ -878,10 +878,10 @@
           "options": [
             "By examining last year's survey alone.",
             "By reviewing the website design.",
-            "By evaluating results in its next survey.",
-            "By interviewing the courier only."
+            "By interviewing the courier only.",
+            "By evaluating results in its next survey."
           ],
-          "answer": 2,
+          "answer": 3,
           "explain_vi": "Next survey để đánh giá tác động.",
           "tag": "detail",
           "evidence": [

@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1552)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1711)
             self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
             self.assertGreaterEqual(m['counts']['dictation'], 100)
             self.assertGreaterEqual(m['counts']['shadowing'], 100)
             self.assertGreaterEqual(m['counts']['grammar_lessons'], 48)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':545,'B2':463}.items():
+            for level, minimum in {'A1':265,'A2':279,'B1':621,'B2':546}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()
@@ -81,16 +81,26 @@ class ContentTests(unittest.TestCase):
                              {q['q'] for q in b2['exercises'] if q['type']=='mcq'})
             # Catalog, stable IDs, and exact practice coverage.
             toeic = [json.loads((out / e['path']).read_text()) for e in m['banks']['toeic']]
-            self.assertEqual(len(toeic), 23)
-            self.assertEqual(Counter({part: sum(len(t['items']) for t in toeic if t['part']==part)
-                                      for part in range(2,8)}),
-                             Counter({2:20,3:12,4:12,5:40,6:20,7:23}))
-            self.assertEqual(m['counts']['toeic_questions'], 127)
-            self.assertEqual(len({q['id'] for t in toeic for q in t['items']}), 127)
+            self.assertGreaterEqual(len(toeic), 37)
+            floor = {2:36,3:15,4:15,5:80,6:36,7:41}
+            for part, minimum in floor.items():
+                qs = [q for t in toeic if t['part']==part for q in t['items']]
+                self.assertGreaterEqual(len(qs), minimum)
+                answer_positions = Counter(q['answer'] for q in qs)
+                self.assertEqual(set(answer_positions), set(range(3 if part==2 else 4)))
+                self.assertLessEqual(max(answer_positions.values()) - min(answer_positions.values()),
+                                     max(2,len(qs)//5))
+            self.assertGreaterEqual(m['counts']['toeic_questions'], 223)
+            self.assertEqual(len({q['id'] for t in toeic for q in t['items']}), m['counts']['toeic_questions'])
+            self.assertTrue(all(e['version']==t['version'] for e,t in zip(m['banks']['toeic'],toeic)))
+            for part in (3,4):
+                self.assertGreaterEqual(sum(t['version']>=2 for t in toeic if t['part']==part),3)
             self.assertTrue(all(t['split']=='practice' for t in toeic))
             all_cards = {c['id']:d['id'] for e in m['banks']['vocab']
                          for d in [json.loads((out/e['path']).read_text())] for c in d['cards']}
             self.assertEqual(json.loads((out/'dict/index.json').read_text())['card_decks'], all_cards)
+            entries = [c for e in m['banks']['vocab'] for c in json.loads((out/e['path']).read_text())['cards']]
+            self.assertEqual(len(entries),len({(c['w'].strip().casefold(),c['pos'].strip().casefold()) for c in entries}))
             original = snapshot()
             run('build_content.py')
             self.assertEqual(original, snapshot(), 'rebuild must be deterministic')
@@ -154,6 +164,24 @@ class ContentTests(unittest.TestCase):
             tamper('toeic',path,lambda d:d['items'][0].update(answer=True),'answer index invalid')
             tamper('toeic',path,lambda d:d['items'][0]['evidence'][0].update(quote='not in the script'),'evidence not found')
             tamper('toeic',path,lambda d:d.update(split='mock'),'only practice may be public')
+            tamper('toeic',path,lambda d:d.update(version=True),'version must be a positive integer')
+            # Recreate Anti's Part 3 skew by moving every D answer to A. All hashes
+            # and individual set schemas remain valid, so the aggregate check must catch it.
+            m = json.loads(manifest.read_text())
+            for entry in m['banks']['toeic']:
+                if entry['part']!=3: continue
+                p = out/entry['path']
+                d = json.loads(p.read_text())
+                for q in d['items']:
+                    if q['answer']==3:
+                        q['options'][0],q['options'][3]=q['options'][3],q['options'][0]
+                        q['answer']=0
+                p.write_text(json.dumps(d,ensure_ascii=False))
+                entry.update(bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+            m['content_revision'] = hashlib.sha256(json.dumps(m['banks'],sort_keys=True).encode()).hexdigest()
+            manifest.write_text(json.dumps(m))
+            self.assertIn('TOEIC Part 3: phân bố',run('validate_content.py',False))
+            run('build_content.py')
             tamper('dictionary','dict/index.json',lambda d:d['card_decks'].clear(),'card_decks')
             tamper('model','model/vle-lo3.json',lambda d:d['answers']['S2-02'].update(prompt_version=True),'số nguyên')
             deck.unlink()
