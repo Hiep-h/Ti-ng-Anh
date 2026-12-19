@@ -3,6 +3,7 @@
 Chạy: python3 tools/validate_content.py   → in lỗi (FAIL) và cảnh báo (WARN); thoát mã 1 nếu có lỗi.
 Chỉ kiểm cấu trúc, tính nhất quán, đáp án và nguồn gốc; KHÔNG thay thế việc người duyệt đọc lại nội dung."""
 import json, hashlib, os, re, sys, unicodedata
+from toeic_content import validate_set
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); C = os.environ.get('CONTENT_OUT', os.path.join(ROOT, 'content'))
 fails, warns = [], []
 def F(m): fails.append(m)
@@ -34,7 +35,7 @@ with open(os.path.join(ROOT, 'content-src', 'practice_model_registry.json'), enc
 # manifest: hash và đường dẫn
 paths = set()
 expected_counts = dict(vocab_cards=0, grammar_lessons=0, grammar_exercises=0, model_prompts=0,
-    model_answers=0, dictation=0, shadowing=0, dictionary_forms=0, curriculum_units=0)
+    model_answers=0, dictation=0, shadowing=0, dictionary_forms=0, curriculum_units=0, toeic_sets=0, toeic_questions=0)
 for bank, lst in man['banks'].items():
     for f in lst:
         rel = f['path']
@@ -54,7 +55,7 @@ if fails:
 if man.get('content_revision') and man['content_revision'] != hashlib.sha256(json.dumps(man['banks'], sort_keys=True).encode()).hexdigest():
     F('manifest: content_revision sai')
 card_ids = {}
-card_deck_exp = {}
+card_decks = {}
 keys, deck_ids, gram_seen, ids, model_seen, drill_seen = set(), set(), set(), set(), set(), set()
 levels = {}
 # 1. Vocabulary
@@ -75,7 +76,7 @@ for f in man['banks'].get('vocab', []):
             if not c.get(k): F(f'{where}: thiếu {k}')
         if cid in card_ids: F(f'{where}: trùng id với {card_ids[cid]}')
         card_ids[cid] = f['path']
-        card_deck_exp[cid] = d.get('id')
+        card_decks[cid] = d['id']
         levels[c['lvl']] = levels.get(c['lvl'], 0) + 1
         key = (c['w'].lower(), c['pos'], c['def'].lower())
         if key in keys: F(f'{where}: trùng lemma+pos+nghĩa')
@@ -160,7 +161,7 @@ for f in man['banks'].get('model', []):
         expected_counts['model_answers'] += sum(bool(v.get(lv)) for lv in ('B1', 'B2'))
         if v.get('split', 'practice') != 'practice': F(f'{pid}: không xuất model mock/holdout')
         where = f'{f["path"]}#{pid}'; chk_prov(v.get('provenance'), where)
-        if not isinstance(v.get('prompt_version'), int): F(f'{where}: thiếu prompt_version')
+        if type(v.get("prompt_version")) is not int: F(f"{where}: prompt_version phải là số nguyên")
         snap = model_registry.get(pid)
         if not snap or snap['split'] != 'practice' or any(v.get(k) != val for k, val in snap.items()):
             F(f'{where}: prompt/version/split không khớp registry practice')
@@ -224,7 +225,8 @@ for f in man['banks'].get('dictionary', []):
     d = load(f['path'])
     expected_counts['dictionary_forms'] += len(d['entries'])
     if set(d.get('decks', {})) != deck_ids: F('dictionary: danh sách deck chưa khớp')
-    if d.get('card_deck') != card_deck_exp: F('dictionary: card_deck chưa khớp thẻ ↔ deck')
+    if d.get('card_decks') != card_decks: F('dictionary: card_decks không khớp mục từ/deck')
+    if any(d['decks'].get(deck) != f'vocab/{deck}.json' for deck in deck_ids): F('dictionary: đường dẫn deck sai')
     covered = set()
     for form, ids in d['entries'].items():
         covered.update(ids)
@@ -243,6 +245,35 @@ for f in man['banks'].get('curriculum', []):
         for p in u['prerequisites']:
             if p not in ids or ids.index(p) >= ids.index(u['id']): F(f'{f["path"]}#{u["id"]}: tiên quyết sai {p}')
 
+# 9. TOEIC: public practice only; exact source excerpts and catalog consistency.
+toeic_seen, toeic_qids, toeic_prompts = set(), set(), set()
+toeic_positions = {part: [0,0,0,0] for part in (3,4)}
+for f in man['banks'].get('toeic', []):
+    d = load(f['path'])
+    where = f['path']
+    errors = validate_set(d)
+    for err in errors: F(f'{where}: {err}')
+    if errors: continue
+    chk_prov(d.get('provenance'), where)
+    if d['id'] in toeic_seen: F(f'{where}: trùng TOEIC set')
+    toeic_seen.add(d['id'])
+    expected_counts['toeic_sets'] += 1
+    expected_counts['toeic_questions'] += len(d['items'])
+    if f['path'] != f"toeic/{d['id']}.json" or any(f.get(k)!=d[k] for k in ('id','part','level','title','split','version')) or f.get('count')!=len(d['items']):
+        F(f'{where}: TOEIC catalog metadata sai')
+    for q in d['items']:
+        if d['part'] in toeic_positions: toeic_positions[d['part']][q['answer']] += 1
+        if q['id'] in toeic_qids: F(f"{where}: trùng TOEIC question ID {q['id']}")
+        toeic_qids.add(q['id'])
+        if d['part'] in (2,5):
+            prompt = norm_words(q['q'])
+            if prompt in toeic_prompts: F(f"{where}: trùng TOEIC prompt {q['id']}")
+            toeic_prompts.add(prompt)
+# Each three-question mini set cannot cover four answer slots. Check the whole
+# Part 3/4 bank to avoid systematically omitting one position.
+for part, positions in toeic_positions.items():
+    if sum(positions) >= 12 and (min(positions)==0 or max(positions)*2>sum(positions)):
+        F(f'TOEIC Part {part}: phân bố đáp án thiếu hoặc lệch vị trí {positions}')
 if man.get('counts') != expected_counts:
     F(f'manifest: counts không khớp {expected_counts}')
 if man.get('vocab_by_level', levels) != levels: F('manifest: vocab_by_level không khớp')

@@ -1,0 +1,421 @@
+{
+  "id": "b2-commercial-verbs-09",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "commence.v.1",
+      "w": "commence",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kəˈmens/",
+      "accent": "BrE",
+      "vi": "bắt đầu",
+      "def": "to begin, especially formally",
+      "ex": "Construction will commence in May.",
+      "ex_vi": "Việc xây dựng sẽ bắt đầu vào tháng Năm.",
+      "col": [
+        "commence work",
+        "commence operations"
+      ],
+      "fam": "commencement (n)",
+      "rel": [
+        {
+          "w": "begin",
+          "type": "liên quan",
+          "vi": "bắt đầu"
+        }
+      ],
+      "forms": [
+        "commences",
+        "commenced",
+        "commencing"
+      ]
+    },
+    {
+      "id": "comply.v.1",
+      "w": "comply",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kəmˈplaɪ/",
+      "accent": "BrE",
+      "vi": "tuân thủ",
+      "def": "to act according to a rule or request",
+      "ex": "All contractors must comply with the new rules.",
+      "ex_vi": "Mọi nhà thầu phải tuân thủ quy định mới.",
+      "col": [
+        "comply with regulations",
+        "comply fully"
+      ],
+      "fam": "compliance (n), compliant (adj)",
+      "rel": [
+        {
+          "w": "observe",
+          "type": "liên quan",
+          "vi": "tuân theo"
+        }
+      ],
+      "forms": [
+        "complies",
+        "complied",
+        "complying"
+      ]
+    },
+    {
+      "id": "disclose.v.1",
+      "w": "disclose",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪsˈkləʊz/",
+      "accent": "BrE",
+      "vi": "tiết lộ, công bố",
+      "def": "to make information known",
+      "ex": "Do not disclose customer details without permission.",
+      "ex_vi": "Không tiết lộ thông tin khách hàng nếu chưa được phép.",
+      "col": [
+        "disclose information",
+        "disclose a conflict of interest"
+      ],
+      "fam": "disclosure (n)",
+      "rel": [
+        {
+          "w": "reveal",
+          "type": "liên quan",
+          "vi": "tiết lộ"
+        }
+      ],
+      "forms": [
+        "discloses",
+        "disclosed",
+        "disclosing"
+      ]
+    },
+    {
+      "id": "deduct.v.1",
+      "w": "deduct",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪˈdʌkt/",
+      "accent": "BrE",
+      "vi": "khấu trừ",
+      "def": "to subtract an amount from a total",
+      "ex": "We deduct the deposit from the final bill.",
+      "ex_vi": "Chúng tôi trừ tiền đặt cọc khỏi hóa đơn cuối.",
+      "col": [
+        "deduct tax",
+        "deduct an amount"
+      ],
+      "fam": "deduction (n), deductible (adj)",
+      "rel": [
+        {
+          "w": "subtract",
+          "type": "liên quan",
+          "vi": "trừ"
+        }
+      ],
+      "forms": [
+        "deducts",
+        "deducted",
+        "deducting"
+      ]
+    },
+    {
+      "id": "defer.v.1",
+      "w": "defer",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/dɪˈfɜː/",
+      "accent": "BrE",
+      "vi": "hoãn lại",
+      "def": "to arrange for something to happen later",
+      "ex": "The committee decided to defer the decision.",
+      "ex_vi": "Ủy ban quyết định hoãn quyết định đó.",
+      "col": [
+        "defer a payment",
+        "defer a decision"
+      ],
+      "fam": "deferral (n)",
+      "rel": [
+        {
+          "w": "postpone",
+          "type": "liên quan",
+          "vi": "hoãn"
+        }
+      ],
+      "forms": [
+        "defers",
+        "deferred",
+        "deferring"
+      ]
+    },
+    {
+      "id": "diversify.v.1",
+      "w": "diversify",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/daɪˈvɜːsɪfaɪ/",
+      "accent": "BrE",
+      "vi": "đa dạng hóa",
+      "def": "to increase the variety of activities or products",
+      "ex": "The firm plans to diversify its product range.",
+      "ex_vi": "Công ty dự định đa dạng hóa dòng sản phẩm.",
+      "col": [
+        "diversify revenue",
+        "diversify investments"
+      ],
+      "fam": "diversification (n), diverse (adj)",
+      "rel": [
+        {
+          "w": "expand",
+          "type": "liên quan",
+          "vi": "mở rộng"
+        }
+      ],
+      "forms": [
+        "diversifies",
+        "diversified",
+        "diversifying"
+      ]
+    },
+    {
+      "id": "discontinue.v.1",
+      "w": "discontinue",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌdɪskənˈtɪnjuː/",
+      "accent": "BrE",
+      "vi": "ngừng cung cấp",
+      "def": "to stop producing or providing something",
+      "ex": "We will discontinue this model in July.",
+      "ex_vi": "Chúng tôi sẽ ngừng cung cấp mẫu này vào tháng Bảy.",
+      "col": [
+        "discontinue a service",
+        "discontinue production"
+      ],
+      "fam": "discontinuation (n)",
+      "rel": [
+        {
+          "w": "cease",
+          "type": "liên quan",
+          "vi": "chấm dứt"
+        }
+      ],
+      "forms": [
+        "discontinues",
+        "discontinued",
+        "discontinuing"
+      ]
+    },
+    {
+      "id": "expedite.v.1",
+      "w": "expedite",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈekspədaɪt/",
+      "accent": "BrE",
+      "vi": "đẩy nhanh",
+      "def": "to make a process happen sooner",
+      "ex": "Please expedite the repair if possible.",
+      "ex_vi": "Vui lòng đẩy nhanh việc sửa chữa nếu có thể.",
+      "col": [
+        "expedite delivery",
+        "expedite a request"
+      ],
+      "fam": "expedited (adj)",
+      "rel": [
+        {
+          "w": "accelerate",
+          "type": "liên quan",
+          "vi": "tăng tốc"
+        }
+      ],
+      "forms": [
+        "expedites",
+        "expedited",
+        "expediting"
+      ]
+    },
+    {
+      "id": "reimburse.v.1",
+      "w": "reimburse",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌriːɪmˈbɜːs/",
+      "accent": "BrE",
+      "vi": "hoàn trả chi phí",
+      "def": "to repay money someone has spent",
+      "ex": "The company will reimburse approved travel expenses.",
+      "ex_vi": "Công ty sẽ hoàn trả chi phí đi lại đã được duyệt.",
+      "col": [
+        "reimburse employees",
+        "reimburse expenses"
+      ],
+      "fam": "reimbursement (n)",
+      "rel": [
+        {
+          "w": "refund",
+          "type": "liên quan",
+          "vi": "hoàn tiền"
+        }
+      ],
+      "forms": [
+        "reimburses",
+        "reimbursed",
+        "reimbursing"
+      ]
+    },
+    {
+      "id": "revoke.v.1",
+      "w": "revoke",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/rɪˈvəʊk/",
+      "accent": "BrE",
+      "vi": "thu hồi",
+      "def": "to officially cancel permission or a decision",
+      "ex": "Management may revoke access to restricted files.",
+      "ex_vi": "Ban quản lý có thể thu hồi quyền vào tệp hạn chế.",
+      "col": [
+        "revoke permission",
+        "revoke a licence"
+      ],
+      "fam": "revocation (n)",
+      "rel": [
+        {
+          "w": "withdraw",
+          "type": "liên quan",
+          "vi": "rút lại"
+        }
+      ],
+      "forms": [
+        "revokes",
+        "revoked",
+        "revoking"
+      ]
+    },
+    {
+      "id": "solicit.v.1",
+      "w": "solicit",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/səˈlɪsɪt/",
+      "accent": "BrE",
+      "vi": "chủ động xin, kêu gọi",
+      "def": "to ask for something formally",
+      "ex": "We solicit feedback from all new clients.",
+      "ex_vi": "Chúng tôi chủ động xin phản hồi từ khách mới.",
+      "col": [
+        "solicit feedback",
+        "solicit proposals"
+      ],
+      "fam": "solicitation (n)",
+      "rel": [
+        {
+          "w": "request",
+          "type": "liên quan",
+          "vi": "yêu cầu"
+        }
+      ],
+      "forms": [
+        "solicits",
+        "solicited",
+        "soliciting"
+      ]
+    },
+    {
+      "id": "substitute.v.1",
+      "w": "substitute",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈsʌbstɪtjuːt/",
+      "accent": "BrE",
+      "vi": "thay thế",
+      "def": "to use one thing instead of another",
+      "ex": "May we substitute cotton for wool?",
+      "ex_vi": "Chúng tôi có thể dùng bông thay len không?",
+      "col": [
+        "substitute one material for another",
+        "substitute an ingredient"
+      ],
+      "fam": "substitution (n), substitute (n)",
+      "rel": [
+        {
+          "w": "replace",
+          "type": "liên quan",
+          "vi": "thay thế"
+        }
+      ],
+      "forms": [
+        "substitutes",
+        "substituted",
+        "substituting"
+      ]
+    },
+    {
+      "id": "withhold.v.1",
+      "w": "withhold",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/wɪðˈhəʊld/",
+      "accent": "BrE",
+      "vi": "giữ lại, không cung cấp",
+      "def": "to keep something back deliberately",
+      "ex": "The firm may withhold payment until inspection is complete.",
+      "ex_vi": "Công ty có thể giữ lại tiền đến khi kiểm tra xong.",
+      "col": [
+        "withhold payment",
+        "withhold information"
+      ],
+      "fam": "withholding (n)",
+      "rel": [
+        {
+          "w": "retain",
+          "type": "liên quan",
+          "vi": "giữ lại"
+        }
+      ],
+      "forms": [
+        "withholds",
+        "withheld",
+        "withholding"
+      ]
+    },
+    {
+      "id": "convene.v.1",
+      "w": "convene",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/kənˈviːn/",
+      "accent": "BrE",
+      "vi": "triệu tập, tổ chức họp",
+      "def": "to arrange for people to meet formally",
+      "ex": "The directors will convene a meeting tomorrow.",
+      "ex_vi": "Các giám đốc sẽ triệu tập cuộc họp ngày mai.",
+      "col": [
+        "convene a meeting",
+        "convene a committee"
+      ],
+      "fam": "convention (n)",
+      "rel": [
+        {
+          "w": "assemble",
+          "type": "liên quan",
+          "vi": "tập hợp"
+        }
+      ],
+      "forms": [
+        "convenes",
+        "convened",
+        "convening"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

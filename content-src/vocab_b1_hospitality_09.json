@@ -1,0 +1,395 @@
+{
+  "id": "b1-hospitality-09",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Travel & tourism",
+  "cards": [
+    {
+      "id": "reservation-desk.n.1",
+      "w": "reservation desk",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌrezəˈveɪʃn desk/",
+      "accent": "BrE",
+      "vi": "quầy đặt chỗ",
+      "def": "a desk where guests can arrange bookings",
+      "ex": "The reservation desk closes at nine.",
+      "ex_vi": "Quầy đặt chỗ đóng cửa lúc chín giờ.",
+      "col": [
+        "contact the reservation desk",
+        "at the reservation desk"
+      ],
+      "fam": "reserve (v), reservation (n)",
+      "rel": [
+        {
+          "w": "booking",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "reservation desks"
+      ]
+    },
+    {
+      "id": "buffet.n.1",
+      "w": "buffet",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈbʊfeɪ/",
+      "accent": "BrE",
+      "vi": "tiệc tự chọn",
+      "def": "a meal in which guests serve themselves",
+      "ex": "Breakfast is served as a buffet.",
+      "ex_vi": "Bữa sáng được phục vụ theo kiểu tiệc tự chọn.",
+      "col": [
+        "breakfast buffet",
+        "buffet lunch"
+      ],
+      "fam": "buffet (n)",
+      "rel": [
+        {
+          "w": "catering",
+          "type": "liên quan",
+          "vi": "dịch vụ ăn uống"
+        }
+      ],
+      "forms": [
+        "buffets"
+      ]
+    },
+    {
+      "id": "receptionist.n.1",
+      "w": "receptionist",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈsepʃənɪst/",
+      "accent": "BrE",
+      "vi": "nhân viên lễ tân",
+      "def": "a person who welcomes visitors and answers enquiries",
+      "ex": "The receptionist offered to call a taxi.",
+      "ex_vi": "Nhân viên lễ tân đề nghị gọi taxi.",
+      "col": [
+        "hotel receptionist",
+        "ask the receptionist"
+      ],
+      "fam": "reception (n)",
+      "rel": [
+        {
+          "w": "front desk",
+          "type": "liên quan",
+          "vi": "quầy lễ tân"
+        }
+      ],
+      "forms": [
+        "receptionists"
+      ]
+    },
+    {
+      "id": "luggage-rack.n.1",
+      "w": "luggage rack",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈlʌɡɪdʒ ræk/",
+      "accent": "BrE",
+      "vi": "giá để hành lý",
+      "def": "a shelf for bags in a vehicle or room",
+      "ex": "Place small bags on the luggage rack.",
+      "ex_vi": "Đặt túi nhỏ lên giá hành lý.",
+      "col": [
+        "overhead luggage rack",
+        "use the luggage rack"
+      ],
+      "fam": "luggage (n), rack (n)",
+      "rel": [
+        {
+          "w": "suitcase",
+          "type": "liên quan",
+          "vi": "va li"
+        }
+      ],
+      "forms": [
+        "luggage racks"
+      ]
+    },
+    {
+      "id": "boarding-time.n.1",
+      "w": "boarding time",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈbɔːdɪŋ taɪm/",
+      "accent": "BrE",
+      "vi": "giờ lên phương tiện",
+      "def": "the time when passengers may begin entering a vehicle",
+      "ex": "Check the boarding time on your ticket.",
+      "ex_vi": "Kiểm tra giờ lên phương tiện trên vé.",
+      "col": [
+        "confirm the boarding time",
+        "scheduled boarding time"
+      ],
+      "fam": "board (v), boarding (n)",
+      "rel": [
+        {
+          "w": "departure",
+          "type": "liên quan",
+          "vi": "khởi hành"
+        }
+      ],
+      "forms": [
+        "boarding times"
+      ]
+    },
+    {
+      "id": "day-trip.n.1",
+      "w": "day trip",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈdeɪ trɪp/",
+      "accent": "BrE",
+      "vi": "chuyến đi trong ngày",
+      "def": "a visit that starts and ends on the same day",
+      "ex": "We booked a day trip to the coast.",
+      "ex_vi": "Chúng tôi đặt chuyến đi biển trong ngày.",
+      "col": [
+        "book a day trip",
+        "go on a day trip"
+      ],
+      "fam": "trip (n)",
+      "rel": [
+        {
+          "w": "excursion",
+          "type": "liên quan",
+          "vi": "chuyến tham quan"
+        }
+      ],
+      "forms": [
+        "day trips"
+      ]
+    },
+    {
+      "id": "timetable-change.n.1",
+      "w": "timetable change",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtaɪmteɪbl tʃeɪndʒ/",
+      "accent": "BrE",
+      "vi": "thay đổi lịch trình",
+      "def": "a change to a published schedule",
+      "ex": "The timetable change affects evening services.",
+      "ex_vi": "Thay đổi lịch trình ảnh hưởng các chuyến buổi tối.",
+      "col": [
+        "announce a timetable change",
+        "check for a timetable change"
+      ],
+      "fam": "timetable (n), change (n/v)",
+      "rel": [
+        {
+          "w": "schedule",
+          "type": "liên quan",
+          "vi": "lịch"
+        }
+      ],
+      "forms": [
+        "timetable changes"
+      ]
+    },
+    {
+      "id": "sightseeing-tour.n.1",
+      "w": "sightseeing tour",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsaɪtsiːɪŋ tʊə/",
+      "accent": "BrE",
+      "vi": "chuyến tham quan",
+      "def": "a trip visiting places of interest",
+      "ex": "The sightseeing tour lasts two hours.",
+      "ex_vi": "Chuyến tham quan kéo dài hai giờ.",
+      "col": [
+        "guided sightseeing tour",
+        "book a sightseeing tour"
+      ],
+      "fam": "sightseeing (n), tour (n/v)",
+      "rel": [
+        {
+          "w": "landmark",
+          "type": "liên quan",
+          "vi": "địa danh nổi bật"
+        }
+      ],
+      "forms": [
+        "sightseeing tours"
+      ]
+    },
+    {
+      "id": "check-out.phr.1",
+      "w": "check out",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/tʃek aʊt/",
+      "accent": "BrE",
+      "vi": "trả phòng",
+      "def": "to complete the process of leaving a hotel",
+      "ex": "Guests must check out by eleven.",
+      "ex_vi": "Khách phải trả phòng trước mười một giờ.",
+      "col": [
+        "check out early",
+        "check out of a hotel"
+      ],
+      "fam": "checkout (n)",
+      "rel": [
+        {
+          "w": "room key",
+          "type": "liên quan",
+          "vi": "chìa khóa phòng"
+        }
+      ],
+      "forms": [
+        "checks out",
+        "checked out",
+        "checking out"
+      ]
+    },
+    {
+      "id": "room-key.n.1",
+      "w": "room key",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ruːm kiː/",
+      "accent": "BrE",
+      "vi": "chìa khóa phòng",
+      "def": "a key or card used to enter a guest room",
+      "ex": "Return the room key at reception.",
+      "ex_vi": "Trả chìa khóa phòng tại quầy lễ tân.",
+      "col": [
+        "collect a room key",
+        "return the room key"
+      ],
+      "fam": "room (n), key (n)",
+      "rel": [
+        {
+          "w": "access card",
+          "type": "liên quan",
+          "vi": "thẻ ra vào"
+        }
+      ],
+      "forms": [
+        "room keys"
+      ]
+    },
+    {
+      "id": "tour-guide.n.1",
+      "w": "tour guide",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/tʊə ɡaɪd/",
+      "accent": "BrE",
+      "vi": "hướng dẫn viên du lịch",
+      "def": "a person who shows visitors around a place",
+      "ex": "Our tour guide explained the history of the bridge.",
+      "ex_vi": "Hướng dẫn viên giải thích lịch sử cây cầu.",
+      "col": [
+        "local tour guide",
+        "hire a tour guide"
+      ],
+      "fam": "guide (n/v)",
+      "rel": [
+        {
+          "w": "visitor",
+          "type": "liên quan",
+          "vi": "khách tham quan"
+        }
+      ],
+      "forms": [
+        "tour guides"
+      ]
+    },
+    {
+      "id": "seating-area.n.1",
+      "w": "seating area",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsiːtɪŋ ˈeəriə/",
+      "accent": "BrE",
+      "vi": "khu vực ghế ngồi",
+      "def": "a place provided for people to sit",
+      "ex": "There is a seating area beside the café.",
+      "ex_vi": "Có khu vực ghế ngồi cạnh quán cà phê.",
+      "col": [
+        "outdoor seating area",
+        "waiting-room seating area"
+      ],
+      "fam": "seat (n/v), seating (n)",
+      "rel": [
+        {
+          "w": "waiting room",
+          "type": "liên quan",
+          "vi": "phòng chờ"
+        }
+      ],
+      "forms": [
+        "seating areas"
+      ]
+    },
+    {
+      "id": "late-arrival.n.1",
+      "w": "late arrival",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/leɪt əˈraɪvl/",
+      "accent": "BrE",
+      "vi": "việc đến muộn",
+      "def": "an arrival after the expected time",
+      "ex": "Please inform the hotel of a late arrival.",
+      "ex_vi": "Vui lòng báo khách sạn nếu đến muộn.",
+      "col": [
+        "expect a late arrival",
+        "arrange for a late arrival"
+      ],
+      "fam": "arrive (v), arrival (n)",
+      "rel": [
+        {
+          "w": "check-in",
+          "type": "liên quan",
+          "vi": "nhận phòng"
+        }
+      ],
+      "forms": [
+        "late arrivals"
+      ]
+    },
+    {
+      "id": "single-room.n.1",
+      "w": "single room",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsɪŋɡl ruːm/",
+      "accent": "BrE",
+      "vi": "phòng đơn",
+      "def": "a hotel room intended for one person",
+      "ex": "I reserved a single room for Tuesday night.",
+      "ex_vi": "Tôi đặt một phòng đơn cho tối thứ Ba.",
+      "col": [
+        "book a single room",
+        "single room rate"
+      ],
+      "fam": "single (adj), room (n)",
+      "rel": [
+        {
+          "w": "double room",
+          "type": "liên quan",
+          "vi": "phòng đôi"
+        }
+      ],
+      "forms": [
+        "single rooms"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

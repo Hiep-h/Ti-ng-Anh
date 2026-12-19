@@ -3,6 +3,7 @@
 import json, re, hashlib, os, sys, ast
 from pathlib import Path
 from collections import Counter
+from toeic_content import validate_set
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); SRC = os.path.join(REPO, 'content-src'); OUT = os.path.join(REPO, 'content')
 TODAY = '2026-12-19'
 SRC = Path(SRC); OUT = Path(os.environ.get("CONTENT_OUT", OUT))
@@ -85,6 +86,7 @@ for p in sorted(SRC.glob("model_*.json")):
     lot = read_json(p); lotid = p.stem.replace("model_","vle-",1).replace("_","-")
     for k,v in lot.items():
         if k in models: raise ValueError(f"duplicate model prompt {k}; replace old record, do not add second public entry")
+        if type(v.get("prompt_version")) is not int: raise ValueError(f"model {k}: prompt_version must be int")
         if v.get("split") != "practice": raise ValueError("private mock/holdout cannot be emitted")
         snap = model_registry.get(k)
         if not snap or snap["split"] != "practice" or any(v.get(field) != expected for field, expected in snap.items()):
@@ -137,7 +139,7 @@ for c in cards:
         idx.setdefault(f, [])
         if c['id'] not in idx[f]: idx[f].append(c['id'])
 files['dictionary'] = [w('dict/index.json', {"id": "dict-index", "version": 1, "entries": idx, "decks": {d["id"]: f"vocab/{d['id']}.json" for d in decks},
-    "card_deck": {c["id"]: d["id"] for d in decks for c in d["cards"]},
+    "card_decks": {c["id"]: d["id"] for d in decks for c in d["cards"]},
     "provenance": prov(["KAIKKI", "CMU"], note="Dạng từ mới khai báo trong nguồn; lô cũ dùng quy tắc + bảng bất quy tắc. IPA lấy từ Vocabulary Bank, chưa đối chiếu CMUdict")})]
 
 # 8. Curriculum: 48 đơn vị A1–B2 theo ID ngữ pháp sẵn có
@@ -158,6 +160,22 @@ for lv in ["A1", "A2", "B1", "B2"]:
 files['curriculum'] = [w('curriculum/a1-b2.json', {"id": "curriculum-a1-b2", "version": 1, "units": units,
     "provenance": prov(["CEFR", "EGP", "MAC-B1", "MAC-B2", "CAM-EGIU"], note="Thứ tự theo danh sách GRAM của web; can-do diễn đạt lại theo thang chung CEFR")})]
 
+# 9. TOEIC-inspired public practice, independent of VSTEP registry.
+toeic = []
+files["toeic"] = []
+toeic_ids, toeic_questions = set(), set()
+for path in sorted(SRC.glob("toeic_*.json")):
+    for item in read_json(path)["sets"]:
+        errors = validate_set(item)
+        if errors: raise ValueError(f"TOEIC {item.get('id')}: {errors}")
+        assert_unseen(item["id"], toeic_ids, "TOEIC set")
+        for q in item["items"]:
+            assert_unseen(q["id"], toeic_questions, "TOEIC question")
+        merge_prov(item, ["ETS-TOEIC-FORMAT"], author="Đốm (ChatGPT)", reviewer=None,
+                   note="Original practice; format reference only, no official items or score mapping.")
+        toeic.append(item)
+        files["toeic"].append(w(f"toeic/{item['id']}.json",item))
+
 manifest = {"type": "content-manifest", "v": 1, "built_at": TODAY, "banks": {}}
 for bank, lst in files.items():
     manifest['banks'][bank] = [dict({"path": rel, "sha256": hashlib.sha256(s.encode()).hexdigest(), "bytes": len(s.encode())}, **META.get(rel, {})) for rel, s in lst]
@@ -166,11 +184,16 @@ manifest["counts"] = {"vocab_cards":len(cards), "grammar_lessons":len(grammar),
     "model_answers":sum(1 for v in models.values() for k in ("B1","B2") if v.get(k)),
     "dictation":len(drills["dictation"]), "shadowing":len(drills["shadowing"]),
     "dictionary_forms":len(idx), "curriculum_units":len(units)}
+manifest["counts"].update(toeic_sets=len(toeic), toeic_questions=sum(len(x["items"]) for x in toeic))
+# Additive lightweight metadata: clients can filter the catalog before fetching a set.
+for f, item in zip(manifest["banks"]["toeic"], toeic):
+    f.update(id=item["id"], part=item["part"], level=item["level"], title=item["title"],
+             count=len(item["items"]), split=item["split"], version=item["version"])
 manifest["vocab_by_level"] = dict(sorted(Counter(c["lvl"] for c in cards).items()))
 manifest["content_revision"] = hashlib.sha256(json.dumps(manifest["banks"], sort_keys=True).encode()).hexdigest()
 # Keep v1 keys; revision is additive. Clean stale builder outputs, not unrelated assets.
 allowed = {rel for bank in files.values() for rel,_ in bank}
-for directory in ("vocab","grammar","model","dictation","shadowing","dict","curriculum"):
+for directory in ("vocab","grammar","model","dictation","shadowing","dict","curriculum","toeic"):
     for p in (OUT / directory).glob("*.json"):
         if p.relative_to(OUT).as_posix() not in allowed: p.unlink()
 (OUT / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")

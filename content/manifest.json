@@ -377,6 +377,30 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b1-facilities-08.json",
+    "sha256": "c10e21633550b16e8a1c05a6974b0bdab3a265b120e80eb0ef97589937e3c694",
+    "bytes": 6748,
+    "id": "b1-facilities-08",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 13,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-food-events-09.json",
+    "sha256": "17f22f14987214d5f40a0a6e23eada21e8d37ae8871dd4b310ad37572914b813",
+    "bytes": 8008,
+    "id": "b1-food-events-09",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Food & cooking",
+    "n": 16,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b1-general-communication-05.json",
     "sha256": "09dd5cbd550f57efbe620bba4478444cd03cb23916ef2a12337d1dd723010b95",
     "bytes": 6965,
@@ -386,6 +410,18 @@
     "cat": "topic",
     "topic": "Communication & language",
     "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-hospitality-09.json",
+    "sha256": "aeb61ea28e4e74538b37fe035d8eb77f0cfb250d5f32d2286029a2e14f88b5e2",
+    "bytes": 7170,
+    "id": "b1-hospitality-09",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 14,
     "status": "pilot"
    },
    {
@@ -425,6 +461,30 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b1-money-documents-08.json",
+    "sha256": "dc740119bfe8489d2799641d2c5164b2b8371fb5ece793c4eee2b7f5ae7b6531",
+    "bytes": 7044,
+    "id": "b1-money-documents-08",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Money & shopping",
+    "n": 14,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-notices-09.json",
+    "sha256": "bacd4d95567c968510f37508cb3c2dba59385781a82ee875a1b43870c0cd53ec",
+    "bytes": 7819,
+    "id": "b1-notices-09",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Communication & language",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b1-office-03.json",
     "sha256": "667e4faf30daa3dd1abe60aa31a3d5cccd4d6f1730b6933f869cdad04ba29e13",
     "bytes": 4510,
@@ -457,6 +517,30 @@
     "lvl": "B1",
     "cat": "topic",
     "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-office-practical-08.json",
+    "sha256": "bb3290f8897c7c407d54204badc5c4b1f7fdcfc5dca1165581a77008318a9af3",
+    "bytes": 7259,
+    "id": "b1-office-practical-08",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-retail-09.json",
+    "sha256": "486980b39258f6e2a64b183bbe850394926ee498b05456ae668f766350c6fd1b",
+    "bytes": 7843,
+    "id": "b1-retail-09",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Money & shopping",
     "n": 15,
     "status": "pilot"
    },
@@ -506,6 +590,18 @@
     "cat": "topic",
     "topic": "Travel & tourism",
     "n": 25,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-travel-business-08.json",
+    "sha256": "fcfd5f76e946e9831838c773c339c98119c07641659b49076e0f13db2aa33bb4",
+    "bytes": 7664,
+    "id": "b1-travel-business-08",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Travel & tourism",
+    "n": 15,
     "status": "pilot"
    },
    {
@@ -569,6 +665,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b1-work-routines-09.json",
+    "sha256": "7bfdb07108936610cceeb6fcc5ba83f126ff500f71263e38dec113ef1a3d5271",
+    "bytes": 8137,
+    "id": "b1-work-routines-09",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 16,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b1-work-travel-06.json",
     "sha256": "d89ae6f97aa6c32d0bf7185691a9def96cb8d8600f1ea3544c3e03d01c073bf6",
     "bytes": 6544,
@@ -617,6 +725,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b2-business-finance-08.json",
+    "sha256": "75cbbb000568a26c43b110ffb72ca6509aa43ddd180b750159f9848da13c275d",
+    "bytes": 8173,
+    "id": "b2-business-finance-08",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b2-business-planning-04.json",
     "sha256": "310ef24f9c70ab23f4ac4ea5e9801dd45778e2b232d7674fcb7dd5ce03155942",
     "bytes": 7541,
@@ -641,6 +761,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b2-commercial-adjectives-09.json",
+    "sha256": "2553d463cd561fb2001699295971b1a950d0792fb157d3d388a1a65c9ba641e0",
+    "bytes": 8872,
+    "id": "b2-commercial-adjectives-09",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 18,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b2-commercial-collocations-07.json",
     "sha256": "f9b768f52b9c2836848209b7fcc564f3b926f5d1f99bb3f8fa2489120da94f29",
     "bytes": 8091,
@@ -650,6 +782,18 @@
     "cat": "topic",
     "topic": "Business & economy",
     "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-commercial-verbs-09.json",
+    "sha256": "5fcf172c17921e4939d0328d2fdcfe5dba4182aecc6003f79a42399c9e76f937",
+    "bytes": 7300,
+    "id": "b2-commercial-verbs-09",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 14,
     "status": "pilot"
    },
    {
@@ -686,6 +830,18 @@
     "cat": "topic",
     "topic": "Business & economy",
     "n": 11,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-financial-terms-09.json",
+    "sha256": "da94818a13c32140814ab190dd4ec8c57091014b9405c21c3d927b2d8ac9a150",
+    "bytes": 8073,
+    "id": "b2-financial-terms-09",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 16,
     "status": "pilot"
    },
    {
@@ -737,6 +893,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b2-human-resources-08.json",
+    "sha256": "d5a2ea042133d8a543f59fa115e9e280c4b201376f234d1a102cab25594dda4a",
+    "bytes": 8520,
+    "id": "b2-human-resources-08",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b2-learning-01.json",
     "sha256": "8cd1e04c8a2c218d782701564e877876ce26a2744fc3d25fb8ab01b7eda20c77",
     "bytes": 12366,
@@ -746,6 +914,18 @@
     "cat": "topic",
     "topic": "Education & learning",
     "n": 24,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-logistics-08.json",
+    "sha256": "aa31fe7715740397bf8cbd9302f0cca1f2c381787639e8622d4be5b9401d2f42",
+    "bytes": 7300,
+    "id": "b2-logistics-08",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 13,
     "status": "pilot"
    },
    {
@@ -809,6 +989,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b2-project-09.json",
+    "sha256": "586bd8477af607d604232d0c6c6a2a57ed2f6a73f7c3266f079904067d225b22",
+    "bytes": 9963,
+    "id": "b2-project-09",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 19,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b2-quality-control-06.json",
     "sha256": "d01e45eb602c7a3f30ab09e84ddf1188e7816d74cfcb571917100ab413276c52",
     "bytes": 7679,
@@ -818,6 +1010,18 @@
     "cat": "topic",
     "topic": "Science & engineering",
     "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b2-quality-procurement-09.json",
+    "sha256": "491f74c7af852beac1c9397bc64e3cdf48500128e97ebcae9414b415a3c66934",
+    "bytes": 8916,
+    "id": "b2-quality-procurement-09",
+    "version": 1,
+    "lvl": "B2",
+    "cat": "topic",
+    "topic": "Business & economy",
+    "n": 16,
     "status": "pilot"
    },
    {
@@ -1232,10 +1436,10 @@
    },
    {
     "path": "grammar/b2-art.json",
-    "sha256": "c7820a1758563749cf6683f1bcfbcd14aee6404a501af2051ed87616e386b146",
-    "bytes": 8525,
+    "sha256": "99dd7e3d05ddf04d5ca134a987ba6026ef025ecb517a8177bb79a04b615b2f4d",
+    "bytes": 8635,
     "id": "b2-art",
-    "version": 1,
+    "version": 2,
     "level": "B2",
     "n": 30,
     "status": "pilot"
@@ -1428,15 +1632,15 @@
    },
    {
     "path": "shadowing/lo7.json",
-    "sha256": "6f0ee53529c1977f7a403c444c22eec55328c749d087060f36ed8eb25dc8f949",
-    "bytes": 25771
+    "sha256": "987b33e97b54376ede7cff5df0bb333a3ca33df292f3c0efb577f7015aa06e81",
+    "bytes": 25802
    }
   ],
   "dictionary": [
    {
     "path": "dict/index.json",
-    "sha256": "f32e024d69e3e183bbc2f5a9bce9163f17aef73df539a072d36db9ab0fbbf699",
-    "bytes": 145144
+    "sha256": "a2ceb708b152f74df5ddc00a50760aa105d743c42eb60289885c5c7460707fc0",
+    "bytes": 174943
    }
   ],
   "curriculum": [
@@ -1445,24 +1649,472 @@
     "sha256": "e1dec543641fa657b7246aab47fd27ab59fc80b5973b86bcb2516f28e7291bab",
     "bytes": 27166
    }
+  ],
+  "toeic": [
+   {
+    "path": "toeic/toeic-p2-b1-response-01.json",
+    "sha256": "67df4ecc558e72b932254ec0271df1cc538b82e93b00c166d34ccdfe7dabbaf7",
+    "bytes": 3192,
+    "id": "toeic-p2-b1-response-01",
+    "part": 2,
+    "level": "B1",
+    "title": "Everyday workplace responses",
+    "count": 10,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p2-b2-response-01.json",
+    "sha256": "52def46ebb810010620850a33bb34f28ce973b2419fddb3ff3c576230862e511",
+    "bytes": 3804,
+    "id": "toeic-p2-b2-response-01",
+    "part": 2,
+    "level": "B2",
+    "title": "Indirect and contextual responses",
+    "count": 10,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p3-b1-delivery-01.json",
+    "sha256": "ecbf6e688c0658dc8018c706a0d59bd6690a48c299d66911d368a6f000c334c4",
+    "bytes": 2276,
+    "id": "toeic-p3-b1-delivery-01",
+    "part": 3,
+    "level": "B1",
+    "title": "Furniture delivery call",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p3-b1-workshop-02.json",
+    "sha256": "2199e3d319d7b83f1f872694cf3f473d6a25997385880bce80d2dc57696c8afb",
+    "bytes": 2374,
+    "id": "toeic-p3-b1-workshop-02",
+    "part": 3,
+    "level": "B1",
+    "title": "Workshop room booking",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p3-b2-account-01.json",
+    "sha256": "1c63aff7648257da0ab77a0369fb38d4030f59fee3ffd72d28f09c6843c5b3c7",
+    "bytes": 2712,
+    "id": "toeic-p3-b2-account-01",
+    "part": 3,
+    "level": "B2",
+    "title": "Invoice correction",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p3-b2-portal-02.json",
+    "sha256": "67216e4cc96000ce0b688d4cf2dadac6b4aea59bfc5c78933ffa4f4c8788ec4d",
+    "bytes": 2735,
+    "id": "toeic-p3-b2-portal-02",
+    "part": 3,
+    "level": "B2",
+    "title": "System rollout discussion",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p4-b1-station-01.json",
+    "sha256": "705a82aa3b5cd48447a272fd040ed16bc37e8549e71ed3bbc4a2df9b55c48163",
+    "bytes": 2260,
+    "id": "toeic-p4-b1-station-01",
+    "part": 4,
+    "level": "B1",
+    "title": "Station announcement",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p4-b1-shop-02.json",
+    "sha256": "da1815d2232c0cc9e181cbe91b63f50590e7c29e71f6675372a9983619c079b3",
+    "bytes": 2151,
+    "id": "toeic-p4-b1-shop-02",
+    "part": 4,
+    "level": "B1",
+    "title": "Store announcement",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p4-b2-survey-01.json",
+    "sha256": "bd090fc404e1e2bb737f18f725fcea1262eb91bbe150d00a87fec579f985b61f",
+    "bytes": 2533,
+    "id": "toeic-p4-b2-survey-01",
+    "part": 4,
+    "level": "B2",
+    "title": "Customer satisfaction briefing",
+    "count": 3,
+    "split": "practice",
+    "version": 2
+   },
+   {
+    "path": "toeic/toeic-p4-b2-renovation-02.json",
+    "sha256": "32ecc418f1a89b637392ecb36f46fe35d60bf6f0fe472b68f569ac56ddb2ee90",
+    "bytes": 2558,
+    "id": "toeic-p4-b2-renovation-02",
+    "part": 4,
+    "level": "B2",
+    "title": "Facilities update",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p5-b1-core-01.json",
+    "sha256": "63e52df7597d5160d5134b2c631b3ff985500b5e6194f533dab087be2765f92c",
+    "bytes": 5486,
+    "id": "toeic-p5-b1-core-01",
+    "part": 5,
+    "level": "B1",
+    "title": "Office grammar and word forms",
+    "count": 20,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p5-b2-core-01.json",
+    "sha256": "139a197df513587685a49c4060e79a979989d8b1fc2a0cb7f2668d72f59ec0d0",
+    "bytes": 6234,
+    "id": "toeic-p5-b2-core-01",
+    "part": 5,
+    "level": "B2",
+    "title": "Reports, policies and business operations",
+    "count": 20,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b1-email-01.json",
+    "sha256": "0948d62b2aadb63d5ed52958107cd9e1184549f3b8b4b77843e53bdc01798ae2",
+    "bytes": 2524,
+    "id": "toeic-p6-b1-email-01",
+    "part": 6,
+    "level": "B1",
+    "title": "Training session email",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b1-notice-02.json",
+    "sha256": "640644b3a2e216ffe02da21c92b0c515ded5a16fd2a29ae2cdfab06197dc78a3",
+    "bytes": 2596,
+    "id": "toeic-p6-b1-notice-02",
+    "part": 6,
+    "level": "B1",
+    "title": "Office furniture delivery",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b2-policy-01.json",
+    "sha256": "7e3bc4a29b789c2b46595487f97983603a7eb96aa3fc1efa6e0d89c5fea96376",
+    "bytes": 2830,
+    "id": "toeic-p6-b2-policy-01",
+    "part": 6,
+    "level": "B2",
+    "title": "Reimbursement procedure",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b2-marketing-02.json",
+    "sha256": "57cb1313e566ecd75f6336bcea4bb8f65e26c1be58711ed4971839d2e709fdcb",
+    "bytes": 2792,
+    "id": "toeic-p6-b2-marketing-02",
+    "part": 6,
+    "level": "B2",
+    "title": "Product launch revision",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b2-supplier-03.json",
+    "sha256": "93f1b01b4e1615f8bb21dafaf164f3be53aa626ebac985d44a584e838cd1db26",
+    "bytes": 2810,
+    "id": "toeic-p6-b2-supplier-03",
+    "part": 6,
+    "level": "B2",
+    "title": "Supplier proposal",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b1-notice-01.json",
+    "sha256": "54c0b73471d92b8378bbf1e49af2c6ef6913d4edea69214a3d9000d82d96d1a4",
+    "bytes": 2390,
+    "id": "toeic-p7-b1-notice-01",
+    "part": 7,
+    "level": "B1",
+    "title": "Gallery opening hours",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b1-email-02.json",
+    "sha256": "9e6b43cb89b949cd8d7151cd6898a6a847e83d97f413fa80a60b8f192c19035f",
+    "bytes": 2482,
+    "id": "toeic-p7-b1-email-02",
+    "part": 7,
+    "level": "B1",
+    "title": "Equipment reservation",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-double-01.json",
+    "sha256": "a9d93497ee86cc8d21b112fb03959f9766e400a9d3076d36d8005f30906e075b",
+    "bytes": 3166,
+    "id": "toeic-p7-b2-double-01",
+    "part": 7,
+    "level": "B2",
+    "title": "Hotel and conference changes",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-triple-02.json",
+    "sha256": "e7b81a36261971820bde73bf45fbac0598fe95270a6ac2f63b6e1c2a376c4180",
+    "bytes": 3547,
+    "id": "toeic-p7-b2-triple-02",
+    "part": 7,
+    "level": "B2",
+    "title": "Purchase and delivery discrepancy",
+    "count": 5,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-double-03.json",
+    "sha256": "3b5c9757ad8520cbd630e6f1ffef4475c813f24ba2925e27f08a3940ff01cc72",
+    "bytes": 3629,
+    "id": "toeic-p7-b2-double-03",
+    "part": 7,
+    "level": "B2",
+    "title": "Service advertisement and enquiry",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-single-04.json",
+    "sha256": "4cc9bb7c7630596003078f5315ac58d6f4e80d35a88540bfcb64257f1584e17d",
+    "bytes": 3248,
+    "id": "toeic-p7-b2-single-04",
+    "part": 7,
+    "level": "B2",
+    "title": "Project completion report",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p2-b1-lo9-01.json",
+    "sha256": "86d7c89d53b8400f7662bb77122c21e7c018a22f41a8e3805bd50e8a89d1a359",
+    "bytes": 2758,
+    "id": "toeic-p2-b1-lo9-01",
+    "part": 2,
+    "level": "B1",
+    "title": "Hỏi đáp: văn phòng và dịch vụ",
+    "count": 8,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p2-b2-lo9-01.json",
+    "sha256": "0c71423ce1584cfbe1f62cd06f6b077885f62661d829e2c9c94b1b13af544ee0",
+    "bytes": 3157,
+    "id": "toeic-p2-b2-lo9-01",
+    "part": 2,
+    "level": "B2",
+    "title": "Hỏi đáp gián tiếp: lịch và chi phí",
+    "count": 8,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p3-b1-lo9-catering.json",
+    "sha256": "39e2367f189a78cc806f688472d4e481c37192199775e9602dfb82d8f9b786f0",
+    "bytes": 2379,
+    "id": "toeic-p3-b1-lo9-catering",
+    "part": 3,
+    "level": "B1",
+    "title": "Hội thoại: đặt suất ăn",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p4-b2-lo9-renovation.json",
+    "sha256": "07e970e3c2ef6af149526edd2df033e706db8ada3aa62433af3aabcedbc2dd7c",
+    "bytes": 2781,
+    "id": "toeic-p4-b2-lo9-renovation",
+    "part": 4,
+    "level": "B2",
+    "title": "Thông báo: sửa chữa sảnh",
+    "count": 3,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p5-b1-lo9-01.json",
+    "sha256": "ecaf2bda67fdd6c5107dd14d5147abe143ae507b102cfee246670bf9eaf7b318",
+    "bytes": 5669,
+    "id": "toeic-p5-b1-lo9-01",
+    "part": 5,
+    "level": "B1",
+    "title": "Hoàn thành câu: thông báo và công sở",
+    "count": 20,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p5-b2-lo9-01.json",
+    "sha256": "81b9dd8ae7046c022822f435f40214bccfe4d20413504af438002b0613eeabff",
+    "bytes": 6016,
+    "id": "toeic-p5-b2-lo9-01",
+    "part": 5,
+    "level": "B2",
+    "title": "Hoàn thành câu: hợp đồng và mua sắm",
+    "count": 20,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b1-lo9-canteen.json",
+    "sha256": "1c6a07939c03a56f5b989f7cc2cf6aad456f92f23b438a722956386562d6a20a",
+    "bytes": 2751,
+    "id": "toeic-p6-b1-lo9-canteen",
+    "part": 6,
+    "level": "B1",
+    "title": "Thông báo thay đổi nhà ăn",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b1-lo9-museum.json",
+    "sha256": "b6b9c71169eeb7338c014a49885d56cbec784a5c5822accd54fbecdf3e78b118",
+    "bytes": 2517,
+    "id": "toeic-p6-b1-lo9-museum",
+    "part": 6,
+    "level": "B1",
+    "title": "Email xác nhận tham quan",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b2-lo9-invoice.json",
+    "sha256": "1c68b0d0d42aa559b4b25fde736e816f4cf9b8d1452347556eaa8e6fd657606e",
+    "bytes": 2911,
+    "id": "toeic-p6-b2-lo9-invoice",
+    "part": 6,
+    "level": "B2",
+    "title": "Email điều chỉnh hóa đơn",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p6-b2-lo9-pilot.json",
+    "sha256": "426e65571293702b942d66381a5324aef0dd05c2140204bae325b77cc1d91f5e",
+    "bytes": 2751,
+    "id": "toeic-p6-b2-lo9-pilot",
+    "part": 6,
+    "level": "B2",
+    "title": "Thông báo thử nghiệm phần mềm",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b1-lo9-furniture.json",
+    "sha256": "c4f38edd3e6a494e6c2cf4f3d13a31ad8715a6b5c71359af089131230a648170",
+    "bytes": 3775,
+    "id": "toeic-p7-b1-lo9-furniture",
+    "part": 7,
+    "level": "B1",
+    "title": "Thông báo cửa hàng và email đổi hàng",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b1-lo9-transport.json",
+    "sha256": "c885967782ca359901fdf9e1897f772d01f0276d5c9fef1f376abcd0a4d3bcec",
+    "bytes": 3437,
+    "id": "toeic-p7-b1-lo9-transport",
+    "part": 7,
+    "level": "B1",
+    "title": "Lịch xe buýt và tin nhắn khách",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-lo9-training.json",
+    "sha256": "f400ee2be98b09664a5cb74de747b7e136cdfe61be83110a78d209a88a929c8b",
+    "bytes": 4711,
+    "id": "toeic-p7-b2-lo9-training",
+    "part": 7,
+    "level": "B2",
+    "title": "Thông báo đào tạo, email đăng ký và phản hồi",
+    "count": 5,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b2-lo9-supplier.json",
+    "sha256": "34f031b5c7556bb7f2c9271a8b583e8b9d50e204abcf6cce070f321eddb7fef8",
+    "bytes": 4733,
+    "id": "toeic-p7-b2-lo9-supplier",
+    "part": 7,
+    "level": "B2",
+    "title": "Báo giá, yêu cầu điều chỉnh và phản hồi nhà cung cấp",
+    "count": 5,
+    "split": "practice",
+    "version": 1
+   }
   ]
  },
  "counts": {
-  "vocab_cards": 1452,
+  "vocab_cards": 1711,
   "grammar_lessons": 48,
   "grammar_exercises": 1440,
   "model_prompts": 25,
   "model_answers": 50,
   "dictation": 100,
   "shadowing": 100,
-  "dictionary_forms": 3339,
-  "curriculum_units": 48
+  "dictionary_forms": 3833,
+  "curriculum_units": 48,
+  "toeic_sets": 37,
+  "toeic_questions": 223
  },
  "vocab_by_level": {
   "A1": 265,
   "A2": 279,
-  "B1": 488,
-  "B2": 420
+  "B1": 621,
+  "B2": 546
  },
- "content_revision": "dd68b7ac2641d3f15ebb580499ada0b089ba18d60dc8f587e891e549560abefe"
+ "content_revision": "b0504f075bb1eb457bf0bbb64e7871e6146ed8cf0de3bd1939be5b32275d0efb"
 }

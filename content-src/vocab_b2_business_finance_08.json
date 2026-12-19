@@ -1,0 +1,406 @@
+{
+  "id": "b2-business-finance-08",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "accounts-payable.phr.1",
+      "w": "accounts payable",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/əˌkaʊnts ˈpeɪəbəl/",
+      "accent": "BrE",
+      "vi": "các khoản phải trả",
+      "def": "money owed by a business to suppliers for goods or services",
+      "ex": "The accounts payable team will review the invoice.",
+      "ex_vi": "Nhóm công nợ phải trả sẽ xem hóa đơn.",
+      "col": [
+        "accounts payable department",
+        "manage accounts payable"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "liability",
+          "type": "liên quan",
+          "vi": "nợ phải trả"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "accounts-receivable.phr.1",
+      "w": "accounts receivable",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/əˌkaʊnts rɪˈsiːvəbəl/",
+      "accent": "BrE",
+      "vi": "các khoản phải thu",
+      "def": "money owed to a business by its customers",
+      "ex": "The accounts receivable report lists overdue invoices.",
+      "ex_vi": "Báo cáo công nợ phải thu liệt kê hóa đơn quá hạn.",
+      "col": [
+        "accounts receivable report",
+        "collect accounts receivable"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "revenue",
+          "type": "liên quan",
+          "vi": "doanh thu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "liquidity.n.1",
+      "w": "liquidity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/lɪˈkwɪdəti/",
+      "accent": "BrE",
+      "vi": "tính thanh khoản",
+      "def": "the ability to obtain cash or meet short-term payments",
+      "ex": "The firm is reviewing its liquidity before making the investment.",
+      "ex_vi": "Công ty xem xét tính thanh khoản trước đầu tư.",
+      "col": [
+        "improve liquidity",
+        "liquidity risk"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cash flow",
+          "type": "liên quan",
+          "vi": "dòng tiền"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "asset-management.phr.1",
+      "w": "asset management",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈæset ˌmænɪdʒmənt/",
+      "accent": "BrE",
+      "vi": "quản lý tài sản",
+      "def": "the process of managing assets to achieve an organisation's objectives",
+      "ex": "The new software supports asset management.",
+      "ex_vi": "Phần mềm mới hỗ trợ quản lý tài sản.",
+      "col": [
+        "asset management system",
+        "asset management strategy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "asset",
+          "type": "liên quan",
+          "vi": "tài sản"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "depreciation.n.1",
+      "w": "depreciation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˌpriːʃiˈeɪʃən/",
+      "accent": "BrE",
+      "vi": "khấu hao",
+      "def": "the reduction in the recorded value of an asset over time",
+      "ex": "The accounts include depreciation on the machinery.",
+      "ex_vi": "Sổ sách bao gồm khấu hao máy móc.",
+      "col": [
+        "annual depreciation",
+        "depreciation expense"
+      ],
+      "fam": "depreciate (v)",
+      "rel": [
+        {
+          "w": "asset",
+          "type": "liên quan",
+          "vi": "tài sản"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "overhead.n.1",
+      "w": "overhead",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈəʊvəhed/",
+      "accent": "BrE",
+      "vi": "chi phí chung",
+      "def": "an indirect expense required to run an organisation",
+      "ex": "The additional lighting is an overhead expense.",
+      "ex_vi": "Chiếu sáng bổ sung là chi phí chung.",
+      "col": [
+        "overhead costs",
+        "reduce overheads"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "operating cost",
+          "type": "liên quan",
+          "vi": "chi phí hoạt động"
+        }
+      ],
+      "forms": [
+        "overheads"
+      ]
+    },
+    {
+      "id": "capital-investment.phr.1",
+      "w": "capital investment",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˌkæpɪtəl ɪnˈvestmənt/",
+      "accent": "BrE",
+      "vi": "đầu tư vốn",
+      "def": "spending on long-term assets or projects",
+      "ex": "The expansion requires substantial capital investment.",
+      "ex_vi": "Việc mở rộng cần đầu tư vốn đáng kể.",
+      "col": [
+        "capital investment programme",
+        "major capital investment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "expenditure",
+          "type": "liên quan",
+          "vi": "chi tiêu"
+        }
+      ],
+      "forms": [
+        "capital investments"
+      ]
+    },
+    {
+      "id": "return-on-investment.phr.1",
+      "w": "return on investment",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/rɪˌtɜːn ɒn ɪnˈvestmənt/",
+      "accent": "BrE",
+      "vi": "tỷ suất sinh lời đầu tư",
+      "def": "the return or gain relative to the amount invested",
+      "ex": "We will estimate the return on investment before expanding.",
+      "ex_vi": "Chúng tôi sẽ ước tính tỷ suất sinh lời trước khi mở rộng.",
+      "col": [
+        "calculate return on investment",
+        "expected return on investment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "profitability",
+          "type": "liên quan",
+          "vi": "khả năng sinh lời"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cost-estimate.phr.1",
+      "w": "cost estimate",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkɒst ˌestɪmət/",
+      "accent": "BrE",
+      "vi": "ước tính chi phí",
+      "def": "an approximate calculation of expected expenses",
+      "ex": "The contractor supplied a revised cost estimate.",
+      "ex_vi": "Nhà thầu cung cấp ước tính chi phí đã điều chỉnh.",
+      "col": [
+        "prepare a cost estimate",
+        "accurate cost estimate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "quotation",
+          "type": "liên quan",
+          "vi": "báo giá"
+        }
+      ],
+      "forms": [
+        "cost estimates"
+      ]
+    },
+    {
+      "id": "cost-variance.phr.1",
+      "w": "cost variance",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkɒst ˌveəriəns/",
+      "accent": "BrE",
+      "vi": "chênh lệch chi phí",
+      "def": "the difference between actual and planned costs",
+      "ex": "The report explains the cost variance for the project.",
+      "ex_vi": "Báo cáo giải thích chênh lệch chi phí dự án.",
+      "col": [
+        "analyse cost variance",
+        "unfavourable cost variance"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "discrepancy",
+          "type": "liên quan",
+          "vi": "sai lệch"
+        }
+      ],
+      "forms": [
+        "cost variances"
+      ]
+    },
+    {
+      "id": "financial-statement.phr.1",
+      "w": "financial statement",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/faɪˌnænʃəl ˈsteɪtmənt/",
+      "accent": "BrE",
+      "vi": "báo cáo tài chính",
+      "def": "a formal record of a business's financial position or performance",
+      "ex": "The auditor examined the financial statement.",
+      "ex_vi": "Kiểm toán viên xem báo cáo tài chính.",
+      "col": [
+        "annual financial statements",
+        "prepare financial statements"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ledger",
+          "type": "liên quan",
+          "vi": "sổ cái"
+        }
+      ],
+      "forms": [
+        "financial statements"
+      ]
+    },
+    {
+      "id": "balance-sheet.phr.1",
+      "w": "balance sheet",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈbæləns ʃiːt/",
+      "accent": "BrE",
+      "vi": "bảng cân đối kế toán",
+      "def": "a statement of assets, liabilities and equity at a particular date",
+      "ex": "The balance sheet shows the company's assets and debts.",
+      "ex_vi": "Bảng cân đối kế toán ghi tài sản và các khoản nợ.",
+      "col": [
+        "prepare a balance sheet",
+        "review the balance sheet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "liability",
+          "type": "liên quan",
+          "vi": "nợ phải trả"
+        }
+      ],
+      "forms": [
+        "balance sheets"
+      ]
+    },
+    {
+      "id": "invoice-reconciliation.phr.1",
+      "w": "invoice reconciliation",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈɪnvɔɪs ˌrekənsɪliˈeɪʃən/",
+      "accent": "BrE",
+      "vi": "đối chiếu hóa đơn",
+      "def": "the process of checking invoices against supporting records",
+      "ex": "Invoice reconciliation identified two duplicate charges.",
+      "ex_vi": "Đối chiếu hóa đơn phát hiện hai khoản tính phí trùng.",
+      "col": [
+        "automate invoice reconciliation",
+        "monthly invoice reconciliation"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reconcile",
+          "type": "liên quan",
+          "vi": "đối chiếu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "budget-allocation.phr.1",
+      "w": "budget allocation",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈbʌdʒɪt ˌæləkeɪʃən/",
+      "accent": "BrE",
+      "vi": "phân bổ ngân sách",
+      "def": "an amount of budget assigned to a specific purpose",
+      "ex": "The budget allocation for training was increased.",
+      "ex_vi": "Ngân sách phân bổ cho đào tạo được tăng.",
+      "col": [
+        "annual budget allocation",
+        "review budget allocation"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "allocate",
+          "type": "liên quan",
+          "vi": "phân bổ"
+        }
+      ],
+      "forms": [
+        "budget allocations"
+      ]
+    },
+    {
+      "id": "expenditure-forecast.phr.1",
+      "w": "expenditure forecast",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ɪkˈspendɪtʃə ˌfɔːkɑːst/",
+      "accent": "BrE",
+      "vi": "dự báo chi tiêu",
+      "def": "an estimate of future amounts to be spent",
+      "ex": "The expenditure forecast includes expected repair costs.",
+      "ex_vi": "Dự báo chi tiêu bao gồm chi phí sửa chữa dự kiến.",
+      "col": [
+        "monthly expenditure forecast",
+        "revise an expenditure forecast"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "forecast",
+          "type": "liên quan",
+          "vi": "dự báo"
+        }
+      ],
+      "forms": [
+        "expenditure forecasts"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

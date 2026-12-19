@@ -1,0 +1,536 @@
+{
+  "id": "b2-project-09",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "workstream.n.1",
+      "w": "workstream",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈwɜːkstriːm/",
+      "accent": "BrE",
+      "vi": "luồng công việc",
+      "def": "a group of related activities within a project",
+      "ex": "Each workstream has a separate leader.",
+      "ex_vi": "Mỗi luồng công việc có trưởng nhóm riêng.",
+      "col": [
+        "manage a workstream",
+        "technical workstream"
+      ],
+      "fam": "work (n/v), stream (n)",
+      "rel": [
+        {
+          "w": "project",
+          "type": "liên quan",
+          "vi": "dự án"
+        }
+      ],
+      "forms": [
+        "workstreams"
+      ]
+    },
+    {
+      "id": "action-item.n.1",
+      "w": "action item",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈækʃn ˈaɪtəm/",
+      "accent": "BrE",
+      "vi": "việc cần thực hiện",
+      "def": "a task agreed on during a discussion",
+      "ex": "Please record each action item in the minutes.",
+      "ex_vi": "Ghi lại từng việc cần làm trong biên bản.",
+      "col": [
+        "assign an action item",
+        "complete an action item"
+      ],
+      "fam": "act (v), action (n)",
+      "rel": [
+        {
+          "w": "task",
+          "type": "liên quan",
+          "vi": "nhiệm vụ"
+        }
+      ],
+      "forms": [
+        "action items"
+      ]
+    },
+    {
+      "id": "handover.n.1",
+      "w": "handover",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈhændəʊvə/",
+      "accent": "BrE",
+      "vi": "việc bàn giao",
+      "def": "the process of transferring responsibility or control",
+      "ex": "The handover is scheduled for Friday.",
+      "ex_vi": "Việc bàn giao được lên lịch thứ Sáu.",
+      "col": [
+        "project handover",
+        "complete the handover"
+      ],
+      "fam": "hand over (phr)",
+      "rel": [
+        {
+          "w": "transfer",
+          "type": "liên quan",
+          "vi": "chuyển giao"
+        }
+      ],
+      "forms": [
+        "handovers"
+      ]
+    },
+    {
+      "id": "bottleneck.n.1",
+      "w": "bottleneck",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbɒtlnek/",
+      "accent": "BrE",
+      "vi": "điểm nghẽn",
+      "def": "a stage that limits the speed of a process",
+      "ex": "Approval is the main bottleneck in this process.",
+      "ex_vi": "Phê duyệt là điểm nghẽn chính của quy trình.",
+      "col": [
+        "identify a bottleneck",
+        "remove a bottleneck"
+      ],
+      "fam": "bottleneck (n)",
+      "rel": [
+        {
+          "w": "constraint",
+          "type": "liên quan",
+          "vi": "ràng buộc"
+        }
+      ],
+      "forms": [
+        "bottlenecks"
+      ]
+    },
+    {
+      "id": "workaround.n.1",
+      "w": "workaround",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈwɜːkəraʊnd/",
+      "accent": "BrE",
+      "vi": "giải pháp thay thế tạm thời",
+      "def": "a practical way to avoid a problem without fixing its cause",
+      "ex": "We found a workaround for the software issue.",
+      "ex_vi": "Chúng tôi tìm được giải pháp tạm thời cho lỗi phần mềm.",
+      "col": [
+        "temporary workaround",
+        "implement a workaround"
+      ],
+      "fam": "work around (phr)",
+      "rel": [
+        {
+          "w": "fix",
+          "type": "liên quan",
+          "vi": "cách khắc phục"
+        }
+      ],
+      "forms": [
+        "workarounds"
+      ]
+    },
+    {
+      "id": "fallback.n.1",
+      "w": "fallback",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈfɔːlbæk/",
+      "accent": "BrE",
+      "vi": "phương án dự phòng",
+      "def": "an alternative used if the main plan fails",
+      "ex": "Online training is our fallback if the hall is unavailable.",
+      "ex_vi": "Đào tạo trực tuyến là phương án dự phòng nếu hội trường không còn trống.",
+      "col": [
+        "fallback plan",
+        "fallback option"
+      ],
+      "fam": "fall back (phr)",
+      "rel": [
+        {
+          "w": "backup",
+          "type": "liên quan",
+          "vi": "dự phòng"
+        }
+      ],
+      "forms": [
+        "fallbacks"
+      ]
+    },
+    {
+      "id": "setback.n.1",
+      "w": "setback",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsetbæk/",
+      "accent": "BrE",
+      "vi": "trở ngại làm chậm tiến độ",
+      "def": "a problem that delays progress",
+      "ex": "A technical fault caused a minor setback.",
+      "ex_vi": "Một lỗi kỹ thuật gây trở ngại nhỏ.",
+      "col": [
+        "temporary setback",
+        "experience a setback"
+      ],
+      "fam": "set back (phr)",
+      "rel": [
+        {
+          "w": "obstacle",
+          "type": "liên quan",
+          "vi": "trở ngại"
+        }
+      ],
+      "forms": [
+        "setbacks"
+      ]
+    },
+    {
+      "id": "roll-back.phr.1",
+      "w": "roll back",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/rəʊl bæk/",
+      "accent": "BrE",
+      "vi": "hoàn tác về trạng thái trước",
+      "def": "to reverse a recent change",
+      "ex": "We can roll back the update if needed.",
+      "ex_vi": "Chúng tôi có thể hoàn tác bản cập nhật nếu cần.",
+      "col": [
+        "roll back changes",
+        "roll back a release"
+      ],
+      "fam": "rollback (n)",
+      "rel": [
+        {
+          "w": "reverse",
+          "type": "liên quan",
+          "vi": "đảo ngược"
+        }
+      ],
+      "forms": [
+        "rolls back",
+        "rolled back",
+        "rolling back"
+      ]
+    },
+    {
+      "id": "sign-off.n.1",
+      "w": "sign-off",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈsaɪn ɒf/",
+      "accent": "BrE",
+      "vi": "phê duyệt cuối cùng",
+      "def": "formal approval that work is complete",
+      "ex": "The design still needs final sign-off.",
+      "ex_vi": "Bản thiết kế vẫn cần phê duyệt cuối cùng.",
+      "col": [
+        "obtain sign-off",
+        "managerial sign-off"
+      ],
+      "fam": "sign off (phr)",
+      "rel": [
+        {
+          "w": "approval",
+          "type": "liên quan",
+          "vi": "phê duyệt"
+        }
+      ],
+      "forms": [
+        "sign-offs"
+      ]
+    },
+    {
+      "id": "escalation.n.1",
+      "w": "escalation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌeskəˈleɪʃn/",
+      "accent": "BrE",
+      "vi": "việc chuyển vấn đề lên cấp cao hơn",
+      "def": "the process of referring an issue to a higher authority",
+      "ex": "The support manual describes the escalation process.",
+      "ex_vi": "Sổ tay hỗ trợ mô tả quy trình chuyển vấn đề lên cấp trên.",
+      "col": [
+        "escalation procedure",
+        "issue escalation"
+      ],
+      "fam": "escalate (v)",
+      "rel": [
+        {
+          "w": "referral",
+          "type": "liên quan",
+          "vi": "chuyển tiếp"
+        }
+      ],
+      "forms": [
+        "escalations"
+      ]
+    },
+    {
+      "id": "prerequisite.n.1",
+      "w": "prerequisite",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌpriːˈrekwəzɪt/",
+      "accent": "BrE",
+      "vi": "điều kiện tiên quyết",
+      "def": "something that must happen or exist first",
+      "ex": "Safety training is a prerequisite for using the workshop.",
+      "ex_vi": "Đào tạo an toàn là điều kiện tiên quyết để dùng xưởng.",
+      "col": [
+        "essential prerequisite",
+        "prerequisite for entry"
+      ],
+      "fam": "prerequisite (n/adj)",
+      "rel": [
+        {
+          "w": "requirement",
+          "type": "liên quan",
+          "vi": "yêu cầu"
+        }
+      ],
+      "forms": [
+        "prerequisites"
+      ]
+    },
+    {
+      "id": "outstanding-issue.n.1",
+      "w": "outstanding issue",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/aʊtˈstændɪŋ ˈɪʃuː/",
+      "accent": "BrE",
+      "vi": "vấn đề chưa giải quyết",
+      "def": "a matter that has not yet been settled",
+      "ex": "The report lists one outstanding issue.",
+      "ex_vi": "Báo cáo liệt kê một vấn đề chưa giải quyết.",
+      "col": [
+        "resolve an outstanding issue",
+        "discuss outstanding issues"
+      ],
+      "fam": "outstanding (adj), issue (n/v)",
+      "rel": [
+        {
+          "w": "unresolved problem",
+          "type": "liên quan",
+          "vi": "vấn đề tồn đọng"
+        }
+      ],
+      "forms": [
+        "outstanding issues"
+      ]
+    },
+    {
+      "id": "time-frame.n.1",
+      "w": "time frame",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/taɪm freɪm/",
+      "accent": "BrE",
+      "vi": "khung thời gian",
+      "def": "a period allowed for a task",
+      "ex": "The client agreed to a revised time frame.",
+      "ex_vi": "Khách hàng đồng ý với khung thời gian điều chỉnh.",
+      "col": [
+        "realistic time frame",
+        "within a time frame"
+      ],
+      "fam": "time (n), frame (n)",
+      "rel": [
+        {
+          "w": "schedule",
+          "type": "liên quan",
+          "vi": "lịch trình"
+        }
+      ],
+      "forms": [
+        "time frames"
+      ]
+    },
+    {
+      "id": "deliver-on.phr.1",
+      "w": "deliver on",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/dɪˈlɪvə ɒn/",
+      "accent": "BrE",
+      "vi": "thực hiện đúng cam kết",
+      "def": "to achieve what one has promised",
+      "ex": "We must deliver on our commitment to quality.",
+      "ex_vi": "Chúng tôi phải thực hiện đúng cam kết chất lượng.",
+      "col": [
+        "deliver on a promise",
+        "deliver on commitments"
+      ],
+      "fam": "deliver (v), delivery (n)",
+      "rel": [
+        {
+          "w": "fulfil",
+          "type": "liên quan",
+          "vi": "thực hiện"
+        }
+      ],
+      "forms": [
+        "delivers on",
+        "delivered on",
+        "delivering on"
+      ]
+    },
+    {
+      "id": "phase-in.phr.1",
+      "w": "phase in",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/feɪz ɪn/",
+      "accent": "BrE",
+      "vi": "đưa vào dần dần",
+      "def": "to introduce something gradually",
+      "ex": "The company will phase in the new procedure.",
+      "ex_vi": "Công ty sẽ đưa quy trình mới vào dần.",
+      "col": [
+        "phase in changes",
+        "phase in a system"
+      ],
+      "fam": "phase (n/v)",
+      "rel": [
+        {
+          "w": "introduce",
+          "type": "liên quan",
+          "vi": "đưa vào"
+        }
+      ],
+      "forms": [
+        "phases in",
+        "phased in",
+        "phasing in"
+      ]
+    },
+    {
+      "id": "phase-out.phr.1",
+      "w": "phase out",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/feɪz aʊt/",
+      "accent": "BrE",
+      "vi": "loại bỏ dần",
+      "def": "to stop using something gradually",
+      "ex": "We plan to phase out paper forms.",
+      "ex_vi": "Chúng tôi định bỏ dần biểu mẫu giấy.",
+      "col": [
+        "phase out equipment",
+        "phase out a service"
+      ],
+      "fam": "phase (n/v)",
+      "rel": [
+        {
+          "w": "discontinue",
+          "type": "liên quan",
+          "vi": "ngừng cung cấp"
+        }
+      ],
+      "forms": [
+        "phases out",
+        "phased out",
+        "phasing out"
+      ]
+    },
+    {
+      "id": "progress-report.n.1",
+      "w": "progress report",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈprəʊɡres rɪˈpɔːt/",
+      "accent": "BrE",
+      "vi": "báo cáo tiến độ",
+      "def": "a document describing how work is advancing",
+      "ex": "Send a progress report every Monday.",
+      "ex_vi": "Gửi báo cáo tiến độ mỗi thứ Hai.",
+      "col": [
+        "submit a progress report",
+        "weekly progress report"
+      ],
+      "fam": "progress (n/v), report (n/v)",
+      "rel": [
+        {
+          "w": "status update",
+          "type": "liên quan",
+          "vi": "cập nhật trạng thái"
+        }
+      ],
+      "forms": [
+        "progress reports"
+      ]
+    },
+    {
+      "id": "risk-register.n.1",
+      "w": "risk register",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪsk ˈredʒɪstə/",
+      "accent": "BrE",
+      "vi": "sổ đăng ký rủi ro",
+      "def": "a list of identified risks and their management",
+      "ex": "Update the risk register after each review.",
+      "ex_vi": "Cập nhật sổ rủi ro sau mỗi lần rà soát.",
+      "col": [
+        "maintain a risk register",
+        "review a risk register"
+      ],
+      "fam": "risk (n/v), register (n/v)",
+      "rel": [
+        {
+          "w": "risk assessment",
+          "type": "liên quan",
+          "vi": "đánh giá rủi ro"
+        }
+      ],
+      "forms": [
+        "risk registers"
+      ]
+    },
+    {
+      "id": "resource-constraint.n.1",
+      "w": "resource constraint",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈsɔːs kənˈstreɪnt/",
+      "accent": "BrE",
+      "vi": "hạn chế nguồn lực",
+      "def": "a limit on available people, money or materials",
+      "ex": "A resource constraint delayed the pilot programme.",
+      "ex_vi": "Hạn chế nguồn lực làm chậm chương trình thử nghiệm.",
+      "col": [
+        "identify a resource constraint",
+        "overcome resource constraints"
+      ],
+      "fam": "resource (n), constrain (v)",
+      "rel": [
+        {
+          "w": "capacity",
+          "type": "liên quan",
+          "vi": "công suất"
+        }
+      ],
+      "forms": [
+        "resource constraints"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}
