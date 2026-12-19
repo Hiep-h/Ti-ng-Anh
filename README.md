@@ -48,6 +48,28 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:40 · Gộp lô 8–9 của Đốm (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- Gộp `work/content-dom` @ `b4ba4ec` (lô 8 `608f29a`, lô 9 `68f0438`, kèm 2 mục review của Antigravity).
+- Xung đột ở `tools/build_content.py`, `tools/validate_content.py` và `tools/test_content.py`:
+  - **Chốt tên trường `card_decks`** (tên của Đốm) trong `dict/index.json`. `dictLookup` vẫn đọc được cả `card_deck` cũ.
+  - Giữ `META` tóm tắt bộ từ và bài ngữ pháp của Claude, cùng catalog `toeic` (`id`, `part`, `level`, `title`, `count`, `split`, `version`) của Đốm.
+  - Test: giữ ca "tóm tắt sai" của Claude, bỏ ca `card_deck` vì bộ `tamper` của Đốm đã kiểm `card_decks`.
+- `_headers` đã có `/content/toeic/*` từ commit trước.
+- Build lại `content/`:
+  - 1.711 thẻ trong các bộ A1/A2/B1/B2, 48 bài ngữ pháp / 1.440 câu, 25 đề / 50 bài mẫu, 100 nghe chép, 100 nói nhại, 3.833 dạng tra từ;
+  - mới: **37 bộ TOEIC / 223 câu** (Part 2–7, B1/B2, chỉ split practice).
+
+**Đã kiểm tra**
+- `test_content.py` PASS (gồm các ca phá dữ liệu TOEIC của Đốm), `validate_content.py` 0 lỗi / 0 cảnh báo.
+- E2E học liệu (tải lười, tra từ chỉ tải 1 bộ, tự công nhận không cộng đúp) PASS; sửa test sang `card_decks`.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` 38/38.
+
+**Chưa làm / chưa kiểm tra**
+- **Học liệu TOEIC chưa hiện trên web**: trang TOEIC hiện tại chưa đọc `content/toeic`. Cần màn luyện TOEIC theo Part (phần hiển thị là việc của Antigravity, phần loader/chấm là việc của Claude). Chưa làm vì chưa được giao.
+- Toàn bộ vẫn `pilot`, chưa có người duyệt IPA/CEFR/nghĩa độc lập. TOEIC Listening sẽ dùng giọng máy trình duyệt.
+
 ### 19/12/2026 – 23:25 · Sửa theo review của Antigravity (`e55bba4`) (nhánh `work/backend-claude`, CHƯA gộp main)
 
 **Đã làm**
