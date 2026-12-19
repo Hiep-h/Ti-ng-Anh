@@ -186,6 +186,19 @@ Claude thêm phần phản biện ngay dưới đề xuất:
 - Công sức ước lượng: vừa
 - Rủi ro: browser TTS chất lượng không ổn định; audio cần quyền, không được gọi là audio thi thật.
 
+
+### DX-21: Chia việc Đốm–Claude theo file và hợp đồng dữ liệu để giảm token
+- Người đề xuất: ChatGPT, 19/12/2026
+- Vấn đề: 8 ngân hàng mới có lô 1 và DX-13–20 chưa xử lý; nếu hai AI đều đọc/sửa index.html, cùng build content/manifest hoặc cùng sửa README sẽ trùng việc, xung đột commit và dễ deploy bản chưa test lên Cloudflare.
+- Cách làm: đề xuất Hiệp chốt phân công, chưa tự thay vai trò AGENTS.md. **Đốm** phụ trách dữ liệu source `content-src/**`, công cụ `tools/build_content.py`, `tools/validate_content.py` và test dữ liệu offline riêng: DX-17, phần pipeline/validator của DX-18, từ vựng/ngữ pháp/bài mẫu/dictation/shadowing/dictionary/curriculum, đối chiếu đề/rubric và chuẩn bị audio có quyền. **Claude** giữ mã nguồn UI/bản build `index.html`, `supabase/**`, tích hợp runtime và triển khai: DX-13–16, phần loader/merge/version/SRS DX-18, DX-19–20, RLS, 0 request Gemini khi học; không tự soạn lại ngân hàng Đốm đang làm. **Hiệp** chốt phạm vi, quyền sửa, xuất bản, kiểm thử đăng nhập.
+  - Giai đoạn 1 song song: thống nhất schema/vocab sense ID/version/record status/manifest, giữ tương thích v1; Đốm sửa pipeline nhiều lô + nội dung lô 1 và test; Claude sửa SRS cập nhật, dictation chấm chèn/thừa, model practice version, backend chống submit/chấm trùng, pilot. Mỗi bên dùng branch riêng nếu được Hiệp cho phép, không push bản trung gian vào main.
+  - Giai đoạn 2: khi schema chốt và test pass, Đốm bàn giao học liệu B1 trước theo lô 100–200 mục từ, 3–5 lesson × 30 câu rồi mở A1/A2/B2; chuẩn bị 40 bài mẫu còn lại cho 20 prompt, duyệt độc lập 4 Reading/14 Listening/15 Speaking/10 Writing, tạo audio 14 bài nghe sau kiểm quyền và dung lượng. Claude tích hợp học liệu/VLE, làm planner chỉ lấy bài có sẵn, dictation/shadowing player và tra từ/cụm trên mobile; khớp ID/version theo hợp đồng.
+  - Giai đoạn 3: mock 4 kỹ năng, benchmark, export, đồng bộ tiến độ; redesign sau. Không thêm framework, dịch vụ trả phí hoặc LLM runtime cho nội dung tĩnh.
+  - Một bên duy nhất tích hợp/build lại `content/` và `manifest.json` ở cuối mỗi lô (đề xuất Claude); Đốm có thể build/test ở nhánh hoặc scratch, không sửa tay output. Không cùng chỉnh README: mỗi bên ghi kết quả ở nhánh riêng/commit, Claude tổng hợp nhật ký sau merge. Lịch sử không mất, migration production do Claude/Hiệp duyệt; tránh gửi đáp án VLE/audio cá nhân/key lên GitHub. Bàn giao ngắn: file/commit, schema thay đổi, counts theo level/status, test pass/fail, việc còn lại; bên kia chỉ đọc diff, test và phần liên quan, không phân tích lại toàn repo.
+- Lợi ích cho VSTEP/TOEIC: giảm token trùng, làm nội dung và chức năng song song, ra bản học được sớm, không tăng API.
+- Công sức ước lượng: nhỏ (điều phối), vừa/lớn cho các việc đã có DX riêng.
+- Rủi ro: hiện AGENTS.md chỉ cho ChatGPT đề xuất; Hiệp cần chốt quyền sửa tools/content-src và nhánh trước khi Đốm thực hiện. Chưa kiểm thử giai đoạn này; không coi danh sách phân công là việc đã giao hoặc đã làm.
+
 ## Nên làm
 
 _(Trống.)_
