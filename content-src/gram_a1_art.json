@@ -1,0 +1,371 @@
+{
+  "id": "a1-art",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "A/an giới thiệu một danh từ đếm được số ít chưa xác định. The chỉ đối tượng đã biết hoặc xác định trong ngữ cảnh. Dùng a/an theo âm đầu, không chỉ chữ cái.",
+  "form": [
+    {
+      "label": "A",
+      "pattern": "a + danh từ đếm được số ít bắt đầu bằng âm phụ âm"
+    },
+    {
+      "label": "An",
+      "pattern": "an + danh từ đếm được số ít bắt đầu bằng âm nguyên âm"
+    },
+    {
+      "label": "The",
+      "pattern": "the + danh từ được xác định trong ngữ cảnh"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Giới thiệu",
+      "en": "I bought a book yesterday.",
+      "ex_vi": "Tôi mua một quyển sách hôm qua."
+    },
+    {
+      "vi": "Đã biết",
+      "en": "The book is on my desk.",
+      "ex_vi": "Quyển sách đó ở trên bàn tôi."
+    },
+    {
+      "vi": "Nói chung",
+      "en": "I like apples.",
+      "ex_vi": "Tôi thích táo nói chung."
+    }
+  ],
+  "notes_vi": [
+    "A university vì âm /j/; an hour vì h không phát âm.",
+    "Không dùng a/an trực tiếp với danh từ số nhiều hoặc không đếm được."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is an teacher.",
+      "right": "She is a teacher.",
+      "why_vi": "Teacher bắt đầu âm /t/."
+    },
+    {
+      "wrong": "I need a water.",
+      "right": "I need some water.",
+      "why_vi": "Water không đếm được trong nghĩa thông thường."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "She is _____ teacher.",
+      "options": [
+        "some",
+        "many",
+        "a",
+        "an"
+      ],
+      "answer": 2,
+      "explain_vi": "Teacher bắt đầu âm phụ âm."
+    },
+    {
+      "type": "mcq",
+      "q": "I saw _____ elephant at the zoo.",
+      "options": [
+        "a",
+        "an",
+        "many",
+        "two"
+      ],
+      "answer": 1,
+      "explain_vi": "Elephant bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "mcq",
+      "q": "He studies at _____ university.",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 0,
+      "explain_vi": "University bắt đầu âm /j/."
+    },
+    {
+      "type": "mcq",
+      "q": "We waited for _____ hour.",
+      "options": [
+        "a",
+        "some",
+        "many",
+        "an"
+      ],
+      "answer": 3,
+      "explain_vi": "Hour bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "mcq",
+      "q": "I bought a pen. _____ pen is blue.",
+      "options": [
+        "Many",
+        "Some",
+        "An",
+        "The"
+      ],
+      "answer": 3,
+      "explain_vi": "Pen đã được nhắc tới."
+    },
+    {
+      "type": "mcq",
+      "q": "I like _____ music. (nói chung)",
+      "options": [
+        "—",
+        "the",
+        "an",
+        "a"
+      ],
+      "answer": 0,
+      "explain_vi": "Music không đếm được, nói chung không dùng mạo từ."
+    },
+    {
+      "type": "mcq",
+      "q": "She wants _____ umbrella.",
+      "options": [
+        "a",
+        "two",
+        "an",
+        "many"
+      ],
+      "answer": 2,
+      "explain_vi": "Umbrella bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ moon looks bright tonight.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "Many"
+      ],
+      "answer": 1,
+      "explain_vi": "The moon xác định trong ngữ cảnh thông thường."
+    },
+    {
+      "type": "type",
+      "q": "I need _____ (a/an) new bag.",
+      "answer": [
+        "a"
+      ],
+      "explain_vi": "New bắt đầu âm /n/."
+    },
+    {
+      "type": "type",
+      "q": "He has _____ (a/an) orange.",
+      "answer": [
+        "an"
+      ],
+      "explain_vi": "Orange bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "type",
+      "q": "She is _____ (a/an) honest person.",
+      "answer": [
+        "an"
+      ],
+      "explain_vi": "Honest có h câm."
+    },
+    {
+      "type": "type",
+      "q": "He wears _____ (a/an) uniform.",
+      "answer": [
+        "a"
+      ],
+      "explain_vi": "Uniform bắt đầu /j/."
+    },
+    {
+      "type": "type",
+      "q": "I found a key. _____ (A/The) key was under the bed.",
+      "answer": [
+        "The"
+      ],
+      "explain_vi": "Key đã được nhắc."
+    },
+    {
+      "type": "type",
+      "q": "We need _____ (a/some) information.",
+      "answer": [
+        "some"
+      ],
+      "explain_vi": "Information không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "She wants _____ (a/an) egg.",
+      "answer": [
+        "an"
+      ],
+      "explain_vi": "Egg bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "error",
+      "q": "I have an cat at home.",
+      "options": [
+        "at home",
+        "an",
+        "cat",
+        "I have"
+      ],
+      "answer": 1,
+      "fix": "a",
+      "explain_vi": "Cat bắt đầu âm phụ âm."
+    },
+    {
+      "type": "error",
+      "q": "She is a engineer in Hanoi.",
+      "options": [
+        "She is",
+        "engineer",
+        "a",
+        "in Hanoi"
+      ],
+      "answer": 2,
+      "fix": "an",
+      "explain_vi": "Engineer bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "error",
+      "q": "He has an uniform for school.",
+      "options": [
+        "an",
+        "He has",
+        "for school",
+        "uniform"
+      ],
+      "answer": 0,
+      "fix": "a",
+      "explain_vi": "Uniform bắt đầu /j/."
+    },
+    {
+      "type": "error",
+      "q": "We bought a apples yesterday.",
+      "options": [
+        "apples",
+        "We bought",
+        "yesterday",
+        "a"
+      ],
+      "answer": 3,
+      "fix": "some",
+      "explain_vi": "Apples số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "I waited for a hour outside.",
+      "options": [
+        "I waited",
+        "for",
+        "a hour",
+        "outside"
+      ],
+      "answer": 2,
+      "fix": "an hour",
+      "explain_vi": "Hour có h câm."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She is a good teacher",
+      "vi": "Cô ấy là một giáo viên tốt.",
+      "explain_vi": "A + good teacher.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I would like an apple",
+      "vi": "Tôi muốn một quả táo.",
+      "explain_vi": "An + apple.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The book is on my desk",
+      "vi": "Quyển sách đó ở trên bàn tôi.",
+      "explain_vi": "The chỉ vật đã biết.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He needs an umbrella today",
+      "vi": "Hôm nay anh ấy cần ô.",
+      "explain_vi": "An + umbrella.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "I want one apple, please.",
+      "hint": "Dùng an thay one.",
+      "answer": [
+        "I want an apple, please."
+      ],
+      "explain_vi": "An dùng với một apple.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "My job is teaching.",
+      "hint": "Bắt đầu I am a...",
+      "answer": [
+        "I am a teacher.",
+        "I'm a teacher."
+      ],
+      "explain_vi": "A teacher chỉ nghề.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "She is employed as an engineer.",
+      "hint": "Bắt đầu She is an...",
+      "answer": [
+        "She is an engineer.",
+        "She's an engineer."
+      ],
+      "explain_vi": "An engineer chỉ nghề.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi có một chiếc xe đạp.",
+      "answer": [
+        "I have a bicycle.",
+        "I have a bike."
+      ],
+      "explain_vi": "A + danh từ số ít.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy ăn một quả cam.",
+      "answer": [
+        "She eats an orange.",
+        "She is eating an orange."
+      ],
+      "explain_vi": "An + orange.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi thích nhạc (nói chung).",
+      "answer": [
+        "I like music."
+      ],
+      "explain_vi": "Không mạo từ với music nói chung.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

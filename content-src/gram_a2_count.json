@@ -1,0 +1,373 @@
+{
+  "id": "a2-count",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Danh từ đếm được có số ít và số nhiều. Danh từ không đếm được chỉ lượng hoặc chất, thường không dùng a/an hay số trực tiếp. Some/any dùng với cả số nhiều và không đếm được; many/much phân biệt theo loại.",
+  "form": [
+    {
+      "label": "Đếm được",
+      "pattern": "a book; two books; many books"
+    },
+    {
+      "label": "Không đếm được",
+      "pattern": "some water; much water; a glass of water"
+    },
+    {
+      "label": "Some/any",
+      "pattern": "some thường dùng câu khẳng định; any thường dùng câu hỏi/phủ định"
+    },
+    {
+      "label": "A lot of",
+      "pattern": "a lot of books / a lot of water"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Số lượng",
+      "en": "How many pens do you have?",
+      "ex_vi": "Bạn có bao nhiêu bút?"
+    },
+    {
+      "vi": "Lượng",
+      "en": "How much milk do we need?",
+      "ex_vi": "Chúng ta cần bao nhiêu sữa?"
+    },
+    {
+      "vi": "Đơn vị",
+      "en": "I'd like a piece of bread.",
+      "ex_vi": "Tôi muốn một mẩu bánh mì."
+    }
+  ],
+  "notes_vi": [
+    "Some cũng thường dùng trong câu mời hoặc yêu cầu khi mong câu trả lời đồng ý.",
+    "Information, advice, furniture, homework thường không đếm được trong nghĩa thông dụng."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I need an information.",
+      "right": "I need some information.",
+      "why_vi": "Information không đếm được."
+    },
+    {
+      "wrong": "How much chairs are there?",
+      "right": "How many chairs are there?",
+      "why_vi": "Chairs đếm được."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "How _____ books do you need?",
+      "options": [
+        "much",
+        "a",
+        "an",
+        "many"
+      ],
+      "answer": 3,
+      "explain_vi": "Books đếm được số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "How _____ water is in the bottle?",
+      "options": [
+        "a",
+        "few",
+        "much",
+        "many"
+      ],
+      "answer": 2,
+      "explain_vi": "Water không đếm được."
+    },
+    {
+      "type": "mcq",
+      "q": "We don't have _____ eggs.",
+      "options": [
+        "any",
+        "much",
+        "an",
+        "a"
+      ],
+      "answer": 0,
+      "explain_vi": "Phủ định + eggs số nhiều: any."
+    },
+    {
+      "type": "mcq",
+      "q": "I'd like _____ piece of bread.",
+      "options": [
+        "an",
+        "many",
+        "much",
+        "a"
+      ],
+      "answer": 3,
+      "explain_vi": "A piece of là đơn vị đếm."
+    },
+    {
+      "type": "mcq",
+      "q": "She gave me _____ useful advice.",
+      "options": [
+        "many",
+        "an",
+        "some",
+        "two"
+      ],
+      "answer": 2,
+      "explain_vi": "Advice không đếm được."
+    },
+    {
+      "type": "mcq",
+      "q": "There is _____ furniture in this room.",
+      "options": [
+        "a lot of",
+        "many",
+        "an",
+        "a"
+      ],
+      "answer": 0,
+      "explain_vi": "A lot of dùng với furniture."
+    },
+    {
+      "type": "mcq",
+      "q": "Could I have _____ water, please?",
+      "options": [
+        "few",
+        "some",
+        "many",
+        "a"
+      ],
+      "answer": 1,
+      "explain_vi": "Yêu cầu lịch sự thường dùng some."
+    },
+    {
+      "type": "mcq",
+      "q": "How _____ oranges are left?",
+      "options": [
+        "an",
+        "many",
+        "much",
+        "little"
+      ],
+      "answer": 1,
+      "explain_vi": "Oranges số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "How _____ (much/many) rice do we need?",
+      "answer": [
+        "much"
+      ],
+      "explain_vi": "Rice không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "How _____ (much/many) students are in your class?",
+      "answer": [
+        "many"
+      ],
+      "explain_vi": "Students số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "We haven't got _____ (some/any) milk.",
+      "answer": [
+        "any"
+      ],
+      "explain_vi": "Phủ định."
+    },
+    {
+      "type": "type",
+      "q": "I bought _____ (some/an) bread.",
+      "answer": [
+        "some"
+      ],
+      "explain_vi": "Bread không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "We need two _____ (bottle) of water.",
+      "answer": [
+        "bottles"
+      ],
+      "explain_vi": "Đếm bottles."
+    },
+    {
+      "type": "type",
+      "q": "Could you give me _____ (some/many) advice?",
+      "answer": [
+        "some"
+      ],
+      "explain_vi": "Advice không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "There are _____ (much/many) chairs in the hall.",
+      "answer": [
+        "many"
+      ],
+      "explain_vi": "Chairs số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "I need an advice about this problem.",
+      "options": [
+        "about",
+        "this problem",
+        "I need",
+        "an advice"
+      ],
+      "answer": 3,
+      "fix": "some advice",
+      "explain_vi": "Advice không đếm được."
+    },
+    {
+      "type": "error",
+      "q": "How much apples do we need?",
+      "options": [
+        "do we",
+        "need",
+        "How much",
+        "apples"
+      ],
+      "answer": 2,
+      "fix": "How many",
+      "explain_vi": "Apples đếm được."
+    },
+    {
+      "type": "error",
+      "q": "She gave me three advices about studying.",
+      "options": [
+        "about studying",
+        "three advices",
+        "me",
+        "She gave"
+      ],
+      "answer": 1,
+      "fix": "three pieces of advice",
+      "explain_vi": "Advice không đếm được; đếm bằng pieces of advice."
+    },
+    {
+      "type": "error",
+      "q": "We don't have some eggs at home.",
+      "options": [
+        "at home",
+        "have",
+        "some eggs",
+        "We don't"
+      ],
+      "answer": 2,
+      "fix": "any eggs",
+      "explain_vi": "Phủ định trung tính dùng any."
+    },
+    {
+      "type": "error",
+      "q": "There are much people here today.",
+      "options": [
+        "much",
+        "people",
+        "There are",
+        "here today"
+      ],
+      "answer": 0,
+      "fix": "many",
+      "explain_vi": "People đếm được số nhiều."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "How much sugar do you need",
+      "vi": "Bạn cần bao nhiêu đường?",
+      "explain_vi": "Much + sugar.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We have some milk in the fridge",
+      "vi": "Chúng tôi có một ít sữa trong tủ lạnh.",
+      "explain_vi": "Some + milk.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There are not any apples left",
+      "vi": "Không còn quả táo nào.",
+      "explain_vi": "Any trong phủ định.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I would like a glass of water",
+      "vi": "Tôi muốn một cốc nước.",
+      "explain_vi": "A glass of water.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "We have lots of books.",
+      "hint": "Dùng a lot of.",
+      "answer": [
+        "We have a lot of books."
+      ],
+      "explain_vi": "Lots of = a lot of.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "There is a lot of milk in the fridge.",
+      "hint": "Dùng lots of.",
+      "answer": [
+        "There is lots of milk in the fridge.",
+        "There's lots of milk in the fridge."
+      ],
+      "explain_vi": "A lot of và lots of đều dùng với lượng lớn.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "There aren't any chairs here.",
+      "hint": "Dùng no.",
+      "answer": [
+        "There are no chairs here."
+      ],
+      "explain_vi": "Not any = no.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn cần bao nhiêu nước?",
+      "answer": [
+        "How much water do you need?"
+      ],
+      "explain_vi": "Much + water.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi cần một ít thông tin.",
+      "answer": [
+        "I need some information."
+      ],
+      "explain_vi": "Information không đếm được.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Không có trứng trong tủ lạnh.",
+      "answer": [
+        "There aren't any eggs in the fridge.",
+        "There are no eggs in the fridge."
+      ],
+      "explain_vi": "Any/no + eggs.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

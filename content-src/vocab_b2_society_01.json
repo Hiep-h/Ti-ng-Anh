@@ -1,0 +1,666 @@
+{
+  "id": "b2-society-01",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Society & social issues",
+  "cards": [
+    {
+      "id": "inequality.n.1",
+      "w": "inequality",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "accent": "BrE",
+      "vi": "bất bình đẳng",
+      "def": "a situation in which access, rights or resources are not equal",
+      "ex": "The policy aims to reduce social inequality.",
+      "ex_vi": "Chính sách hướng tới giảm bất bình đẳng xã hội.",
+      "col": [
+        "social inequality",
+        "reduce inequality"
+      ],
+      "fam": "equal (adj/v) – equality (n) – inequality (n)",
+      "rel": [
+        {
+          "w": "equality",
+          "type": "liên quan",
+          "vi": "bình đẳng"
+        }
+      ],
+      "forms": [
+        "inequalities"
+      ]
+    },
+    {
+      "id": "inclusion.n.1",
+      "w": "inclusion",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈkluːʒən/",
+      "accent": "BrE",
+      "vi": "sự hòa nhập",
+      "def": "the practice of enabling people to participate and belong",
+      "ex": "The centre promotes inclusion through accessible activities.",
+      "ex_vi": "Trung tâm thúc đẩy hòa nhập qua hoạt động dễ tiếp cận.",
+      "col": [
+        "social inclusion",
+        "promote inclusion"
+      ],
+      "fam": "include (v) – inclusion (n) – inclusive (adj)",
+      "rel": [
+        {
+          "w": "exclusion",
+          "type": "liên quan",
+          "vi": "loại trừ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "exclusion.n.1",
+      "w": "exclusion",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪkˈskluːʒən/",
+      "accent": "BrE",
+      "vi": "sự loại trừ",
+      "def": "the act or state of preventing someone from participating",
+      "ex": "Lack of transport can lead to social exclusion.",
+      "ex_vi": "Thiếu giao thông có thể dẫn đến loại trừ xã hội.",
+      "col": [
+        "social exclusion",
+        "prevent exclusion"
+      ],
+      "fam": "exclude (v) – exclusion (n) – exclusive (adj)",
+      "rel": [
+        {
+          "w": "inclusion",
+          "type": "liên quan",
+          "vi": "hòa nhập"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "discrimination.n.1",
+      "w": "discrimination",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˌskrɪmɪˈneɪʃən/",
+      "accent": "BrE",
+      "vi": "phân biệt đối xử",
+      "def": "unfair treatment based on a characteristic or group membership",
+      "ex": "The organisation introduced training to prevent discrimination.",
+      "ex_vi": "Tổ chức triển khai đào tạo để ngăn phân biệt đối xử.",
+      "col": [
+        "prevent discrimination",
+        "workplace discrimination"
+      ],
+      "fam": "discriminate (v) – discrimination (n) – discriminatory (adj)",
+      "rel": [
+        {
+          "w": "equality",
+          "type": "liên quan",
+          "vi": "bình đẳng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "diversity.n.1",
+      "w": "diversity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/daɪˈvɜːsəti/",
+      "accent": "BrE",
+      "vi": "sự đa dạng",
+      "def": "the presence of a variety of different people or things",
+      "ex": "The event celebrates cultural diversity.",
+      "ex_vi": "Sự kiện tôn vinh đa dạng văn hóa.",
+      "col": [
+        "cultural diversity",
+        "promote diversity"
+      ],
+      "fam": "diverse (adj) – diversity (n) – diversify (v)",
+      "rel": [
+        {
+          "w": "variety",
+          "type": "liên quan",
+          "vi": "đa dạng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "demographic.adj.1",
+      "w": "demographic",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌdeməˈɡræfɪk/",
+      "accent": "BrE",
+      "vi": "thuộc nhân khẩu học",
+      "def": "relating to the characteristics of a population",
+      "ex": "The city is experiencing demographic change.",
+      "ex_vi": "Thành phố đang trải qua thay đổi nhân khẩu học.",
+      "col": [
+        "demographic change",
+        "demographic trends"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "population",
+          "type": "liên quan",
+          "vi": "dân số"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "migration.n.1",
+      "w": "migration",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/maɪˈɡreɪʃən/",
+      "accent": "BrE",
+      "vi": "di cư",
+      "def": "the movement of people or animals between places",
+      "ex": "Rural migration can affect the population of small towns.",
+      "ex_vi": "Di cư từ nông thôn có thể ảnh hưởng dân số thị trấn nhỏ.",
+      "col": [
+        "rural migration",
+        "international migration"
+      ],
+      "fam": "migrate (v) – migration (n) – migrant (n)",
+      "rel": [
+        {
+          "w": "migrant",
+          "type": "liên quan",
+          "vi": "người di cư"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "integration.n.1",
+      "w": "integration",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌɪntɪˈɡreɪʃən/",
+      "accent": "BrE",
+      "vi": "sự hội nhập",
+      "def": "the process of combining people or parts into a wider whole",
+      "ex": "Language courses can support social integration.",
+      "ex_vi": "Khóa ngôn ngữ có thể hỗ trợ hội nhập xã hội.",
+      "col": [
+        "social integration",
+        "support integration"
+      ],
+      "fam": "integrate (v) – integration (n)",
+      "rel": [
+        {
+          "w": "inclusion",
+          "type": "liên quan",
+          "vi": "hòa nhập"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "legislation.n.1",
+      "w": "legislation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌledʒɪsˈleɪʃən/",
+      "accent": "BrE",
+      "vi": "pháp luật, đạo luật (tập hợp)",
+      "def": "laws made by an authorised body",
+      "ex": "The new legislation addresses waste collection.",
+      "ex_vi": "Luật mới đề cập việc thu gom rác.",
+      "col": [
+        "introduce legislation",
+        "existing legislation"
+      ],
+      "fam": "legislate (v) – legislation (n) – legislative (adj)",
+      "rel": [
+        {
+          "w": "law",
+          "type": "liên quan",
+          "vi": "luật"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "regulation.n.1",
+      "w": "regulation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌreɡjʊˈleɪʃən/",
+      "accent": "BrE",
+      "vi": "quy định",
+      "def": "an official rule controlling an activity",
+      "ex": "Businesses must follow safety regulations.",
+      "ex_vi": "Doanh nghiệp phải tuân thủ quy định an toàn.",
+      "col": [
+        "safety regulation",
+        "comply with regulations"
+      ],
+      "fam": "regulate (v) – regulation (n) – regulatory (adj)",
+      "rel": [
+        {
+          "w": "rule",
+          "type": "liên quan",
+          "vi": "quy tắc"
+        }
+      ],
+      "forms": [
+        "regulations"
+      ]
+    },
+    {
+      "id": "policy.n.1",
+      "w": "policy",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈpɒləsi/",
+      "accent": "BrE",
+      "vi": "chính sách",
+      "def": "a planned course of action adopted by an organisation or government",
+      "ex": "The council revised its transport policy.",
+      "ex_vi": "Hội đồng sửa chính sách giao thông.",
+      "col": [
+        "public policy",
+        "develop a policy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "strategy",
+          "type": "liên quan",
+          "vi": "chiến lược"
+        }
+      ],
+      "forms": [
+        "policies"
+      ]
+    },
+    {
+      "id": "initiative.n.1",
+      "w": "initiative",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "accent": "BrE",
+      "vi": "sáng kiến",
+      "def": "a new plan intended to address a problem",
+      "ex": "The youth initiative provides training opportunities.",
+      "ex_vi": "Sáng kiến thanh niên cung cấp cơ hội đào tạo.",
+      "col": [
+        "local initiative",
+        "launch an initiative"
+      ],
+      "fam": "initiate (v) – initiative (n) – initiation (n)",
+      "rel": [
+        {
+          "w": "project",
+          "type": "liên quan",
+          "vi": "dự án"
+        }
+      ],
+      "forms": [
+        "initiatives"
+      ]
+    },
+    {
+      "id": "intervention.n.1",
+      "w": "intervention",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌɪntəˈvenʃən/",
+      "accent": "BrE",
+      "vi": "sự can thiệp",
+      "def": "an action taken to change or improve a situation",
+      "ex": "Early intervention can help address learning difficulties.",
+      "ex_vi": "Can thiệp sớm có thể hỗ trợ khó khăn học tập.",
+      "col": [
+        "early intervention",
+        "targeted intervention"
+      ],
+      "fam": "intervene (v) – intervention (n)",
+      "rel": [
+        {
+          "w": "support",
+          "type": "liên quan",
+          "vi": "hỗ trợ"
+        }
+      ],
+      "forms": [
+        "interventions"
+      ]
+    },
+    {
+      "id": "welfare.n.1",
+      "w": "welfare",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈwelfeə/",
+      "accent": "BrE",
+      "vi": "phúc lợi",
+      "def": "the health, safety and well-being of people or animals",
+      "ex": "The charity works to improve animal welfare.",
+      "ex_vi": "Tổ chức từ thiện cải thiện phúc lợi động vật.",
+      "col": [
+        "social welfare",
+        "animal welfare"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "well-being",
+          "type": "liên quan",
+          "vi": "sức khỏe và hạnh phúc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "livelihood.n.1",
+      "w": "livelihood",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈlaɪvlihʊd/",
+      "accent": "BrE",
+      "vi": "sinh kế",
+      "def": "the means by which someone earns enough to live",
+      "ex": "Tourism provides livelihoods for many residents.",
+      "ex_vi": "Du lịch tạo sinh kế cho nhiều cư dân.",
+      "col": [
+        "local livelihood",
+        "protect livelihoods"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "income",
+          "type": "liên quan",
+          "vi": "thu nhập"
+        }
+      ],
+      "forms": [
+        "livelihoods"
+      ]
+    },
+    {
+      "id": "deprivation.n.1",
+      "w": "deprivation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌdeprɪˈveɪʃən/",
+      "accent": "BrE",
+      "vi": "sự thiếu thốn",
+      "def": "the lack of something needed for a satisfactory life",
+      "ex": "The report describes areas of economic deprivation.",
+      "ex_vi": "Báo cáo mô tả khu vực thiếu thốn kinh tế.",
+      "col": [
+        "economic deprivation",
+        "social deprivation"
+      ],
+      "fam": "deprive (v) – deprivation (n)",
+      "rel": [
+        {
+          "w": "poverty",
+          "type": "liên quan",
+          "vi": "nghèo đói"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "barrier.n.1",
+      "w": "barrier",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbæriə/",
+      "accent": "BrE",
+      "vi": "rào cản",
+      "def": "something that prevents movement, access or progress",
+      "ex": "Cost can be a barrier to education.",
+      "ex_vi": "Chi phí có thể là rào cản giáo dục.",
+      "col": [
+        "barrier to access",
+        "remove a barrier"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "obstacle",
+          "type": "liên quan",
+          "vi": "trở ngại"
+        }
+      ],
+      "forms": [
+        "barriers"
+      ]
+    },
+    {
+      "id": "empower.v.1",
+      "w": "empower",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ɪmˈpaʊə/",
+      "accent": "BrE",
+      "vi": "trao quyền",
+      "def": "to give people the ability or authority to act",
+      "ex": "The project aims to empower young residents.",
+      "ex_vi": "Dự án nhằm trao quyền cho cư dân trẻ.",
+      "col": [
+        "empower individuals",
+        "empower communities"
+      ],
+      "fam": "empower (v) – empowerment (n)",
+      "rel": [
+        {
+          "w": "enable",
+          "type": "liên quan",
+          "vi": "cho phép"
+        }
+      ],
+      "forms": [
+        "empowers",
+        "empowered",
+        "empowering"
+      ]
+    },
+    {
+      "id": "advocate.v.1",
+      "w": "advocate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˈædvəkeɪt/",
+      "accent": "BrE",
+      "vi": "ủng hộ, vận động",
+      "def": "to publicly support an idea or course of action",
+      "ex": "The group advocates for better access to education.",
+      "ex_vi": "Nhóm vận động cải thiện tiếp cận giáo dục.",
+      "col": [
+        "advocate change",
+        "advocate for reform"
+      ],
+      "fam": "advocate (v/n) – advocacy (n)",
+      "rel": [
+        {
+          "w": "support",
+          "type": "liên quan",
+          "vi": "ủng hộ"
+        }
+      ],
+      "forms": [
+        "advocates",
+        "advocated",
+        "advocating"
+      ]
+    },
+    {
+      "id": "consultation.n.1",
+      "w": "consultation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌkɒnsəlˈteɪʃən/",
+      "accent": "BrE",
+      "vi": "tham vấn",
+      "def": "a process of seeking views before making a decision",
+      "ex": "The council held a public consultation.",
+      "ex_vi": "Hội đồng tổ chức tham vấn công chúng.",
+      "col": [
+        "public consultation",
+        "hold a consultation"
+      ],
+      "fam": "consult (v) – consultation (n) – consultant (n)",
+      "rel": [
+        {
+          "w": "discussion",
+          "type": "liên quan",
+          "vi": "thảo luận"
+        }
+      ],
+      "forms": [
+        "consultations"
+      ]
+    },
+    {
+      "id": "accountability.n.1",
+      "w": "accountability",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "accent": "BrE",
+      "vi": "trách nhiệm giải trình",
+      "def": "the obligation to explain decisions and accept responsibility",
+      "ex": "Clear reporting improves accountability.",
+      "ex_vi": "Báo cáo rõ ràng cải thiện trách nhiệm giải trình.",
+      "col": [
+        "public accountability",
+        "strengthen accountability"
+      ],
+      "fam": "accountable (adj) – accountability (n)",
+      "rel": [
+        {
+          "w": "responsibility",
+          "type": "liên quan",
+          "vi": "trách nhiệm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "transparency.n.1",
+      "w": "transparency",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/trænˈspærənsi/",
+      "accent": "BrE",
+      "vi": "tính minh bạch",
+      "def": "the quality of making information and decisions open and clear",
+      "ex": "The organisation aims to increase transparency.",
+      "ex_vi": "Tổ chức muốn tăng minh bạch.",
+      "col": [
+        "financial transparency",
+        "improve transparency"
+      ],
+      "fam": "transparent (adj) – transparency (n)",
+      "rel": [
+        {
+          "w": "openness",
+          "type": "liên quan",
+          "vi": "cởi mở"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "consensus.n.1",
+      "w": "consensus",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˈsensəs/",
+      "accent": "BrE",
+      "vi": "đồng thuận",
+      "def": "general agreement among members of a group",
+      "ex": "The committee reached a consensus after discussion.",
+      "ex_vi": "Ủy ban đạt đồng thuận sau thảo luận.",
+      "col": [
+        "reach a consensus",
+        "build consensus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "agreement",
+          "type": "liên quan",
+          "vi": "thỏa thuận"
+        }
+      ],
+      "forms": [
+        "consensuses"
+      ]
+    },
+    {
+      "id": "collective.adj.1",
+      "w": "collective",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/kəˈlektɪv/",
+      "accent": "BrE",
+      "vi": "tập thể",
+      "def": "shared by or done together by a group",
+      "ex": "Reducing waste requires collective action.",
+      "ex_vi": "Giảm rác cần hành động tập thể.",
+      "col": [
+        "collective action",
+        "collective responsibility"
+      ],
+      "fam": "collect (v) – collection (n) – collective (adj)",
+      "rel": [
+        {
+          "w": "individual",
+          "type": "liên quan",
+          "vi": "cá nhân"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cohesion.n.1",
+      "w": "cohesion",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəʊˈhiːʒən/",
+      "accent": "BrE",
+      "vi": "sự gắn kết",
+      "def": "the state of staying together as a united group",
+      "ex": "Community events can strengthen social cohesion.",
+      "ex_vi": "Sự kiện cộng đồng có thể tăng gắn kết xã hội.",
+      "col": [
+        "social cohesion",
+        "strengthen cohesion"
+      ],
+      "fam": "cohesive (adj) – cohesion (n)",
+      "rel": [
+        {
+          "w": "unity",
+          "type": "liên quan",
+          "vi": "đoàn kết"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B2 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

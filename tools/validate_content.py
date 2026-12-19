@@ -2,7 +2,7 @@
 """Kiểm định học liệu tĩnh trong content/ trước khi phát hành.
 Chạy: python3 tools/validate_content.py   → in lỗi (FAIL) và cảnh báo (WARN); thoát mã 1 nếu có lỗi.
 Chỉ kiểm cấu trúc, tính nhất quán, đáp án và nguồn gốc; KHÔNG thay thế việc người duyệt đọc lại nội dung."""
-import json, hashlib, os, re, sys
+import json, hashlib, os, re, sys, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); C = os.environ.get('CONTENT_OUT', os.path.join(ROOT, 'content'))
 fails, warns = [], []
 def F(m): fails.append(m)
@@ -13,6 +13,10 @@ REL_TYPES = {'đồng nghĩa', 'trái nghĩa', 'cùng họ', 'liên quan'}
 PROV_KEYS = {'source_id', 'rights', 'license', 'original_or_adapted', 'status', 'checked_at', 'references'}
 STATUS = {'draft', 'reviewed', 'pilot', 'published', 'retired'}
 norm = lambda s: re.sub(r"[^a-z0-9' ]+", ' ', s.lower().replace('’', "'")).split()
+def norm_words(s):
+    ascii_text = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
+    return ' '.join(re.findall(r'[a-z0-9]+', ascii_text))
+
 def chk_prov(p, where):
     if not isinstance(p, dict): return F(f'{where}: thiếu provenance')
     miss = PROV_KEYS - set(p)
@@ -78,6 +82,8 @@ for f in man['banks'].get('vocab', []):
             forms = c['forms']
             if not isinstance(forms, list) or any(not isinstance(a, str) or not a.strip() for a in forms) or len(forms) != len(set(forms)):
                 F(f'{where}: forms cần danh sách chuỗi không trùng')
+            elif not any(' ' + norm_words(a) + ' ' in ' ' + norm_words(c['ex']) + ' ' for a in [c['w']] + forms):
+                F(f'{where}: ví dụ không chứa nguyên mục từ hoặc một dạng khai báo')
         if not re.fullmatch(r'/[^/\s][^/]*/', c.get('ipa', '')): F(f'{where}: IPA phải nằm giữa / /')
         if re.search(r'[A-Zgr](?=[^/]*/$)', c.get('ipa', '')[1:]) and 'ɡ' not in c['ipa'] and re.search(r'g', c['ipa']): W(f'{where}: IPA dùng chữ g thường thay vì ɡ')
         stem = norm(c['w'])[0][:max(3, len(norm(c['w'])[0]) - 3)]
@@ -118,10 +124,10 @@ for f in man['banks'].get('grammar', []):
             if '_____' not in e['q']: F(f'{where}: thiếu chỗ trống _____')
         if t == 'type':
             if e['q'].count('_____') != 1: F(f'{where}: điền từ cần đúng 1 chỗ trống')
-            if not isinstance(e.get('answer'), list) or not e['answer']: F(f'{where}: cần danh sách đáp án')
+            if not isinstance(e.get('answer'), list) or not e['answer'] or any(not isinstance(a,str) or not a.strip() for a in e['answer']): F(f'{where}: cần danh sách đáp án không rỗng')
         if t == 'error':
             o = e.get('options', [])
-            if len(o) != 4: F(f'{where}: cần 4 phần gạch chân')
+            if len(o) != 4 or len(set(o)) != 4 or not all(isinstance(x,str) and x.strip() for x in o): F(f'{where}: cần 4 phần gạch chân khác nhau, không rỗng')
             for part in o:
                 if part not in e['q']: F(f'{where}: phần "{part}" không có nguyên văn trong câu')
             if not isinstance(e.get('answer'), int) or not 0 <= e['answer'] < len(o) or not e.get('fix'): F(f'{where}: thiếu answer/fix')
@@ -130,7 +136,7 @@ for f in man['banks'].get('grammar', []):
             if not 3 <= len(a.split()) <= 18: F(f'{where}: câu sắp xếp 3–18 từ')
             if not e.get('vi'): W(f'{where}: thiếu nghĩa tiếng Việt')
         if t in ('rewrite', 'trans'):
-            if not isinstance(e.get('answer'), list) or not e['answer']: F(f'{where}: cần danh sách đáp án chấp nhận')
+            if not isinstance(e.get('answer'), list) or not e['answer'] or any(not isinstance(a,str) or not a.strip() for a in e['answer']): F(f'{where}: cần danh sách đáp án chấp nhận không rỗng')
     # đáp án MCQ trải đều
     pos = [e['answer'] for e in ex if e.get('type') == 'mcq']
     if pos and max(pos.count(i) for i in range(4)) > max(3, len(pos) * 0.6): W(f'{f["path"]}: đáp án MCQ dồn vào một vị trí {pos}')

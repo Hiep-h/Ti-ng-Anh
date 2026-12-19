@@ -1,0 +1,373 @@
+{
+  "id": "a1-there",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Dùng there is/are để giới thiệu người hoặc vật tồn tại ở đâu đó. Chọn is với danh từ số ít hoặc không đếm được, are với danh từ đếm được số nhiều.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "There is + a/an + danh từ số ít hoặc danh từ không đếm được; There are + danh từ số nhiều"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "There isn't / There aren't + danh từ"
+    },
+    {
+      "label": "Nghi vấn",
+      "pattern": "Is/Are there + danh từ?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Một vật",
+      "en": "There is a chair near the door.",
+      "ex_vi": "Có một ghế gần cửa."
+    },
+    {
+      "vi": "Nhiều vật",
+      "en": "There are two windows in my room.",
+      "ex_vi": "Có hai cửa sổ trong phòng tôi."
+    },
+    {
+      "vi": "Không đếm được",
+      "en": "There is some milk in the fridge.",
+      "ex_vi": "Có một ít sữa trong tủ lạnh."
+    }
+  ],
+  "notes_vi": [
+    "There is không đồng nghĩa với it is: there is giới thiệu sự tồn tại; it is mô tả đối tượng đã biết.",
+    "Trong bài này dùng any trong câu hỏi và phủ định với số nhiều hoặc không đếm được."
+  ],
+  "mistakes": [
+    {
+      "wrong": "There are a book on the desk.",
+      "right": "There is a book on the desk.",
+      "why_vi": "A book số ít."
+    },
+    {
+      "wrong": "There is two cats outside.",
+      "right": "There are two cats outside.",
+      "why_vi": "Two cats số nhiều."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "There _____ a park near my house.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answer": 1,
+      "explain_vi": "A park số ít."
+    },
+    {
+      "type": "mcq",
+      "q": "There _____ three cups on the table.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 3,
+      "explain_vi": "Three cups số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ there an apple in the bag?",
+      "options": [
+        "Is",
+        "Are",
+        "Be",
+        "Am"
+      ],
+      "answer": 0,
+      "explain_vi": "An apple số ít, đảo Is."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ there any books on the shelf?",
+      "options": [
+        "Are",
+        "Be",
+        "Am",
+        "Is"
+      ],
+      "answer": 0,
+      "explain_vi": "Books số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "There _____ some water in the bottle.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "answer": 2,
+      "explain_vi": "Water không đếm được."
+    },
+    {
+      "type": "mcq",
+      "q": "There _____ any chairs in this room.",
+      "options": [
+        "be not",
+        "isn't",
+        "am not",
+        "aren't"
+      ],
+      "answer": 3,
+      "explain_vi": "Chairs số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "There is _____ orange on the plate.",
+      "options": [
+        "two",
+        "an",
+        "many",
+        "some"
+      ],
+      "answer": 1,
+      "explain_vi": "Orange số ít bắt đầu âm nguyên âm."
+    },
+    {
+      "type": "mcq",
+      "q": "There are _____ pencils in my bag.",
+      "options": [
+        "an",
+        "a",
+        "four",
+        "one"
+      ],
+      "answer": 2,
+      "explain_vi": "Pencils số nhiều, four phù hợp."
+    },
+    {
+      "type": "type",
+      "q": "There _____ (be) a bus stop near here.",
+      "answer": [
+        "is"
+      ],
+      "explain_vi": "A bus stop số ít."
+    },
+    {
+      "type": "type",
+      "q": "There _____ (be) two people outside.",
+      "answer": [
+        "are"
+      ],
+      "explain_vi": "Two people số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "_____ (be) there any rice left?",
+      "answer": [
+        "Is"
+      ],
+      "explain_vi": "Rice không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "_____ (be) there any shops open?",
+      "answer": [
+        "Are"
+      ],
+      "explain_vi": "Shops số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "There _____ (be/not) any eggs in the box.",
+      "answer": [
+        "are not",
+        "aren't"
+      ],
+      "explain_vi": "Eggs số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "There _____ (be/not) any milk in the fridge.",
+      "answer": [
+        "is not",
+        "isn't"
+      ],
+      "explain_vi": "Milk không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "There _____ (be) an old tree in the garden.",
+      "answer": [
+        "is"
+      ],
+      "explain_vi": "An old tree số ít."
+    },
+    {
+      "type": "error",
+      "q": "There are a pen on my desk.",
+      "options": [
+        "on my desk",
+        "a pen",
+        "There",
+        "are"
+      ],
+      "answer": 3,
+      "fix": "is",
+      "explain_vi": "A pen số ít."
+    },
+    {
+      "type": "error",
+      "q": "There is five apples in the bowl.",
+      "options": [
+        "in the bowl",
+        "There",
+        "is",
+        "five apples"
+      ],
+      "answer": 2,
+      "fix": "are",
+      "explain_vi": "Five apples số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "Is there any students in the room?",
+      "options": [
+        "Is",
+        "there",
+        "in the room",
+        "any students"
+      ],
+      "answer": 0,
+      "fix": "Are",
+      "explain_vi": "Students số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "There are some bread on the table.",
+      "options": [
+        "are",
+        "some bread",
+        "on the table",
+        "There"
+      ],
+      "answer": 0,
+      "fix": "is",
+      "explain_vi": "Bread không đếm được."
+    },
+    {
+      "type": "error",
+      "q": "There isn't any cars on this road.",
+      "options": [
+        "on this road",
+        "isn't",
+        "any cars",
+        "There"
+      ],
+      "answer": 1,
+      "fix": "aren't",
+      "explain_vi": "Cars số nhiều."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There is a cat under the chair",
+      "vi": "Có một con mèo dưới ghế.",
+      "explain_vi": "There is + a cat.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There are two beds in the room",
+      "vi": "Có hai giường trong phòng.",
+      "explain_vi": "There are + two beds.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Is there a shop near here",
+      "vi": "Có cửa hàng gần đây không?",
+      "explain_vi": "Is đầu câu hỏi.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There are not any cups here",
+      "vi": "Ở đây không có cốc nào.",
+      "explain_vi": "There are not + any.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "The room has a window.",
+      "hint": "Bắt đầu There is.",
+      "answer": [
+        "There is a window in the room.",
+        "There's a window in the room."
+      ],
+      "explain_vi": "Dùng there is để nêu vật tồn tại.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "There aren't any buses now.",
+      "hint": "Viết dạng đầy đủ.",
+      "answer": [
+        "There are not any buses now."
+      ],
+      "explain_vi": "Aren't = are not.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "There is not any sugar left.",
+      "hint": "Viết dạng rút gọn.",
+      "answer": [
+        "There isn't any sugar left."
+      ],
+      "explain_vi": "Is not = isn't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Có một cái bàn cạnh cửa.",
+      "answer": [
+        "There is a table near the door.",
+        "There's a table next to the door.",
+        "There is a table next to the door."
+      ],
+      "explain_vi": "There is với một vật.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Có ba học sinh trong lớp.",
+      "answer": [
+        "There are three students in the classroom.",
+        "There are three students in the class."
+      ],
+      "explain_vi": "Students số nhiều.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Có nước trong chai không?",
+      "answer": [
+        "Is there any water in the bottle?"
+      ],
+      "explain_vi": "Water không đếm được.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}
