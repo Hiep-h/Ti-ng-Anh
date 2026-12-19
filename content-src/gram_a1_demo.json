@@ -1,0 +1,362 @@
+{
+  "id": "a1-demo",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "This/that chỉ một vật, these/those chỉ nhiều vật. This/these thường chỉ vật gần người nói; that/those thường chỉ vật xa hơn.",
+  "form": [
+    {
+      "label": "Gần",
+      "pattern": "this + danh từ số ít; these + danh từ số nhiều"
+    },
+    {
+      "label": "Xa",
+      "pattern": "that + danh từ số ít; those + danh từ số nhiều"
+    },
+    {
+      "label": "Hỏi",
+      "pattern": "Is this/that...? / Are these/those...?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Gần, số ít",
+      "en": "This book here is mine.",
+      "ex_vi": "Cuốn sách ở đây là của tôi."
+    },
+    {
+      "vi": "Xa, số nhiều",
+      "en": "Those boxes over there are heavy.",
+      "ex_vi": "Các hộp đằng kia nặng."
+    }
+  ],
+  "notes_vi": [
+    "Có thể dùng độc lập như This is my bag. Không thêm a/the ngay sau this/that/these/those trong cụm danh từ thông thường."
+  ],
+  "mistakes": [
+    {
+      "wrong": "These is my pen.",
+      "right": "This is my pen.",
+      "why_vi": "Pen số ít."
+    },
+    {
+      "wrong": "That are my shoes.",
+      "right": "Those are my shoes.",
+      "why_vi": "Shoes số nhiều."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "_____ pen here is blue.",
+      "options": [
+        "They",
+        "This",
+        "Those",
+        "These"
+      ],
+      "answer": 1,
+      "explain_vi": "Pen số ít, here đi với this."
+    },
+    {
+      "type": "mcq",
+      "q": "Look at _____ birds over there.",
+      "options": [
+        "it",
+        "this",
+        "that",
+        "those"
+      ],
+      "answer": 3,
+      "explain_vi": "Birds số nhiều, ở xa."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ is my bag over there.",
+      "options": [
+        "These",
+        "They",
+        "That",
+        "Those"
+      ],
+      "answer": 2,
+      "explain_vi": "Bag số ít, ở xa."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ are my keys here.",
+      "options": [
+        "These",
+        "That",
+        "It",
+        "This"
+      ],
+      "answer": 0,
+      "explain_vi": "Keys số nhiều, gần."
+    },
+    {
+      "type": "mcq",
+      "q": "Is _____ your cup here?",
+      "options": [
+        "these",
+        "this",
+        "they",
+        "those"
+      ],
+      "answer": 1,
+      "explain_vi": "Is + this cho vật gần số ít."
+    },
+    {
+      "type": "mcq",
+      "q": "Are _____ the books over there?",
+      "options": [
+        "those",
+        "this",
+        "it",
+        "that"
+      ],
+      "answer": 0,
+      "explain_vi": "Are + those cho nhiều vật xa."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ chairs here are new.",
+      "options": [
+        "That",
+        "This",
+        "It",
+        "These"
+      ],
+      "answer": 3,
+      "explain_vi": "Chairs số nhiều, gần."
+    },
+    {
+      "type": "mcq",
+      "q": "Who is _____ man over there?",
+      "options": [
+        "they",
+        "those",
+        "that",
+        "these"
+      ],
+      "answer": 2,
+      "explain_vi": "Man số ít ở xa."
+    },
+    {
+      "type": "type",
+      "q": "Choose this or these: _____ shirt here is mine.",
+      "answer": [
+        "This"
+      ],
+      "explain_vi": "Shirt số ít."
+    },
+    {
+      "type": "type",
+      "q": "Choose that or those: _____ trees over there are tall.",
+      "answer": [
+        "Those"
+      ],
+      "explain_vi": "Trees số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "Choose this or that: _____ desk here is new.",
+      "answer": [
+        "This"
+      ],
+      "explain_vi": "Here chỉ gần."
+    },
+    {
+      "type": "type",
+      "q": "Choose these or those: _____ are my glasses here.",
+      "answer": [
+        "These"
+      ],
+      "explain_vi": "Glasses số nhiều, gần."
+    },
+    {
+      "type": "type",
+      "q": "Choose this or these: Is _____ your phone here?",
+      "answer": [
+        "this"
+      ],
+      "explain_vi": "Phone số ít."
+    },
+    {
+      "type": "type",
+      "q": "Choose that or those: Are _____ your bags over there?",
+      "answer": [
+        "those"
+      ],
+      "explain_vi": "Bags số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "Choose this or that: _____ house across the street is white.",
+      "answer": [
+        "That"
+      ],
+      "explain_vi": "Xa, số ít."
+    },
+    {
+      "type": "error",
+      "q": "These is my phone here.",
+      "options": [
+        "my phone",
+        "is",
+        "These",
+        "here"
+      ],
+      "answer": 2,
+      "fix": "This",
+      "explain_vi": "Phone số ít."
+    },
+    {
+      "type": "error",
+      "q": "That are tall trees over there.",
+      "options": [
+        "over there",
+        "are",
+        "That",
+        "tall trees"
+      ],
+      "answer": 2,
+      "fix": "Those",
+      "explain_vi": "Trees số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "This shoes here are new.",
+      "options": [
+        "here",
+        "shoes",
+        "are new",
+        "This"
+      ],
+      "answer": 3,
+      "fix": "These",
+      "explain_vi": "Shoes số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "Those car over there is red.",
+      "options": [
+        "over there",
+        "Those",
+        "car",
+        "is red"
+      ],
+      "answer": 1,
+      "fix": "That",
+      "explain_vi": "Car số ít."
+    },
+    {
+      "type": "error",
+      "q": "Is these books yours?",
+      "options": [
+        "Is",
+        "yours",
+        "these",
+        "books"
+      ],
+      "answer": 0,
+      "fix": "Are",
+      "explain_vi": "These books số nhiều."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This is my new bag",
+      "vi": "Đây là túi mới của tôi.",
+      "explain_vi": "This + is.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Those are the office doors",
+      "vi": "Kia là các cửa văn phòng.",
+      "explain_vi": "Those + are.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Are these your shoes",
+      "vi": "Đây là giày của bạn à?",
+      "explain_vi": "Are + these.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "That chair is very old",
+      "vi": "Cái ghế kia rất cũ.",
+      "explain_vi": "That + noun số ít.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "The pen here is mine.",
+      "hint": "Dùng this.",
+      "answer": [
+        "This pen is mine."
+      ],
+      "explain_vi": "This cho vật gần số ít.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The boxes over there are empty.",
+      "hint": "Dùng those.",
+      "answer": [
+        "Those boxes over there are empty.",
+        "Those boxes are empty."
+      ],
+      "explain_vi": "Those cho vật xa số nhiều.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The books here are mine.",
+      "hint": "Dùng these.",
+      "answer": [
+        "These books are mine."
+      ],
+      "explain_vi": "These cho vật gần số nhiều.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây là chìa khóa của tôi. (một chiếc)",
+      "answer": [
+        "This is my key."
+      ],
+      "explain_vi": "This + is.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Những chiếc ghế kia đắt tiền.",
+      "answer": [
+        "Those chairs are expensive."
+      ],
+      "explain_vi": "Those + chairs.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đây có phải những cuốn sách của bạn không?",
+      "answer": [
+        "Are these your books?"
+      ],
+      "explain_vi": "Are these...?",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "b2-futperf",
-  "version": 1,
+  "version": 2,
   "level": "B2",
   "intro_vi": "Dùng will have + quá khứ phân từ để nhìn lại một việc sẽ hoàn thành trước hoặc chậm nhất vào một mốc tương lai.",
   "form": [
@@ -15,6 +15,10 @@
     {
       "label": "Nghi vấn",
       "pattern": "Will + S + have + V3?"
+    },
+    {
+      "label": "Tương lai tiếp diễn",
+      "pattern": "S + will be + V-ing"
     }
   ],
   "usage": [
@@ -27,10 +31,16 @@
       "vi": "Thâm niên ở mốc tương lai",
       "en": "By next June, she will have worked here for ten years.",
       "ex_vi": "Đến tháng Sáu tới, cô ấy sẽ làm ở đây được mười năm."
+    },
+    {
+      "vi": "Hoạt động đang diễn ra ở mốc tương lai",
+      "en": "At ten tomorrow, we will be interviewing candidates.",
+      "ex_vi": "Vào mười giờ ngày mai, chúng tôi sẽ đang phỏng vấn ứng viên."
     }
   ],
   "notes_vi": [
-    "By chỉ hạn muộn nhất; until thường mô tả hoạt động/trạng thái kéo dài đến mốc. Trong mệnh đề thời gian sau by the time chỉ tương lai thường dùng hiện tại đơn."
+    "By chỉ hạn muộn nhất; until thường mô tả hoạt động/trạng thái kéo dài đến mốc. Trong mệnh đề thời gian sau by the time chỉ tương lai thường dùng hiện tại đơn.",
+    "Phân biệt will be doing (đang diễn ra tại mốc) và will have done (đã hoàn tất trước hoặc chậm nhất tại mốc): At ten, we will be interviewing; by noon, we will have interviewed everyone."
   ],
   "mistakes": [
     {

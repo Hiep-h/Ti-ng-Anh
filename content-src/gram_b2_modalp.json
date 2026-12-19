@@ -1,6 +1,6 @@
 {
   "id": "b2-modalp",
-  "version": 1,
+  "version": 2,
   "level": "B2",
   "intro_vi": "Dùng modal + have + V3 để suy đoán về quá khứ, nói về khả năng hoặc điều lẽ ra nên làm.",
   "form": [
@@ -15,6 +15,10 @@
     {
       "label": "Nhận xét, tiếc nuối",
       "pattern": "should/shouldn't have + V3"
+    },
+    {
+      "label": "Đã làm việc không cần thiết",
+      "pattern": "need not / needn't have + V3"
     }
   ],
   "usage": [
@@ -32,10 +36,16 @@
       "vi": "Lời phê bình quá khứ",
       "en": "You should have checked the address before sending it.",
       "ex_vi": "Lẽ ra bạn nên kiểm tra địa chỉ trước khi gửi."
+    },
+    {
+      "vi": "Đã làm nhưng không cần",
+      "en": "You need not have printed the report; everyone had a digital copy.",
+      "ex_vi": "Bạn đã in báo cáo nhưng không cần thiết; mọi người đã có bản số."
     }
   ],
   "notes_vi": [
-    "Must have diễn tả suy luận chứ không phải nghĩa vụ trong quá khứ; nghĩa vụ quá khứ dùng had to. Could have còn có thể diễn tả cơ hội đã không tận dụng."
+    "Must have diễn tả suy luận chứ không phải nghĩa vụ trong quá khứ; nghĩa vụ quá khứ dùng had to. Could have còn có thể diễn tả cơ hội đã không tận dụng.",
+    "Needn't have done thường ngụ ý việc đã được làm nhưng không cần; didn't need to do chỉ không cần, tự nó không khẳng định người đó có làm hay không."
   ],
   "mistakes": [
     {

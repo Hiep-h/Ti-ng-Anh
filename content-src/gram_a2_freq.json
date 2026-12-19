@@ -1,0 +1,366 @@
+{
+  "id": "a2-freq",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Trạng từ tần suất cho biết mức độ thường xuyên: always, usually, often, sometimes, rarely, never. Vị trí phổ biến trước động từ thường, sau be.",
+  "form": [
+    {
+      "label": "Động từ thường",
+      "pattern": "S + frequency adverb + V"
+    },
+    {
+      "label": "Be",
+      "pattern": "S + be + frequency adverb + adjective/noun"
+    },
+    {
+      "label": "Tần suất cụ thể",
+      "pattern": "once/twice/three times a week"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Thói quen",
+      "en": "I usually take the bus.",
+      "ex_vi": "Tôi thường đi xe buýt."
+    },
+    {
+      "vi": "Be",
+      "en": "She is always punctual.",
+      "ex_vi": "Cô ấy luôn đúng giờ."
+    },
+    {
+      "vi": "Tần suất cụ thể",
+      "en": "We meet twice a month.",
+      "ex_vi": "Chúng tôi gặp hai lần mỗi tháng."
+    }
+  ],
+  "notes_vi": [
+    "Sometimes, often có thể đứng đầu hoặc cuối câu tùy ngữ cảnh. Never đã mang nghĩa phủ định; không dùng thêm don't với cùng nghĩa trong tiếng Anh chuẩn."
+  ],
+  "mistakes": [
+    {
+      "wrong": "He never is late.",
+      "right": "He is never late.",
+      "why_vi": "Vị trí thông dụng sau be."
+    },
+    {
+      "wrong": "I don't never eat breakfast.",
+      "right": "I never eat breakfast.",
+      "why_vi": "Never đã phủ định."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Choose the usual position: She _____ the bus.",
+      "options": [
+        "usually takes",
+        "taking usually",
+        "takes usually the",
+        "usually taking"
+      ],
+      "answer": 0,
+      "explain_vi": "Usually đứng trước takes."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the usual position: He _____ late.",
+      "options": [
+        "is be always",
+        "is always",
+        "always be",
+        "always is"
+      ],
+      "answer": 1,
+      "explain_vi": "Always đứng sau is."
+    },
+    {
+      "type": "mcq",
+      "q": "I go swimming _____ a week.",
+      "options": [
+        "twice times",
+        "two twice",
+        "two time",
+        "twice"
+      ],
+      "answer": 3,
+      "explain_vi": "Twice = hai lần."
+    },
+    {
+      "type": "mcq",
+      "q": "She _____ eats meat at all.",
+      "options": [
+        "never",
+        "does never to",
+        "don't never",
+        "not never"
+      ],
+      "answer": 0,
+      "explain_vi": "Never mang nghĩa phủ định."
+    },
+    {
+      "type": "mcq",
+      "q": "How _____ do you exercise? Every day.",
+      "options": [
+        "many",
+        "long",
+        "often",
+        "much"
+      ],
+      "answer": 2,
+      "explain_vi": "How often hỏi tần suất."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the usual position: We _____ dinner at home.",
+      "options": [
+        "cook often the",
+        "often cook",
+        "often cooking",
+        "cooking often"
+      ],
+      "answer": 1,
+      "explain_vi": "Often + V."
+    },
+    {
+      "type": "mcq",
+      "q": "The shop is _____ crowded on Sundays. (most of the time)",
+      "options": [
+        "rarely",
+        "never",
+        "hardly ever",
+        "usually"
+      ],
+      "answer": 3,
+      "explain_vi": "Usually = thường."
+    },
+    {
+      "type": "mcq",
+      "q": "I visit my grandparents _____ a month.",
+      "options": [
+        "one once",
+        "one times",
+        "once",
+        "once times"
+      ],
+      "answer": 2,
+      "explain_vi": "Once = một lần."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual position: He _____ (often / go) to work by train.",
+      "answer": [
+        "often goes"
+      ],
+      "explain_vi": "Adverb trước động từ thường."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual position: She _____ (be / always) polite.",
+      "answer": [
+        "is always"
+      ],
+      "explain_vi": "Sau be."
+    },
+    {
+      "type": "type",
+      "q": "Use never: I _____ (drink) coffee at night.",
+      "answer": [
+        "never drink"
+      ],
+      "explain_vi": "Never trước động từ thường."
+    },
+    {
+      "type": "type",
+      "q": "Use once or twice: We meet on Monday and Friday, so we meet _____ a week.",
+      "answer": [
+        "twice"
+      ],
+      "explain_vi": "Hai lần."
+    },
+    {
+      "type": "type",
+      "q": "Use often or much: How _____ do they visit you?",
+      "answer": [
+        "often"
+      ],
+      "explain_vi": "How often hỏi tần suất."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual position: The trains _____ (be / usually) on time.",
+      "answer": [
+        "are usually"
+      ],
+      "explain_vi": "Sau are."
+    },
+    {
+      "type": "type",
+      "q": "Use the usual position: He _____ (rarely / watch) TV.",
+      "answer": [
+        "rarely watches"
+      ],
+      "explain_vi": "Rarely trước watches."
+    },
+    {
+      "type": "error",
+      "q": "She are always ready at nine.",
+      "options": [
+        "She",
+        "are",
+        "ready at nine",
+        "always"
+      ],
+      "answer": 1,
+      "fix": "is",
+      "explain_vi": "She + is; trạng từ sau be."
+    },
+    {
+      "type": "error",
+      "q": "He never miss the bus.",
+      "options": [
+        "the bus",
+        "never",
+        "miss",
+        "He"
+      ],
+      "answer": 2,
+      "fix": "misses",
+      "explain_vi": "He + misses; never trước động từ thường."
+    },
+    {
+      "type": "error",
+      "q": "He often go to the gym.",
+      "options": [
+        "He",
+        "often",
+        "to the gym",
+        "go"
+      ],
+      "answer": 3,
+      "fix": "goes",
+      "explain_vi": "He + goes."
+    },
+    {
+      "type": "error",
+      "q": "We meet twice times a week.",
+      "options": [
+        "We",
+        "a week",
+        "meet",
+        "twice times"
+      ],
+      "answer": 3,
+      "fix": "twice",
+      "explain_vi": "Twice đã nghĩa hai lần."
+    },
+    {
+      "type": "error",
+      "q": "How many do you exercise? Every day.",
+      "options": [
+        "many",
+        "How",
+        "exercise",
+        "do you"
+      ],
+      "answer": 0,
+      "fix": "often",
+      "explain_vi": "How often hỏi tần suất."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She usually takes the bus",
+      "vi": "Cô ấy thường đi xe buýt.",
+      "explain_vi": "Usually trước takes.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He is always on time",
+      "vi": "Anh ấy luôn đúng giờ.",
+      "explain_vi": "Always sau is.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We meet twice a week",
+      "vi": "Chúng tôi gặp hai lần mỗi tuần.",
+      "explain_vi": "Twice a week.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "How often do you travel",
+      "vi": "Bạn đi du lịch thường xuyên thế nào?",
+      "explain_vi": "How often.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "I go to the gym on Monday and Friday every week.",
+      "hint": "Dùng twice a week.",
+      "answer": [
+        "I go to the gym twice a week."
+      ],
+      "explain_vi": "Hai lần mỗi tuần.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "He is on time every day without exception.",
+      "hint": "Dùng always.",
+      "answer": [
+        "He is always on time."
+      ],
+      "explain_vi": "Always = luôn.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "She does not eat meat at any time.",
+      "hint": "Dùng never.",
+      "answer": [
+        "She never eats meat."
+      ],
+      "explain_vi": "Never trước eats.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi thường ăn sáng ở nhà.",
+      "answer": [
+        "I usually have breakfast at home."
+      ],
+      "explain_vi": "Usually + have.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy không bao giờ đến muộn.",
+      "answer": [
+        "She is never late."
+      ],
+      "explain_vi": "Never sau be.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn tập thể dục bao nhiêu lần một tuần?",
+      "answer": [
+        "How many times a week do you exercise?"
+      ],
+      "explain_vi": "How many times hỏi số lần.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

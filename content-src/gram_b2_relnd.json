@@ -1,6 +1,6 @@
 {
   "id": "b2-relnd",
-  "version": 1,
+  "version": 2,
   "level": "B2",
   "intro_vi": "Mệnh đề quan hệ không xác định bổ sung thông tin về danh từ đã xác định, ngăn cách bằng dấu phẩy. Một số mệnh đề quan hệ có thể rút gọn bằng V-ing hoặc V3.",
   "form": [
@@ -15,6 +15,10 @@
     {
       "label": "Rút gọn bị động",
       "pattern": "noun + V3 ..."
+    },
+    {
+      "label": "Which chỉ toàn bộ ý trước",
+      "pattern": "clause, which + verb ..."
     }
   ],
   "usage": [
@@ -32,10 +36,16 @@
       "vi": "Bị động",
       "en": "The documents sent yesterday are ready for review.",
       "ex_vi": "Các tài liệu được gửi hôm qua đã sẵn sàng để rà soát."
+    },
+    {
+      "vi": "Which chỉ cả sự việc",
+      "en": "The delivery arrived late, which caused several problems.",
+      "ex_vi": "Việc giao hàng đến muộn, điều đó gây ra một số vấn đề."
     }
   ],
   "notes_vi": [
-    "Không dùng that hoặc bỏ đại từ quan hệ trong mệnh đề không xác định. Khi rút gọn, giữ nguyên quan hệ nghĩa; không phải mọi mệnh đề hữu hạn đều rút gọn tự nhiên."
+    "Không dùng that hoặc bỏ đại từ quan hệ trong mệnh đề không xác định. Khi rút gọn, giữ nguyên quan hệ nghĩa; không phải mọi mệnh đề hữu hạn đều rút gọn tự nhiên.",
+    "Which sau dấu phẩy có thể thay cho toàn bộ mệnh đề trước, không chỉ danh từ gần nhất."
   ],
   "mistakes": [
     {

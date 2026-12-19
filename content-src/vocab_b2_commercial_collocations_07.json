@@ -1,0 +1,406 @@
+{
+  "id": "b2-commercial-collocations-07",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "cost-breakdown.phr.1",
+      "w": "cost breakdown",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkɒst ˌbreɪkdaʊn/",
+      "accent": "BrE",
+      "vi": "bảng phân tích từng khoản chi",
+      "def": "a list showing the separate parts of a total cost",
+      "ex": "Please include a cost breakdown in your proposal.",
+      "ex_vi": "Vui lòng đưa bảng phân tích chi phí vào đề xuất.",
+      "col": [
+        "detailed cost breakdown",
+        "provide a cost breakdown"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "quotation",
+          "type": "liên quan",
+          "vi": "báo giá"
+        }
+      ],
+      "forms": [
+        "cost breakdowns"
+      ]
+    },
+    {
+      "id": "operating-costs.phr.1",
+      "w": "operating costs",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈɒpəreɪtɪŋ kɒsts/",
+      "accent": "BrE",
+      "vi": "chi phí hoạt động",
+      "def": "the expenses of running an organisation or system",
+      "ex": "The new equipment will reduce operating costs.",
+      "ex_vi": "Thiết bị mới sẽ giảm chi phí hoạt động.",
+      "col": [
+        "reduce operating costs",
+        "cover operating costs"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "expenditure",
+          "type": "liên quan",
+          "vi": "chi tiêu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cash-flow.phr.1",
+      "w": "cash flow",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkæʃ fləʊ/",
+      "accent": "BrE",
+      "vi": "dòng tiền",
+      "def": "the movement of money into and out of a business",
+      "ex": "The delayed payment affected our cash flow.",
+      "ex_vi": "Khoản thanh toán muộn ảnh hưởng dòng tiền.",
+      "col": [
+        "positive cash flow",
+        "manage cash flow"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "liquidity",
+          "type": "liên quan",
+          "vi": "khả năng thanh khoản"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "break-even-point.phr.1",
+      "w": "break-even point",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈbreɪk iːvən pɔɪnt/",
+      "accent": "BrE",
+      "vi": "điểm hòa vốn",
+      "def": "the level of sales at which revenue equals total costs",
+      "ex": "The shop reached its break-even point in June.",
+      "ex_vi": "Cửa hàng đạt điểm hòa vốn tháng Sáu.",
+      "col": [
+        "calculate the break-even point",
+        "reach the break-even point"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "profit",
+          "type": "liên quan",
+          "vi": "lợi nhuận"
+        }
+      ],
+      "forms": [
+        "break-even points"
+      ]
+    },
+    {
+      "id": "capital-expenditure.phr.1",
+      "w": "capital expenditure",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˌkæpɪtəl ɪkˈspendɪtʃə/",
+      "accent": "BrE",
+      "vi": "chi đầu tư tài sản dài hạn",
+      "def": "money spent to acquire or improve long-term assets",
+      "ex": "The board approved capital expenditure on new machinery.",
+      "ex_vi": "Hội đồng duyệt chi đầu tư máy móc mới.",
+      "col": [
+        "approve capital expenditure",
+        "capital expenditure budget"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "investment",
+          "type": "liên quan",
+          "vi": "đầu tư"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "purchase-order.phr.1",
+      "w": "purchase order",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈpɜːtʃəs ˌɔːdə/",
+      "accent": "BrE",
+      "vi": "đơn đặt mua hàng",
+      "def": "a document officially requesting goods or services from a supplier",
+      "ex": "Please include the purchase order number on your invoice.",
+      "ex_vi": "Vui lòng ghi số đơn đặt mua trên hóa đơn.",
+      "col": [
+        "issue a purchase order",
+        "purchase order number"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "invoice",
+          "type": "liên quan",
+          "vi": "hóa đơn"
+        }
+      ],
+      "forms": [
+        "purchase orders"
+      ]
+    },
+    {
+      "id": "lead-time.phr.1",
+      "w": "lead time",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈliːd taɪm/",
+      "accent": "BrE",
+      "vi": "thời gian từ lúc đặt đến lúc hoàn tất",
+      "def": "the time needed between starting a process or placing an order and completion",
+      "ex": "The supplier has a lead time of three weeks.",
+      "ex_vi": "Nhà cung cấp cần ba tuần để hoàn tất đơn.",
+      "col": [
+        "reduce lead time",
+        "long lead time"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "delivery",
+          "type": "liên quan",
+          "vi": "giao hàng"
+        }
+      ],
+      "forms": [
+        "lead times"
+      ]
+    },
+    {
+      "id": "supply-chain.phr.1",
+      "w": "supply chain",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/səˈplaɪ tʃeɪn/",
+      "accent": "BrE",
+      "vi": "chuỗi cung ứng",
+      "def": "the network of activities and businesses that provide goods",
+      "ex": "The company is reviewing its supply chain.",
+      "ex_vi": "Công ty đang rà soát chuỗi cung ứng.",
+      "col": [
+        "global supply chain",
+        "supply chain management"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "logistics",
+          "type": "liên quan",
+          "vi": "kho vận"
+        }
+      ],
+      "forms": [
+        "supply chains"
+      ]
+    },
+    {
+      "id": "quality-assurance.phr.1",
+      "w": "quality assurance",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkwɒləti əˌʃʊərəns/",
+      "accent": "BrE",
+      "vi": "đảm bảo chất lượng",
+      "def": "processes designed to ensure products or services meet requirements",
+      "ex": "Quality assurance is part of every production stage.",
+      "ex_vi": "Đảm bảo chất lượng là phần của mọi giai đoạn sản xuất.",
+      "col": [
+        "quality assurance procedures",
+        "quality assurance team"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "inspection",
+          "type": "liên quan",
+          "vi": "kiểm tra"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "service-level.phr.1",
+      "w": "service level",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈsɜːvɪs ˌlevəl/",
+      "accent": "BrE",
+      "vi": "mức dịch vụ",
+      "def": "a specified or measured standard of service",
+      "ex": "The contract defines the required service level.",
+      "ex_vi": "Hợp đồng quy định mức dịch vụ cần đạt.",
+      "col": [
+        "service level agreement",
+        "maintain service levels"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "standard",
+          "type": "liên quan",
+          "vi": "tiêu chuẩn"
+        }
+      ],
+      "forms": [
+        "service levels"
+      ]
+    },
+    {
+      "id": "customer-retention.phr.1",
+      "w": "customer retention",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈkʌstəmə rɪˌtenʃən/",
+      "accent": "BrE",
+      "vi": "việc giữ chân khách hàng",
+      "def": "the ability of a business to keep existing customers",
+      "ex": "Customer retention is a priority for this year.",
+      "ex_vi": "Giữ chân khách hàng là ưu tiên năm nay.",
+      "col": [
+        "improve customer retention",
+        "customer retention rate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "loyalty",
+          "type": "liên quan",
+          "vi": "sự trung thành"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "market-research.phr.1",
+      "w": "market research",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈmɑːkɪt rɪˌsɜːtʃ/",
+      "accent": "BrE",
+      "vi": "nghiên cứu thị trường",
+      "def": "the collection and analysis of information about a market",
+      "ex": "We conducted market research before launching the product.",
+      "ex_vi": "Chúng tôi nghiên cứu thị trường trước khi ra mắt sản phẩm.",
+      "col": [
+        "conduct market research",
+        "market research findings"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "survey",
+          "type": "liên quan",
+          "vi": "khảo sát"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sales-projection.phr.1",
+      "w": "sales projection",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈseɪlz prəˌdʒekʃən/",
+      "accent": "BrE",
+      "vi": "dự báo doanh số",
+      "def": "an estimate of future sales",
+      "ex": "The sales projection assumes stable demand.",
+      "ex_vi": "Dự báo doanh số giả định nhu cầu ổn định.",
+      "col": [
+        "annual sales projection",
+        "revise sales projections"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "forecast",
+          "type": "liên quan",
+          "vi": "dự báo"
+        }
+      ],
+      "forms": [
+        "sales projections"
+      ]
+    },
+    {
+      "id": "profit-margin.phr.1",
+      "w": "profit margin",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈprɒfɪt ˌmɑːdʒɪn/",
+      "accent": "BrE",
+      "vi": "biên lợi nhuận",
+      "def": "the amount of profit relative to revenue, often a percentage",
+      "ex": "Lower costs improved our profit margin.",
+      "ex_vi": "Chi phí giảm đã cải thiện biên lợi nhuận.",
+      "col": [
+        "increase profit margin",
+        "profit margin target"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "revenue",
+          "type": "liên quan",
+          "vi": "doanh thu"
+        }
+      ],
+      "forms": [
+        "profit margins"
+      ]
+    },
+    {
+      "id": "terms-and-conditions.phr.1",
+      "w": "terms and conditions",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˌtɜːmz ən kənˈdɪʃənz/",
+      "accent": "BrE",
+      "vi": "điều khoản và điều kiện",
+      "def": "the rules that apply to an agreement or service",
+      "ex": "Please read the terms and conditions before registering.",
+      "ex_vi": "Vui lòng đọc điều khoản và điều kiện trước khi đăng ký.",
+      "col": [
+        "accept terms and conditions",
+        "standard terms and conditions"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "contract",
+          "type": "liên quan",
+          "vi": "hợp đồng"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

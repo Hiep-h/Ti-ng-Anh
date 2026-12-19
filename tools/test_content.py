@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1292)
-            self.assertGreaterEqual(m['counts']['grammar_exercises'], 1080)
-            self.assertGreaterEqual(m['counts']['dictation'], 75)
-            self.assertGreaterEqual(m['counts']['shadowing'], 75)
-            self.assertGreaterEqual(m['counts']['grammar_lessons'], 36)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1452)
+            self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
+            self.assertGreaterEqual(m['counts']['dictation'], 100)
+            self.assertGreaterEqual(m['counts']['shadowing'], 100)
+            self.assertGreaterEqual(m['counts']['grammar_lessons'], 48)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':411,'B2':337}.items():
+            for level, minimum in {'A1':265,'A2':279,'B1':488,'B2':420}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()
@@ -47,6 +47,21 @@ class ContentTests(unittest.TestCase):
             lot6_ids = {'b1-rep', 'a2-verbpat', 'b2-passadv', 'b2-verbmean', 'a2-adv', 'b2-relnd', 'b2-cond3', 'b2-compadv', 'b1-quant', 'b2-purpose'}
             actual_grammar_ids = {json.loads((out / x['path']).read_text())['id'] for x in m['banks']['grammar']}
             self.assertTrue(lot6_ids <= actual_grammar_ids)
+            # All 48 A1-B2 curriculum IDs must have actual static lessons.
+            curriculum = json.loads((out / 'curriculum/a1-b2.json').read_text())['units']
+            core_ids = {u['grammar_id'] for u in curriculum}
+            self.assertEqual(len(core_ids),48)
+            self.assertEqual({g for g in actual_grammar_ids if g[:2] in ('a1','a2','b1','b2')}, core_ids)
+            for bank in ('dictation','shadowing'):
+                drills = [x for item in m['banks'][bank]
+                          for x in json.loads((out / item['path']).read_text())['items']]
+                level_counts = Counter(x['level'] for x in drills)
+                for level, minimum in {'A1':10,'A2':23,'B1':35,'B2':32}.items():
+                    self.assertGreaterEqual(level_counts[level], minimum)
+                scripts = [' '.join(x['segments']) if bank=='dictation'
+                           else ' '.join(seg['text'] for seg in x['segments']) for x in drills]
+                self.assertEqual(len(scripts), len(set(scripts)), f'{bank}: duplicate script')
+
             for item in m['banks']['grammar']:
                 lesson = json.loads((out / item['path']).read_text())
                 exercises = lesson['exercises']

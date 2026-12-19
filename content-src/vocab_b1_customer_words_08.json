@@ -1,0 +1,304 @@
+{
+  "id": "b1-customer-words-08",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "assistance.n.1",
+      "w": "assistance",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈsɪstəns/",
+      "accent": "BrE",
+      "vi": "sự hỗ trợ",
+      "def": "help given to someone who needs it",
+      "ex": "Please ask at reception if you need assistance.",
+      "ex_vi": "Vui lòng hỏi tại lễ tân nếu cần hỗ trợ.",
+      "col": [
+        "technical assistance",
+        "provide assistance"
+      ],
+      "fam": "assist (v); assistant (n)",
+      "rel": [
+        {
+          "w": "help",
+          "type": "liên quan",
+          "vi": "giúp đỡ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "confirmation.n.1",
+      "w": "confirmation",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌkɒnfəˈmeɪʃən/",
+      "accent": "BrE",
+      "vi": "sự xác nhận",
+      "def": "a statement that an arrangement or fact is certain",
+      "ex": "The confirmation arrived by email this morning.",
+      "ex_vi": "Xác nhận đến qua email sáng nay.",
+      "col": [
+        "booking confirmation",
+        "written confirmation"
+      ],
+      "fam": "confirm (v)",
+      "rel": [
+        {
+          "w": "reservation",
+          "type": "liên quan",
+          "vi": "đặt chỗ"
+        }
+      ],
+      "forms": [
+        "confirmations"
+      ]
+    },
+    {
+      "id": "completion.n.1",
+      "w": "completion",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəmˈpliːʃən/",
+      "accent": "BrE",
+      "vi": "sự hoàn tất",
+      "def": "the act or state of finishing something",
+      "ex": "Payment is due upon completion of the work.",
+      "ex_vi": "Đến hạn thanh toán khi công việc hoàn tất.",
+      "col": [
+        "project completion",
+        "upon completion"
+      ],
+      "fam": "complete (v)",
+      "rel": [
+        {
+          "w": "finish",
+          "type": "liên quan",
+          "vi": "hoàn thành"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "selection.n.1",
+      "w": "selection",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/sɪˈlekʃən/",
+      "accent": "BrE",
+      "vi": "sự lựa chọn, nhóm hàng được chọn",
+      "def": "a range of things available to choose from",
+      "ex": "The café offers a selection of fresh sandwiches.",
+      "ex_vi": "Quán có nhiều loại bánh mì kẹp tươi để chọn.",
+      "col": [
+        "wide selection",
+        "product selection"
+      ],
+      "fam": "select (v)",
+      "rel": [
+        {
+          "w": "choice",
+          "type": "liên quan",
+          "vi": "lựa chọn"
+        }
+      ],
+      "forms": [
+        "selections"
+      ]
+    },
+    {
+      "id": "announcement.n.1",
+      "w": "announcement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈnaʊnsmənt/",
+      "accent": "BrE",
+      "vi": "thông báo",
+      "def": "a public or official statement giving information",
+      "ex": "The announcement explained the change of venue.",
+      "ex_vi": "Thông báo giải thích việc đổi địa điểm.",
+      "col": [
+        "public announcement",
+        "make an announcement"
+      ],
+      "fam": "announce (v)",
+      "rel": [
+        {
+          "w": "notice",
+          "type": "liên quan",
+          "vi": "thông báo"
+        }
+      ],
+      "forms": [
+        "announcements"
+      ]
+    },
+    {
+      "id": "agreement.n.1",
+      "w": "agreement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈɡriːmənt/",
+      "accent": "BrE",
+      "vi": "thỏa thuận",
+      "def": "an arrangement accepted by two or more parties",
+      "ex": "The agreement covers regular maintenance.",
+      "ex_vi": "Thỏa thuận bao gồm bảo trì định kỳ.",
+      "col": [
+        "reach an agreement",
+        "service agreement"
+      ],
+      "fam": "agree (v)",
+      "rel": [
+        {
+          "w": "contract",
+          "type": "liên quan",
+          "vi": "hợp đồng"
+        }
+      ],
+      "forms": [
+        "agreements"
+      ]
+    },
+    {
+      "id": "complain.v.1",
+      "w": "complain",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/kəmˈpleɪn/",
+      "accent": "BrE",
+      "vi": "phàn nàn, khiếu nại",
+      "def": "to say that something is unsatisfactory",
+      "ex": "Customers may complain if delivery is late.",
+      "ex_vi": "Khách có thể phàn nàn nếu giao hàng muộn.",
+      "col": [
+        "complain about a delay",
+        "complain to a manager"
+      ],
+      "fam": "complaint (n)",
+      "rel": [
+        {
+          "w": "protest",
+          "type": "liên quan",
+          "vi": "phản đối"
+        }
+      ],
+      "forms": [
+        "complains",
+        "complained",
+        "complaining"
+      ]
+    },
+    {
+      "id": "preference.n.1",
+      "w": "preference",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈprefərəns/",
+      "accent": "BrE",
+      "vi": "sở thích, sự ưu tiên",
+      "def": "a greater liking for one choice than another",
+      "ex": "Please indicate your preference for a meeting time.",
+      "ex_vi": "Vui lòng cho biết giờ họp bạn ưu tiên.",
+      "col": [
+        "personal preference",
+        "state a preference"
+      ],
+      "fam": "prefer (v)",
+      "rel": [
+        {
+          "w": "choice",
+          "type": "liên quan",
+          "vi": "lựa chọn"
+        }
+      ],
+      "forms": [
+        "preferences"
+      ]
+    },
+    {
+      "id": "satisfactory.adj.1",
+      "w": "satisfactory",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˌsætɪsˈfæktəri/",
+      "accent": "BrE",
+      "vi": "đạt yêu cầu",
+      "def": "good enough to meet an expected standard",
+      "ex": "The repair was satisfactory and the machine works again.",
+      "ex_vi": "Việc sửa chữa đạt yêu cầu và máy hoạt động trở lại.",
+      "col": [
+        "satisfactory result",
+        "satisfactory performance"
+      ],
+      "fam": "satisfaction (n)",
+      "rel": [
+        {
+          "w": "acceptable",
+          "type": "liên quan",
+          "vi": "chấp nhận được"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sufficient.adj.1",
+      "w": "sufficient",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/səˈfɪʃənt/",
+      "accent": "BrE",
+      "vi": "đủ",
+      "def": "as much as is needed",
+      "ex": "Please allow sufficient time to check in.",
+      "ex_vi": "Vui lòng dành đủ thời gian làm thủ tục.",
+      "col": [
+        "sufficient time",
+        "sufficient funds"
+      ],
+      "fam": "sufficiently (adv)",
+      "rel": [
+        {
+          "w": "enough",
+          "type": "liên quan",
+          "vi": "đủ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "availability.n.1",
+      "w": "availability",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˌveɪləˈbɪləti/",
+      "accent": "BrE",
+      "vi": "tình trạng có sẵn",
+      "def": "the state of being able to be used or obtained",
+      "ex": "Please check room availability before booking.",
+      "ex_vi": "Vui lòng kiểm tra tình trạng phòng trước đặt.",
+      "col": [
+        "check availability",
+        "subject to availability"
+      ],
+      "fam": "available (adj)",
+      "rel": [
+        {
+          "w": "vacancy",
+          "type": "liên quan",
+          "vi": "chỗ trống"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

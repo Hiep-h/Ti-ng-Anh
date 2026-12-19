@@ -1,0 +1,390 @@
+{
+  "id": "b2-formal-connectors-07",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Communication & language",
+  "cards": [
+    {
+      "id": "provided-that.conj.1",
+      "w": "provided that",
+      "pos": "conj",
+      "lvl": "B2",
+      "ipa": "/prəˈvaɪdɪd ðæt/",
+      "accent": "BrE",
+      "vi": "với điều kiện là",
+      "def": "only if a specified condition is met",
+      "ex": "You may use the room provided that you book it first.",
+      "ex_vi": "Bạn có thể dùng phòng với điều kiện đặt trước.",
+      "col": [
+        "provided that approval is granted",
+        "provided that space is available"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "condition",
+          "type": "liên quan",
+          "vi": "điều kiện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-the-event-of.prep.1",
+      "w": "in the event of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ɪn ði ɪˈvent əv/",
+      "accent": "BrE",
+      "vi": "trong trường hợp",
+      "def": "if a particular situation occurs",
+      "ex": "In the event of a delay, contact the organiser.",
+      "ex_vi": "Trong trường hợp chậm trễ, liên hệ người tổ chức.",
+      "col": [
+        "in the event of a cancellation",
+        "in the event of an emergency"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "if",
+          "type": "liên quan",
+          "vi": "nếu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "subject-to.prep.1",
+      "w": "subject to",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ˈsʌbdʒekt tə/",
+      "accent": "BrE",
+      "vi": "tùy thuộc, với điều kiện",
+      "def": "dependent on a condition or approval",
+      "ex": "The proposed date is subject to confirmation.",
+      "ex_vi": "Ngày đề xuất còn chờ xác nhận.",
+      "col": [
+        "subject to approval",
+        "subject to availability"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "contingent on",
+          "type": "liên quan",
+          "vi": "phụ thuộc vào"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-accordance-with.prep.1",
+      "w": "in accordance with",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ɪn əˈkɔːdəns wɪð/",
+      "accent": "BrE",
+      "vi": "theo đúng",
+      "def": "in agreement with a rule or requirement",
+      "ex": "All payments are processed in accordance with company policy.",
+      "ex_vi": "Mọi khoản thanh toán được xử lý theo đúng chính sách công ty.",
+      "col": [
+        "in accordance with regulations",
+        "in accordance with instructions"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "according to",
+          "type": "liên quan",
+          "vi": "theo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "with-regard-to.prep.1",
+      "w": "with regard to",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/wɪð rɪˈɡɑːd tə/",
+      "accent": "BrE",
+      "vi": "về, liên quan đến",
+      "def": "concerning a particular matter",
+      "ex": "I have a question with regard to the invoice.",
+      "ex_vi": "Tôi có câu hỏi liên quan đến hóa đơn.",
+      "col": [
+        "with regard to your request",
+        "with regard to availability"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "regarding",
+          "type": "liên quan",
+          "vi": "về"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-light-of.prep.1",
+      "w": "in light of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ɪn ˈlaɪt əv/",
+      "accent": "BrE",
+      "vi": "xét đến",
+      "def": "considering new or relevant information",
+      "ex": "We revised the plan in light of the latest figures.",
+      "ex_vi": "Chúng tôi sửa kế hoạch xét theo số liệu mới nhất.",
+      "col": [
+        "in light of the findings",
+        "in light of recent changes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "considering",
+          "type": "liên quan",
+          "vi": "xét đến"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "as-a-result-of.prep.1",
+      "w": "as a result of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/əz ə rɪˈzʌlt əv/",
+      "accent": "BrE",
+      "vi": "do kết quả của",
+      "def": "because of an event or cause",
+      "ex": "The delivery was postponed as a result of the storm.",
+      "ex_vi": "Việc giao hàng bị hoãn do bão.",
+      "col": [
+        "as a result of delays",
+        "as a result of changes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "due to",
+          "type": "liên quan",
+          "vi": "do"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-addition-to.prep.1",
+      "w": "in addition to",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ɪn əˈdɪʃən tə/",
+      "accent": "BrE",
+      "vi": "ngoài ra, bên cạnh",
+      "def": "as well as something else",
+      "ex": "In addition to training, we offer technical support.",
+      "ex_vi": "Bên cạnh đào tạo, chúng tôi cung cấp hỗ trợ kỹ thuật.",
+      "col": [
+        "in addition to the fee",
+        "in addition to training"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "as well as",
+          "type": "liên quan",
+          "vi": "cùng với"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "irrespective-of.prep.1",
+      "w": "irrespective of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ˌɪrɪˈspektɪv əv/",
+      "accent": "BrE",
+      "vi": "bất kể",
+      "def": "without taking a specified factor into account",
+      "ex": "All applicants must register irrespective of experience.",
+      "ex_vi": "Mọi ứng viên phải đăng ký bất kể kinh nghiệm.",
+      "col": [
+        "irrespective of age",
+        "irrespective of location"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "regardless of",
+          "type": "liên quan",
+          "vi": "bất kể"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "notwithstanding.prep.1",
+      "w": "notwithstanding",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ˌnɒtwɪðˈstændɪŋ/",
+      "accent": "BrE",
+      "vi": "mặc dù, bất chấp",
+      "def": "despite a particular fact or situation",
+      "ex": "Notwithstanding the delay, the team met the revised deadline.",
+      "ex_vi": "Bất chấp chậm trễ, nhóm đạt hạn đã điều chỉnh.",
+      "col": [
+        "notwithstanding the restrictions",
+        "notwithstanding the difficulties"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "despite",
+          "type": "liên quan",
+          "vi": "mặc dù"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-lieu-of.prep.1",
+      "w": "in lieu of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ɪn ˈljuː əv/",
+      "accent": "BrE",
+      "vi": "thay cho",
+      "def": "instead of something else",
+      "ex": "We accept digital receipts in lieu of paper copies.",
+      "ex_vi": "Chúng tôi chấp nhận biên lai số thay bản giấy.",
+      "col": [
+        "in lieu of payment",
+        "in lieu of a replacement"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "instead of",
+          "type": "liên quan",
+          "vi": "thay cho"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "prior-to.prep.1",
+      "w": "prior to",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ˈpraɪə tə/",
+      "accent": "BrE",
+      "vi": "trước khi",
+      "def": "before a particular event or time",
+      "ex": "Please complete the form prior to arrival.",
+      "ex_vi": "Vui lòng điền mẫu đơn trước khi đến.",
+      "col": [
+        "prior to departure",
+        "prior to registration"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "before",
+          "type": "liên quan",
+          "vi": "trước"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "subsequent-to.prep.1",
+      "w": "subsequent to",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/ˈsʌbsɪkwənt tə/",
+      "accent": "BrE",
+      "vi": "sau",
+      "def": "after a particular event or time",
+      "ex": "The invoice was issued subsequent to delivery.",
+      "ex_vi": "Hóa đơn được phát hành sau khi giao hàng.",
+      "col": [
+        "subsequent to approval",
+        "subsequent to completion"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "after",
+          "type": "liên quan",
+          "vi": "sau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "by-means-of.prep.1",
+      "w": "by means of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/baɪ ˈmiːnz əv/",
+      "accent": "BrE",
+      "vi": "bằng phương tiện",
+      "def": "using a particular method or instrument",
+      "ex": "The records are updated by means of an automated process.",
+      "ex_vi": "Hồ sơ được cập nhật bằng quy trình tự động.",
+      "col": [
+        "by means of a survey",
+        "by means of a code"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "using",
+          "type": "liên quan",
+          "vi": "bằng cách dùng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "for-the-purpose-of.prep.1",
+      "w": "for the purpose of",
+      "pos": "prep",
+      "lvl": "B2",
+      "ipa": "/fə ðə ˈpɜːpəs əv/",
+      "accent": "BrE",
+      "vi": "nhằm mục đích",
+      "def": "with a specific aim",
+      "ex": "These records are collected for the purpose of auditing.",
+      "ex_vi": "Các hồ sơ này được thu thập nhằm mục đích kiểm toán.",
+      "col": [
+        "for the purpose of assessment",
+        "for the purpose of training"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "in order to",
+          "type": "liên quan",
+          "vi": "để"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "id": "a1-imp",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Câu mệnh lệnh dùng động từ nguyên mẫu để hướng dẫn, yêu cầu hoặc cảnh báo; chủ ngữ you thường được lược bỏ.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "V + ..."
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "Don't / Do not + V + ..."
+    },
+    {
+      "label": "Mời cùng làm",
+      "pattern": "Let's + V"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Hướng dẫn",
+      "en": "Open your book, please.",
+      "ex_vi": "Vui lòng mở sách."
+    },
+    {
+      "vi": "Cảnh báo",
+      "en": "Don't touch the glass.",
+      "ex_vi": "Đừng chạm vào kính."
+    },
+    {
+      "vi": "Đề nghị cùng làm",
+      "en": "Let's take a break.",
+      "ex_vi": "Chúng ta nghỉ một chút nhé."
+    }
+  ],
+  "notes_vi": [
+    "Please làm lời yêu cầu lịch sự hơn. Be + tính từ cũng dùng trong câu mệnh lệnh."
+  ],
+  "mistakes": [
+    {
+      "wrong": "Don't to run here.",
+      "right": "Don't run here.",
+      "why_vi": "Don't + V."
+    },
+    {
+      "wrong": "Let's waiting here.",
+      "right": "Let's wait here.",
+      "why_vi": "Let's + V."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "_____ the door, please.",
+      "options": [
+        "Close",
+        "Closing",
+        "Closes",
+        "To close"
+      ],
+      "answer": 0,
+      "explain_vi": "Mệnh lệnh bắt đầu bằng động từ nguyên mẫu."
+    },
+    {
+      "type": "mcq",
+      "q": "Don't _____ your bag here.",
+      "options": [
+        "leaving",
+        "leave",
+        "to leave",
+        "leaves"
+      ],
+      "answer": 1,
+      "explain_vi": "Don't + V."
+    },
+    {
+      "type": "mcq",
+      "q": "Let's _____ a break.",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "takes"
+      ],
+      "answer": 2,
+      "explain_vi": "Let's + V."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ careful on the stairs.",
+      "options": [
+        "Being",
+        "Is",
+        "Are",
+        "Be"
+      ],
+      "answer": 3,
+      "explain_vi": "Be + adj."
+    },
+    {
+      "type": "mcq",
+      "q": "Please _____ your name here.",
+      "options": [
+        "writes",
+        "write",
+        "writing",
+        "to write"
+      ],
+      "answer": 1,
+      "explain_vi": "Please + V."
+    },
+    {
+      "type": "mcq",
+      "q": "Do not _____ the machine.",
+      "options": [
+        "touches",
+        "to touch",
+        "touching",
+        "touch"
+      ],
+      "answer": 3,
+      "explain_vi": "Do not + V."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ left at the next corner.",
+      "options": [
+        "Turn",
+        "Turns",
+        "Turning",
+        "To turn"
+      ],
+      "answer": 0,
+      "explain_vi": "Động từ nguyên mẫu."
+    },
+    {
+      "type": "mcq",
+      "q": "Let's not _____ late.",
+      "options": [
+        "to be",
+        "are",
+        "be",
+        "being"
+      ],
+      "answer": 2,
+      "explain_vi": "Let's not + V."
+    },
+    {
+      "type": "type",
+      "q": "Use an imperative: _____ (open) the window, please.",
+      "answer": [
+        "Open"
+      ],
+      "explain_vi": "Động từ nguyên mẫu."
+    },
+    {
+      "type": "type",
+      "q": "Use don't: _____ (not / enter) this room.",
+      "answer": [
+        "Don't enter",
+        "Do not enter"
+      ],
+      "explain_vi": "Câu mệnh lệnh phủ định."
+    },
+    {
+      "type": "type",
+      "q": "Use let's: _____ (go) home together.",
+      "answer": [
+        "Let's go",
+        "Let us go"
+      ],
+      "explain_vi": "Let's + go."
+    },
+    {
+      "type": "type",
+      "q": "Use be: _____ quiet, please.",
+      "answer": [
+        "Be"
+      ],
+      "explain_vi": "Be + tính từ."
+    },
+    {
+      "type": "type",
+      "q": "Use an imperative: _____ (wait) at the door.",
+      "answer": [
+        "Wait"
+      ],
+      "explain_vi": "Động từ nguyên mẫu."
+    },
+    {
+      "type": "type",
+      "q": "Use don't: _____ (not / speak) loudly here.",
+      "answer": [
+        "Don't speak",
+        "Do not speak"
+      ],
+      "explain_vi": "Don't + speak."
+    },
+    {
+      "type": "type",
+      "q": "Use let's: _____ (start) now.",
+      "answer": [
+        "Let's start",
+        "Let us start"
+      ],
+      "explain_vi": "Let's + start."
+    },
+    {
+      "type": "error",
+      "q": "Please waits here for me.",
+      "options": [
+        "Please",
+        "waits",
+        "here",
+        "for me"
+      ],
+      "answer": 1,
+      "fix": "wait",
+      "explain_vi": "Động từ nguyên mẫu."
+    },
+    {
+      "type": "error",
+      "q": "Don't to open the box.",
+      "options": [
+        "box",
+        "the",
+        "to open",
+        "Don't"
+      ],
+      "answer": 2,
+      "fix": "open",
+      "explain_vi": "Không to sau don't."
+    },
+    {
+      "type": "error",
+      "q": "Let's going to the shop.",
+      "options": [
+        "Let's",
+        "going",
+        "the shop",
+        "to"
+      ],
+      "answer": 1,
+      "fix": "go",
+      "explain_vi": "Let's + go."
+    },
+    {
+      "type": "error",
+      "q": "Are quiet in the library, please.",
+      "options": [
+        "Are",
+        "please",
+        "quiet",
+        "in the library"
+      ],
+      "answer": 0,
+      "fix": "Be",
+      "explain_vi": "Be + quiet."
+    },
+    {
+      "type": "error",
+      "q": "Do not touches this screen.",
+      "options": [
+        "screen",
+        "this",
+        "Do not",
+        "touches"
+      ],
+      "answer": 3,
+      "fix": "touch",
+      "explain_vi": "Do not + V."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Please sign your name here",
+      "vi": "Vui lòng ký tên ở đây.",
+      "explain_vi": "Please + sign.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Do not touch the screen",
+      "vi": "Đừng chạm vào màn hình.",
+      "explain_vi": "Do not + touch.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Let us take a short break",
+      "vi": "Chúng ta nghỉ một chút nhé.",
+      "explain_vi": "Let us + take.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Turn right at the door",
+      "vi": "Rẽ phải ở cửa.",
+      "explain_vi": "Turn + right.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "You must not enter this room.",
+      "hint": "Viết biển cấm dùng Do not.",
+      "answer": [
+        "Do not enter this room.",
+        "Don't enter this room."
+      ],
+      "explain_vi": "Mệnh lệnh phủ định.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I suggest we wait here.",
+      "hint": "Dùng Let's.",
+      "answer": [
+        "Let's wait here.",
+        "Let us wait here."
+      ],
+      "explain_vi": "Đề nghị cùng làm.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Could you close the window, please?",
+      "hint": "Dùng mệnh lệnh lịch sự.",
+      "answer": [
+        "Close the window, please.",
+        "Please close the window."
+      ],
+      "explain_vi": "Please + V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Vui lòng ngồi xuống.",
+      "answer": [
+        "Please sit down.",
+        "Sit down, please."
+      ],
+      "explain_vi": "Mệnh lệnh lịch sự.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đừng chạy ở đây.",
+      "answer": [
+        "Don't run here.",
+        "Do not run here."
+      ],
+      "explain_vi": "Don't + run.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng ta bắt đầu nhé.",
+      "answer": [
+        "Let's start.",
+        "Let us start."
+      ],
+      "explain_vi": "Let's + start.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

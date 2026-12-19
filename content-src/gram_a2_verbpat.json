@@ -1,6 +1,6 @@
 {
   "id": "a2-verbpat",
-  "version": 1,
+  "version": 2,
   "level": "A2",
   "intro_vi": "Một số động từ theo sau bởi to + V, một số theo sau bởi V-ing. Học theo cụm thay vì dịch từng từ.",
   "form": [
@@ -11,6 +11,10 @@
     {
       "label": "Gerund",
       "pattern": "enjoy/avoid/finish/keep/mind + V-ing"
+    },
+    {
+      "label": "Nhu cầu",
+      "pattern": "need + to V"
     }
   ],
   "usage": [
@@ -28,10 +32,16 @@
       "vi": "Kết thúc hoạt động",
       "en": "I finished writing the report.",
       "ex_vi": "Tôi đã viết xong báo cáo."
+    },
+    {
+      "vi": "Nhu cầu của người thực hiện",
+      "en": "We need to check the address.",
+      "ex_vi": "Chúng tôi cần kiểm tra địa chỉ."
     }
   ],
   "notes_vi": [
-    "Like, love, start, begin thường có thể đi với cả hai dạng; không suy rộng quy tắc cho mọi động từ."
+    "Like, love, start, begin thường có thể đi với cả hai dạng; không suy rộng quy tắc cho mọi động từ.",
+    "Need + to V dùng khi chủ ngữ cần thực hiện việc đó. Need + V-ing có thể mang nghĩa bị động (The printer needs repairing) ở mức nâng cao."
   ],
   "mistakes": [
     {
