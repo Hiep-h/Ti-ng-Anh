@@ -1661,7 +1661,7 @@ function guessQtype(q){const t=String(q||'').toLowerCase();return /closest in me
 function logQ(skill,qt,ok){const m=mist(),k=skill+':'+qt;const r=m.q[k]=m.q[k]||{n:0,w:0};r.n++;if(!ok)r.w++;}
 const ECAT_VI={tense:'Thì động từ',agreement:'Hoà hợp chủ ngữ – động từ',article:'Mạo từ a/an/the',preposition:'Giới từ','word form':'Từ loại (word form)','word choice':'Dùng từ sai nghĩa',collocation:'Collocation','sentence structure':'Cấu trúc câu','punctuation/spelling':'Chính tả, dấu câu','linking/coherence':'Liên kết ý',plural:'Số ít / số nhiều',other:'Khác'};
 function logErrors(src,errs){const m=mist();(errs||[]).forEach(e=>{const c=ECAT_VI[e.cat]?e.cat:'other';m.e[c]=(m.e[c]||0)+1;m.ex.unshift({cat:c,o:String(e.original||'').slice(0,160),c:String(e.correction||'').slice(0,160),src,t:Date.now()});});m.ex=m.ex.slice(0,80);save();}
-function logGram(id,ok){const m=mist();const r=m.g[id]=m.g[id]||{n:0,w:0};r.n++;if(!ok)r.w++;}
+function logGram(id,ok,ovr){const m=mist();const r=m.g[id]=m.g[id]||{n:0,w:0};if(ovr){if(r.w>0)r.w--;save();return;}r.n++;if(!ok)r.w++;}
 function focusData(){
   const m=mist(),q=Object.entries(m.q).map(([k,r])=>{const[sk,t]=k.split(':');return{sk,t,n:r.n,w:r.w,acc:r.n?(r.n-r.w)/r.n:1};}).filter(x=>x.n>=3).sort((a,b)=>a.acc-b.acc);
   const e=Object.entries(m.e).filter(([k])=>k!=='other').sort((a,b)=>b[1]-a[1]);
@@ -2924,6 +2924,10 @@ function normA(s){return String(s||'').toLowerCase().replace(/[’`]/g,"'").repl
 const canSpeak=()=>!!tts||('speechSynthesis' in window);
 function exQuiz(el,items,opt){
   opt=opt||{};let i=0,score=0,total=0;const wrong=[];const q=s=>el.querySelector(s);
+  /* Người học tự công nhận câu đúng (câu mở/ sắp xếp khác mẫu): sửa lại lượt đã tính sai thay vì cộng thêm một lượt mới */
+  const exOverride=(it,ex,paint)=>{if(it._ovr)return;it._ovr=true;score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);
+    opt.onItem&&opt.onItem(it,true,true);const b=ex.querySelector('b');if(b){b.textContent='Đúng (bạn tự đối chiếu).';b.style.color='var(--ok)';}
+    const o=q('.ex-ovr');if(o)o.remove();paint&&paint();};
   const header=()=>`<div class="row" style="justify-content:space-between"><span class="mute">Câu ${i+1}/${items.length}</span><span class="mute">Đúng ${score}/${total}</span></div><div class="bar" style="margin-bottom:6px"><i style="width:${i/items.length*100}%;background:var(--ink)"></i></div>`;
   const next=()=>{if(i>=items.length)return finish();const it=items[i];it.t==='match'?renderMatch(it):render(it);};
   function render(it){
@@ -2946,7 +2950,7 @@ function exQuiz(el,items,opt){
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> '+(it.t!=='mcq'?`Đáp án: <b>${esc([].concat(it.answer)[0])}</b>. `:''))+fmt(it.explain||'');ex.classList.remove('hidden');
       if(it.t==='free'){ex.innerHTML=it.own?((ok?'<b style="color:var(--ok)">Đạt.</b> Tự đọc lại xem ngữ pháp đã đúng chưa. ':'<b style="color:var(--red)">Chưa đạt.</b> Câu cần có từ đã cho và ít nhất 5 từ. ')+(it.answer?`Câu ví dụ: <b>${esc(it.answer)}</b> `:'')):(ok?'<b style="color:var(--ok)">Đạt.</b> ':'<b style="color:var(--red)">Chưa sát câu mẫu.</b> ')+`Câu mẫu: <b>${esc(it.answer)}</b> `+(ok?'':'Câu của bạn có thể vẫn đúng nếu diễn đạt khác. ')+fmt(it.explain||'');
-        if(!ok){ex.insertAdjacentHTML('beforeend',' <button class="btn ghost sm ex-ovr">Mình dịch đúng</button>');q('.ex-ovr').onclick=()=>{score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);opt.onItem&&opt.onItem(it,true);q('.ex-ovr').remove();inp.style.borderColor='var(--ok)';};}}
+        if(!ok){ex.insertAdjacentHTML('beforeend',' <button class="btn ghost sm ex-ovr">Mình dịch đúng</button>');q('.ex-ovr').onclick=()=>{exOverride(it,ex,()=>{inp.style.borderColor='var(--ok)';});};}}
       go.textContent=i+1<items.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;go.focus();
     };
   }
@@ -2967,7 +2971,7 @@ function exQuiz(el,items,opt){
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':`<b style="color:var(--red)">Chưa đúng.</b> Câu đúng: <b>${esc(toks.join(' '))}</b> `)+fmt(it.explain||'');ex.classList.remove('hidden');
       /* Câu sắp xếp có thể có trật tự khác vẫn đúng (grading self_check_if_variant): cho người học tự đối chiếu */
       if(!ok&&it.selfCheck){ex.insertAdjacentHTML('beforeend',' <span class="mute">Nếu câu của bạn cũng đúng ngữ pháp và giữ nguyên nghĩa thì có thể tính đúng.</span> <button class="btn ghost sm ex-ovr">Câu mình cũng đúng</button>');
-        q('.ex-ovr').onclick=()=>{score++;const w=wrong.indexOf(it);if(w>=0)wrong.splice(w,1);opt.onItem&&opt.onItem(it,true);q('.ex-ovr').remove();build.style.borderColor='var(--ok)';};}
+        q('.ex-ovr').onclick=()=>{exOverride(it,ex,()=>{build.style.borderColor='var(--ok)';});};}
       q('.ex-clr').remove();go.textContent=i+1<items.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;go.focus();
     };
   }
@@ -3048,10 +3052,11 @@ function vocabItems(cards,mode,n){
   if(mode==='mix'&&pool.length>=4)out.splice(Math.min(3,out.length),0,...vocabItems(pool,'match',1));
   return out;
 }
-function srsHook(it,ok){
+function srsHook(it,ok,ovr){
   const cs=it.card?[it.card]:[];if(!cs.length)return;
   cs.forEach(c=>{if(c._d==null)return;const s=srsOf(c._d),cur=s[c._i];
-    if(!ok)s[c._i]=[0,Date.now()+10*60000];else if(!cur)s[c._i]=[1,Date.now()+DAY];});
+    if(ovr){if('_srsPrev' in it){if(it._srsPrev)s[c._i]=it._srsPrev;else s[c._i]=[1,Date.now()+DAY];}return;}
+    if(!ok){it._srsPrev=cur?cur.slice():null;s[c._i]=[0,Date.now()+10*60000];}else if(!cur)s[c._i]=[1,Date.now()+DAY];});
   save();
 }
 function vpractice(el,cards){
@@ -3171,7 +3176,7 @@ Return ONLY JSON: {"exercises":[{"type":"mcq|type|error|order|rewrite|trans","q"
       if(items.length<Math.min(n,mode==='mix'?n:6)){$('#g-msg').innerHTML=`<p class="mute">Kho mới có ${items.length} câu${mode==='mix'?'':' dạng này'}. Bấm "Tạo thêm 20 câu" để có đủ ${n} câu, hoặc làm luôn số câu đang có.</p><button class="btn sm" id="g-anyway">Làm ${items.length} câu</button>`;
         if(!items.length){$('#g-anyway').remove();}else $('#g-anyway').onclick=()=>{$('#g-msg').innerHTML='';runEx(items);};return;}
       $('#g-msg').innerHTML='';runEx(items);};
-    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok)=>{logGram(id,ok);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
+    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
   };
   if(L&&L.intro_vi)return draw();
   $('#g-body').innerHTML=`<p class="mute">Bài học này chưa có. AI sẽ soạn một lần (lý thuyết, ví dụ, lỗi hay gặp và 20 câu bài tập nhiều dạng; tạo thêm lúc nào cũng được), lưu lại để lần sau mở ngay.</p><button class="btn" id="g-gen">Soạn bài học</button>`;
@@ -4181,7 +4186,7 @@ async function dictLookup(word){
   const m=await cntMan();if(!(m.banks.dictionary||[]).length)return [];const ix=await cntFile(m.banks.dictionary[0]);
   const k=String(word||'').toLowerCase().replace(/[’]/g,"'").replace(/^[^a-z]+|[^a-z']+$/g,'');
   const ids=ix.entries[k]||ix.entries[k.replace(/'s$/,'')]||[];if(!ids.length)return [];
-  const want=ix.card_deck?[...new Set(ids.map(i=>ix.card_deck[i]).filter(Boolean))]:null;
+  const cd=ix.card_deck||ix.card_decks;const want=cd?[...new Set(ids.map(i=>cd[i]).filter(Boolean))]:null;
   const decks=want?(await Promise.all(want.map(cntDeck))).filter(Boolean):await cntDecks();
   const out=[];for(const d of decks)for(const c of d.cards)if(ids.includes(c.id)&&!c.retired)out.push(Object.assign({},c,{_deck:d.id}));return out;
 }

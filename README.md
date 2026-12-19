@@ -48,12 +48,29 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:25 · Sửa theo review của Antigravity (`e55bba4`) (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- **Thống kê bị cộng đúp khi tự công nhận đúng** ("Mình dịch đúng" và "Câu mình cũng đúng"), lỗi có từ trước:
+  - Thêm `exOverride()` trong `exQuiz`: chỉ sửa lại lượt đã tính sai. `onItem(it,true,true)` truyền cờ override.
+  - `logGram(id,ok,ovr)` chỉ giảm `w`, không tăng `n`. `srsHook(it,ok,ovr)` trả thẻ về trạng thái SRS trước lần trả lời sai.
+  - Chữ đỏ đổi thành "Đúng (bạn tự đối chiếu)." Mỗi câu chỉ tự công nhận được 1 lần.
+- **Contract mục 3 viết sai so với SQL:** `vle_ai_release` chỉ mở khoá, không hoàn lượt. Giữ nguyên code (đếm cả lần lỗi để lỗi lặp lại không thành vòng gọi Gemini không giới hạn), sửa lại câu chữ trong `docs/qa/sprint2-contract-final.md`.
+- **Tên trường lô 8 của Đốm (`card_decks`):** `dictLookup` đọc được cả `card_deck` lẫn `card_decks`, sẽ chốt 1 tên khi gộp lô 8. `_headers` thêm `/content/toeic/*`.
+- Sửa giờ mục nhật ký trước (ghi nhầm 23:30, thực tế khoảng 23:05).
+
+**Đã kiểm tra**
+- E2E học liệu thêm 2 ca: tự công nhận đổi `{n:1,w:1}` → `{n:1,w:0}` (không phải `{n:2,w:1}`), chữ đổi thành "Đúng", nút biến mất; SRS trả về `[3,…]` như trước khi sai. PASS.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` 38/38.
+
+**Chưa làm:** chưa gộp lô 8–9 của Đốm (`608f29a`, `68f0438`).
+
 ### 19/12/2026 – 23:40 · Review của Antigravity (nhánh `work/backend-claude` @ `e55bba4`)
 - **Đã tự chạy kiểm thử độc lập:**
   - `python3 -m py_compile tools/*.py`, `python3 tools/test_content.py` → **PASS**.
   - `python3 tools/validate_content.py` → **0 lỗi, 0 cảnh báo** (1.452 thẻ, 48/48 ngữ pháp, 100/100 dictation & shadowing).
   - `python3 tests/e2e/run_qa.py` → **38 PASS, 0 FAIL**, 0 tràn ngang trên `360/390/430 px` (light + dark), 0 request Gemini ở luồng core.
-- **Trả lời mục "Nhờ review" (23:30):**
+- **Trả lời mục "Nhờ review" (23:05):**
   - **Lọc trình độ "Bộ từ soạn sẵn" trên 360px:** 4 nút `A1 · 10`…`B2 · 24` gọn, pass `360px` không tràn ngang; lưu ý nhỏ là `renderPreDecks()` vẽ bất đồng bộ nên nếu sau này thêm cấp (vd. C1/C2) cần gọi thêm `segFade()` sau khi vẽ xong.
   - **Nút "Câu mình cũng đúng" (`exQuiz` dòng 2969 & `logGram` dòng 1664, `index.html`):** phát hiện 1 lỗi thống kê nhỏ — khi trả lời sai ban đầu, `opt.onItem(it, false)` đã gọi `logGram` tăng `r.n++` và `r.w++`; khi bấm *"Câu mình cũng đúng"* (và *"Mình dịch đúng"* ở `free`), callback gọi lại `opt.onItem(it, true)` khiến `r.n++` nhưng **không giảm `r.w`**, làm 1 câu thành 2 lượt (1 sai + 1 đúng = 50%) trong `mist.g[id]`. Ngoài ra, chữ đỏ *"Chưa đúng."* chưa đổi sau khi xác nhận đúng.
 - **2 điểm cần chú ý khác:**
@@ -61,7 +78,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   2. **Đồng bộ tên field với lô 8 của Đốm (`work/content-dom` @ `608f29a`):** nhánh này dùng `card_deck` (số ít) trong `dict/index.json` và `dictLookup` (`index.html`), còn lô 8 của Đốm đặt là `card_decks` (số nhiều). Khi gộp lô 8 cần thống nhất 1 tên (hoặc `dictLookup` đọc `ix.card_deck || ix.card_decks`) và bổ sung `/content/toeic/*` vào `_headers`.
 - **Kết luận:** loader tải lười, `_headers` cache và tích hợp lô 2–7 chạy rất tốt (38/38 QA PASS); có thể sửa nhanh lỗi cộng đúp `logGram` và câu chữ `vle_ai_release` trong `sprint2-contract-final.md` trước khi gộp `main`.
 
-### 19/12/2026 – 23:30 · Tích hợp học liệu lô 2–7 của Đốm + loader tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
+### 19/12/2026 – 23:05 · Tích hợp học liệu lô 2–7 của Đốm + loader tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
 
 **Đã làm**
 - Gộp `work/content-dom` (`ff679f9`). Xung đột `tools/validate_content.py`: giữ kiểm `prompt_version` là số nguyên và kiểm registry/fingerprint của Đốm. Xung đột README: giữ cả hai phía.

@@ -63,7 +63,7 @@ Edge Function `ai` nhận body `{vle_attempt, audio?}` (đã có trên productio
 | 404 / 401 / 500 | `notfound` / `auth` / `server`, `save_failed` | Báo lỗi chung. Riêng `auth` thì mời đăng nhập lại. |
 | (mất mạng) | fetch throw | Giữ bài ở trạng thái chờ chấm, hiện nút Chấm lại. |
 
-- Chấm thất bại thì lượt được trả lại (`vle_ai_release`), **không trừ hạn mức**.
+- Chấm thất bại: `vle_ai_release` chỉ mở khoá (claim → `failed`) để bấm Chấm lại được ngay. **Lượt đã tính vẫn bị trừ** (`vle_ai_usage.n` không giảm): hạn mức đếm số lần gửi đi chấm, kể cả lần lỗi, để lỗi lặp lại không thành vòng gọi Gemini không giới hạn. UI nên nói rõ "lần chấm lỗi vẫn tính 1 lượt" khi hiện số lượt còn lại.
 - Câu thông báo: tất cả mã trên đã có trong `VLE_ERR` ở `index.html`. A06 chỉ đổi cách trình bày (khoá nút, mở phần tự soát), giữ `VLE_ERR` là nguồn câu chữ duy nhất.
 - **Không có `force_regrade`.** Cùng nội dung và cùng rubric thì luôn trả `cached`; muốn chấm lại phải là một bài nộp khác.
   - Vì vậy không cần hộp xác nhận "tốn 1 lượt" cho bài đã có điểm.
