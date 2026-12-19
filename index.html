@@ -4193,8 +4193,8 @@ function drSpeak(t,rate){if(window.speechSynthesis){sayEn(t,rate||+($('#dr-rate'
 /* Phát đoạn i: dùng file audio đã duyệt nếu bài có (x.audio + x.seg_times), không thì đọc bằng giọng máy */
 function drPlay(x,i,text){const rate=+($('#dr-rate')&&$('#dr-rate').value)||0.85;
   if(x.audio){try{if(!drAudio||drAudio._src!==x.audio){if(drAudio)drAudio.pause();drAudio=new Audio(x.audio);drAudio._src=x.audio;}
-    const st=x.seg_times&&i!=null?x.seg_times[i]:null;drAudio.playbackRate=Math.max(0.7,rate/0.85);drAudio.currentTime=st?st[0]:0;drAudio.play();
-    if(st){clearTimeout(drAudio._t);drAudio._t=setTimeout(()=>drAudio.pause(),(st[1]-st[0])*1000/drAudio.playbackRate);}return;}catch(e){}}
+    const st=x.seg_times&&i!=null?x.seg_times[i]:null;clearTimeout(drAudio._t);drAudio.playbackRate=rate;drAudio.currentTime=st?st[0]:0;drAudio.play();
+    if(st){drAudio._t=setTimeout(()=>drAudio.pause(),(st[1]-st[0])*1000/drAudio.playbackRate);}return;}catch(e){}}
   drSpeak(text,rate);}
 /* chỉ mở rộng viết tắt không mơ hồ (it's/that's/there's có thể là is hoặc has nên giữ nguyên) */
 const CONTR={"don't":"do not","doesn't":"does not","didn't":"did not","can't":"cannot","won't":"will not","isn't":"is not","aren't":"are not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not","hadn't":"had not","i'm":"i am","you're":"you are","we're":"we are","they're":"they are","i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will","we'll":"we will","let's":"let us","couldn't":"could not","shouldn't":"should not","wouldn't":"would not"};
