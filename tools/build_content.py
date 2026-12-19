@@ -21,6 +21,7 @@ for lv, body in re.findall(r"\n ([A-C][12]):\[(.*?)\](?=,?\n)", gb):
     GRAM[lv] = re.findall(r"\['([a-z0-9-]+)','((?:[^'\\]|\\.)*)','((?:[^'\\]|\\.)*)'\]", body)
 TOPICS = re.findall(r"'([^']+)'", re.search(r"topic:\[(.*?)\]", html).group(1))
 files = {}
+META = {}
 
 # Load original legacy lot, and discover additional JSON lots (no arbitrary Python execution).
 def read_json(p):
@@ -59,6 +60,8 @@ for d in decks:
         assert_unseen(c["id"], card_seen, "card")
         cards.append(c)
     files["vocab"].append(w(f"vocab/{d['id']}.json", d))
+    META[f"vocab/{d['id']}.json"] = {"id": d["id"], "version": d.get("version", 1), "lvl": d["lvl"], "cat": d.get("cat", "topic"), "topic": d["topic"],
+        "n": sum(1 for c in d["cards"] if not c.get("retired")), "status": (d.get("provenance") or {}).get("status")}
 
 grammar = []
 gram_seen = set()
@@ -73,6 +76,7 @@ for p in sorted(SRC.glob("gram_*.json")):
     for i,e in enumerate(g["exercises"]):
         e.setdefault("id", f"{gid}-{i+1:02d}")
     grammar.append(g); files["grammar"].append(w(f"grammar/{gid}.json", g))
+    META[f"grammar/{gid}.json"] = {"id": gid, "version": g["version"], "level": g["level"], "n": len(g["exercises"]), "status": (g.get("provenance") or {}).get("status")}
 
 model_registry = read_json(SRC / "practice_model_registry.json")["prompts"]
 models = {}
@@ -134,7 +138,7 @@ for c in cards:
         idx.setdefault(f, [])
         if c['id'] not in idx[f]: idx[f].append(c['id'])
 files['dictionary'] = [w('dict/index.json', {"id": "dict-index", "version": 1, "entries": idx, "decks": {d["id"]: f"vocab/{d['id']}.json" for d in decks},
-    "card_decks": {c["id"]: d["id"] for d in decks for c in d["cards"]},
+    "card_deck": {c["id"]: d["id"] for d in decks for c in d["cards"]},
     "provenance": prov(["KAIKKI", "CMU"], note="Dạng từ mới khai báo trong nguồn; lô cũ dùng quy tắc + bảng bất quy tắc. IPA lấy từ Vocabulary Bank, chưa đối chiếu CMUdict")})]
 
 # 8. Curriculum: 48 đơn vị A1–B2 theo ID ngữ pháp sẵn có
@@ -173,7 +177,7 @@ for path in sorted(SRC.glob("toeic_*.json")):
 
 manifest = {"type": "content-manifest", "v": 1, "built_at": TODAY, "banks": {}}
 for bank, lst in files.items():
-    manifest['banks'][bank] = [{"path": rel, "sha256": hashlib.sha256(s.encode()).hexdigest(), "bytes": len(s.encode())} for rel, s in lst]
+    manifest['banks'][bank] = [dict({"path": rel, "sha256": hashlib.sha256(s.encode()).hexdigest(), "bytes": len(s.encode())}, **META.get(rel, {})) for rel, s in lst]
 manifest["counts"] = {"vocab_cards":len(cards), "grammar_lessons":len(grammar),
     "grammar_exercises":sum(len(g["exercises"]) for g in grammar), "model_prompts":len(models),
     "model_answers":sum(1 for v in models.values() for k in ("B1","B2") if v.get(k)),

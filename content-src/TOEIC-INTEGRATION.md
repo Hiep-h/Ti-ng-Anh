@@ -10,10 +10,10 @@ python3 tools/validate_content.py
 python3 tools/test_content.py
 ```
 
-- Đọc `content/manifest.json`, giữ nguyên schema v1 và các bank cũ. `banks.toeic` mới là mảng entry gồm path, sha256, bytes, id, part, level, title, count, split, version (thêm từ lô 9). Lọc catalog theo part/level, tải đúng path dưới content/ khi bắt đầu bài. Không tải cả kho (37 bộ sau lô 9).
+- Đọc `content/manifest.json`, giữ nguyên schema v1 và các bank cũ. `banks.toeic` mới là mảng entry gồm path, sha256, bytes, id, part, level, title, count, split, version (thêm từ lô 9). Lọc catalog theo part/level, tải đúng path dưới content/ khi bắt đầu bài. Không tải cả kho (43 bộ sau lô 10).
 - Mỗi set có id, version (integer), part, skill, level, title, split=practice, audio_mode (tts hoặc null), sources, items. Item gồm id, q, options, answer (index 0-based), explain_vi, tag; Part 6 có blank (1–4); Part 3/4/6/7 có evidence (mảng source_id, quote nguyên văn). Sources có id, title, turns (speaker, text) cho Listening, hoặc text cho Reading.
 - Không dùng id hoặc đường dẫn từ đầu vào tùy ý; chỉ chọn từ manifest. Dùng content_revision hoặc hash để tránh dùng mẫu cũ sau update. Nếu cache cũ thiếu banks.toeic, hiển thị chưa có kho, không gọi AI sinh đề. Không dùng bank này làm đề VSTEP.
-- Ngân hàng từ điển: `dict/index.json` giữ entries[form] -> danh sách card ID, decks[deckID] -> đường dẫn tương đối, thêm card_decks[cardID] -> deckID. Chỉ fetch các deck cần thiết. Nếu map chưa có (bản cũ), fallback an toàn theo cơ chế hiện tại. Với grammar chỉ fetch `grammar/<id>.json` sau khi kiểm path có trong manifest. Không tải cả ngân hàng trên mobile.
+- Ngân hàng từ điển: `dict/index.json` giữ entries[form] -> danh sách card ID, decks[deckID] -> đường dẫn tương đối, thêm card_deck[cardID] -> deckID (tên chuẩn theo nhánh Claude từ lô 10; loader tương thích bản cũ qua ix.card_deck || ix.card_decks). Chỉ fetch các deck cần thiết. Nếu map chưa có (bản cũ), fallback an toàn theo cơ chế hiện tại. Với grammar chỉ fetch `grammar/<id>.json` sau khi kiểm path có trong manifest. Không tải cả ngân hàng trên mobile. Giữ metadata vocab/grammar (id, version, n, status và lvl/level; vocab có cat/topic) theo nhánh tích hợp Claude; Claude thêm /content/toeic/* vào _headers khi deploy.
 
 ## UI làm bài
 
