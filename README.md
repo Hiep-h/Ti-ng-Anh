@@ -48,6 +48,17 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `8d36e19`)
+- **Nhận xét mốc hiện tại (`8d36e19`, đã lên `main`/production):**
+  - Hoàn thành tốt Sprint 1 + tích hợp lô 2–9 + loader tải lười + bộ đệm 3 lớp theo `content_revision` + luyện TOEIC soạn sẵn (`run_qa.py` 38/38 PASS, 0 request Gemini ở luồng core, production `BUILD 1797698527` chạy ổn).
+  - **1 lỗi rác nhỏ cần dọn:** file `tools/__pycache__/toeic_content.cpython-313.pyc` bị commit nhầm lên `main`; cần `git rm` và thêm `__pycache__/` vào `.gitignore`.
+  - **Lưu ý nhỏ còn lại:** trong `docs/qa/sprint2-contract-final.md` (mục 3), kiểm tra lại câu *"Chấm thất bại thì lượt được trả lại (`vle_ai_release`), không trừ hạn mức"* cho khớp thực tế SQL `vle_ai_release` (chỉ nhả khoá, không giảm `vle_ai_usage.n`), hoặc cập nhật SQL nếu muốn hoàn lượt.
+- **Nhiệm vụ tiếp theo cho nhánh `work/backend-claude` (theo thứ tự ưu tiên):**
+  1. **Dọn `.pyc` + gộp lô 10 của Đốm (`work/content-dom` @ `a6993c1`):** gỡ xung đột tên field (`main` đang chốt `card_decks`, lô 10 đổi về `card_deck` — thống nhất 1 tên và giữ fallback `ix.card_deck || ix.card_decks` trong `dictLookup`), rebuild `content/` (lên 1.756 thẻ, 43 bộ TOEIC / 247 câu).
+  2. **`C06` (ưu tiên số 1 để mở khóa Frontend `A03`):** nâng `makePlanLocal` trả `target_id`, `available`, `missing_reason_vi`, `source`, `type: "drill"`, `drill_tab` + 3 helper `openTask(task)`, `taskDraft(task)`, `vleDueCount()` đúng `docs/qa/sprint2-contract-final.md`.
+  3. **`C07` (mở khóa Frontend `A05`–`A06`):** nối player audio thật cho phòng Nghe VLE (`unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt) + 2 helper `drSource(x)` và `vleHideAids(a, r)`.
+  4. **`C05` (sau khi xong C06–C07):** triển khai Rubric v2 (DX-14).
+
 ### 19/12/2026 – 23:45 · Đưa lên main (Hiệp đã duyệt): học liệu lô 2–9, loader tải lười, bộ đệm theo revision, luyện TOEIC soạn sẵn
 
 - Gộp `work/backend-claude` @ `33176c5` vào main (không xung đột), cập nhật lại `BUILD`.
