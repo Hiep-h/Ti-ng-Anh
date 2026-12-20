@@ -40,6 +40,7 @@ Mỗi phần tử `p.plan.days[].tasks[]`:
 - Claude thêm `drSource(x)` → `"file" | "tts"` để UI không phải tự đoán.
 
 **Phòng Nghe VLE (C07)**: không trả `audio_url`, vì bucket `vle-audio` là private.
+- **Cập nhật 20/12/2026 (Claude, migration 006):** audio đề nằm ở bucket riêng tư **`vle-unit-audio`** (chỉ `audio/mpeg`), tách khỏi bucket ghi âm `vle-audio` của người học (bucket đó chỉ nhận WAV và chia thư mục theo user). Khoá vẫn là `units/<unit_id>/<version>.mp3`. `unit.duration_s` có thể có thêm.
 - `vle_start_attempt` và `vle_attempt_review` vẫn trả `unit.audio_status` (đã có), thêm:
   - `unit.audio_key`: đường dẫn trong bucket, dạng `units/<unit_id>/<version>.mp3`;
   - `unit.seg_times`: tuỳ chọn, cùng định dạng như trên.

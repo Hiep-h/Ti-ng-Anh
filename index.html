@@ -4227,8 +4227,11 @@ async function cnt(rel,h){if(!CNT)throw new Error('not ready');const key=rel+'?h
   return CNT.cache[key]=await r.json();}
 /* manifest luôn hỏi lại máy chủ (no-cache). Có bản mới (content_revision đổi) thì dọn các file cũ trong Cache Storage.
    Mất mạng: dùng manifest lần trước (localStorage) để mở được học liệu đã tải; 30 giây sau thử mạng lại. */
-async function cntMan(){if(!CNT)return {banks:{},counts:{}};
-  if(CNT.man&&!(CNT.man._offline&&Date.now()-CNT.manAt>30000))return CNT.man;
+/* Nhiều màn gọi cùng lúc lúc mở trang: dùng chung một lần tải (manifest ~67 KB, trước đây bị tải 2 lần trên #vocab/#drill) */
+function cntMan(){if(!CNT)return Promise.resolve({banks:{},counts:{}});
+  if(CNT.man&&!(CNT.man._offline&&Date.now()-CNT.manAt>30000))return Promise.resolve(CNT.man);
+  return CNT.manP||(CNT.manP=cntManLoad().finally(()=>{CNT.manP=null;}));}
+async function cntManLoad(){
   let m=null;
   try{const r=await fetch('content/manifest.json',{cache:'no-cache'});if(!r.ok)throw 0;m=await r.json();try{localStorage.setItem('cnt-man',JSON.stringify(m));}catch(e){}}
   catch(e){try{m=JSON.parse(localStorage.getItem('cnt-man')||'null');}catch(_){m=null;}if(!m)return {banks:{},counts:{}};m._offline=true;}
