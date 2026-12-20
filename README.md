@@ -211,6 +211,26 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 - **Kiểm kỹ thuật Đốm:** 18 file private source ghim khớp hash (15 unit/model + 3 fixture), model validator PASS 5W/10S và L26 7W/5S, reject trùng addendum. py_compile OK; 9 suites / 108 tests PASS, không skip, build/validate 0 lỗi/0 cảnh báo. 2.294 từ, 50 TOEIC set/277 câu. Main, index.html, supabase, content/ và release v1.0 giữ nguyên. Chưa chạy E2E runtime hay nghe lại audio trong đợt này.
 
 
+### 20/12/2026 – 22:22 · Review trực tiếp bản live V4 (`https://tu-hoc-tieng-anh.pages.dev/#home`, chế độ khách) — **0 P0, 4 P1, 5 P2 gửi Claude sửa** (Antigravity)
+- **Môi trường & phạm vi kiểm:** Mở trực tiếp `https://tu-hoc-tieng-anh.pages.dev/#home` ở chế độ khách (không đăng nhập, không ghi dữ liệu production) trên Desktop `1280×800` và Mobile `390×844` qua đủ 12 màn hình (`#home`, `#practice`, `#vle`, `#bank`, `#toeic`, `#progress`, `#today`, `#review`, `#vocab`, `#grammar`, `#drill`, `#tips`).
+- **Kết quả đạt (0 P0):**
+  - **0 lỗi console / JS crash**; không tràn ngang toàn trang trên mobile `390×844`.
+  - Giao diện V4 đã bỏ *"Lộ trình ~4 tháng"*, nút `AI`/`ChatGPT` ở header và nút *"Tạo đề bằng AI"*; footer ghi rõ nguyên tắc Zero AI tự động.
+  - Các luồng mở thử ở chế độ khách (TOEIC P2 kèm audio/đồng hồ/tốc độ, Sổ tay 126 bộ / 2.268 từ + Thẻ nhớ, Ngữ pháp B1, Nghe chép & nhại, Test đầu vào 20 câu) hoạt động ổn định.
+  - *Lưu ý SW:* người dùng cũ còn cache Service Worker trước V4 sẽ thấy bản cũ + thanh *"Web có bản cập nhật mới — [Cập nhật]"*, bấm cập nhật lên V4 bình thường.
+- **Danh sách lỗi P1 gửi Claude sửa:**
+  1. `[WEB-R03]` **Tab `"Luyện tập"` trong thẻ từ vựng bị cắt mép trên mobile (`390×844`):** Menu → `Sổ tay từ vựng` (`#vocab`) → mở `Education & learning` → thanh `[Danh sách | Thẻ nhớ | Luyện tập]` bên trong thẻ bị xén chữ `"Luyện tập"` ở mép phải.
+  2. `[WEB-R01]` **Modal Đăng nhập còn lộ link `"⚙ Dán key Gemini"`:** bấm `Đăng nhập` ở header → dòng cuối modal vẫn hiện `"Dùng trên máy này, không cần tài khoản · ⚙ Dán key Gemini"`; cần gỡ/ẩn cho khớp nguyên tắc Zero AI tự động và chấm W/S qua server.
+  3. `[WEB-R04]` **Lệch tiến độ `0/5` vs `1/5` và tên tab `"Hồ sơ"`:** `#home` hiện `Đã xong 0/5`, nhưng bấm tab `"Hồ sơ"` (dẫn tới `#today` – *Kế hoạch hôm nay*) thì ngay lập tức nhảy `Đã xong 1/5 phần` do bước *"Ôn thẻ đến hạn (0)"* tự đánh dấu xong; tên tab `"Hồ sơ"` cũng dễ nhầm với `"Hồ sơ năng lực"` thay vì `"Hôm nay"`.
+  4. `[WEB-R04]` **Mọi nút `Làm bài` ở `#practice` (`Phòng học`) & `Thi thử 15 phút` đẩy khách sang `#vle` đòi đăng nhập:** nếu chủ ý khóa ngân hàng VSTEP với khách thì nên gắn nhãn/biểu tượng khóa *"Cần đăng nhập"* ngay trên nút thay vì bấm rồi mới chuyển trang (trong khi `TOEIC`, `Sổ tay`, `Ngữ pháp`, `Nghe chép`, `Test đầu vào` đều mở ngay).
+- **Danh sách lỗi P2 (tinh chỉnh UX/câu chữ):**
+  1. Desktop `#home` hero card: icon đồng hồ bị tách ở cuối dòng 1 (`· B1 · [clock]`) còn `30–45 phút · Đã xong 0/5` rớt xuống dòng 2.
+  2. Mobile `390×844` `#toeic`: dãy chọn Part cắt ngang `P6 · 9` và khuất `P7 · 12`, thiếu dấu hiệu cuộn ngang.
+  3. Nhãn `"Thử nghiệm"` bị ngắt 2 dòng (`Thử / nghiệm`) ở `#vocab` (desktop), `#toeic` và `#grammar` (mobile) do thiếu `white-space: nowrap`.
+  4. Câu chữ cũ còn sót: `#progress` còn *"Đề trắc nghiệm AI đã tạo (0 đề)"* và *"bản trên Claude hay bản độc lập đều được"*; `#bank` trạng thái trống còn nhắc *"mục Luyện đề hoặc bấm 'Tạo' ở trên"*.
+  5. Chi tiết nhỏ: `#drill` xếp bộ lọc `Tất cả, A2, B1, B2, A1` (`A1` cuối cùng); `#vocab` B1 có nhiều bộ trùng tên `"Business & economy"`; `#vle` có dấu `.` thừa mờ phía trên khung đăng nhập; một số chip/nút lọc trên mobile cao `34–37px` (< `44px`).
+- **Chưa kiểm ở lượt này:** Chưa đăng nhập user staging và trình duyệt từ xa chưa ghi được raw HTTP network log, nên chưa chốt **R01 network capture 0 request AI khi login** và **R02 RLS 2 tài khoản giả lập** (chờ Claude mở nhánh staging + Supabase staging theo `WEB-REVIEW.md`). Không sửa `index.html`/`supabase/`/`main`.
+
 ### 20/12/2026 – 21:46 · Review độc lập Lô 26 (`893e1db` + private `work/lot26-models` `3ce1e82` & `work/vstep-v1.0` `be48022`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
 - **Kiểm thử tự động & xác minh hash:**
   - Private `handoff/lot26/SHA256SUMS`: **2/2 OK** (`model-answers.json`, `README.md`).
