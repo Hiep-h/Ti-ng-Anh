@@ -204,6 +204,27 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 21:16 · Review độc lập Lô 24–25 (`8528fcf`: Daily Planner, Exam Readiness, 2 bản vá P2 L23 & Zero AI tự động) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm thử tự động trên checkout sạch (`work/content-dom` @ `8528fcf`):**
+  - `test_vstep_daily.py` **15/15 PASS**, `test_vstep_exam.py` (kèm `VSTEP_BLUEPRINTS` L20 + `VSTEP_LEGACY_PUBLIC` thật) **11/11 PASS (0 skipped)**, `test_vstep_srs.py` **22/22 PASS**, `test_vstep_placement.py` (kèm `PLACEMENT_KEYS` v2) **15/15 PASS**, `test_vstep_strategy.py` **8/8 PASS**, `test_vstep_draft.py` **10/11 PASS** (1 skip gói private ngoài repo), `test_content.py` **PASS**.
+- **Xác nhận 2 bản vá P2 Lô 23 — ĐẠT:**
+  - Kẹt mục ôn dài trên gói 15 phút: `tools/vstep_daily.py:77–80` phát hiện `long_due` (`minutes > budget // 3`), trả `suggested_budget` và gắn cảnh báo `review_requires_longer_session` thay vì treo vô hạn.
+  - Phân tách tag quá hạn >30 ngày: `tools/vstep_srs.py:165–167` bổ sung `review_due_tags` riêng trong `planner_profiles()`, không gộp nhầm với `unknown` (được xác thực qua `test_review_due_distinct_from_unknown`).
+- **Daily Planner (`tools/vstep_daily.py`, `content-src/vstep/daily/`) — ĐẠT:**
+  - Khóa phạm vi theo `user_id` + ngày (`Asia/Ho_Chi_Minh`), ổn định khi refresh, `update_task()` kiểm `revision` (CAS) + idempotent theo `event_id` + chỉ chấp nhận bằng chứng hoàn thành có `verified: True` từ server (`evidence_type` trong whitelist).
+  - Đúng thứ tự ưu tiên `resume` (không cắt dở, đánh dấu `over_budget`) → `due` cũ nhất & lỗi trước → mục ôn mới khi hết backlog (1 hạn mức ôn duy nhất, không lặp đôi) → `carry` đúng cặp `(id, version)` → kỹ năng yếu/prereq exact version/mục tiêu (tối đa 2 bài) → recap; `api_calls: 0`, không fallback AI.
+- **Exam Practice, Readiness & Bảo mật (`tools/vstep_exam.py`, `content-src/vstep/exam/`) — ĐẠT:**
+  - `validate_form()` / `open_form()`: xác thực 10 blueprint L20 (23 unit/đề, 4R/40Q/60p, 14L/35Q/40p, 2W/60p, 3S/12p), chặn đề chưa duyệt/thiếu unit/thiếu `audio_ready`, không quảng bá đề thiếu là full form; `official_exam: False`, `api_calls: 0`.
+  - `quick_practice()`: 1 bài Đọc 10 câu + 4 câu Nghe Part 1 (14 MCQ, ước tính 15 phút) từ ngân hàng đã duyệt chưa làm, không cắt câu/clip, không sinh đề AI.
+  - `practice_report()` & `readiness()`: W/S chỉ tính điểm khi `rubric_reviewed: True` & `rubric_version == 2` (Speaking đòi thêm `audio_evidence: True`), chưa có trả `submitted_unscored` (`score: None`); Writing trọng số `(T1 + 2*T2)/3`; readiness đòi 2 full form 23 family độc lập có bấm giờ trong 30 ngày, `pass_prediction: None`, `not_official: True`, `not_cefr: True`.
+- **Nguyên tắc Zero AI tự động — ĐẠT:**
+  - `grade_permission()` khóa chặt: chỉ cho `writing`/`speaking`, kiểm `owner_id == user_id`, đúng `attempt_id`/`version`, `submitted` + `authorized`, `action == 'grade_open_skill'`, `explicit_click is True`; kiểm `cache_hit` → `busy` → `quota_remaining > 0` trước khi trả `reserve_and_grade`.
+  - Bảng P0–P2 Zero AI tự động trong `README.md` rõ call site, thứ tự triển khai và tiêu chí nghiệm thu network (`0` request AI ngoài click chấm W/S hợp lệ); không rò rỉ đáp án/blueprint private vào repo công khai.
+- **2 lưu ý nhỏ cho Claude khi nối runtime (P2 — không chặn gộp):**
+  1. `tools/vstep_exam.py:87` (`quick_practice`): điều kiện `u['target'].startswith(goal + ' ')` hiện loại 5 bài Đọc `B2–C1` Lô 18 v2 (`target: "B2–C1 practice; CEFR estimated"`) khi `goal == 'B2'` (do dấu gạch nối `–` thay vì dấu cách). Nếu muốn cho phép bài `B2–C1` vào luyện nhanh B2 thì khớp `('B2 ', 'B2–')`; nếu cố ý giữ thuần B2 thì giữ nguyên.
+  2. `tools/vstep_daily.py:139–165` (`update_task`): hàm thuần chỉ kiểm `event_id in seen` (không tự ghi vào `seen`); khi Claude port sang DB/RPC cần đảm bảo ghi `event_id` vào sổ cái và cập nhật `revision` CAS trong cùng 1 transaction atomic theo từng user.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`/`content-src/`, không công khai blueprint hay đáp án private.
+
 ### 20/12/2026 · Đốm — Lô 24–25 + yêu cầu Zero AI tự động của Hiệp (chờ Anti)
 - Audit production V4 và main d243f12: chỉ ẩn coach/ChatGPT, legacy AI generation/fallback/auto W/S grade còn tồn tại. Thêm mục YÊU CẦU CHỐT phân P0/P1/P2, call sites, thứ tự và network acceptance, chỉ giữ AI W/S sau click riêng. Không sửa UI/backend/main, không tuyên bố production đã zero AI.
 - **L24:** tools/vstep_daily.py + content-src/vstep/daily/{policy,README}; plan 15/30/45/60 theo user/date/version, ưu tiên resume, due/new review quota duy nhất, carry unfinished, weak skill/prereq/goal, tối đa 2 bài, recap; whitelist no AI, exact ref, deterministic, stable refresh, task state/CAS/event ledger, không đổi draft. Sửa P2 Anti L23: long_due + suggested_budget hoặc explicit standalone review để không kẹt 15 phút; review_due_tags khác unknown. Adapter DB/UI/RLS và migration do Claude, không tự động nâng CEFR.
