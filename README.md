@@ -70,6 +70,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - **Chờ Hiệp duyệt (production, theo thứ tự):** (1) seed lô 15, 16 + seed hỗ trợ lô 15–16; (2) migration 006; (3) `approve_pass16.sql`; (4) Hiệp/admin vào Duyệt đề → Audio đề Nghe chọn 16 file MP3 từ `audio-piper/`; (5) gộp nhánh vào main và đổi `BUILD`. Sau đó đề mới vẫn là nháp, Hiệp duyệt từng đề như cũ.
 - **Cần review:** migration 006 (policy storage), `vlePlayer`, `vleAdminAudio` trong `index.html`.
 - **13:05 – Hiệp duyệt gộp main** (sau review 12:55 của Antigravity, 0 lỗi chặn). Đã sửa góp ý nhỏ: `vlePlayer` gọi `stop()` đầu mỗi lần tải lại; E2E 58/58. Đổi `BUILD` khi gộp. Web chạy đúng cả khi production chưa có migration 006 (đề Nghe vẫn "Chờ file nghe").
+- **Production SQL (Hiệp duyệt "Cho chạy hết")**: nạp 20 đề nháp còn lại của lô 15–16 (nay đủ 22/22) cùng dàn ý/bài mẫu; chạy migration 006 (`vle_unit_audio`, bucket riêng `vle-unit-audio`); ghi nhận 16 audio Piper đã nghe đạt. Từng bản ghi khớp md5 với staging. Kiểm lại: 222 đề, 22 đề mới đều nháp, 0 đề lộ đáp án/script trong `public_payload`, RLS bật và anon/authenticated không đọc được bảng audio/support, 0 lượt làm bài. Còn lại: Hiệp tải 16 MP3 qua Duyệt đề → Audio đề Nghe; Đốm render lại 4 clip FAILED.
 
 ### 20/12/2026 – 12:05 · Review độc lập 84 audio Piper & Lô 16 (Antigravity, nhánh `review/anti-lot16` từ `c095ec9`)
 - **Review 84 audio Listening Piper (chi tiết & CSV nằm ở repo private `English-Learning-Private`, nhánh `review/anti-piper-lot16`):**
