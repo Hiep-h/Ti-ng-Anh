@@ -1,0 +1,177 @@
+{
+  "id": "a2-people-work-15",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "pilot.n.1",
+      "w": "pilot",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpaɪlət/",
+      "accent": "BrE",
+      "vi": "phi công",
+      "def": "a person who flies an aircraft",
+      "ex": "The pilot is on the plane.",
+      "ex_vi": "Phi công đang ở trên máy bay.",
+      "col": [
+        "airline pilot",
+        "train as a pilot"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "plane",
+          "type": "liên quan",
+          "vi": "máy bay"
+        }
+      ],
+      "forms": [
+        "pilots"
+      ]
+    },
+    {
+      "id": "police-officer.n.1",
+      "w": "police officer",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pəˈliːs ˌɒfɪsə/",
+      "accent": "BrE",
+      "vi": "cảnh sát",
+      "def": "a member of the police",
+      "ex": "Ask a police officer for help.",
+      "ex_vi": "Hãy nhờ một cảnh sát giúp đỡ.",
+      "col": [
+        "local police officer",
+        "police officer on duty"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "help",
+          "type": "liên quan",
+          "vi": "giúp đỡ"
+        }
+      ],
+      "forms": [
+        "police officers"
+      ]
+    },
+    {
+      "id": "dentist.n.1",
+      "w": "dentist",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdentɪst/",
+      "accent": "BrE",
+      "vi": "nha sĩ",
+      "def": "a person who looks after teeth",
+      "ex": "I see the dentist on Friday.",
+      "ex_vi": "Tôi đi gặp nha sĩ vào thứ Sáu.",
+      "col": [
+        "see a dentist",
+        "go to the dentist"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tooth",
+          "type": "liên quan",
+          "vi": "răng"
+        }
+      ],
+      "forms": [
+        "dentists"
+      ]
+    },
+    {
+      "id": "engineer.n.1",
+      "w": "engineer",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˌendʒɪˈnɪə/",
+      "accent": "BrE",
+      "vi": "kỹ sư",
+      "def": "a person who designs or builds machines or structures",
+      "ex": "My sister is an engineer.",
+      "ex_vi": "Chị tôi là kỹ sư.",
+      "col": [
+        "civil engineer",
+        "software engineer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "machine",
+          "type": "liên quan",
+          "vi": "máy móc"
+        }
+      ],
+      "forms": [
+        "engineers"
+      ]
+    },
+    {
+      "id": "toy.n.1",
+      "w": "toy",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/tɔɪ/",
+      "accent": "BrE",
+      "vi": "đồ chơi",
+      "def": "an object that children play with",
+      "ex": "The child puts her toys away.",
+      "ex_vi": "Em bé cất đồ chơi của mình.",
+      "col": [
+        "toy car",
+        "children's toys"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "play",
+          "type": "liên quan",
+          "vi": "chơi"
+        }
+      ],
+      "forms": [
+        "toys"
+      ]
+    },
+    {
+      "id": "pet.n.1",
+      "w": "pet",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pet/",
+      "accent": "BrE",
+      "vi": "thú cưng",
+      "def": "an animal kept at home for company",
+      "ex": "Do you have a pet?",
+      "ex_vi": "Bạn có nuôi thú cưng không?",
+      "col": [
+        "pet dog",
+        "keep a pet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "animal",
+          "type": "liên quan",
+          "vi": "động vật"
+        }
+      ],
+      "forms": [
+        "pets"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; mục không có Oxford được kiểm A2 Key Cambridge (2025). Mức nghĩa cụ thể/IPA chưa được review độc lập; nội dung tự soạn."
+  }
+}

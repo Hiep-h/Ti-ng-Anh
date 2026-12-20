@@ -1,0 +1,470 @@
+{
+  "id": "a2-foundation-01-16",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "able.adj.1",
+      "w": "able",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈeɪbl/",
+      "accent": "BrE",
+      "vi": "có khả năng",
+      "ex": "Will you be able to come tomorrow?",
+      "ex_vi": "Ngày mai bạn có thể đến không?",
+      "col": [
+        "be able to",
+        "able to help"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ability",
+          "type": "liên quan",
+          "vi": "khả năng"
+        }
+      ],
+      "forms": [],
+      "def": "having the skill or opportunity to do something"
+    },
+    {
+      "id": "accept.v.1",
+      "w": "accept",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/əkˈsept/",
+      "accent": "BrE",
+      "vi": "chấp nhận",
+      "ex": "She accepted the invitation.",
+      "ex_vi": "Cô ấy đã nhận lời mời.",
+      "col": [
+        "accept an invitation",
+        "accept an offer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "refuse",
+          "type": "liên quan",
+          "vi": "từ chối"
+        }
+      ],
+      "forms": [
+        "accepts",
+        "accepted",
+        "accepting"
+      ],
+      "def": "to agree to take something offered"
+    },
+    {
+      "id": "accident.n.1",
+      "w": "accident",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈæksɪdənt/",
+      "accent": "BrE",
+      "vi": "tai nạn",
+      "ex": "There was an accident near the station.",
+      "ex_vi": "Có một vụ tai nạn gần ga.",
+      "col": [
+        "road accident",
+        "have an accident"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "injury",
+          "type": "liên quan",
+          "vi": "chấn thương"
+        }
+      ],
+      "forms": [
+        "accidents"
+      ],
+      "def": "an unexpected event that causes damage or injury"
+    },
+    {
+      "id": "lend.v.1",
+      "w": "lend",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/lend/",
+      "accent": "BrE",
+      "vi": "cho mượn",
+      "ex": "Can you lend me your ruler?",
+      "ex_vi": "Bạn cho tôi mượn thước được không?",
+      "col": [
+        "lend a pen",
+        "lend to"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "borrow",
+          "type": "liên quan",
+          "vi": "mượn"
+        }
+      ],
+      "forms": [
+        "lends",
+        "lent",
+        "lending"
+      ],
+      "def": "to let someone use something and return it later"
+    },
+    {
+      "id": "active.adj.1",
+      "w": "active",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈæktɪv/",
+      "accent": "BrE",
+      "vi": "năng động",
+      "ex": "My grandfather is still very active.",
+      "ex_vi": "Ông tôi vẫn rất năng động.",
+      "col": [
+        "active person",
+        "stay active"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "activity",
+          "type": "liên quan",
+          "vi": "hoạt động"
+        }
+      ],
+      "forms": [],
+      "def": "doing things and taking part in activities"
+    },
+    {
+      "id": "actually.adv.1",
+      "w": "actually",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈæktʃuəli/",
+      "accent": "BrE",
+      "vi": "thực ra",
+      "ex": "I actually live near here.",
+      "ex_vi": "Thực ra tôi sống ở gần đây.",
+      "col": [
+        "actually happen",
+        "actually mean"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "really",
+          "type": "liên quan",
+          "vi": "thực sự"
+        }
+      ],
+      "forms": [],
+      "def": "used to emphasise what is really true"
+    },
+    {
+      "id": "allow.v.1",
+      "w": "allow",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/əˈlaʊ/",
+      "accent": "BrE",
+      "vi": "cho phép",
+      "ex": "The library allows students to use laptops.",
+      "ex_vi": "Thư viện cho phép sinh viên dùng máy tính.",
+      "col": [
+        "allow someone to",
+        "allow access"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "permission",
+          "type": "liên quan",
+          "vi": "sự cho phép"
+        }
+      ],
+      "forms": [
+        "allows",
+        "allowed",
+        "allowing"
+      ],
+      "def": "to let someone do something"
+    },
+    {
+      "id": "ancient.adj.1",
+      "w": "ancient",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈeɪnʃənt/",
+      "accent": "BrE",
+      "vi": "cổ đại",
+      "ex": "We visited an ancient town.",
+      "ex_vi": "Chúng tôi thăm một thị trấn cổ.",
+      "col": [
+        "ancient history",
+        "ancient town"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "modern",
+          "type": "liên quan",
+          "vi": "hiện đại"
+        }
+      ],
+      "forms": [],
+      "def": "from a very long time ago"
+    },
+    {
+      "id": "ankle.n.1",
+      "w": "ankle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈæŋkl/",
+      "accent": "BrE",
+      "vi": "mắt cá chân",
+      "ex": "She hurt her ankle during the game.",
+      "ex_vi": "Cô ấy bị đau mắt cá chân trong trận đấu.",
+      "col": [
+        "hurt an ankle",
+        "left ankle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "foot",
+          "type": "liên quan",
+          "vi": "bàn chân"
+        }
+      ],
+      "forms": [
+        "ankles"
+      ],
+      "def": "the joint between the foot and leg"
+    },
+    {
+      "id": "app.n.1",
+      "w": "app",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/æp/",
+      "accent": "BrE",
+      "vi": "ứng dụng",
+      "ex": "I use an app to learn English.",
+      "ex_vi": "Tôi dùng ứng dụng để học tiếng Anh.",
+      "col": [
+        "mobile app",
+        "download an app"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "software",
+          "type": "liên quan",
+          "vi": "phần mềm"
+        }
+      ],
+      "forms": [
+        "apps"
+      ],
+      "def": "a software program for a device"
+    },
+    {
+      "id": "appear.v.1",
+      "w": "appear",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/əˈpɪə/",
+      "accent": "BrE",
+      "vi": "xuất hiện",
+      "ex": "A message appeared on the screen.",
+      "ex_vi": "Một thông báo xuất hiện trên màn hình.",
+      "col": [
+        "appear suddenly",
+        "appear on screen"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "disappear",
+          "type": "liên quan",
+          "vi": "biến mất"
+        }
+      ],
+      "forms": [
+        "appears",
+        "appeared",
+        "appearing"
+      ],
+      "def": "to become visible"
+    },
+    {
+      "id": "architect.n.1",
+      "w": "architect",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɑːkɪtekt/",
+      "accent": "BrE",
+      "vi": "kiến trúc sư",
+      "ex": "An architect designed our school.",
+      "ex_vi": "Một kiến trúc sư thiết kế trường chúng tôi.",
+      "col": [
+        "work as an architect",
+        "local architect"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "architecture",
+          "type": "liên quan",
+          "vi": "kiến trúc"
+        }
+      ],
+      "forms": [
+        "architects"
+      ],
+      "def": "someone who designs buildings"
+    },
+    {
+      "id": "asleep.adj.1",
+      "w": "asleep",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/əˈsliːp/",
+      "accent": "BrE",
+      "vi": "đang ngủ",
+      "ex": "The baby is already asleep.",
+      "ex_vi": "Em bé đã ngủ rồi.",
+      "col": [
+        "fall asleep",
+        "fast asleep"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "awake",
+          "type": "liên quan",
+          "vi": "thức"
+        }
+      ],
+      "forms": [],
+      "def": "sleeping"
+    },
+    {
+      "id": "athlete.n.1",
+      "w": "athlete",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈæθliːt/",
+      "accent": "BrE",
+      "vi": "vận động viên",
+      "ex": "The athlete trains every morning.",
+      "ex_vi": "Vận động viên tập luyện mỗi sáng.",
+      "col": [
+        "professional athlete",
+        "young athlete"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sport",
+          "type": "liên quan",
+          "vi": "thể thao"
+        }
+      ],
+      "forms": [
+        "athletes"
+      ],
+      "def": "a person who competes in sport"
+    },
+    {
+      "id": "depend.v.1",
+      "w": "depend",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/dɪˈpend/",
+      "accent": "BrE",
+      "vi": "phụ thuộc",
+      "ex": "The price depends on the size.",
+      "ex_vi": "Giá phụ thuộc vào kích thước.",
+      "col": [
+        "depend on",
+        "depend entirely on"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "rely",
+          "type": "liên quan",
+          "vi": "dựa vào"
+        }
+      ],
+      "forms": [
+        "depends",
+        "depended",
+        "depending"
+      ],
+      "def": "to be affected by or rely on something"
+    },
+    {
+      "id": "attention.n.1",
+      "w": "attention",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/əˈtenʃn/",
+      "accent": "BrE",
+      "vi": "sự chú ý",
+      "ex": "Please pay attention to the instructions.",
+      "ex_vi": "Hãy chú ý đến hướng dẫn.",
+      "col": [
+        "pay attention",
+        "attract attention"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "focus",
+          "type": "liên quan",
+          "vi": "sự tập trung"
+        }
+      ],
+      "forms": [],
+      "def": "the act of listening to or watching something carefully"
+    },
+    {
+      "id": "attractive.adj.1",
+      "w": "attractive",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/əˈtræktɪv/",
+      "accent": "BrE",
+      "vi": "hấp dẫn",
+      "ex": "We found an attractive little village.",
+      "ex_vi": "Chúng tôi tìm thấy một ngôi làng nhỏ xinh đẹp.",
+      "col": [
+        "attractive design",
+        "attractive place"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "attract",
+          "type": "liên quan",
+          "vi": "thu hút"
+        }
+      ],
+      "forms": [],
+      "def": "pleasant or interesting to look at"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Headword/POS đối chiếu Oxford 3000 by CEFR; nghĩa, IPA, ví dụ và collocation tự soạn, chờ review độc lập."
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "id": "a1-foundation-03-16",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "feeling.n.1",
+      "w": "feeling",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfiːlɪŋ/",
+      "accent": "BrE",
+      "vi": "cảm xúc",
+      "ex": "It was a strange feeling.",
+      "ex_vi": "Đó là một cảm giác lạ.",
+      "col": [
+        "good feeling",
+        "hurt someone's feelings"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "emotion",
+          "type": "liên quan",
+          "vi": "cảm xúc"
+        }
+      ],
+      "forms": [
+        "feelings"
+      ],
+      "def": "an emotion or sense you experience"
+    },
+    {
+      "id": "fill.v.1",
+      "w": "fill",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/fɪl/",
+      "accent": "BrE",
+      "vi": "làm đầy",
+      "ex": "Fill the bottle with water.",
+      "ex_vi": "Hãy đổ đầy chai bằng nước.",
+      "col": [
+        "fill a bottle",
+        "fill with"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "empty",
+          "type": "liên quan",
+          "vi": "làm rỗng"
+        }
+      ],
+      "forms": [
+        "fills",
+        "filled",
+        "filling"
+      ],
+      "def": "to make a container full"
+    },
+    {
+      "id": "fire.n.1",
+      "w": "fire",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfaɪə/",
+      "accent": "BrE",
+      "vi": "lửa",
+      "ex": "They sat around the fire.",
+      "ex_vi": "Họ ngồi quanh đống lửa.",
+      "col": [
+        "make a fire",
+        "open fire"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "heat",
+          "type": "liên quan",
+          "vi": "nhiệt"
+        }
+      ],
+      "forms": [
+        "fires"
+      ],
+      "def": "heat and light produced by burning"
+    },
+    {
+      "id": "fly.v.1",
+      "w": "fly",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/flaɪ/",
+      "accent": "BrE",
+      "vi": "bay",
+      "ex": "Birds fly over the lake.",
+      "ex_vi": "Chim bay qua hồ.",
+      "col": [
+        "fly high",
+        "fly to London"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "flight",
+          "type": "liên quan",
+          "vi": "chuyến bay"
+        }
+      ],
+      "forms": [
+        "flies",
+        "flew",
+        "flown",
+        "flying"
+      ],
+      "def": "to move through the air"
+    },
+    {
+      "id": "front.n.1",
+      "w": "front",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/frʌnt/",
+      "accent": "BrE",
+      "vi": "mặt trước",
+      "ex": "There is a garden in front of the house.",
+      "ex_vi": "Có một khu vườn trước ngôi nhà.",
+      "col": [
+        "in front of",
+        "at the front"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "back",
+          "type": "liên quan",
+          "vi": "phía sau"
+        }
+      ],
+      "forms": [
+        "fronts"
+      ],
+      "def": "the side or part that faces forward"
+    },
+    {
+      "id": "geography.n.1",
+      "w": "geography",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dʒiˈɒɡrəfi/",
+      "accent": "BrE",
+      "vi": "địa lý",
+      "ex": "Geography is my favourite subject.",
+      "ex_vi": "Địa lý là môn học yêu thích của tôi.",
+      "col": [
+        "geography lesson",
+        "study geography"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "map",
+          "type": "liên quan",
+          "vi": "bản đồ"
+        }
+      ],
+      "forms": [],
+      "def": "the study of the earth and its places"
+    },
+    {
+      "id": "holiday.n.1",
+      "w": "holiday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈhɒlədeɪ/",
+      "accent": "BrE",
+      "vi": "kỳ nghỉ",
+      "ex": "We are on holiday this week.",
+      "ex_vi": "Chúng tôi đang nghỉ tuần này.",
+      "col": [
+        "summer holiday",
+        "on holiday"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trip",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "holidays"
+      ],
+      "def": "a time when you do not work or study"
+    },
+    {
+      "id": "ice.n.1",
+      "w": "ice",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/aɪs/",
+      "accent": "BrE",
+      "vi": "nước đá",
+      "ex": "Would you like ice in your drink?",
+      "ex_vi": "Bạn có muốn đá trong đồ uống không?",
+      "col": [
+        "ice cube",
+        "on ice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "water",
+          "type": "liên quan",
+          "vi": "nước"
+        }
+      ],
+      "forms": [],
+      "def": "water that has become solid"
+    },
+    {
+      "id": "interested.adj.1",
+      "w": "interested",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈɪntrəstɪd/",
+      "accent": "BrE",
+      "vi": "quan tâm",
+      "ex": "I am interested in history.",
+      "ex_vi": "Tôi quan tâm đến lịch sử.",
+      "col": [
+        "interested in",
+        "very interested"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "interest",
+          "type": "liên quan",
+          "vi": "sự quan tâm"
+        }
+      ],
+      "forms": [],
+      "def": "wanting to know more about something"
+    },
+    {
+      "id": "join.v.1",
+      "w": "join",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/dʒɔɪn/",
+      "accent": "BrE",
+      "vi": "tham gia",
+      "ex": "Would you like to join our club?",
+      "ex_vi": "Bạn có muốn tham gia câu lạc bộ của chúng tôi không?",
+      "col": [
+        "join a team",
+        "join a club"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "member",
+          "type": "liên quan",
+          "vi": "thành viên"
+        }
+      ],
+      "forms": [
+        "joins",
+        "joined",
+        "joining"
+      ],
+      "def": "to become part of a group or activity"
+    },
+    {
+      "id": "land.n.1",
+      "w": "land",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/lænd/",
+      "accent": "BrE",
+      "vi": "đất liền",
+      "ex": "After three hours, we saw land.",
+      "ex_vi": "Sau ba giờ, chúng tôi nhìn thấy đất liền.",
+      "col": [
+        "dry land",
+        "on land"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sea",
+          "type": "liên quan",
+          "vi": "biển"
+        }
+      ],
+      "forms": [],
+      "def": "the solid surface of the earth, not the sea"
+    },
+    {
+      "id": "lion.n.1",
+      "w": "lion",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈlaɪən/",
+      "accent": "BrE",
+      "vi": "sư tử",
+      "ex": "The lion was sleeping.",
+      "ex_vi": "Con sư tử đang ngủ.",
+      "col": [
+        "male lion",
+        "wild lion"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "animal",
+          "type": "liên quan",
+          "vi": "động vật"
+        }
+      ],
+      "forms": [
+        "lions"
+      ],
+      "def": "a large wild cat from Africa or Asia"
+    },
+    {
+      "id": "magazine.n.1",
+      "w": "magazine",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˌmæɡəˈziːn/",
+      "accent": "BrE",
+      "vi": "tạp chí",
+      "ex": "She bought a travel magazine.",
+      "ex_vi": "Cô ấy mua một tạp chí du lịch.",
+      "col": [
+        "read a magazine",
+        "fashion magazine"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "article",
+          "type": "liên quan",
+          "vi": "bài viết"
+        }
+      ],
+      "forms": [
+        "magazines"
+      ],
+      "def": "a regularly published collection of articles and pictures"
+    },
+    {
+      "id": "member.n.1",
+      "w": "member",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmembə/",
+      "accent": "BrE",
+      "vi": "thành viên",
+      "ex": "I am a member of the club.",
+      "ex_vi": "Tôi là thành viên của câu lạc bộ.",
+      "col": [
+        "team member",
+        "club member"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "group",
+          "type": "liên quan",
+          "vi": "nhóm"
+        }
+      ],
+      "forms": [
+        "members"
+      ],
+      "def": "a person who belongs to a group"
+    },
+    {
+      "id": "midnight.n.1",
+      "w": "midnight",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmɪdnaɪt/",
+      "accent": "BrE",
+      "vi": "nửa đêm",
+      "ex": "The train arrived at midnight.",
+      "ex_vi": "Tàu đến lúc nửa đêm.",
+      "col": [
+        "at midnight",
+        "before midnight"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "night",
+          "type": "liên quan",
+          "vi": "đêm"
+        }
+      ],
+      "forms": [],
+      "def": "twelve o'clock at night"
+    },
+    {
+      "id": "modern.adj.1",
+      "w": "modern",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈmɒdn/",
+      "accent": "BrE",
+      "vi": "hiện đại",
+      "ex": "They live in a modern building.",
+      "ex_vi": "Họ sống trong một tòa nhà hiện đại.",
+      "col": [
+        "modern technology",
+        "modern building"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "traditional",
+          "type": "liên quan",
+          "vi": "truyền thống"
+        }
+      ],
+      "forms": [],
+      "def": "related to the present or recent times"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Headword/POS đối chiếu Oxford 3000 by CEFR; nghĩa, IPA, ví dụ và collocation tự soạn, chờ review độc lập."
+  }
+}

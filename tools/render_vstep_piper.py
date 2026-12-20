@@ -5,6 +5,7 @@ Run --plan to validate input; real rendering requires local, licensed models.
 import argparse
 import hashlib
 import importlib
+import importlib.metadata
 import json
 from pathlib import Path
 import re
@@ -13,6 +14,7 @@ import subprocess
 import tempfile
 import wave
 import os
+from piper_offline_guard import deny_network
 
 ROOT = Path(__file__).resolve().parents[1]
 ROLES = {'woman':'female','maya':'female','ella':'female','nina':'female',
@@ -28,15 +30,16 @@ def sha(path):
 def outside(path):
     p=Path(path).resolve();need(not p.is_relative_to(ROOT),'Private input/output must be outside repo');return p
 def split_turns(script):
-    rows=[]
+    rows=[];role='female'
     for line in script.splitlines():
         if not line.strip():continue
         m=re.match(r'^([A-Za-z ]{1,20}):\s*(.+)$',line.strip())
         if m:
             speaker=m.group(1).casefold()
             need(speaker in ROLES,'Unknown speaker; add explicit mapping only after review')
-            rows.append((ROLES[speaker],m.group(2)))
-        else:rows.append(('female',line.strip()))
+            role=ROLES[speaker]
+            rows.append((role,m.group(2)))
+        else:rows.append((role,line.strip()))
     need(bool(rows),'No speech')
     return rows
 def word_count(turns):
@@ -77,11 +80,11 @@ def render_wav(unit, dest, synth, scale, temp):
 def render_one(unit,dest,synth,temp):
     lo,hi=(135,155) if unit['part'] in (1,2) else (145,165)
     target=(lo+hi)/2;scale=1.0;w=temp/'whole.wav'
-    for _ in range(4):
+    for _ in range(6):
         duration=render_wav(unit,w,synth,scale,temp)
         need(duration>0,'Empty synthesis')
         wpm=unit['words']*60/duration
-        if lo<=wpm<=hi:break
+        if lo+1<=wpm<=hi-1:break
         scale=max(.5,min(2.0,scale*wpm/target))
     else:raise ValueError(f"{unit['id']}: unable to reach speed range; tune voice manually")
     run(['ffmpeg','-v','error','-y','-i',str(w),'-af','loudnorm=I=-19:TP=-2:LRA=9','-ar',str(RATE),'-ac','1','-b:a','64k',str(dest)])
@@ -96,7 +99,9 @@ def load_voice(model, card):
     model=outside(model);card=outside(card)
     cfg=Path(str(model)+'.json')
     need(model.suffix=='.onnx' and model.is_file() and cfg.is_file() and card.is_file(),'Local ONNX, .onnx.json and model card required')
-    need(json.loads(cfg.read_text()).get('language',{}).get('code','').startswith('en_'),'English model required')
+    config=json.loads(cfg.read_text())
+    need(config.get('language',{}).get('code','').startswith('en_'),'English model required')
+    need(config.get('num_speakers')==1,'Single-speaker model required')
     need(card.read_text().strip(),'Empty model card')
     return model,dict(model=model.name,model_sha256=sha(model),config_sha256=sha(cfg),model_card_sha256=sha(card))
 def main():
@@ -104,10 +109,15 @@ def main():
     p.add_argument('units',nargs='+',type=Path)
     p.add_argument('--plan',action='store_true')
     p.add_argument('--output',type=Path)
+    p.add_argument('--select',nargs='+',help='Optional exact unit IDs for a smaller private batch')
     for role in ('female','male'):
         p.add_argument('--'+role+'-model',type=Path);p.add_argument('--'+role+'-card',type=Path)
     p.add_argument('--licenses-reviewed',action='store_true',help='Owner confirms permission for intended use')
     a=p.parse_args();units=load_units(a.units)
+    if a.select:
+        chosen=set(a.select)
+        need(len(chosen)==len(a.select) and chosen<={u['id'] for u in units},'Unknown/duplicate selected IDs')
+        units=[u for u in units if u['id'] in chosen]
     if a.plan:
         print(json.dumps({'count':len(units),'ids':[u['id'] for u in units],'status':'plan_only_no_audio'}));return
     need(a.output and a.licenses_reviewed and all(getattr(a,r+'_'+f) for r in ('female','male') for f in ('model','card')),'Output, two local models/cards and license review required')
@@ -117,6 +127,9 @@ def main():
     for role in ('female','male'):
         models[role],metadata[role]=load_voice(getattr(a,role+'_model'),getattr(a,role+'_card'))
     need(metadata['male']['model_sha256']!=metadata['female']['model_sha256'],'Two distinct voices required')
+    deny_network()
+    ort=importlib.import_module('onnxruntime')
+    ort.disable_telemetry_events()
     try:api=importlib.import_module('piper_tts')
     except ImportError:
         try:api=importlib.import_module('piper')
@@ -132,7 +145,8 @@ def main():
         for u in units:
             with tempfile.TemporaryDirectory(dir=d) as tmp:
                 entries.append(render_one(u,stage/f"{u['id']}-v{u['source_version']}.mp3",synth,Path(tmp)))
-        (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
+                print(f"{u['id']}: {entries[-1]['wpm']} wpm (preview, not reviewed)",flush=True)
+        (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',network_guard='linux_seccomp',telemetry_disabled=True,piper_version=importlib.metadata.version('piper-tts'),status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
         os.rename(stage,out)
     print(f'Rendered {len(entries)} private previews; listen before publishing. No DB change.')
 if __name__=='__main__':main()
