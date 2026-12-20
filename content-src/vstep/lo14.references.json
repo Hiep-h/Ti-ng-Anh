@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "lot": 14,
+  "status": "draft",
+  "method": "topic-only adaptation; no verified past paper text, answer or part; repeated listening motifs are distinct new scenarios within lot14, not independent source occurrences",
+  "reference_banks": [
+    "VSTEP_Reading_Listening_Reference_2023-2026.json"
+  ],
+  "units": [
+    {
+      "unit_id": "R-L14-01",
+      "adaptation": "blog verification and updating; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-2e1534eb40fe",
+          "skill": "reading",
+          "summary_vi": "Blog du lịch",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-4facbc5dbe77",
+              "reported_date": "2024-03-17",
+              "year": 2024,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Review chiều 17/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-02",
+      "adaptation": "plant exchange and light conditions; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-0c4eef88e9cd",
+          "skill": "reading",
+          "summary_vi": "Cây cảnh trong nhà",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-3437760a6d82",
+              "reported_date": "2026-08-01",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-03",
+      "adaptation": "craft exhibition and demonstrations; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-3fc1c322227f",
+          "skill": "reading",
+          "summary_vi": "Nón lá Việt Nam",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-8d42582ee39a",
+              "reported_date": "2026-09-09",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-04",
+      "adaptation": "fictional club verifies event messages; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-f5d9827dbe45",
+          "skill": "reading",
+          "summary_vi": "Lừa đảo trên mạng xã hội",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-9a10770d9de6",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC sáng 3/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-05",
+      "adaptation": "robotic picking in field trial; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-9fed4eb60740",
+          "skill": "reading",
+          "summary_vi": "Robot hái dâu",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-fd4d0dfe24cf",
+              "reported_date": "2026-10-04",
+              "year": 2026,
+              "institution": null,
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "Review không ghi trường, 04/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-06",
+      "adaptation": "site assessment and local electricity demand; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-4a7554d21b52",
+          "skill": "reading",
+          "summary_vi": "Tua-bin gió",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-fa33f5088626",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Học viện Ngân hàng",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "BAV 10/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-07",
+      "adaptation": "evaluating evidence and sampling; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-a6169a16bc9b",
+          "skill": "reading",
+          "summary_vi": "Tư duy phản biện",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-b654d31ba8db",
+              "reported_date": "2026-10-04",
+              "year": 2026,
+              "institution": null,
+              "reported_part": 4,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "Review không ghi trường, 04/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L14-08",
+      "adaptation": "textile exhibition provenance and preservation; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-720dbe3af65f",
+          "skill": "reading",
+          "summary_vi": "Tơ lụa",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-18d3fe7dde46",
+              "reported_date": "2026-10-04",
+              "year": 2026,
+              "institution": null,
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "Review không ghi trường, 04/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-01",
+      "adaptation": "radio song version request; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-6e9ffedb472d",
+          "skill": "listening",
+          "summary_vi": "Bài hát yêu thích",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-a05221cdad90",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-02",
+      "adaptation": "school session timetable; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-4b1d1e01f6b9",
+          "skill": "listening",
+          "summary_vi": "Kỹ năng ở trường",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-843c155fec90",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-03",
+      "adaptation": "Egypt gallery reopening; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-202fd5ba2912",
+          "skill": "listening",
+          "summary_vi": "Ai Cập",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-84a96f1e0316",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-04",
+      "adaptation": "Qin model sign labels; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-66c314173323",
+          "skill": "listening",
+          "summary_vi": "Tần Thủy Hoàng",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-bdc4e42f746b",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-05",
+      "adaptation": "ASEAN exchange application date; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-046018131ab3",
+          "skill": "listening",
+          "summary_vi": "Hiệp hội ASEAN",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-583ebab2a284",
+              "reported_date": "2024-03-17",
+              "year": 2024,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Review chiều 17/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-06",
+      "adaptation": "young couples workshop registration; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-24645346f7d4",
+          "skill": "listening",
+          "summary_vi": "Kết hôn khi còn trẻ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-7599ded14e9b",
+              "reported_date": "2024-02-25",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "CTU 25/2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-07",
+      "adaptation": "confidential support centre appointment notice; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-57c484bf2105",
+          "skill": "listening",
+          "summary_vi": "Bạo lực gia đình",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-1755772766a4",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L14-08",
+      "adaptation": "studio recording input format; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-6e9ffedb472d",
+          "skill": "listening",
+          "summary_vi": "Bài hát yêu thích",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-a05221cdad90",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L14-01",
+      "adaptation": "graduate couple deciding when to marry; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-24645346f7d4",
+          "skill": "listening",
+          "summary_vi": "Kết hôn khi còn trẻ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-7599ded14e9b",
+              "reported_date": "2024-02-25",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "CTU 25/2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L14-02",
+      "adaptation": "designing accessible confidential family support information; no description of violence; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-57c484bf2105",
+          "skill": "listening",
+          "summary_vi": "Bạo lực gia đình",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-1755772766a4",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L14-03",
+      "adaptation": "planning and assessing school practical skills sessions; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-4b1d1e01f6b9",
+          "skill": "listening",
+          "summary_vi": "Kỹ năng ở trường",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-843c155fec90",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L14-01",
+      "adaptation": "evidence in Egyptian object interpretation; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-202fd5ba2912",
+          "skill": "listening",
+          "summary_vi": "Ai Cập",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-84a96f1e0316",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L14-02",
+      "adaptation": "learning goals of Qin-period replicas; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-66c314173323",
+          "skill": "listening",
+          "summary_vi": "Tần Thủy Hoàng",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-bdc4e42f746b",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L14-03",
+      "adaptation": "fictional exercise inspired by ASEAN cooperation; new context and wording",
+      "references": [
+        {
+          "topic_id": "RL-T-046018131ab3",
+          "skill": "listening",
+          "summary_vi": "Hiệp hội ASEAN",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-583ebab2a284",
+              "reported_date": "2024-03-17",
+              "year": 2024,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Review chiều 17/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
