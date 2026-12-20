@@ -155,6 +155,41 @@ class DraftTests(unittest.TestCase):
                     self.assertTrue(src['source_locator'])
         recursively_safe(refs)
 
+    def test_lot18_reading_and_provenance(self):
+        bank=json.loads((ROOT/'content-src/vstep/lo18.public.json').read_text())
+        refs=json.loads((ROOT/'content-src/vstep/lo18.references.json').read_text())
+        self.assertEqual(validate(bank),{'units':22,'questions':220,'by_skill':{'reading':22}})
+        previous=[u for lot in (10,11,12,13,14,15,16) for u in json.loads((ROOT/f'content-src/vstep/lo{lot}.public.json').read_text())['units']]
+        combined=previous+bank['units']
+        for field in ('id','family_id','text','prompt'):
+            values=[u[field].strip().casefold() for u in combined if field in u]
+            self.assertEqual(len(values),len(set(values)),field)
+        used={r['topic_id'] for lot in (13,14,15,16) for u in json.loads((ROOT/f'content-src/vstep/lo{lot}.references.json').read_text())['units'] for r in u['references']}
+        self.assertEqual({u['unit_id'] for u in refs['units']},{u['id'] for u in bank['units']})
+        topics=[]
+        for row in refs['units']:
+            self.assertEqual(len(row['references']),1)
+            ref=row['references'][0]
+            self.assertEqual(ref['skill'],'reading')
+            self.assertNotIn(ref['topic_id'],used)
+            topics.append(ref['topic_id'])
+            self.assertTrue(ref['occurrences'])
+            for o in ref['occurrences']:
+                self.assertFalse(o['original_verified'])
+                self.assertIn(o['year'],range(2023,2027))
+                self.assertTrue(o['occurrence_id'])
+                for src in o['sources']:
+                    self.assertTrue(src['source_url'].startswith('https://'))
+                    self.assertTrue(src['source_locator'])
+        self.assertEqual(len(topics),len(set(topics)))
+        recursively_safe(refs)
+        bad=copy.deepcopy(bank)
+        bad['units'][0]['text']='[1] '+('word '*400)
+        with self.assertRaises(ValueError):validate(bad)
+        bad=copy.deepcopy(bank)
+        bad['units'][0]['questions'][0]['answer']=0
+        with self.assertRaises(ValueError):validate(bad)
+
     def test_reject_answer_and_transcript(self):
         bad=copy.deepcopy(self.pub)
         bad['units'][0]['questions'][0]['answer']=0

@@ -48,6 +48,12 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 · Đốm — Lô 18: chốt 60 bài Reading VSTEP (draft)
+- Theo yêu cầu trực tiếp Hiệp, +22 Reading/220 MCQ, 11 B1 + 11 B2 dự kiến, 474–510 từ/bài, 10.672 từ. Năm nhóm 4 passage/40 câu/60 phút lần lượt 1.913/1.971/1.961/1.939/1.930 từ, 2 bài lẻ. Đối chiếu format ULIS (PDF 1.900–2.050 từ, trang tiếng Anh 1.900–2.500; 4 bài/40 câu/60 phút). Kho ưu tiên B1–B2, kỳ thi thật có C1; đây là practice chưa hiệu chuẩn, không phải đề thi chuẩn hóa.
+- 22 chủ đề/22 lượt candidate recall 2023–2026 (1/3/3/15 theo năm), truy vết đầy đủ lo18.references.json; không trùng topic ID lô 13–16. Tự soạn mới, không sao chép/ngụy nhận đề thi thật, nguồn recall không xác minh độc lập nguyên bản. Tổng nguồn 243 unit/810 MCQ (60 Reading/600, 84 Listening/210, 51 Speaking, 48 Writing; gồm 43 legacy), chưa kiểm số DB.
+- QA: test_vstep_draft 10/10 với private input, py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo; 55 đáp án mỗi vị trí; 10/vị trí mỗi nhóm, 2–3/vị trí mỗi bài; không quá 2 đáp án cùng vị trí liên tiếp trong bài. 0 trùng ID/family/text/prompt/title toàn kho nguồn, max 5-word shingle Jaccard ~0,00126. Evidence khớp nguyên văn, giải thích Việt; Anti còn cần duyệt mù/độ khó/distractor. 0 trường đáp án/evidence trong projection public.
+- Private: Hiep-h/English-Learning-Private nhánh work/lot18-reading @ a14adfa, handoff/lot18/reading có source/keys/seed draft/blueprint/QA/SHA256 (8/8 OK). Claude nhập staging sau Anti/Hiệp duyệt; chấm MCQ bằng code, thang 0–10 tham khảo, không thêm API. Rubric v2 và 84/84 audio Piper PASS theo review Anti 15:45 được giữ nguyên. Không thay vocab/TOEIC, UI, DB, content/ hay main.
+
 ### 20/12/2026 – 15:45 · Review độc lập Lô 17 (`d8a66f2`) & 7 audio Piper vá — **84/84 PASS**, đạt chuẩn bàn giao Claude (Antigravity)
 - **7 audio Piper vá (`Hiep-h/English-Learning-Private` nhánh `work/lot17-patch`, `handoff/lot17/audio-piper-fix/`):**
   - `SHA256SUMS` **12/12 OK**; `script_sha256` khớp 100% nguồn DB trên cả 7 file; `clipped_samples = 0`; WPM `139.8–159.8`.
