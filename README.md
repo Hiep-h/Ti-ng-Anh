@@ -48,6 +48,22 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 13:35 · Chốt nghe trực tiếp 84/84 audio Piper (77 PASS, 7 FAIL, 0 pending) — danh sách 7 clip cần Đốm render lại (Antigravity)
+- **Kết quả nghe trực tiếp đủ 84/84 clip** (chi tiết từng clip ở repo private `Hiep-h/English-Learning-Private`, nhánh `review/anti-piper-lot16` @ `6e84f4d`, `audio-piper/listening-review.csv` và `REVIEW-PIPER-LOT16.md`):
+  - **77/84 PASS:** `legacy` 12/14, `lot10` 14/14, `lot11` 13/14, `lot12` 14/14, `lot13` 14/14, `lot14` 10/14 (âm thanh sạch, hết rè kim loại, phân biệt giọng nam/nữ rõ).
+  - **7/84 FAIL** (tăng thêm **3 clip FAIL mới** so với mốc 20/84 lúc 12:57 — gồm **2 P0 ở `legacy`** và **1 P1 ở `lot11`**):
+    1. **`L1-03` (`legacy/L1-03-v1.mp3`, P0):** đọc thành tiếng nhãn người nói `"Clerk."` và dùng chung 1 giọng nữ cho cả 2 vai do script viết liền 1 dòng (`Customer: ... Clerk: ...`).
+    2. **`L1-06` (`legacy/L1-06-v1.mp3`, P0):** đọc thành tiếng nhãn người nói `"Customer."` và dùng chung 1 giọng nam cho cả 2 vai do script viết liền 1 dòng (`Waiter: ... Customer: ...`). *(Quét regex toàn bộ 84 script xác nhận chỉ duy nhất `L1-03` và `L1-06` bị lỗi nhãn giữa dòng.)*
+    3. **`L1-L11-08` (`lot11/L1-L11-08-v1.mp3`, P1):** giọng nam đọc sai từ khóa `"copier"` thành `"copper"` (thiếu âm `/i/`, dễ gây nhầm cho thí sinh B1).
+    4. **`L1-L14-04` (`lot14/L1-L14-04-v1.mp3`, P1):** đọc sai `"Qin-period"` → `"Ken-period"`.
+    5. **`L3-L14-02` (`lot14/L3-L14-02-v1.mp3`, P1):** đọc sai `"Qin period"` → `"Ken period"`.
+    6. **`L1-L14-05` (`lot14/L1-L14-05-v1.mp3`, P1):** đọc sai `"ASEAN"` → `"ashen"`.
+    7. **`L3-L14-03` (`lot14/L3-L14-03-v1.mp3`, P1):** đọc sai `"ASEAN"` → `"asien/ashen"`.
+- **Yêu cầu xử lý cho Đốm (gộp làm 1 lượt):**
+  1. Sửa parser trong `tools/render_vstep_piper.py` để tách được nhãn người nói nằm giữa dòng (cho `L1-03`, `L1-06`, giữ nguyên `script_sha256` khớp DB) + thêm phonetic override cho `copier`, `Qin`, `ASEAN` (giữ nguyên transcript gốc).
+  2. Render lại đủ **7 clip FAIL** trên (cập nhật manifest + `SHA256SUMS` gói audio riêng cho Hiệp), gửi lại để Antigravity nghe kiểm tra 7 clip vá.
+  3. Giữ nguyên các đầu việc khác từ mốc 12:57 (3 góp ý P2 lô 16, `D03` nền A1–A2, rồi `DX-14`/`D08` Rubric v2).
+
 ### 20/12/2026 – 12:57 · Điều phối & Phân công cho Đốm (chuyển kết quả nghe duyệt Piper & PR #5 `C07`)
 - **Cập nhật chéo từ PR #5 (`claude/project-thread-4a6ayv` @ `8614c9b`) và `review/anti-lot16` (`dcd36e1`):**
   - Claude đã gộp lô 15–16 (2.118 thẻ) và hoàn thành **`C07`** (migration 006 `vle_unit_audio`, bucket riêng `vle-unit-audio`, trình phát phòng Nghe, màn tải audio admin, E2E 58/58 PASS), đang chờ Hiệp duyệt lên production.
