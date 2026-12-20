@@ -3820,7 +3820,7 @@ const VLE_CAT={grammar:'Ngữ pháp',vocabulary:'Từ vựng',word_form:'Dạng 
 const VLE_CRIT={task_fulfillment:'Đáp ứng yêu cầu',organization:'Bố cục',vocabulary:'Từ vựng',grammar:'Ngữ pháp',pronunciation:'Phát âm',fluency:'Trôi chảy',discourse_management:'Triển khai ý'};
 const VLE_ST={draft:'Bản nháp',reviewed:'Đã phản biện',pilot:'Thử nghiệm',published:'Đã xuất bản',retired:'Ngừng dùng'};
 const VLE_GS={pending:'Chưa chấm',auto:'Chấm tự động',ai_provisional:'AI chấm tạm',human_reviewed:'Người chấm',unassessed:'Chưa đủ dữ liệu để cho điểm'};
-const VLE_ERR={auth_required:'Bạn cần đăng nhập.',unit_not_available:'Bài này chưa được duyệt để luyện.',unit_not_found:'Không tìm thấy bài.',audio_missing:'Bài nghe này chưa có file audio đã duyệt.',
+const VLE_ERR={auth_required:'Bạn cần đăng nhập.',unit_not_available:'Bài này chưa được duyệt để luyện.',unit_not_found:'Không tìm thấy bài.',audio_missing:'Bài nghe này chưa có file audio đã duyệt.',audio_not_approved:'Audio này chưa được nghe duyệt (chưa có trong danh sách đạt).',audio_hash_mismatch:'File khác với file đã nghe duyệt (sai mã băm). Chọn đúng file.',audio_not_uploaded:'Chưa tải file lên kho audio.',audio_already_approved:'Đề này đã có audio khác được duyệt.',
   mode_split_mismatch:'Bài này không dùng được ở chế độ đó.',attempt_not_found:'Không tìm thấy lần làm bài.',not_submitted:'Bài chưa nộp.',bad_option:'Đáp án gửi lên không hợp lệ.',
   unknown_question:'Câu hỏi không thuộc bài này.',duplicate_question:'Một câu bị gửi hai lần.',empty_response:'Bài viết đang trống.',text_too_long:'Bài quá dài.',bad_audio_key:'File ghi âm không hợp lệ.',
   admin_only:'Chỉ người quản trị dùng được mục này.',bad_transition:'Không chuyển trạng thái kiểu này được (phải đi lần lượt: nháp → phản biện → thử nghiệm → xuất bản).',
@@ -3834,6 +3834,31 @@ const vleIdem=()=>(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)
 const vleClip=t=>{t=String(t||'').split('\n')[0].replace(/\s+/g,' ').trim();const m=t.match(/^.{20,}?[.?!](?=\s|$)/);t=m?m[0]:t;return t.length>72?t.slice(0,t.lastIndexOf(' ',70)>30?t.lastIndexOf(' ',70):70)+'…':t;};
 const vleTitle=u=>vleClip(u.title||u.prompt||u.id);
 async function vleRpc(fn,args){if(!supa)throw{message:'Chưa kết nối máy chủ.'};const{data,error}=await supa.rpc(fn,args||{});if(error)throw error;return data;}
+/* C07: audio đề Nghe nằm trong bucket riêng tư 'vle-unit-audio' (migration 006). Chỉ admin hoặc người đang có lượt làm đúng unit/version
+   mới tạo được URL có chữ ký (10 phút). Không có URL thì không cho nộp bài Nghe. */
+const VLE_AUDIO_BUCKET='vle-unit-audio';
+const vleSignedSrc=u=>/^\//.test(u)?SUPA_URL+'/storage/v1'+u:u;
+async function vleAudioUrl(a){const k=a&&(a.unit?a.unit.audio_key:a.audio_key);if(!k||!supa)return null;
+  try{const{data,error}=await supa.storage.from(VLE_AUDIO_BUCKET).createSignedUrl(k,600);return error||!data||!data.signedUrl?null:vleSignedSrc(data.signedUrl);}catch(e){return null;}}
+function drSource(x){return x&&x.audio?'file':'tts';}
+function vleHideAids(a,r){return !!((a&&a.mode==='mock')||(r&&r.locked));}
+/* Trình phát audio đề Nghe: tải metadata trước (nhẹ trên mạng di động), URL hết hạn thì tự xin lại và giữ vị trí đang nghe. */
+function vlePlayer(el,a,onState){
+  let au=null,fails=0,plays=0,rate=1;
+  const stop=()=>{if(au){try{au.pause();au.removeAttribute('src');au.load();}catch(e){}au=null;}};registerMediaCleanup(stop);
+  const bad=()=>{stop();onState&&onState(false);el.innerHTML=`<div class="note">Không tải được audio, thử lại.</div><button class="btn ghost sm" data-aretry>Thử lại</button>`;el.querySelector('[data-aretry]').onclick=()=>{fails=0;load(0);};};
+  const load=async pos=>{if(!el.isConnected)return;el.innerHTML=spin('Đang tải audio…');const url=await vleAudioUrl(a);if(!el.isConnected)return;
+    if(!url)return bad();
+    el.innerHTML=`<audio controls preload="metadata" controlslist="nodownload" style="width:100%"></audio><div class="row" style="margin-top:6px"><div class="seg" role="group" aria-label="Tốc độ phát">${[0.8,1,1.2].map(r=>`<button data-rate="${r}" class="${r===rate?'on':''}">${r}×</button>`).join('')}</div><span class="mute" data-plays aria-live="polite">${plays?'Đã nghe '+plays+' lần':''}</span></div>`;
+    au=el.querySelector('audio');
+    au.onloadedmetadata=()=>{fails=0;if(pos)try{au.currentTime=pos;}catch(e){}au.playbackRate=rate;onState&&onState(true);};
+    au.onplay=()=>{if(au.currentTime<0.5){plays++;const p=el.querySelector('[data-plays]');if(p)p.textContent='Đã nghe '+plays+' lần';}};
+    au.onerror=()=>{const t=au?au.currentTime:0;if(fails++<2)load(t);else bad();};
+    au.src=url;
+    el.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{rate=+b.dataset.rate;if(au)au.playbackRate=rate;el.querySelectorAll('[data-rate]').forEach(x=>x.classList.toggle('on',x===b));});
+  };
+  load(0);return stop;
+}
 function vleWord(n){return n+' câu';}
 
 function renderVle(){
@@ -3905,16 +3930,18 @@ function vleRoom(a){
   const u=a.unit,qs=u.questions||[];let ans={};try{ans=JSON.parse(localStorage.getItem(vleDraftKey(a.attempt_id))||'{}');}catch(e){}
   const seen={};qs.forEach(q=>seen[q.id]=Date.now());
   box.innerHTML=`<div class="panel vle-room">${vleRoomHead(a)}
-    <div class="vle-split"><div class="vle-pass ptext">${u.text?esc(u.text):'<p class="mute">Bài nghe: bấm phát audio.</p>'}</div>
+    <div class="vle-split"><div class="vle-pass ptext">${u.text?esc(u.text):a.skill==='listening'?'<div id="vle-aud"></div><p class="mute" style="margin-bottom:0">Nghe audio rồi trả lời. Transcript hiện sau khi nộp.</p>':''}</div>
     <div class="vle-qs" id="vle-q1">${qs.map((q,i)=>`<fieldset class="q" id="vq-${esc(q.id)}"><legend><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span></legend>
       ${q.options.map((o,k)=>`<label class="opt${ans[q.id]===k?' sel':''}"><input type="radio" name="vq-${esc(q.id)}" value="${k}" ${ans[q.id]===k?'checked':''}> <span>${'ABCD'[k]}. ${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}
     <div class="row" style="margin-top:14px"><button class="btn" id="vle-sub">Nộp bài</button><span class="mute" id="vle-cnt"></span></div><div id="vle-msg"></div></div></div></div>`;
   vleClock(a);
+  let audOk=a.skill!=='listening';const subBtn=$('#vle-sub');
+  if(!audOk){subBtn.disabled=true;vlePlayer($('#vle-aud'),a,ok=>{audOk=audOk||ok;subBtn.disabled=!audOk;});}
   const cnt=()=>{$('#vle-cnt').textContent=`Đã chọn ${Object.keys(ans).length}/${qs.length} câu`;};cnt();
   box.querySelectorAll('.vle-qs input[type=radio]').forEach(r=>r.onchange=()=>{const qid=r.name.slice(3);ans[qid]=+r.value;
     r.closest('fieldset').querySelectorAll('.opt').forEach(l=>l.classList.toggle('sel',l.contains(r)));try{localStorage.setItem(vleDraftKey(a.attempt_id),JSON.stringify(ans));}catch(e){}cnt();});
   $('#vle-out').onclick=()=>{stopMedia();vleList();};
-  const send=async()=>{const b=$('#vle-sub');b.disabled=true;$('#vle-msg').innerHTML=spin('Đang chấm…');
+  const send=async()=>{const b=$('#vle-sub');if(!audOk){$('#vle-msg').innerHTML='<div class="note">Chưa tải được audio nên chưa nộp được. Bấm Thử lại ở trình phát.</div>';return;}b.disabled=true;$('#vle-msg').innerHTML=spin('Đang chấm…');
     const responses=qs.map(q=>({question_id:q.id,selected_index:ans[q.id]===undefined?null:ans[q.id]}));
     try{await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:responses,p_hints:0});try{localStorage.removeItem(vleDraftKey(a.attempt_id));}catch(e){}planMark('skill',a.unit&&a.unit.id);vleStopTimer();vleReview(a.attempt_id,true);}
     catch(e){b.disabled=false;$('#vle-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
@@ -4000,6 +4027,7 @@ async function vleReview(id,fresh,gradeErr){
   else if(r.questions){
     h+=`<div class="vle-score"><span class="big">${r.raw_correct}/${r.raw_total}</span><div><div>Ước tính <b>${vleNum(r.estimated_score)}</b>/10 <span class="tag">tham khảo</span></div><div class="mute">Không phải điểm hay bậc VSTEP chính thức. Thời gian làm ${(r.duration_ms||0)<60000?'dưới 1 phút':Math.round(r.duration_ms/60000)+' phút'}.</div></div></div>`;
     if(u.text)h+=`<details class="vle-ck"><summary>Xem lại bài đọc</summary><div class="ptext">${esc(u.text)}</div></details>`;
+    if(r.skill==='listening'&&u.audio_key)h+=`<div class="vle-ck"><div class="mute" style="margin-bottom:4px">Nghe lại</div><div id="vle-aud"></div></div>`;
     if(r.script)h+=`<details class="vle-ck"><summary>Xem transcript</summary><div class="ptext">${esc(r.script)}</div></details>`;
     if(r.translation_vi)h+=`<details class="vle-ck"><summary>Bản dịch tiếng Việt</summary><div class="ptext tr">${esc(r.translation_vi)}</div></details>`;
     h+=r.questions.map((q,i)=>`<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[q.qtype]||q.qtype||'')}</span></div>
@@ -4019,7 +4047,8 @@ async function vleReview(id,fresh,gradeErr){
   const rg=$('#vle-regrade');if(rg)rg.onclick=()=>vleGrade(id);
   box.querySelectorAll('[data-ck]').forEach(c=>c.onchange=()=>{try{const k='vle-ck-'+(r.attempt_id||id),o=JSON.parse(localStorage.getItem(k)||'{}');o[c.dataset.ck]=c.checked;localStorage.setItem(k,JSON.stringify(o));}catch(e){}});
   if(!r.questions&&!r.locked&&!(r.support&&r.support.model))cntModel(r.unit_id,r.unit_version,r.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML='<h3>Bài mẫu và dàn ý</h3>'+modelHTML(v,true);});
-  const ab=$('#vle-aud');if(ab)ab.onclick=async()=>{const{data,error}=await supa.storage.from('vle-audio').createSignedUrl(r.response.audio_object_key,120);$('#vle-audp').innerHTML=error?`<div class="note">Không mở được bản ghi.</div>`:`<audio controls autoplay src="${esc(/^https?:/.test(data.signedUrl)?data.signedUrl:SUPA_URL+'/storage/v1'+data.signedUrl)}" style="width:100%"></audio>`;};
+  if(r.questions&&r.skill==='listening'&&u.audio_key&&$('#vle-aud'))vlePlayer($('#vle-aud'),r);
+  const ab=$('#vle-aud');if(ab&&ab.tagName==='BUTTON')ab.onclick=async()=>{const{data,error}=await supa.storage.from('vle-audio').createSignedUrl(r.response.audio_object_key,120);$('#vle-audp').innerHTML=error?`<div class="note">Không mở được bản ghi.</div>`:`<audio controls autoplay src="${esc(/^https?:/.test(data.signedUrl)?data.signedUrl:SUPA_URL+'/storage/v1'+data.signedUrl)}" style="width:100%"></audio>`;};
   if(fresh)box.scrollIntoView({block:'start'});
 }
 /* Dàn ý, cụm từ, checklist tự kiểm và bài mẫu minh hoạ (migration 005): máy chủ chỉ trả sau khi nộp, không trả cho đề thi thử.
@@ -4099,12 +4128,13 @@ async function vleAdmin(){
   const list=all.filter(u=>(!A.status||u.status===A.status)&&(!A.skill||u.skill===A.skill));
   box.innerHTML=`<div class="panel"><h2>Quy trình duyệt</h2><p class="mute" style="margin:0">Bản nháp → Đã phản biện (đọc mù, kiểm tra đáp án, nhiễu, bằng chứng) → Thử nghiệm (vài người làm thử) → Xuất bản (người học thấy). Nội dung một phiên bản không sửa được: muốn sửa thì tạo phiên bản mới và duyệt lại. Bài nghe phải có file audio trước khi thử nghiệm.</p></div>
     <div class="row vle-filt"><div class="seg" id="va-st">${[['','Tất cả ('+all.length+')'],['draft','Nháp ('+cnt('draft')+')'],['reviewed','Đã phản biện ('+cnt('reviewed')+')'],['pilot','Thử nghiệm ('+cnt('pilot')+')'],['published','Xuất bản ('+cnt('published')+')']].map(([k,l])=>`<button data-k="${k}" class="${A.status===k?'on':''}">${l}</button>`).join('')}</div>
-    <button class="btn ghost sm" id="va-pil">Người làm thử</button><select id="va-sk"><option value="">Mọi kỹ năng</option>${Object.entries(VLE_SK).map(([k,l])=>`<option value="${k}" ${A.skill===k?'selected':''}>${l}</option>`).join('')}</select><button class="btn ghost sm" id="va-ref">Chủ đề hay gặp (kho tham chiếu)</button></div>
+    <button class="btn ghost sm" id="va-pil">Người làm thử</button><select id="va-sk"><option value="">Mọi kỹ năng</option>${Object.entries(VLE_SK).map(([k,l])=>`<option value="${k}" ${A.skill===k?'selected':''}>${l}</option>`).join('')}</select><button class="btn ghost sm" id="va-ref">Chủ đề hay gặp (kho tham chiếu)</button><button class="btn ghost sm" id="va-aud">Audio đề Nghe</button></div>
     <div id="va-list">${list.map(u=>`<div class="vle-row"><div><div class="vle-t">${esc(u.id)} · ${esc(vleTitle(u))} <span class="tag">${VLE_ST[u.status]}</span></div><div class="mute">${VLE_SK[u.skill]}${u.part?' · Phần '+u.part:''} · ${esc(u.topic)} · v${u.version}${u.skill==='listening'&&u.audio_status!=='ready'?' · chưa có audio':''}</div></div><button class="btn ghost sm" data-u="${esc(u.id)}" data-v="${u.version}">Mở</button></div>`).join('')||'<p class="mute">Không có bài.</p>'}</div>`;
   box.querySelectorAll('#va-st button').forEach(b=>b.onclick=()=>{A.status=b.dataset.k;vleAdmin();});
   $('#va-sk').onchange=e=>{A.skill=e.target.value;vleAdmin();};
   $('#va-ref').onclick=()=>vleAdminRef();
   $('#va-pil').onclick=()=>vleAdminPilot();
+  $('#va-aud').onclick=()=>vleAdminAudio();
   box.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>vleAdminUnit(b.dataset.u,+b.dataset.v));
 }
 async function vleAdminUnit(id,ver){
@@ -4114,6 +4144,7 @@ async function vleAdminUnit(id,ver){
   const next={draft:['reviewed'],reviewed:['pilot','draft'],pilot:['published','reviewed'],published:['retired']}[d.status]||[];
   let h=`<div class="panel"><div class="row" style="justify-content:space-between"><div><div class="mute">${esc(d.id)} · v${d.version} · ${VLE_SK[u.skill]||u.skill}${u.part?' · Phần '+u.part:''} · ${esc(u.topic)} · ${esc(d.split)}</div><h2 style="margin:4px 0 0">${esc(vleTitle(u))} <span class="tag">${VLE_ST[d.status]}</span></h2></div><button class="btn ghost sm" id="va-back">Về danh sách</button></div>`;
   if(u.text)h+=`<div class="ptext vle-pass" style="max-height:none">${esc(u.text)}</div>`;
+  if(u.skill==='listening')h+=u.audio_key?`<h3>Audio</h3><div id="va-player"></div>${d.audio&&d.audio.review_note?`<p class="mute">${esc(d.audio.review_note)}</p>`:''}`:`<p class="mute">Chưa có audio${d.audio?' (đã duyệt, chưa tải file: vào “Audio đề Nghe”)':''}.</p>`;
   if(pv.script)h+=`<h3>Script nghe (chỉ người duyệt thấy)</h3><div class="ptext">${esc(pv.script)}</div>`;
   if(u.prompt)h+=vleTaskBox(u);
   h+=(u.questions||[]).map((q,i)=>{const k=pq[q.id]||{};return `<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[k.qtype]||k.qtype||'')}</span>${k.mechanism?` <span class="tag">${esc(k.mechanism)}</span>`:''}</div>
@@ -4122,8 +4153,33 @@ async function vleAdminUnit(id,ver){
   h+=`<h3>Chuyển trạng thái</h3>${next.length?`<label class="mute" for="va-note">Ghi chú duyệt (người đọc mù, chỗ đã kiểm tra, lý do)</label><textarea id="va-note" style="min-height:70px"></textarea><div class="row" style="margin-top:8px">${next.map(s=>`<button class="btn sm ${s==='draft'||s==='reviewed'&&d.status==='pilot'?'ghost':''}" data-to="${s}">→ ${VLE_ST[s]}</button>`).join('')}</div>`:'<p class="mute">Không còn bước tiếp theo.</p>'}<div id="va-msg"></div>`;
   h+=(d.log||[]).length?`<h3>Nhật ký duyệt</h3><ul>${d.log.map(l=>`<li>${vleDate(l.at)}: ${VLE_ST[l.from]} → ${VLE_ST[l.to]}${l.note?' · '+esc(l.note):''}</li>`).join('')}</ul>`:'';
   box.innerHTML=h+'</div>';$('#va-back').onclick=vleAdmin;
+  if(u.audio_key&&$('#va-player'))vlePlayer($('#va-player'),{unit:u});
   box.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>{const to=b.dataset.to,go=async()=>{try{await vleRpc('vle_admin_set_status',{p_id:id,p_version:ver,p_status:to,p_note:$('#va-note').value});vleAdminUnit(id,ver);}catch(e){$('#va-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
     to==='published'?confirmBox('Xuất bản bài này? Người học sẽ thấy và điểm được lưu theo phiên bản này.','Xuất bản',go):go();});
+}
+/* C07: tải file MP3 đã nghe duyệt lên kho riêng. Tên file theo gói Piper: <ID>-v<phiên bản>.mp3. Chọn nhiều file một lần được.
+   Trình duyệt tính SHA-256 trước khi tải; chỉ tải file khớp hash đã duyệt, máy chủ kiểm lại khi gắn. */
+async function vleSha256(blob){const b=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer());return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+async function vleAdminAudio(){
+  const box=$('#vle-body');box.innerHTML=spin('Đang tải…');let list=[];
+  try{list=await vleRpc('vle_admin_audio_list');}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
+  const wait=list.filter(x=>!x.attached);
+  box.innerHTML=`<div class="panel"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Audio đề Nghe</h2><button class="btn ghost sm" id="va-back">Về danh sách</button></div>
+    <p class="mute">Chỉ file đã nghe duyệt đạt (đã ghi nhận bằng SQL) mới tải lên được. Chọn các file <b>ID-v1.mp3</b> trong gói audio; file sai mã băm sẽ bị bỏ qua. Sau khi gắn, đề Nghe chuyển được sang Thử nghiệm.</p>
+    <p>${list.length-wait.length}/${list.length} đã gắn file.${wait.length?' Chờ tải: '+wait.map(x=>esc(x.id)).join(', '):''}</p>
+    ${wait.length?`<label class="btn sm" style="cursor:pointer">Chọn file MP3<input type="file" id="va-files" accept="audio/mpeg,.mp3" multiple hidden></label>`:''}<div id="va-alog" aria-live="polite"></div></div>`;
+  $('#va-back').onclick=vleAdmin;
+  const inp=$('#va-files');if(!inp)return;
+  inp.onchange=async()=>{const log=$('#va-alog'),out=[];const put=t=>{out.push(t);log.innerHTML='<ul>'+out.map(x=>'<li>'+x+'</li>').join('')+'</ul>';};
+    for(const f of inp.files){const m=f.name.match(/^(.+)-v(\d+)\.mp3$/i),it=m&&wait.find(x=>x.id===m[1]&&x.version===+m[2]);
+      if(!it){put(esc(f.name)+': bỏ qua (không có trong danh sách chờ)');continue;}
+      try{const h=await vleSha256(f);if(h!==it.audio_sha256){put(esc(f.name)+': bỏ qua, mã băm khác file đã duyệt');continue;}
+        const key='units/'+it.id+'/'+it.version+'.mp3';
+        const{error}=await supa.storage.from(VLE_AUDIO_BUCKET).upload(key,f,{contentType:'audio/mpeg',upsert:false});
+        if(error&&!/exists|duplicate/i.test(error.message||''))throw error;
+        await vleRpc('vle_admin_attach_audio',{p_id:it.id,p_version:it.version,p_audio_sha256:h});put(esc(f.name)+': đã gắn ✓');}
+      catch(e){put(esc(f.name)+': lỗi, '+esc(vleMsg(e)));}}
+    put('<button class="btn ghost sm" id="va-arel">Tải lại danh sách</button>');$('#va-arel').onclick=vleAdminAudio;};
 }
 async function vleAdminPilot(){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải…');let list=[],err='';
