@@ -171,6 +171,22 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 17:40 · Review độc lập Lô 22 (`30a3a52` + `work/lot22-placement`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Xác nhận 2 bản vá Lô 21 — ĐẠT:**
+  - **P1 (`tools/vstep_strategy.py`):** đã đọc trực tiếp `content-src/` thay vì `content/manifest.json`; chạy `PYTHONPATH=tools python3 -m unittest tools/test_vstep_strategy.py` trên bản checkout sạch đạt **8/8 PASS** (không còn `KeyError: 'id'`).
+  - **P2 (`policy.json` / `lessons.json`):** đã đồng nhất Speaking `discourse` → `discourse_management` và thêm `ALIAS = {'discourse': 'discourse_management'}` trong `vstep_placement.py` để giữ tương thích dữ liệu lịch sử.
+- **Bộ kiểm tra đầu vào (`content-src/vstep/placement/diagnostic.public.json` + `handoff/lot22/placement/`) — ĐẠT:**
+  - `SHA256SUMS` **3/3 OK**; `diagnostic.public.json` khớp **100% byte-for-byte** với bản private, **0 trường bí mật rò rỉ**; `PLACEMENT_KEYS=... python3 -m unittest tools/test_vstep_placement.py` đạt **14/14 PASS (0 skipped)**.
+  - **Đã duyệt đủ 36/36 MCQ (`D22-01..36`, 12 Grammar / 12 Vocabulary / 12 Reading × A1–B2):** câu hỏi, đáp án, ngữ pháp và độ tăng dần A1→A2→B1→B2 chính xác **36/36**; phân bố đáp án cân bằng tuyệt đối **9 A / 9 B / 9 C / 9 D**; từ tuyệt đối ở nhiễu chỉ **1/108 (0,9%)**.
+  - 6 `listening_refs` (`L1-L19-01`, `02`, `17`, `18`, `L2-L19-01`, `07`, đều thuộc 56 audio Lô 19 đã nghe PASS) và 4 task W/S tự kiểm (`D22-W/S-A2/B1`) đúng quy ước screening thấp rủi ro, không gắn nhãn CEFR chính thức.
+- **Thuật toán cá nhân hóa & ôn lỗi tự động (`tools/vstep_placement.py`, `policy.json`) — ĐẠT:**
+  - `daily_plan`: tôn trọng ngân sách 15/30/45/60 phút, không cắt bài `resume`, giới hạn quota `due` (cũ trước, lỗi trước), chừa 2 phút `recap`, tối đa 2 bài mới, 0 gọi API.
+  - `apply_review` & `select_variant`: ledger idempotent theo `event_id`, chống gian lận lịch (guided / cùng ngày / trước hạn không giãn lịch), chỉ `resolved` sau ≥ 2 lần đúng độc lập khác ngày đúng hạn (`step ≥ 2`), sai lại `reopen`; chọn variant cùng `skill/tag`, khác `family_id`, không vượt `ceiling`.
+- **2 lưu ý nhỏ (P2 — không chặn Claude tích hợp):**
+  1. **Contract cho Claude (`tools/vstep_placement.py:153`):** `prereq_done(req)` kiểm `req in byid and done(byid[req])` với `byid` dựng từ `candidates` — khi nối adapter DB, Claude cần giữ các bài lesson đã học trong danh sách `candidates` (hoặc kiểm trực tiếp theo `completed`) để không vô tình chặn bài kế tiếp.
+  2. **Độ dài phương án ở 4 câu Đọc B1–B2 (`D22-31`, `D22-32`, `D22-34`, `D22-35`):** toàn bộ 36 câu có `longest_correct = 14/36 (38,9%)` (hơi cao nhẹ so với 25%, chủ yếu do thì hoàn thành ở ngữ pháp B2 và 4 câu đọc trên); không chặn dùng làm screening, có thể cân nhẹ độ dài nhiễu ở đợt hoàn thiện.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa `diagnostic.keys.json` hay đáp án lên repo công khai.
+
 ### 20/12/2026 · Đốm — lô 22: vá review L21, placement, planner và ôn lỗi tự động (draft)
 - **Anti L21:** sửa P1 clean checkout trong tools/vstep_strategy.py: đọc vocab JSON và dictation/shadowing source trực tiếp, không cần content/manifest.json; test copy riêng content-src vào temp không có content/. P2 đổi Speaking discourse → discourse_management ở lesson/policy, task_coverage là tag dạy học (không phải tiêu chí rubric); alias đọc lịch sử, không xóa dữ liệu cũ. Giữ nguyên 140 audio đã PASS, không render lại.
 - **Placement:** content-src/vstep/placement/diagnostic.public.json có 36 MCQ mới (grammar/vocabulary/reading × A1/A2/B1/B2 × 3), 4 passage tự soạn, 6 Listening unit refs version 1 L19 đã qua Anti (12 câu B1/B2, chỉ mở khi DB approved/audio ready, nếu đã xem key không tính independent), 4 task W/S A2/B1 tự kiểm. Không thêm unit vào kho đề 320. Screening thấp rủi ro, ngưỡng 2/3 mỗi band, Listening 4/6, chỉ pass liên tục; không CEFR/điểm chứng chỉ; thiếu nghe A1/A2 và thiếu bằng chứng W/S ghi rõ. Không tự chấm W/S. Key/giải thích 36 mục riêng English-Learning-Private work/lot22-placement @ 03fecafc7b46efc55227ae48a8e0fe6708565588, handoff/lot22/placement; projection SHA256 exact, 9 A/B/C/D, không key trong public.
