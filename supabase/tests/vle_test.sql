@@ -91,7 +91,21 @@ select pg_temp.ok((vle_progress()->'history') = '[]'::jsonb, 'B progress empty')
 -- 6. A làm lại và ôn lỗi
 set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
 select pg_temp.ok(jsonb_array_length(vle_review_due()) = 0, 'errors due tomorrow, not now');
-reset role; update vle_error_reviews set due_at = now() - interval '1 minute'; set role authenticated;
+reset role;
+-- Du hành thời gian cho lịch SRS (lô 23): lùi mọi ngày của lịch + ledger n ngày rồi đồng bộ sổ lỗi
+create or replace function pg_temp.travel(n int) returns void language plpgsql as $t$
+declare x record;
+begin
+  update vle_srs_states set due_date = due_date - n, last_scheduled_date = last_scheduled_date - n,
+    last_lapse_date = last_lapse_date - n, last_date = last_date - n;
+  update vle_srs_events set local_date = local_date - n;
+  for x in select distinct user_id, unit_id, unit_version from vle_error_reviews loop
+    perform vle_srs_sync_errors(x.user_id, x.unit_id, x.unit_version);
+  end loop;
+end $t$;
+select pg_temp.ok((select count(*) from vle_srs_states where kind = 'error') = 5 and (select bool_and(step = 0 and due_date = vle_srs_today() + 1 and lapses = 1) from vle_srs_states), 'SRS: 5 lỗi bậc 0, hẹn ngày mai');
+select pg_temp.travel(1);
+set role authenticated;
 select pg_temp.ok(jsonb_array_length(vle_review_due()) = 5, '5 errors due');
 reset role;
 select jsonb_agg(jsonb_build_object('question_id', q->>'id', 'selected_index', (q->>'answer')::int)) as ansall
@@ -100,22 +114,23 @@ set role authenticated;
 select (vle_start_attempt('R001',1,'practice','idem-a-0003', true)->>'attempt_id') as att2 \gset
 select vle_submit_attempt(:'att2', :'ansall'::jsonb, 1) as r2 \gset
 select pg_temp.ok(not (:'r2'::jsonb->>'first_unassisted')::boolean and (:'r2'::jsonb->>'is_retry')::boolean, 'retry not first_unassisted');
-select pg_temp.ok((select bool_and(consecutive_correct = 0) from vle_error_reviews), 'DX-13: correct WITH hint does not advance');
+select pg_temp.ok((select bool_and(consecutive_correct = 0) from vle_error_reviews), 'SRS: đúng nhưng có gợi ý không giãn lịch');
 select (vle_start_attempt('R001',1,'practice','idem-a-0003b', true)->>'attempt_id') as att2b \gset
 select vle_submit_attempt(:'att2b', :'ansall'::jsonb) as r2b \gset
 select pg_temp.ok((select bool_and(consecutive_correct = 1 and mastery = 'reviewing' and due_at > now() + interval '2 days') from vle_error_reviews), 'on-time correct review → +3 days');
 select (vle_start_attempt('R001',1,'practice','idem-a-0004', true)->>'attempt_id') as att3 \gset
 select vle_submit_attempt(:'att3', :'ansall'::jsonb) as r3 \gset
-select pg_temp.ok((select bool_and(consecutive_correct = 1 and mastery = 'reviewing') from vle_error_reviews), 'DX-13: correct BEFORE due does not advance');
-reset role; update vle_error_reviews set due_at = now() - interval '1 minute'; set role authenticated;
+select pg_temp.ok((select bool_and(consecutive_correct = 1 and mastery = 'reviewing') from vle_error_reviews), 'SRS: đúng cùng ngày / trước hạn không giãn lịch');
+reset role; select pg_temp.travel(3); set role authenticated;
 select (vle_start_attempt('R001',1,'practice','idem-a-0004b', true)->>'attempt_id') as att4 \gset
 select vle_submit_attempt(:'att4', :'ansall'::jsonb) as r4 \gset
-select pg_temp.ok((select bool_and(consecutive_correct = 2 and mastery = 'reviewing' and due_at > now() + interval '6 days') from vle_error_reviews), 'second on-time review → +7 days, not yet mastered');
-reset role; update vle_error_reviews set due_at = now() - interval '1 minute'; set role authenticated;
-select (vle_start_attempt('R001',1,'practice','idem-a-0004c', true)->>'attempt_id') as att5 \gset
-select vle_submit_attempt(:'att5', :'ansall'::jsonb) as r5 \gset
-select pg_temp.ok((select bool_and(mastery = 'mastered' and consecutive_correct = 3) from vle_error_reviews), 'third on-time review → mastered');
+select pg_temp.ok((select bool_and(consecutive_correct = 2 and mastery = 'mastered') from vle_error_reviews), 'SRS: 2 lần đúng độc lập khác ngày, bậc ≥ 2 → đã thuộc');
 select pg_temp.ok(jsonb_array_length(vle_review_due()) = 0, 'mastered not due');
+select (vle_start_attempt('R001',1,'practice','idem-a-0004c', true)->>'attempt_id') as att5 \gset
+select vle_submit_attempt(:'att5', '[]'::jsonb) as r5 \gset
+select pg_temp.ok((select bool_and(mastery <> 'mastered' and consecutive_correct = 0 and due_at > now()) from vle_error_reviews)
+  and (select count(*) filter (where lapses = 2) = 5 and count(*) = 10 and bool_and(step = 0 and not resolved) from vle_srs_states where kind = 'error'), 'SRS: sai lại → mở lại, hẹn ngày mai');
+select pg_temp.ok((select count(*) from vle_srs_events where kind = 'error') = 60, 'ledger: 6 lần nộp × 10 câu');
 select vle_progress() as pg1 \gset
 select pg_temp.ok(jsonb_array_length(:'pg1'::jsonb->'history') = 6, 'history 6 attempts');
 select pg_temp.ok((:'pg1'::jsonb->'skills'->'reading'->>'n_first')::int = 1, 'one first-unassisted reading');
