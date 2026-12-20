@@ -1,0 +1,1623 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L14-01",
+      "family_id": "R-L14-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Travel blogs",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "When a travel blog becomes a useful guide",
+      "text": "[1] When Eva started writing a travel blog, she wanted a place to share photographs with her friends. She wrote short articles about places she had visited and added pictures of food, buildings and streets. For several months, only people she knew read her posts. Then a stranger sent her a message asking whether it was possible to visit a small seaside town without a car. Eva realised that readers were looking for practical information as well as attractive photographs. Her blog could help them make decisions about their own holidays.\n\n[2] She began to change the structure of her articles. At the top of each post, she listed the date of her visit, the time she had spent in the area and how she had travelled there. Instead of simply saying that a museum was cheap, she recorded what she had paid and suggested checking the current price before travelling. She also separated places she had visited herself from those that other travellers had recommended. This distinction was important because she did not want readers to mistake someone else's suggestion for her own experience.\n\n[3] Over time, Eva noticed that her older articles sometimes became more popular than her new ones. A post about a quiet beach, written two years earlier, appeared near the top of an online search. Unfortunately, the bus service mentioned in it no longer operated on Sundays. One reader told her that he had wasted an afternoon waiting at the bus stop. Eva apologised and added a clear note at the beginning of the article. She decided that she would review popular posts twice a year rather than try to check every detail in every old article.\n\n[4] Readers also began sending her suggestions for places to visit. Some offered helpful information, but others advertised their own businesses without making this clear. Eva created a short form asking contributors to explain whether they had a connection with the place they recommended. She accepted information from local businesses when it was relevant, but she labelled it as such. If a hotel offered her a free night's stay in exchange for a review, she told readers about the arrangement and wrote only about what she had actually experienced.\n\n[5] The changes did not make Eva's blog the biggest travel website, and she still wrote it mainly in her spare time. However, the messages she received changed in character. Readers began asking more specific questions and sharing their own updates. Some even sent her corrections before she had a chance to revisit a destination. Eva came to see the blog as a conversation with people who were planning different kinds of trips. She learned that a useful guide does not need to cover every attraction. It needs to explain what its writer knows, where the information came from and which details may have changed.",
+      "questions": [
+        {
+          "id": "R-L14-01-Q01",
+          "qtype": "detail",
+          "q": "What did Eva originally want to do with her blog?",
+          "options": [
+            "Share photos and experiences with friends.",
+            "Collect money for future trips.",
+            "Advertise accommodation to travellers.",
+            "Publish official transport timetables."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q02",
+          "qtype": "inference",
+          "q": "What did the stranger's message make Eva realise?",
+          "options": [
+            "She should stop visiting small towns.",
+            "Her beach photographs were not attractive enough.",
+            "Readers needed information to plan trips.",
+            "Most tourists preferred travelling by car."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q03",
+          "qtype": "inference",
+          "q": "Why did she give the date of each visit?",
+          "options": [
+            "To show that every visit took place in summer.",
+            "To help readers judge how current the information was.",
+            "To enable friends to copy her photographs.",
+            "To record when readers booked hotels."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q04",
+          "qtype": "reference",
+          "q": "What does \"This distinction\" in paragraph 2 refer to?",
+          "options": [
+            "Adding photographs at different times.",
+            "Separating personal visits from others' suggestions.",
+            "Listing museum prices in different currencies.",
+            "Writing about buses rather than cars."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q05",
+          "qtype": "detail",
+          "q": "What happened to the reader who relied on an old post?",
+          "options": [
+            "He could not find the beach in the article.",
+            "He waited for a bus that no longer ran on Sundays.",
+            "He walked to the wrong hotel.",
+            "He paid too much for museum admission."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q06",
+          "qtype": "detail",
+          "q": "How did Eva decide to handle older posts?",
+          "options": [
+            "Delete every post more than a year old.",
+            "Review the popular ones regularly.",
+            "Review every detail each week.",
+            "Ask businesses to rewrite her posts."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q07",
+          "qtype": "vocab",
+          "q": "In paragraph 4, \"contributors\" means people who:",
+          "options": [
+            "manage Eva's travel budget.",
+            "take photographs professionally.",
+            "pay to join an organised holiday.",
+            "provide information for the blog."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q08",
+          "qtype": "inference",
+          "q": "Why did Eva disclose free hotel stays?",
+          "options": [
+            "She wished to hide how she chose hotels.",
+            "She wanted all hotels to offer free rooms.",
+            "Readers needed her personal booking account.",
+            "Readers could judge possible influences on the review."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q09",
+          "qtype": "detail",
+          "q": "How did readers help maintain the blog?",
+          "options": [
+            "They sent updates and corrections.",
+            "They photographed every tourist attraction.",
+            "They managed her entire website.",
+            "They paid for all of Eva's journeys."
+          ]
+        },
+        {
+          "id": "R-L14-01-Q10",
+          "qtype": "main",
+          "q": "Which message best summarises the passage?",
+          "options": [
+            "Bloggers should remove all old travel stories.",
+            "A reliable travel blog values useful, transparent information.",
+            "A popular blog must advertise local hotels.",
+            "Travel guides should contain photographs only."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-02",
+      "family_id": "R-L14-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Indoor plants",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A plant for every room?",
+      "text": "[1] The residents of a new apartment building organised a small plant exchange in the entrance hall. Everyone was invited to bring a plant or a cutting and take something home in return. Minh, who lived on the ground floor, chose a plant with large green leaves because he thought it would look attractive beside his desk. A month later, some of its leaves had turned yellow. His neighbour told him that the plant had been growing beside a sunny window in her apartment before the exchange. Minh had selected it for its appearance without thinking about the light in his own room.\n\n[2] The plant exchange committee decided to do more than simply organise another event. Members prepared cards giving basic information about each plant that would be offered. The cards described the conditions in which the plant had previously grown, how large it might become and whether it required regular attention. They deliberately avoided suggesting an exact watering timetable for every plant. The amount of water a plant needed could depend on its size, the season and the room in which it was kept. People were encouraged to observe their plants rather than follow a single rule.\n\n[3] At the next exchange, participants were asked to describe where they planned to keep their new plants before choosing one. Some residents wanted small plants for a shelf, while others had a bright balcony. A woman who travelled frequently decided against a plant that needed regular attention. Another resident chose a plant that had already grown successfully in a room with similar lighting to his. Although the cards could not guarantee success, they helped people avoid some obviously unsuitable choices.\n\n[4] The organisers discovered a separate difficulty. Some participants brought plants in containers without holes at the bottom. They explained that these were attractive and prevented water from spilling onto furniture. A volunteer demonstrated how a smaller plant pot could be placed inside a decorative container and removed when it needed watering. This allowed the owners to keep their decorative pots without changing the way the plants were cared for. The volunteer's demonstration was more popular than the written instructions, so the committee arranged short practical sessions during later exchanges.\n\n[5] By the end of the year, the events had become a regular meeting place for residents. People sometimes came without a plant to exchange, either to ask for advice or to share a cutting with someone who was just starting. Minh, who had successfully found a plant for his desk, began helping with the information cards. He explained to newcomers that being a successful plant owner did not require buying expensive equipment. The most useful skill he had learned was paying attention to the conditions in which a plant would live. For the committee, the exchange was successful not because everyone took the most attractive plant home, but because people learned from one another and made more suitable choices.",
+      "questions": [
+        {
+          "id": "R-L14-02-Q01",
+          "qtype": "detail",
+          "q": "Why did Minh choose his first plant?",
+          "options": [
+            "It needed little attention.",
+            "He wanted to return it to a neighbour.",
+            "He found its appearance attractive.",
+            "It had grown in a dark room."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q02",
+          "qtype": "inference",
+          "q": "What was the likely mistake in his original choice?",
+          "options": [
+            "He kept his desk beside a sunny window.",
+            "He ignored the difference in light between the rooms.",
+            "He chose a plant with very small leaves.",
+            "He exchanged a cutting rather than a mature plant."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q03",
+          "qtype": "detail",
+          "q": "What did the committee include on the cards?",
+          "options": [
+            "The prices of garden equipment.",
+            "An identical watering timetable for every plant.",
+            "Information about previous growing conditions.",
+            "The addresses of plant shops."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q04",
+          "qtype": "vocab",
+          "q": "The word \"deliberately\" in paragraph 2 means:",
+          "options": [
+            "at regular intervals",
+            "with difficulty",
+            "on purpose",
+            "by accident"
+          ]
+        },
+        {
+          "id": "R-L14-02-Q05",
+          "qtype": "detail",
+          "q": "Why did the woman who often travelled reject a plant?",
+          "options": [
+            "It needed regular attention.",
+            "It was too big for the entrance hall.",
+            "It had grown on a bright balcony.",
+            "It was not offered at the exchange."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q06",
+          "qtype": "inference",
+          "q": "What was the main role of the information cards?",
+          "options": [
+            "Replace advice from experienced owners.",
+            "Prevent residents from bringing plants.",
+            "Ensure that every plant survived.",
+            "Help residents make better choices."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q07",
+          "qtype": "detail",
+          "q": "What solution did the volunteer demonstrate?",
+          "options": [
+            "Put furniture outside during watering.",
+            "Use a smaller removable pot inside a decorative one.",
+            "Remove all decorative containers.",
+            "Make every container the same size."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q08",
+          "qtype": "reference",
+          "q": "What does \"This\" in paragraph 4 refer to?",
+          "options": [
+            "The use of a removable pot inside another container.",
+            "The purchase of a different desk.",
+            "The removal of every plant from its pot permanently.",
+            "The decision to cancel the exchange."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q09",
+          "qtype": "detail",
+          "q": "Why did some people attend without plants?",
+          "options": [
+            "To ask for advice or share cuttings with beginners.",
+            "To sell expensive equipment.",
+            "To complain about the hall.",
+            "To collect payment for cards."
+          ]
+        },
+        {
+          "id": "R-L14-02-Q10",
+          "qtype": "main",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How to build attractive apartment furniture.",
+            "Why a shopping centre stopped selling plants.",
+            "How a plant exchange helped residents learn to choose suitable plants.",
+            "Why everyone needs the same type of indoor plant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-03",
+      "family_id": "R-L14-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Vietnamese conical hats",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Making a craft visible",
+      "text": "[1] When visitors arrived at a craft centre in a village, they often stopped in front of the display of Vietnamese conical hats. Many bought one as a present, but few understood how much work went into producing a finished hat. A group of local students volunteered to design a new exhibition for the centre. Rather than add more hats to the display, they decided to show the stages through which a hat passed before it reached the shop. The aim was to help visitors understand the skills behind an object they might otherwise regard as an ordinary souvenir.\n\n[2] The students interviewed several experienced makers. They discovered that individuals performed some tasks in different ways, even though their finished hats looked similar. Instead of recording one method as the correct one, the students asked each maker to explain why they preferred a particular approach. In the first part of the exhibition, visitors could examine materials and compare unfinished examples. Small labels explained what they were looking at, while a short video showed one maker working slowly enough for the audience to follow her movements.\n\n[3] The centre also arranged practical demonstrations. At first, each session lasted nearly an hour, but visitors who joined organised tours rarely had that much time. The makers were disappointed when groups left before a demonstration finished. After discussing the problem with tour guides, the centre introduced two formats: a ten-minute introduction for those with limited time and a longer workshop for visitors who had booked in advance. The longer session allowed people to try one simple stage of the process under supervision, without suggesting that they could learn the entire craft in an afternoon.\n\n[4] Another challenge concerned the information available in English. The students had initially translated several expressions directly from Vietnamese, assuming that a literal translation would be sufficient. Foreign visitors often understood the individual words but not the activity being described. One student invited a visitor to read a label and then point to the stage of production it explained. When the visitor pointed to the wrong stage, the group knew that the description needed improvement. They began testing new labels in this way and added photographs beside the explanations.\n\n[5] After six months, the craft centre noticed that visitors were asking different questions. They wanted to know how long particular tasks took, how makers learned their skills and why hats made for different purposes might not look exactly the same. Sales had increased slightly, but the makers were especially pleased that more visitors booked the longer workshops. The students realised that the exhibition was not simply a way to sell objects. It created an opportunity for people to discover the decisions and experience behind them. The group planned to invite younger residents to help record more demonstrations so that the centre could continue developing its collection of explanations.",
+      "questions": [
+        {
+          "id": "R-L14-03-Q01",
+          "qtype": "detail",
+          "q": "What did the students want the new exhibition to achieve?",
+          "options": [
+            "Show visitors the skills behind making hats.",
+            "Teach visitors to sell souvenirs online.",
+            "Replace the craft shop with a classroom.",
+            "Display only the most expensive hats."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q02",
+          "qtype": "detail",
+          "q": "What did the interviews reveal?",
+          "options": [
+            "Visitors understood every production stage.",
+            "Makers sometimes used different methods.",
+            "Finished hats were always different in colour.",
+            "Every maker had learned from the same teacher."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q03",
+          "qtype": "inference",
+          "q": "Why did students avoid presenting just one correct method?",
+          "options": [
+            "They had not interviewed experienced makers.",
+            "They believed the craft had no techniques.",
+            "They wanted to remove the material display.",
+            "They wanted to recognise the makers' different approaches."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q04",
+          "qtype": "detail",
+          "q": "Why did tour groups leave demonstrations early?",
+          "options": [
+            "Their visits were too short for the sessions.",
+            "They had already learned the whole craft.",
+            "The centre charged them an extra fee.",
+            "They were not allowed to watch the makers."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q05",
+          "qtype": "vocab",
+          "q": "What does \"in advance\" mean in paragraph 3?",
+          "options": [
+            "Without informing anyone.",
+            "While taking part in the event.",
+            "Before the event takes place.",
+            "Immediately after the event."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q06",
+          "qtype": "detail",
+          "q": "What could visitors do during longer workshops?",
+          "options": [
+            "Try one stage with guidance.",
+            "Take home every tool they used.",
+            "Design the exhibition labels.",
+            "Complete the entire production process alone."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q07",
+          "qtype": "detail",
+          "q": "What problem occurred with the English labels?",
+          "options": [
+            "The students refused to translate expressions.",
+            "The words were understood but the activities were not.",
+            "The labels contained no English at all.",
+            "The visitors found the photographs too detailed."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q08",
+          "qtype": "reference",
+          "q": "What does \"in this way\" refer to?",
+          "options": [
+            "Replacing every Vietnamese word with a photograph.",
+            "Recording every hat maker for an hour.",
+            "Asking visitors to book longer tours.",
+            "Having visitors identify the stage described in a label."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q09",
+          "qtype": "inference",
+          "q": "Which outcome mattered especially to the makers?",
+          "options": [
+            "Tour guides began leaving earlier.",
+            "The shop removed traditional designs.",
+            "The exhibition became less educational.",
+            "More visitors were willing to attend longer workshops."
+          ]
+        },
+        {
+          "id": "R-L14-03-Q10",
+          "qtype": "main",
+          "q": "Which title would also suit the article?",
+          "options": [
+            "Helping visitors understand the work behind a traditional craft.",
+            "How to organise a successful bus tour.",
+            "A guide to buying gifts at the lowest price.",
+            "Making all craft products identical."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-04",
+      "family_id": "R-L14-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Social media messages",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A club learns to check information",
+      "text": "[1] A student music club used a social media page to announce events and sell tickets for its performances. One afternoon, several members received a message that appeared to come from the page. It invited them to reserve seats for a concert that had not yet been announced. The message looked convincing because it included the club's usual logo and a photograph of a previous performance. However, when a member asked the club secretary about the event in person, she discovered that no such concert had been planned. Someone had created a separate account that looked very similar to the official one.\n\n[2] The club discussed why the message had seemed believable. Some members recognised the photograph and assumed that only the club could have used it. Others had seen that the message was being shared by friends and had not checked who first posted it. One student explained that she had nearly paid for a ticket because the message said that only a few places remained. The group realised that familiar images and recommendations from friends did not necessarily prove that information was genuine.\n\n[3] The secretary proposed a simple change to the way the club announced its events. Every event would be listed on the university society's official calendar, and all club announcements would refer readers to that calendar. Members were encouraged to check it independently when they received unexpected ticket offers. The club also prepared a short statement explaining that it never requested ticket payments through personal chat messages. The purpose was to make its normal booking process easier to recognise, rather than ask members to memorise all the different forms a misleading message could take.\n\n[4] Later in the term, an entirely genuine announcement caused confusion because a volunteer had entered the wrong date on the calendar. Some members assumed that any disagreement between two announcements meant that one must be dishonest. The secretary apologised for the incorrect date and explained that ordinary mistakes could also produce conflicting information. She asked members to contact the club through a known channel whenever they were uncertain. The volunteers began checking event details together before posting announcements, which reduced the number of errors.\n\n[5] At the end of the year, the club included a discussion about online information in its welcome meeting for new members. Students shared examples of messages they had received and explained how they had decided whether to act on them. The club did not ask anyone to stop using social media; it remained a useful way to communicate quickly. Instead, members were encouraged to pause when an unexpected message asked them to make an immediate decision. They could then compare the claim with information from a source they already knew. The club's experience showed that a small organisation could improve its communication by making official information consistent and easy to find.",
+      "questions": [
+        {
+          "id": "R-L14-04-Q01",
+          "qtype": "detail",
+          "q": "What made the first misleading message seem convincing?",
+          "options": [
+            "It used familiar pictures from the club.",
+            "It was published on the university calendar.",
+            "It announced an event that had already sold out.",
+            "It contained the secretary's personal reply."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q02",
+          "qtype": "detail",
+          "q": "How was the false event discovered?",
+          "options": [
+            "The concert was cancelled on the calendar.",
+            "A friend attended the performance.",
+            "A member asked the secretary directly.",
+            "The club changed its logo."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q03",
+          "qtype": "inference",
+          "q": "Why did the promise of limited seats influence a student?",
+          "options": [
+            "It proved that the university owned the page.",
+            "It confirmed that the concert had taken place.",
+            "It showed that prices had already fallen.",
+            "It encouraged a quick decision without checking."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q04",
+          "qtype": "vocab",
+          "q": "In paragraph 2, \"genuine\" is closest in meaning to:",
+          "options": [
+            "recent and popular",
+            "expensive and rare",
+            "real and authentic",
+            "clear and detailed"
+          ]
+        },
+        {
+          "id": "R-L14-04-Q05",
+          "qtype": "detail",
+          "q": "What change did the secretary propose?",
+          "options": [
+            "Remove all photos from the club's page.",
+            "Require members to buy tickets through personal messages.",
+            "Stop selling tickets altogether.",
+            "List every event on the official calendar."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q06",
+          "qtype": "inference",
+          "q": "Why explain the usual booking process?",
+          "options": [
+            "It allows volunteers to skip checking event dates.",
+            "It makes all social media messages official.",
+            "It gives members a consistent way to recognise official offers.",
+            "It ensures that every message from a friend is trustworthy."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q07",
+          "qtype": "detail",
+          "q": "What caused a later disagreement between announcements?",
+          "options": [
+            "Someone had copied the club logo again.",
+            "A volunteer had entered the wrong date.",
+            "The secretary changed the performance venue.",
+            "The university cancelled the booking system."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q08",
+          "qtype": "reference",
+          "q": "In paragraph 4, \"She\" refers to:",
+          "options": [
+            "the university calendar manager",
+            "a new club member",
+            "the club secretary",
+            "the student who nearly paid"
+          ]
+        },
+        {
+          "id": "R-L14-04-Q09",
+          "qtype": "inference",
+          "q": "What does the author suggest about using social media?",
+          "options": [
+            "It should be avoided by student clubs.",
+            "Only official staff should read it.",
+            "Every popular post can be trusted.",
+            "It can be useful alongside independent checks."
+          ]
+        },
+        {
+          "id": "R-L14-04-Q10",
+          "qtype": "main",
+          "q": "What is the main idea?",
+          "options": [
+            "Incorrect dates always indicate dishonest messages.",
+            "Music clubs should sell fewer concert tickets.",
+            "Students should remove every old performance picture.",
+            "Clear official communication helps people assess unexpected information."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-05",
+      "family_id": "R-L14-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Strawberry-picking robots",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The challenge of picking a delicate fruit",
+      "text": "[1] A fruit grower invited an engineering team to test a small harvesting robot in one section of a strawberry farm. At first, the team considered its task straightforward: identify a ripe fruit, remove it from the plant and place it in a container. During demonstrations indoors, the machine performed these actions successfully. The farm trials, however, revealed a series of difficulties that did not appear in the laboratory. Fruit could be partly hidden by leaves, and two strawberries growing close together were not always recognised as separate objects. A successful indoor demonstration was therefore only the beginning of the development process.\n\n[2] The engineers initially concentrated on improving the camera system. They collected images under different lighting conditions and adjusted the software so that it could recognise more fruit. This produced a noticeable improvement in the number of ripe strawberries identified, but it did not lead to a similar improvement in the number successfully harvested. Some fruit that the camera recognised could not be approached easily by the machine's picking mechanism. The team realised that identifying an object and physically reaching it were distinct problems. Improving one part of the system was useful only if the other parts could take advantage of that improvement.\n\n[3] Experienced pickers helped the engineers understand these limitations. A worker might move a leaf aside or choose a different angle before removing a fruit. Such decisions were often made without conscious effort, but they represented skills the machine had not acquired. Rather than ask the robot to copy every human action, the engineers explored changes to the way the plants were supported. Keeping some fruit more accessible could simplify the machine's task. The grower agreed to test these changes in a small area but wanted to know whether they would create extra work during planting or affect the quality of the crop.\n\n[4] Another question was how to measure the machine's performance. Counting the fruit collected in an hour was convenient, yet a high total would mean little if many strawberries were damaged or unripe. The team therefore recorded several indicators, including fruit condition, the proportion of ripe fruit left behind and time lost when the machine needed assistance. They also assessed performance on days when the crop was particularly difficult to reach. These measurements helped the grower compare the machine's contribution with the practical requirements of the farm.\n\n[5] The trial did not establish that all harvesting could be automated. Instead, it helped the grower identify circumstances in which a machine might provide useful assistance. Repetitive work in well-arranged rows seemed more promising than harvesting in areas with irregular plant growth. For the engineers, the most valuable finding was that the design of the robot could not be separated from the environment in which it operated. Progress required cooperation between people who understood the technology and people who understood the crop. Their project suggested that the aim of innovation should be a workable farming system, rather than a machine that looked impressive in isolation.",
+      "questions": [
+        {
+          "id": "R-L14-05-Q01",
+          "qtype": "detail",
+          "q": "Which problem appeared during the farm trials?",
+          "options": [
+            "The machine dropped all fruit after identifying it.",
+            "The robot could not move fruit into a container indoors.",
+            "Leaves could prevent the robot from seeing some fruit clearly.",
+            "All strawberries grew too far apart to be photographed."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q02",
+          "qtype": "inference",
+          "q": "Why did better fruit recognition not produce an equivalent increase in harvesting?",
+          "options": [
+            "The camera system had become slower under every condition.",
+            "The robot could detect fruit that its mechanism could not reach.",
+            "More ripe strawberries were detected than the containers could hold.",
+            "The staff decided not to use the improved software."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q03",
+          "qtype": "vocab",
+          "q": "In paragraph 2, \"distinct\" is closest in meaning to:",
+          "options": [
+            "separate",
+            "minor",
+            "temporary",
+            "uncertain"
+          ]
+        },
+        {
+          "id": "R-L14-05-Q04",
+          "qtype": "detail",
+          "q": "What did human pickers do that the robot had difficulty reproducing?",
+          "options": [
+            "Measure the size of each container.",
+            "Recognise every fruit using a computer program.",
+            "Record how many cars entered the farm.",
+            "Adjust their approach to reach a particular fruit."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q05",
+          "qtype": "inference",
+          "q": "Why did the grower agree to test changes only in a small area?",
+          "options": [
+            "The plants were already arranged perfectly for the robot.",
+            "Their effects on other farming tasks and the crop were uncertain.",
+            "The engineers could only produce one type of camera.",
+            "The workers opposed every change to the farm."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q06",
+          "qtype": "detail",
+          "q": "Which measure did the team use besides harvest speed?",
+          "options": [
+            "Time lost when the robot required assistance.",
+            "The number of photographs taken under different lighting conditions.",
+            "The market price of every fruit variety.",
+            "The length of each worker's journey to work."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q07",
+          "qtype": "reference",
+          "q": "What does \"These measurements\" refer to?",
+          "options": [
+            "The dimensions of the laboratory robot.",
+            "The photographs used to train the camera.",
+            "The indicators used to assess harvesting performance.",
+            "The interviews with farm customers."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q08",
+          "qtype": "inference",
+          "q": "Where was robotic assistance considered most promising?",
+          "options": [
+            "In rows where plants were arranged consistently.",
+            "In fields where all fruit was hidden beneath leaves.",
+            "In locations inaccessible to the picking mechanism.",
+            "In areas where plants grew in unpredictable patterns."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q09",
+          "qtype": "vocab",
+          "q": "In the final sentence, \"in isolation\" means:",
+          "options": [
+            "without considering its wider context.",
+            "with help from a large team.",
+            "in an unusually dangerous place.",
+            "without using any electrical power."
+          ]
+        },
+        {
+          "id": "R-L14-05-Q10",
+          "qtype": "main",
+          "q": "What is the author's main point?",
+          "options": [
+            "Better cameras are sufficient to replace all fruit pickers.",
+            "Robots should imitate human workers exactly.",
+            "Successful agricultural automation depends on technology and farming conditions together.",
+            "Farming expertise becomes unnecessary once robots are available."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-06",
+      "family_id": "R-L14-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Wind turbines",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Evaluating a community wind project",
+      "text": "[1] A coastal community was considering installing a wind turbine on land near its industrial estate. The proposal attracted support from residents who hoped that the community could generate some of its own electricity. Others wanted to know why the equipment would be located in that particular area. At a public meeting, the project organisers showed an estimate of the electricity a turbine could produce under favourable conditions. Although the figure was helpful as an introduction, several residents asked whether it reflected the conditions that the proposed site would actually experience throughout the year.\n\n[2] In response, the organisers commissioned a more detailed assessment. The investigators were interested not only in the average speed of the wind but also in how regularly it blew at useful speeds. They explained that a turbine's rated output described its performance under specified conditions; it was not a promise about the amount of electricity it would produce at all times. A windy afternoon might produce a favourable result, while several quieter days could reduce the overall contribution. The team collected observations over an extended period and compared them with information from nearby monitoring stations.\n\n[3] The assessment also considered how electricity would be used. The industrial estate had relatively predictable demand on weekdays, whereas some businesses consumed much less electricity at weekends. Electricity production did not necessarily follow this pattern. The project planners therefore examined the arrangements needed to supply electricity to the network when local demand was low and to obtain electricity from elsewhere when the turbine's output was limited. This part of the investigation received little attention at the first public meeting, but it was essential for estimating the project's actual financial contribution.\n\n[4] Some residents were concerned about changes to the appearance of the landscape and potential effects on wildlife. The organisers arranged independent assessments and invited people to comment on alternative locations. One site that appeared attractive from an engineering perspective would require new access across land used by several local groups. Choosing an existing industrial road might simplify construction, but that option also required an assessment of wind conditions. The planning team had to compare a number of considerations rather than assume that the location with the greatest theoretical output would necessarily be the best choice.\n\n[5] By the time a revised proposal was presented, the organisers were able to describe a range of possible financial and environmental outcomes instead of quoting a single favourable estimate. They explained which uncertainties had been reduced through investigation and which would remain until the equipment began operating. The community still needed to make a decision, but the discussion was now based on more relevant information. The case illustrates why the value of a renewable energy project cannot be determined solely from the manufacturer's description of the equipment. Decisions involve the characteristics of the site, the surrounding electricity system and the needs of the people who share that environment.",
+      "questions": [
+        {
+          "id": "R-L14-06-Q01",
+          "qtype": "detail",
+          "q": "What did residents question at the first public meeting?",
+          "options": [
+            "Whether the organisers could show a photo of the equipment.",
+            "Whether the project was intended to use solar power.",
+            "Whether the community had any industrial buildings.",
+            "Whether the output estimate represented year-round site conditions."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q02",
+          "qtype": "vocab",
+          "q": "The word \"commissioned\" in paragraph 2 is closest to:",
+          "options": [
+            "cancelled after an investigation.",
+            "challenged in a public meeting.",
+            "arranged for work to be carried out.",
+            "published without permission."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q03",
+          "qtype": "detail",
+          "q": "What did the investigators examine besides average wind speed?",
+          "options": [
+            "The number of people attending meetings.",
+            "How often the wind blew at useful speeds.",
+            "How frequently the organisers changed their plans.",
+            "The average age of local factories."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q04",
+          "qtype": "inference",
+          "q": "Why is rated output insufficient for predicting total production?",
+          "options": [
+            "Actual wind conditions vary over time.",
+            "A turbine always consumes more power than it produces.",
+            "The rated output accounts for electricity demand rather than production.",
+            "All turbines have identical output in every location."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q05",
+          "qtype": "reference",
+          "q": "What does \"this pattern\" in paragraph 3 refer to?",
+          "options": [
+            "The process of gathering public opinions.",
+            "The schedule of nearby wind measurements.",
+            "The changing design of the turbine's blades.",
+            "The timing of electricity demand at the industrial estate."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q06",
+          "qtype": "detail",
+          "q": "What did the planners investigate when local electricity demand was low?",
+          "options": [
+            "Where to construct more factories.",
+            "How to prevent staff from working at weekends.",
+            "Whether to remove the existing monitoring stations.",
+            "Arrangements for supplying electricity to the network."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q07",
+          "qtype": "inference",
+          "q": "Why might the site with the highest predicted output not be selected?",
+          "options": [
+            "The assessment had rejected all estimates of wind speed.",
+            "Other effects and access requirements also mattered.",
+            "Higher predicted output made electricity impossible to use.",
+            "The site with the highest predicted output was necessarily the farthest from the estate."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q08",
+          "qtype": "detail",
+          "q": "What did the revised proposal include?",
+          "options": [
+            "A range of possible outcomes and remaining uncertainties.",
+            "A guarantee that no environmental effects would occur.",
+            "A decision to abandon all alternative sites.",
+            "One output estimate with no further explanation."
+          ]
+        },
+        {
+          "id": "R-L14-06-Q09",
+          "qtype": "vocab",
+          "q": "In paragraph 5, \"solely\" means:",
+          "options": [
+            "approximately",
+            "occasionally",
+            "gradually",
+            "only"
+          ]
+        },
+        {
+          "id": "R-L14-06-Q10",
+          "qtype": "main",
+          "q": "What is the main argument of the passage?",
+          "options": [
+            "Wind projects require assessment of the site, electricity use and community needs.",
+            "A manufacturer's output figure resolves every planning issue.",
+            "Community views matter only after construction ends.",
+            "Local wind projects should always be abandoned."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-07",
+      "family_id": "R-L14-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Critical thinking",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Learning to reconsider a conclusion",
+      "text": "[1] In a college seminar, a teacher presented two students with the same set of information about attendance at an optional course. Both noticed that the students who attended regularly tended to receive higher marks. The first concluded that attendance caused the improvement and recommended making the course compulsory. The second asked whether students who had already developed effective study habits were also more likely to attend. The teacher used their responses to introduce a problem that appears in many areas of study: the same observation can support more than one possible explanation.\n\n[2] During later seminars, students were asked to distinguish between claims and the evidence offered in support of them. This sometimes proved difficult because a persuasive explanation was easily mistaken for proof. A student describing how a revision technique might improve memory, for example, could provide a plausible account of the process without demonstrating that it had actually improved anyone's performance. The teacher did not suggest that such explanations were useless. Instead, she asked the class to identify what further observations would make the explanation more convincing or reveal circumstances in which it did not apply.\n\n[3] One assignment involved evaluating a survey about a new college service. Students initially concentrated on the number of respondents, regarding a large sample as sufficient evidence of reliability. When they examined the method of recruitment, however, they discovered that most participants had been contacted through a group for people who already used the service. Students who had never tried it were poorly represented. The class discussed why collecting more responses through the same channel might not resolve this problem. What mattered was whether the survey included the groups whose views the college wanted to understand.\n\n[4] The teacher also changed the way she assessed classroom discussions. Previously, students had earned marks mainly for defending a position clearly. Under the revised system, they received credit for explaining what evidence would lead them to reconsider their position. Some initially found this uncomfortable because they felt that acknowledging uncertainty made their arguments appear weak. The teacher distinguished between abandoning a claim without reason and revising it in response to relevant evidence. She encouraged students to explain precisely which part of an argument had changed rather than simply replacing one opinion with another.\n\n[5] At the end of the course, a student remarked that she had become slower at reaching conclusions but faster at identifying the information she actually needed. This was not an invitation to doubt every statement indefinitely. In everyday situations, decisions often have to be made with incomplete information. The value of critical thinking lies partly in identifying which uncertainties are important enough to investigate and which can reasonably be accepted for the purpose at hand. The students therefore learned that careful judgement does not necessarily involve withholding every decision. It involves matching the strength of a conclusion to the evidence available and remaining prepared to revise it when that evidence changes.",
+      "questions": [
+        {
+          "id": "R-L14-07-Q01",
+          "qtype": "detail",
+          "q": "What alternative explanation did the second student suggest?",
+          "options": [
+            "Students with good study habits might attend more frequently.",
+            "Attendance records had been deliberately changed.",
+            "The optional course gave every participant the same marks.",
+            "The teacher had made the course compulsory already."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q02",
+          "qtype": "inference",
+          "q": "Why does the author mention the two students?",
+          "options": [
+            "To demonstrate that both students reached identical conclusions.",
+            "To illustrate that one observation need not establish a single cause.",
+            "To show that teachers should not measure attendance.",
+            "To prove that compulsory courses always reduce achievement."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q03",
+          "qtype": "vocab",
+          "q": "In paragraph 2, \"plausible\" is closest in meaning to:",
+          "options": [
+            "difficult to describe.",
+            "officially approved.",
+            "certainly incorrect.",
+            "reasonable enough to be believed."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q04",
+          "qtype": "detail",
+          "q": "What did the teacher want students to identify about explanations?",
+          "options": [
+            "The personal opinions of every teacher.",
+            "The most impressive words used to express them.",
+            "A way to prevent anyone questioning them.",
+            "Further observations that could test them."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q05",
+          "qtype": "detail",
+          "q": "What weakness did students discover in the survey?",
+          "options": [
+            "The college had collected no responses at all.",
+            "Every participant had refused to answer.",
+            "People who had never used the service were poorly represented.",
+            "The survey included too many unrelated questions."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q06",
+          "qtype": "inference",
+          "q": "Why might increasing the sample through the same channel not solve the weakness?",
+          "options": [
+            "The survey's subject would automatically change.",
+            "The extra responses might still come mainly from existing users.",
+            "The new respondents would have to answer a different questionnaire.",
+            "A larger sample would always reduce accuracy."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q07",
+          "qtype": "detail",
+          "q": "What earned additional credit in revised classroom discussions?",
+          "options": [
+            "Repeating the teacher's opinion word for word.",
+            "Refusing to reconsider a claim.",
+            "Explaining what evidence could change one's position.",
+            "Speaking for longer than other participants."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q08",
+          "qtype": "reference",
+          "q": "What does \"this\" refer to in \"Some initially found this uncomfortable\"?",
+          "options": [
+            "Gathering more responses from existing service users.",
+            "Discussing claims based on memory techniques.",
+            "Receiving credit for stating what would prompt a change of position.",
+            "Being asked to take part in the original attendance course."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q09",
+          "qtype": "inference",
+          "q": "How should decisions be made when information is incomplete?",
+          "options": [
+            "Consider which uncertainties matter for the decision.",
+            "Prefer the earliest conclusion regardless of evidence.",
+            "Treat every available explanation as equally strong.",
+            "Wait until all possible uncertainties have disappeared."
+          ]
+        },
+        {
+          "id": "R-L14-07-Q10",
+          "qtype": "main",
+          "q": "What is the central argument?",
+          "options": [
+            "Careful students should avoid making decisions.",
+            "Critical thinking is mainly about winning debates.",
+            "Good judgement aligns conclusions with evidence and allows revision.",
+            "Large samples guarantee reliable conclusions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L14-08",
+      "family_id": "R-L14-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Silk",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Tracing the story of a fabric",
+      "text": "[1] A design museum preparing an exhibition on silk received several lengths of fabric from private collectors. At first, the organisers intended to arrange the objects according to colour and pattern so that visitors could easily compare their appearance. A researcher pointed out that this approach might encourage visitors to regard the fabric simply as a finished product. She proposed organising part of the exhibition around the people, materials and decisions involved in its production. The design team agreed that the process behind the fabric could be as interesting as the designs visible on its surface.\n\n[2] The museum contacted a small weaving workshop whose owners were willing to explain their work. One weaver demonstrated how the same thread could produce fabrics with different qualities depending on the arrangement of the threads. Another explained that a customer sometimes requested a sample before placing a larger order, allowing the workshop to adjust the fabric's appearance or feel. The museum recorded these demonstrations, but it deliberately avoided presenting the workshop's methods as representative of every producer. Silk textiles from other places or periods might have been made using different equipment, techniques and expectations.\n\n[3] The historical materials in the collection created a further challenge. Several fabrics had been sold and resold before reaching their present owners, so their exact origins were uncertain. A label naming a particular town might refer to the place where a previous owner purchased the fabric rather than the place where it was woven. The researchers compared surviving records with physical features of the textiles, but they did not always obtain a definite answer. The museum decided that labels should distinguish between documented information and interpretations that remained open to question. A gap in the available evidence was not treated as permission to invent a complete story.\n\n[4] The organisers also considered the environmental conditions in which the fabrics would be displayed. The textiles could not simply be placed beside the museum's brightest windows, even though natural light might make their colours appear attractive. The conservation team recommended controlled lighting and a schedule for rotating some of the more vulnerable pieces. To help visitors examine details that would otherwise be difficult to see, the museum prepared enlarged photographs. These images were presented as supplementary material, rather than substitutes for the original objects. The display therefore had to balance educational access with the need to preserve the collection.\n\n[5] When the exhibition opened, many visitors spent longer comparing production demonstrations and documentary material than the organisers had originally expected. Some asked whether a particular pattern indicated where a fabric had been made; others were surprised by the uncertainty described on the labels. Museum staff welcomed these questions. The aim was not to reduce every textile to a single description or to make the history appear more certain than the evidence allowed. Instead, the exhibition invited visitors to consider silk as something shaped by skilled labour, commercial decisions, changing techniques and journeys between owners. The fabrics remained visually attractive, but they also became starting points for deeper questions about their production and history.",
+      "questions": [
+        {
+          "id": "R-L14-08-Q01",
+          "qtype": "detail",
+          "q": "What did the researcher propose changing about the exhibition?",
+          "options": [
+            "Let visitors purchase the exhibited textiles.",
+            "Display only fabrics of a single colour.",
+            "Remove all privately owned objects.",
+            "Show how the finished fabrics had been produced."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q02",
+          "qtype": "inference",
+          "q": "Why did the museum avoid treating one workshop's methods as universal?",
+          "options": [
+            "Recorded demonstrations could not show any thread arrangements.",
+            "Every collector had purchased fabric from the same place.",
+            "Techniques could differ between producers and periods.",
+            "The workshop had refused to explain its methods."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q03",
+          "qtype": "detail",
+          "q": "What was one reason a customer might request a sample?",
+          "options": [
+            "To establish the exact age of a historical fabric.",
+            "To choose a new museum exhibition room.",
+            "To replace the workshop's existing equipment.",
+            "To allow adjustments before confirming a larger order."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q04",
+          "qtype": "vocab",
+          "q": "In paragraph 3, \"origins\" most nearly means:",
+          "options": [
+            "current prices at auction.",
+            "methods of public display.",
+            "colours and visual patterns.",
+            "places or circumstances of production."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q05",
+          "qtype": "inference",
+          "q": "Why might a label naming a town be misleading?",
+          "options": [
+            "The owner might have changed the textile's colour.",
+            "The town could be where a fabric was bought rather than made.",
+            "The town might contain the museum's brightest windows.",
+            "Every town used the same weaving equipment."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q06",
+          "qtype": "detail",
+          "q": "How did the museum handle uncertain historical information?",
+          "options": [
+            "Report the strongest available interpretation without stating its uncertainty.",
+            "Distinguish documented facts from uncertain interpretations.",
+            "Avoid every mention of earlier owners.",
+            "Display only textiles with completely known origins."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q07",
+          "qtype": "reference",
+          "q": "What does \"These images\" in paragraph 4 refer to?",
+          "options": [
+            "Recordings of the weaving demonstrations.",
+            "Enlarged photographs of the fabrics.",
+            "Pictures of the workshop owners.",
+            "The maps of previous owners' towns."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q08",
+          "qtype": "vocab",
+          "q": "In paragraph 4, \"supplementary\" means:",
+          "options": [
+            "providing extra supporting information.",
+            "unnecessary under all circumstances.",
+            "replacing something completely.",
+            "impossible to understand."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q09",
+          "qtype": "inference",
+          "q": "What does the display strategy in paragraph 4 show?",
+          "options": [
+            "Natural light is always the best condition for textiles.",
+            "Museums must balance showing objects with protecting them.",
+            "Educational access should be denied for every delicate object.",
+            "Photographs make original objects unnecessary."
+          ]
+        },
+        {
+          "id": "R-L14-08-Q10",
+          "qtype": "main",
+          "q": "What is the main message?",
+          "options": [
+            "Silk production has remained unchanged everywhere.",
+            "Museum labels should provide a definite origin for every object.",
+            "A textile exhibition can reveal complex stories beyond a fabric's appearance.",
+            "Museum visitors are interested only in fabric colours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-01",
+      "family_id": "L1-L14-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Favourite song radio request",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-01-Q01",
+          "qtype": "detail",
+          "q": "Which version will the station play?",
+          "options": [
+            "A version performed by another band.",
+            "The original album version.",
+            "A newly released studio version.",
+            "The live recording."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-02",
+      "family_id": "L1-L14-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Practical skills workshop",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-02-Q01",
+          "qtype": "detail",
+          "q": "What will students practise today?",
+          "options": [
+            "Finding part-time employment.",
+            "Planning a weekly budget.",
+            "Preparing for an interview.",
+            "Writing an application letter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-03",
+      "family_id": "L1-L14-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Egyptian artefact exhibition",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-03-Q01",
+          "qtype": "detail",
+          "q": "What must visitors keep to enter later?",
+          "options": [
+            "A reservation email.",
+            "A photograph of the exhibition.",
+            "A gallery map.",
+            "Their ticket receipt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-04",
+      "family_id": "L1-L14-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Museum models of Qin period",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-04-Q01",
+          "qtype": "detail",
+          "q": "How can visitors identify modern models?",
+          "options": [
+            "Check the entrance tickets.",
+            "Ask about objects on loan.",
+            "Look for white signs.",
+            "Look for small blue signs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-05",
+      "family_id": "L1-L14-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Regional student exchange",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-05-Q01",
+          "qtype": "detail",
+          "q": "When is the application deadline?",
+          "options": [
+            "15 May.",
+            "15 June.",
+            "1 June.",
+            "23 May."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-06",
+      "family_id": "L1-L14-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Planning a wedding budget",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-06-Q01",
+          "qtype": "detail",
+          "q": "How should a couple register?",
+          "options": [
+            "Include both names on one form.",
+            "Pay before filling in a form.",
+            "Send a list of decorations first.",
+            "Submit a separate form for each person."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-07",
+      "family_id": "L1-L14-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Family support appointment",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-07-Q01",
+          "qtype": "detail",
+          "q": "Which activity can people attend without booking?",
+          "options": [
+            "An individual meeting with the receptionist.",
+            "A private evening appointment.",
+            "The Thursday information session.",
+            "A weekend counselling appointment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L14-08",
+      "family_id": "L1-L14-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Recording a song",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L14-08-Q01",
+          "qtype": "detail",
+          "q": "What must the speaker bring to the studio?",
+          "options": [
+            "A printed recording schedule.",
+            "A microphone.",
+            "A digital instrumental track.",
+            "A music CD."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L14-01",
+      "family_id": "L2-L14-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Deciding when to marry",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L14-01-Q01",
+          "qtype": "detail",
+          "q": "What type of celebration would the couple prefer?",
+          "options": [
+            "A ceremony organised entirely by parents.",
+            "A large wedding abroad.",
+            "A celebration at the college.",
+            "A small wedding."
+          ]
+        },
+        {
+          "id": "L2-L14-01-Q02",
+          "qtype": "detail",
+          "q": "What is their main concern?",
+          "options": [
+            "Finishing a wedding invitation list.",
+            "Paying for a large wedding meal.",
+            "Choosing a course to study together.",
+            "Finding affordable housing after graduation."
+          ]
+        },
+        {
+          "id": "L2-L14-01-Q03",
+          "qtype": "inference",
+          "q": "Why has the couple not chosen a place to live?",
+          "options": [
+            "Neither wants to rent accommodation.",
+            "The college prohibits students from moving.",
+            "Their future workplaces are uncertain.",
+            "Their parents have chosen an expensive house."
+          ]
+        },
+        {
+          "id": "L2-L14-01-Q04",
+          "qtype": "detail",
+          "q": "What have they decided about booking a wedding venue?",
+          "options": [
+            "Book the venue before graduation.",
+            "Wait until their work plans are clearer.",
+            "Ask their parents to choose a date now.",
+            "Choose a venue near the college immediately."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L14-02",
+      "family_id": "L2-L14-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Access to confidential family support",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L14-02-Q01",
+          "qtype": "detail",
+          "q": "What weakness did visitors identify in the leaflet?",
+          "options": [
+            "It was difficult to find out how to begin seeking support.",
+            "It did not list any available programmes.",
+            "It contained the personal details of staff members.",
+            "It was available only in translated versions."
+          ]
+        },
+        {
+          "id": "L2-L14-02-Q02",
+          "qtype": "inference",
+          "q": "Why should the leaflet avoid promising that one professional can handle every case?",
+          "options": [
+            "Some situations require referral to specialists.",
+            "Staff members plan to stop providing appointments.",
+            "All services are delivered in group sessions.",
+            "The centre wants to reduce the number of visitors."
+          ]
+        },
+        {
+          "id": "L2-L14-02-Q03",
+          "qtype": "detail",
+          "q": "What does the woman suggest about contacting visitors?",
+          "options": [
+            "Always leave a message on their shared telephone.",
+            "Send the leaflet to every family member.",
+            "Contact visitors only on Thursday mornings.",
+            "Ask which method and time are appropriate for them."
+          ]
+        },
+        {
+          "id": "L2-L14-02-Q04",
+          "qtype": "inference",
+          "q": "Why does the man want the support team to review the material?",
+          "options": [
+            "To remove all descriptions of private appointments.",
+            "To estimate the printing costs of every leaflet.",
+            "To make sure the information matches the actual service.",
+            "To decide which languages visitors must speak."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L14-03",
+      "family_id": "L2-L14-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Learning practical school skills",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L14-03-Q01",
+          "qtype": "detail",
+          "q": "What does the man want to add to the sessions?",
+          "options": [
+            "Homework consisting of lecture notes.",
+            "Activities requiring students to make decisions.",
+            "A competition based on attendance.",
+            "Longer presentations by each department."
+          ]
+        },
+        {
+          "id": "L2-L14-03-Q02",
+          "qtype": "detail",
+          "q": "What will teams use in the money management activity?",
+          "options": [
+            "Receipts from school purchases.",
+            "Fictional monthly budgets.",
+            "Application forms for jobs.",
+            "Their families' actual bank records."
+          ]
+        },
+        {
+          "id": "L2-L14-03-Q03",
+          "qtype": "inference",
+          "q": "Why are sample forms preferred?",
+          "options": [
+            "They require pupils to contact official offices.",
+            "They make the activity more expensive.",
+            "They avoid collecting students' personal information.",
+            "They ensure all students have identical study habits."
+          ]
+        },
+        {
+          "id": "L2-L14-03-Q04",
+          "qtype": "detail",
+          "q": "How does the woman want to assess the week?",
+          "options": [
+            "Give a similar practical task a month later.",
+            "Use only a questionnaire immediately afterwards.",
+            "Ask parents how many activities students attended.",
+            "Compare each student's original identity papers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L14-01",
+      "family_id": "L3-L14-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Interpreting ancient Egyptian collections",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L14-01-Q01",
+          "qtype": "detail",
+          "q": "What can detailed excavation records help researchers understand?",
+          "options": [
+            "The number of visitors who examined an object.",
+            "The setting in which an object was discovered.",
+            "The price at which all objects were later sold.",
+            "The current condition of every museum gallery."
+          ]
+        },
+        {
+          "id": "L3-L14-01-Q02",
+          "qtype": "detail",
+          "q": "What was included in the less detailed fictional record?",
+          "options": [
+            "A drawing of the surrounding excavation area.",
+            "A complete account of the container's function.",
+            "The container's dimensions and collection entry date.",
+            "Descriptions of objects found beside the container."
+          ]
+        },
+        {
+          "id": "L3-L14-01-Q03",
+          "qtype": "inference",
+          "q": "What mistake did several student groups make initially?",
+          "options": [
+            "They refused to examine the second record.",
+            "They confused the dates of two actual excavations.",
+            "They expressed similar confidence despite unequal evidence.",
+            "They discarded every description of an object."
+          ]
+        },
+        {
+          "id": "L3-L14-01-Q04",
+          "qtype": "detail",
+          "q": "What did the team ask students to do?",
+          "options": [
+            "Copy the more detailed record into the second one.",
+            "Revise the description without inventing missing information.",
+            "Choose a single possible use for every container.",
+            "Replace the objects with their own drawings."
+          ]
+        },
+        {
+          "id": "L3-L14-01-Q05",
+          "qtype": "main",
+          "q": "What is the main lesson of the talk?",
+          "options": [
+            "Every museum label must state a definite function.",
+            "Collections acquired through purchases have no educational value.",
+            "Appearance is the only reliable clue to an object's history.",
+            "Historical interpretation should reflect the evidence that survives."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L14-02",
+      "family_id": "L3-L14-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Explaining Qin-period figures through replicas",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L14-02-Q01",
+          "qtype": "inference",
+          "q": "Why might the museum produce different replicas of a figure?",
+          "options": [
+            "Visitors must be prevented from seeing any photographs.",
+            "Replicas always need to weigh exactly the same.",
+            "Different learning aims may require different model features.",
+            "All original objects have the same appearance."
+          ]
+        },
+        {
+          "id": "L3-L14-02-Q02",
+          "qtype": "detail",
+          "q": "What was special about the material of the first replica?",
+          "options": [
+            "It was suitable for frequent handling.",
+            "It had been taken from an original object.",
+            "It reproduced every original surface feature.",
+            "It was selected solely to match the original weight."
+          ]
+        },
+        {
+          "id": "L3-L14-02-Q03",
+          "qtype": "detail",
+          "q": "What did some participants incorrectly assume?",
+          "options": [
+            "A heavier replica must be more historically accurate.",
+            "The photographs showed only modern objects.",
+            "The first model had no educational purpose.",
+            "The cards were written before the trial workshop."
+          ]
+        },
+        {
+          "id": "L3-L14-02-Q04",
+          "qtype": "detail",
+          "q": "What did the new information cards explain?",
+          "options": [
+            "The purchase price of the original objects.",
+            "The date on which each participant visited.",
+            "Features represented and features modified in each replica.",
+            "How to design a museum entrance."
+          ]
+        },
+        {
+          "id": "L3-L14-02-Q05",
+          "qtype": "main",
+          "q": "What is the main point of the talk?",
+          "options": [
+            "Museums should replace all originals with replicas.",
+            "The most accurate replicas are always the heaviest.",
+            "Handling sessions are unsuitable for historical education.",
+            "The usefulness of a replica depends on its design and learning purpose."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L14-03",
+      "family_id": "L3-L14-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Cooperation among Southeast Asian student groups",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L14-03-Q01",
+          "qtype": "detail",
+          "q": "What shared issue did the project investigate?",
+          "options": [
+            "Choosing a single language for all countries.",
+            "Making campus information easier for visiting students.",
+            "Organising identical transport services at each campus.",
+            "Ranking universities according to examination results."
+          ]
+        },
+        {
+          "id": "L3-L14-03-Q02",
+          "qtype": "inference",
+          "q": "Why did one identical information sheet prove impractical?",
+          "options": [
+            "Universities had different procedures for accessing services.",
+            "The organisers refused to allow local information.",
+            "Students were unable to attend online meetings.",
+            "Every institution used the same registration process."
+          ]
+        },
+        {
+          "id": "L3-L14-03-Q03",
+          "qtype": "detail",
+          "q": "What solution did the teams agree on?",
+          "options": [
+            "Publish a separate document with no shared categories.",
+            "Use a common structure containing locally relevant information.",
+            "Remove information about transport and registration.",
+            "Ask only one university to write all instructions."
+          ]
+        },
+        {
+          "id": "L3-L14-03-Q04",
+          "qtype": "detail",
+          "q": "How did the teams test whether instructions were understandable?",
+          "options": [
+            "Ask visiting students what they expected to happen.",
+            "Ask readers to memorise the entire information sheet.",
+            "Remove all unfamiliar expressions without testing them.",
+            "Count the number of words in every instruction."
+          ]
+        },
+        {
+          "id": "L3-L14-03-Q05",
+          "qtype": "main",
+          "q": "What lesson does the speaker emphasise?",
+          "options": [
+            "Cooperation requires all institutions to use identical procedures.",
+            "Local information should never be adapted from another institution.",
+            "Regional projects are most effective as competitions.",
+            "Shared principles can coexist with differences in local practice."
+          ]
+        }
+      ]
+    }
+  ]
+}

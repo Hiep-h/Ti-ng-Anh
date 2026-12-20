@@ -18,6 +18,7 @@ EXPECTED = {('reading',None):4,('listening',1):8,('listening',2):3,('listening',
 PROFILES = {10: EXPECTED, 11: {**EXPECTED, ('reading',None):6, ('speaking',1):4, ('speaking',2):4, ('speaking',3):4, ('writing',1):4, ('writing',2):4}}
 PROFILES[12] = {**EXPECTED, ('speaking',1):3, ('speaking',2):3, ('speaking',3):3, ('writing',1):3, ('writing',2):3}
 PROFILES[13] = PROFILES[12].copy()
+PROFILES[14] = {("reading",None):8,("listening",1):8,("listening",2):3,("listening",3):3}
 Q_COUNTS = {('reading',None):10,('listening',1):1,('listening',2):4,('listening',3):5}
 FORBIDDEN = {'answer','script','translation_vi','evidence','evidence_quote','explain_vi','why_vi','guide','private_payload','transcript','model_answers'}
 ROOT=Path(__file__).resolve().parents[1]
@@ -40,7 +41,7 @@ def validate(bank, private=False):
     units=bank.get('units')
     need(isinstance(units,list),'units must be list')
     need(bool(units) and isinstance(units[0],dict),'bank must contain units')
-    match=re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L(10|11|12|13)-\d{2}',str(units[0].get('id')))
+    match=re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L(10|11|12|13|14)-\d{2}',str(units[0].get('id')))
     need(match is not None,'unknown lot')
     lot=int(match.group(1));expected=PROFILES[lot]
     counts=Counter();qids=set();ids=set();families=set();prompts=set();answers={}
@@ -104,8 +105,18 @@ def validate(bank, private=False):
     if lot in (12,13):
         reading_words=sum(len(re.findall(r"\b[\w]+(?:['’-][\w]+)*\b",re.sub(r"\[\d+\]","",u['text']))) for u in units if u['skill']=='reading')
         need(1900<=reading_words<=2050, f'lot{lot} reading word total {reading_words}')
+    if lot==14:
+        for start in (1,5):
+            group=[u for u in units if u['skill']=='reading' and start<=int(u['id'].rsplit('-',1)[1])<start+4]
+            need(len(group)==4, 'lot14 reading group IDs')
+            words=sum(len(re.findall(r"\b[\w]+(?:['’-][\w]+)*\b",re.sub(r"\[\d+\]","",u['text']))) for u in group)
+            need(1900<=words<=2050, f'lot14 reading group {start}: {words} words')
     need(counts==expected,f'coverage mismatch {counts}')
     if private:
+        if lot==14:
+            for start in (1,5):
+                a=Counter(q['answer'] for u in units if u['skill']=='reading' and start<=int(u['id'].rsplit('-',1)[1])<start+4 for q in u['questions'])
+                need(a==Counter({0:10,1:10,2:10,3:10}),f'lot14 reading group {start}: unbalanced answers')
         for k,a in answers.items():
             need(set(a)==set(range(4)) and max(a.values())-min(a.values())<=1,f'{k}: unbalanced answer positions')
     else:recursively_safe(bank)

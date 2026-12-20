@@ -1,6 +1,6 @@
 # Piper TTS offline — quy trình chủ repo/Anti
 
-Không gọi dịch vụ TTS online; không phát hành libflite. Công cụ tools/render_vstep_piper.py chỉ nhận JSON private từ ngoài repo, không kết nối DB, không xuất vào repo. Lô gốc/10/11/12/13 có 70 unit Listening cần xử lý nếu DB vẫn đúng version/transcript. Chỉ chạy với bản source đã đối chiếu với DB.
+Không gọi dịch vụ TTS online; không phát hành libflite. Công cụ tools/render_vstep_piper.py chỉ nhận JSON private từ ngoài repo, không kết nối DB, không xuất vào repo. Lô gốc/10/11/12/13/14 có 84 unit Listening cần xử lý nếu DB vẫn đúng version/transcript. Chỉ chạy với bản source đã đối chiếu với DB.
 
 ## Chuẩn bị một lần trên Ubuntu CPU
 - Cài FFmpeg và Piper vào virtual environment riêng. Cần internet/tệp cài đặt từ nguồn tin cậy **một lần**, không cần internet khi suy luận.
@@ -14,11 +14,11 @@ Giải nén các ZIP vào thư mục private ngoài repo (legacy là units.json 
 ```sh
 python tools/render_vstep_piper.py \
   ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
-  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json --plan
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json ~/private-vstep/lot14/units.json --plan
 
 python tools/render_vstep_piper.py \
   ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
-  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json \
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json ~/private-vstep/lot14/units.json \
   --female-model ~/voices/female/en_US-ljspeech-medium.onnx \
   --female-card ~/voices/female/MODEL_CARD \
   --male-model ~/voices/male/en_US-joe-medium.onnx \
@@ -34,3 +34,5 @@ Lệnh mẫu chỉ là hướng dẫn; flag licenses-reviewed chỉ dùng khi ch
 3. Với câu trả lời chung, không dùng preview cũ libflite. Lô 12 chỉ bàn giao transcript và công cụ; chưa có MP3 neural mới, thiếu Piper/ONNX/model trong môi trường Đốm. Đã kiểm --plan 56 unit và test render pipeline bằng fixture tổng hợp không lời; không phải kiểm âm giọng Piper.
 
 **Lô 13:** mở rộng ID parser tới L13, kiểm kế hoạch 70 unit với 14 transcript mới (không có file audio mới); mọi audio vẫn missing/null tới khi Anti nghe duyệt.
+
+**Lô 14:** parser nhận ID L14, plan 84 unit gồm 14 transcript mới; chưa có neural MP3, vẫn missing/null. Kiểm thử plumbing bỏ qua có ghi lý do nếu ffmpeg hoặc ffprobe chưa cài (không coi skip là kiểm encode thành công).

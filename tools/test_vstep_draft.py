@@ -28,7 +28,9 @@ class DraftTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate(bad)
         lot13=json.loads((ROOT/'content-src/vstep/lo13.public.json').read_text())
         self.assertEqual(validate(lot13),{'units':33,'questions':75,'by_skill':{'reading':4,'listening':14,'speaking':9,'writing':6}})
-        combined=self.pub['units']+new['units']+lot12['units']+lot13['units']
+        lot14=json.loads((ROOT/'content-src/vstep/lo14.public.json').read_text())
+        self.assertEqual(validate(lot14),{'units':22,'questions':115,'by_skill':{'reading':8,'listening':14}})
+        combined=self.pub['units']+new['units']+lot12['units']+lot13['units']+lot14['units']
         for field in ('id','family_id'):
             self.assertEqual(len({u[field] for u in combined}),len(combined))
         for field in ('text','prompt'):
@@ -65,6 +67,40 @@ class DraftTests(unittest.TestCase):
                         self.assertTrue(source['source_url'].startswith('https://'))
                         self.assertTrue(source['source_locator'])
         recursively_safe(refs)
+
+    def test_lot14_references_and_groups(self):
+        bank=json.loads((ROOT/'content-src/vstep/lo14.public.json').read_text())
+        refs=json.loads((ROOT/'content-src/vstep/lo14.references.json').read_text())
+        old=json.loads((ROOT/'content-src/vstep/lo13.references.json').read_text())
+        used={r['topic_id'] for u in old['units'] for r in u['references']}
+        by_id={u['id']:u for u in bank['units']}
+        self.assertEqual(refs['lot'],14)
+        self.assertEqual(len(refs['units']),len(by_id))
+        self.assertEqual({r['unit_id'] for r in refs['units']},set(by_id))
+        topic_ids=set()
+        for row in refs['units']:
+            self.assertEqual(len(row['references']),1)
+            ref=row['references'][0]
+            self.assertEqual(ref['skill'],by_id[row['unit_id']]['skill'])
+            self.assertNotIn(ref['topic_id'],used)
+            topic_ids.add(ref['topic_id'])
+            self.assertTrue(row['adaptation'])
+            self.assertTrue(ref['summary_vi'])
+            self.assertTrue(ref['occurrences'])
+            for o in ref['occurrences']:
+                self.assertFalse(o['original_verified'])
+                self.assertTrue(o['occurrence_id'])
+                self.assertTrue(o['sources'])
+                for src in o['sources']:
+                    self.assertTrue(src['source_url'].startswith('https://'))
+                    self.assertTrue(src['source_locator'])
+        self.assertEqual(len(topic_ids),15)
+        recursively_safe(refs)
+        bad=copy.deepcopy(bank)
+        for u in bad['units']:
+            if u['skill']=='reading' and int(u['id'].rsplit('-',1)[1])<=4:
+                u['text']="[1] "+("word "*320)
+        with self.assertRaises(ValueError):validate(bad)
 
     def test_reject_answer_and_transcript(self):
         bad=copy.deepcopy(self.pub)

@@ -2,6 +2,7 @@
 import json
 import math
 import struct
+import shutil
 import tempfile
 import unittest
 import wave
@@ -24,6 +25,7 @@ class PiperTests(unittest.TestCase):
             with self.assertRaises(ValueError):load_units([p])
             unit['audio_status']='ready';p.write_text(json.dumps(dict(units=[unit])))
             with self.assertRaises(ValueError):load_units([p])
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg/ffprobe not installed")
     def test_mp3_plumbing(self):
         # Synthetic tone is a fixture only. No fixture is ever handed to learners.
         with tempfile.TemporaryDirectory() as d:
