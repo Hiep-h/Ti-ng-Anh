@@ -74,6 +74,24 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   3. Gộp **`work/content-dom` @ `05ce7f2` (lô 10–12)** (thống nhất `card_deck` như đã chốt + mở rộng `lvs` ở `renderPreDecks()` cho `C1/C2`), rebuild `content/`.
   4. Chạy lại `tests/e2e/run_qa.py` bản mở rộng (48 ca từ `work/frontend-sprint2` @ `ecefa1a`, kỳ vọng **48/48 PASS** sau khi sửa `busy_grading`) rồi bàn giao chốt base cho Frontend làm `A03–A06`. Sau đó mới làm **`C05`** (Rubric v2).
 
+### 20/12/2026 – 13:55 · Đưa lên production (Hiệp đã duyệt): migration 005 + ngân hàng đề lô 10–14 + dàn ý/bài mẫu + gộp main
+
+**Đã làm theo thứ tự** (SQL Editor Supabase, project `cuhuatjgrskpafdebgpb`):
+- **Kiểm trước:** 43 unit (đều draft), 0 ID lô mới, đã có 004, chưa có `vle_unit_support`, 0 lượt làm bài.
+- **(1) Migration 005:** "Success". Kiểm lại: `vle_unit_support` bật RLS; anon/authenticated không select được; anon không gọi được `vle_attempt_review`, authenticated gọi được; hàm đã có phần `support`.
+- **(2) Seed lô 10, 11, 12, 13, 14:** từng lô "Success". Đếm lại giữa chừng (sau lô 11 = 111) và sau cùng: **199 unit / 199 phần riêng / 199 family**; theo lô L10 28, L11 40, L12 33, L13 33, L14 22; theo kỹ năng Nghe 84, Đọc 30, Nói 51, Viết 34; **tất cả `draft`**.
+- **(3) Seed hỗ trợ `support_lot10_13.sql`:** 60 dàn ý/checklist, 7 bài mẫu, 0 hàng gắn nhầm vào đề Đọc/Nghe.
+- **Kiểm sau cùng:**
+  - 0 đề Nghe mới có `audio_status` khác `missing`;
+  - 0 đề mới có trường đáp án/script trong `public_payload`;
+  - 0 bảng `vle_*` thiếu RLS; authenticated không đọc được `vle_unit_private`; 0 lượt làm bài.
+- **(4) Gộp `work/backend-claude` vào main**, cập nhật `BUILD`. Gồm: C06, migration 005 + khung "Tự soát bài", học liệu lô 10–14 (`card_deck`, lọc C1/C2), projection/references VSTEP và công cụ Piper của Đốm.
+- File seed riêng chỉ nằm ngoài repo (`git ls-files`: 0 file riêng).
+- Trình soạn SQL của Supabase tự lưu câu đang mở. Câu cuối để lại trong đó là câu đếm, không phải seed.
+
+**Người học chưa thấy đề mới:** đề vẫn là nháp. Muốn mở thì Hiệp duyệt từng đề trong màn "Duyệt đề" (reviewed → pilot → published). Đề Nghe không lên pilot được cho tới khi có audio (Piper, Antigravity nghe duyệt).
+**Chưa kiểm:** làm bài thật trên production bằng tài khoản thật (chưa có đề nào published trong lô mới).
+
 ### 20/12/2026 – 13:25 · Ngân hàng đề VSTEP lô 10 (staging) → đủ lô 10–14 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
 
 - Gói `VSTEP-Lot10-private-handoff.zip` (ngoài repo): SHA256 36/36 OK; `test_vstep_draft.py` OK; `units.public.json` giống từng byte `content-src/vstep/lo10.public.json`.
