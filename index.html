@@ -466,6 +466,9 @@ select,input,textarea{border-radius:8px}
 .h4{position:relative;isolation:isolate;min-height:clamp(300px,46vh,440px);display:flex;align-items:flex-end;background:var(--sage);overflow:hidden}
 .h4-scene{position:absolute;inset:0;z-index:-1}
 .h4-scene svg,.h4-scene img{width:100%;height:100%;display:block;object-fit:cover}
+.h4-credit{position:absolute;right:10px;top:8px;margin:0;font-size:11px;color:#fff;background:rgba(0,0,0,.38);padding:2px 8px;border-radius:6px;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.h4-credit a{color:#fff}
+.h4-credit[hidden]{display:none}
 .h4-in{width:100%;max-width:1120px;margin:0 auto;padding:24px}
 .h4-card{background:color-mix(in srgb,var(--sheet) 94%,transparent);border-radius:16px;padding:22px 24px;max-width:560px;box-shadow:0 10px 30px -18px rgba(23,43,58,.45)}
 .h4-lab{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--forest)}
@@ -585,6 +588,7 @@ select,input,textarea{border-radius:8px}
 <div class="view on" id="v-home">
   <section class="h4" id="h4" aria-labelledby="h4-title">
     <div class="h4-scene" id="h4-scene" aria-hidden="true"></div>
+    <p class="h4-credit" id="h4-credit" hidden></p>
     <div class="h4-in">
       <div class="h4-card">
         <p class="h4-lab">Bài học hôm nay · <span id="h4-date"></span></p>
@@ -2268,7 +2272,12 @@ function landscapeGroups(){return[
   {id:'community',re:/family|friend|community|home|hous|society|gia đình|bạn bè|cộng đồng|nhà ở|xã hội/i,alt:'Khu dân cư',c:['#ebe9e2','#cbc7b6','#9b9b83','#636a52'],k:'hills'},
 ];}
 const LS_DEFAULT={id:'default',alt:'Đồi xanh',c:['#e5eee6','#b5ccb9','#7fa58a','#285b46'],k:'hills'};
-function landscapeFor(topic){const t=String(topic||'');return landscapeGroups().find(g=>g.re.test(t))||LS_DEFAULT;}
+/* Ảnh đã duyệt cho từng nhóm (tools/build_landscapes.py sinh các dòng này): file WebP local 960w/1600w, điểm lấy nét, nguồn + giấy phép.
+   Nhóm chưa có ảnh thì dùng cảnh vẽ SVG. */
+const LS_IMG={};
+function landscapeFor(topic){const t=String(topic||'');const g=landscapeGroups().find(g=>g.re.test(t))||LS_DEFAULT;return Object.assign({},g,LS_IMG[g.id]||{});}
+function sceneIMG(g){const b='assets/landscapes/'+g.id+(g.v?'-'+g.v:'');
+  return `<img src="${b}-1600.webp" srcset="${b}-960.webp 960w, ${b}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" decoding="async" fetchpriority="high" style="object-position:${esc(g.focal||'50% 60%')}">`;}
 function sceneSVG(g){const [sky,far,mid,near]=g.c;
   const ground={lake:`<path d="M0 250 C200 228 380 236 560 244 S900 232 1200 246 V400 H0Z" fill="${near}"/><path d="M0 300 C300 290 600 296 1200 288 V400 H0Z" fill="${sky}" opacity=".55"/>`,
     sea:`<path d="M0 268 H1200 V400 H0Z" fill="${mid}" opacity=".7"/><path d="M0 300 C240 292 520 306 760 298 S1080 290 1200 298 V400 H0Z" fill="${near}"/>`,
@@ -2298,7 +2307,8 @@ function renderHomeV4(){
   if(!$('#h4')||!state.profiles)return;
   const {d,rows,topic,min,plan}=homeToday(),done=rows.filter(r=>r.done).length,dt=new Date();
   $('#h4-date').textContent=`${['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][dt.getDay()]}, ${dt.getDate()}/${dt.getMonth()+1}`;
-  const g=landscapeFor(topic);const sc=$('#h4-scene');if(sc.dataset.g!==g.id){sc.dataset.g=g.id;sc.innerHTML=g.img?`<img src="${esc(g.img)}" alt="" width="1600" height="900" fetchpriority="high" style="object-position:${esc(g.focal||'50% 60%')}">`:sceneSVG(g);}
+  const g=landscapeFor(topic);const sc=$('#h4-scene');if(sc.dataset.g!==g.id){sc.dataset.g=g.id;sc.innerHTML=g.img?sceneIMG(g):sceneSVG(g);
+    const cr=$('#h4-credit');if(cr){cr.hidden=!g.img;cr.innerHTML=g.img?`Ảnh: <a href="${esc(g.src||'#')}" target="_blank" rel="noopener">${esc(g.author||'')}</a> · ${esc(g.lic||'')}`:'';}}
   $('#h4').dataset.scene=g.id;
   $('#h4-title').textContent=topic?topic.charAt(0).toUpperCase()+topic.slice(1):`Học ${dl().level} mỗi ngày`;
   $('#h4-meta').textContent=[plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:`Trình độ ${dl().level}`,min?`khoảng ${min} phút`:'khoảng 30–45 phút',`${rows.length} phần`].join(' · ');
