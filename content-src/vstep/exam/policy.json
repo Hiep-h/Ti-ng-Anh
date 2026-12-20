@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "draft_review_required",
+  "mode": "timed_practice_not_official",
+  "full_form": {"reading":{"passages":4,"questions":40,"minutes":60},"listening":{"part_units":[8,3,3],"part_questions":[8,12,15],"minutes_target":40},"speaking":{"parts":3,"minutes":12},"writing":{"tasks":2,"minutes":60}},
+  "quick": {"reading_passages":1,"reading_questions":10,"listening_part1_units":4,"questions":14,"minutes_estimate":15},
+  "readiness": {"recent_days":30,"disjoint_full_forms":2,"practice_only":true,"not_cefr":true,"pass_prediction":null},
+  "ai": {"default":false,"allowed_only":["writing_grade","speaking_grade"],"explicit_request_each_attempt":true},
+  "api_calls": 0
+}

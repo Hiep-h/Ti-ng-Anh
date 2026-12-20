@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "lot": 18,
+  "status": "draft",
+  "method": "Topic-only adaptation from archived candidate recall; original wording, questions and answers; CEFR estimated.",
+  "reference_banks": [
+    "VSTEP_Reading_Listening_Reference_2023-2026.json"
+  ],
+  "units": [
+    {
+      "unit_id": "R-L18-01",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-e0a8cd88d80a",
+          "skill": "reading",
+          "summary_vi": "Du lịch tại Anh",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-c44122921e37",
+              "reported_date": "2024-03-24",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Đề 24/3 CTU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-02",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-6d65dd391d83",
+          "skill": "reading",
+          "summary_vi": "Kết nối lại với bạn cũ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-df0a52121f77",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 10/10, hai review",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-03",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-f774ec8b9b94",
+          "skill": "reading",
+          "summary_vi": "Công nghệ giáo dục",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-e7a4e0bd7861",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-04",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-0b2011cc8319",
+          "skill": "reading",
+          "summary_vi": "Vật liệu thân thiện với môi trường",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-0d97448fbdce",
+              "reported_date": "2026-04-17",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-05",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-c9fd7ad29841",
+          "skill": "reading",
+          "summary_vi": "Du lịch tại Ipoh, Malaysia",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-d5246f130aaf",
+              "reported_date": "2025-03-16",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CT25",
+                  "source_url": "https://www.studocu.vn/vn/document/truong-dai-hoc-can-tho/anh-van-can-ban/de-thi-b1-ctu-2025-tong-hop-de-thi-vstep-va-kinh-nghiem/136209606",
+                  "source_locator": "CTU chiều 16/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-06",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-ef5e4baff8c5",
+          "skill": "reading",
+          "summary_vi": "Giới thiệu và đánh giá nhà hàng",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-58b4496af88b",
+              "reported_date": "2024-03-24",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Đề 24/3 CTU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-07",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-ff553a1cbfaf",
+          "skill": "reading",
+          "summary_vi": "Sự mở rộng đáy đại dương",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-02deaff5daa9",
+              "reported_date": "2025-04-19",
+              "year": 2025,
+              "institution": "Đại học Sư phạm TP.HCM",
+              "reported_part": 4,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R25",
+                  "source_url": "https://www.scribd.com/document/991811373/Review-%C4%91%E1%BB%81-Vstep-2025",
+                  "source_locator": "HCMUE chiều 19/4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-08",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-cbc1d50b2dcd",
+          "skill": "reading",
+          "summary_vi": "Lịch sử trà ở Nhật",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-f7a63504a8a0",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 10/10, hai review",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-09",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-d675693221b7",
+          "skill": "reading",
+          "summary_vi": "Tham quan trường quay",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-82d235cf9f43",
+              "reported_date": "2026-08-01",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-10",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-b43046bbb180",
+          "skill": "reading",
+          "summary_vi": "Chọn địa điểm tổ chức tiệc",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-2bfaf109a6ab",
+              "reported_date": "2026-11-28",
+              "year": 2026,
+              "institution": "Đại học Sài Gòn",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "TA28",
+                  "source_url": "https://anhnguthienan.edu.vn/review-de-thi-vstep-sgu-28-11-2026-goi-y-cach-giai/",
+                  "source_locator": "SGU 28/11",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-11",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-9bd17b50996e",
+          "skill": "reading",
+          "summary_vi": "Thương mại cảng và kinh tế Đông Tây",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-f7a460c9b405",
+              "reported_date": "2026-10-11",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 11/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-12",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-31efc8d397fd",
+          "skill": "reading",
+          "summary_vi": "Báo hoa mai",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-0e1b7a051ba3",
+              "reported_date": "2026-09-11",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-13",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-1eeee8206279",
+          "skill": "reading",
+          "summary_vi": "Góc nhìn người nước ngoài về giao thông Việt Nam",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-b5a1803a1d9a",
+              "reported_date": "2026-08-01",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-14",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-43f958e3814d",
+          "skill": "reading",
+          "summary_vi": "Học phí tại TP.HCM",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-7eba3ad7324b",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-15",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-7e19b6b4aa71",
+          "skill": "reading",
+          "summary_vi": "Sự kiện ô nhiễm trong quá khứ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-0d173ebc2164",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 10/10, hai review",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-16",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-a3364ffc3262",
+          "skill": "reading",
+          "summary_vi": "Đất",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-d62dde4a2149",
+              "reported_date": "2026-09-11",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-17",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-558e3748fa94",
+          "skill": "reading",
+          "summary_vi": "Phép lịch sự khi ăn tiệc",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-6838f46fc997",
+              "reported_date": "2024-02-25",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "CTU 25/2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-18",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-e5aebc19537c",
+          "skill": "reading",
+          "summary_vi": "Chương trình truyền hình thực tế",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-f6122fe164d1",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Học viện Ngân hàng",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "BAV 10/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-19",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-9948d5b72f1b",
+          "skill": "reading",
+          "summary_vi": "Robot lai sinh học",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-098a4717ecfb",
+              "reported_date": "2026-10-10",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 4,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 10/10, hai review",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-20",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-78e451562ddf",
+          "skill": "reading",
+          "summary_vi": "Bồi thường của chính phủ sau thiên tai",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-79ac4dff6176",
+              "reported_date": "2026-09-11",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-21",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-4db82076b6da",
+          "skill": "reading",
+          "summary_vi": "Trộm cắp",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-4e173d971220",
+              "reported_date": "2023-07-26",
+              "year": 2023,
+              "institution": "Đại học Hà Nội",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review 26/7 HANU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L18-22",
+      "adaptation": "Original practice text and questions; topic summary only, not verified exam wording.",
+      "references": [
+        {
+          "topic_id": "RL-T-5e6c5ba2b2df",
+          "skill": "reading",
+          "summary_vi": "AI tại Việt Nam",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-13237b2a0d87",
+              "reported_date": "2025-03-16",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CT25",
+                  "source_url": "https://www.studocu.vn/vn/document/truong-dai-hoc-can-tho/anh-van-can-ban/de-thi-b1-ctu-2025-tong-hop-de-thi-vstep-va-kinh-nghiem/136209606",
+                  "source_locator": "CTU chiều 16/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

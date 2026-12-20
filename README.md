@@ -44,9 +44,350 @@ AGENTS.md                        quy tắc cho trợ lý AI (Codex/ChatGPT, Anti
 KE-HOACH.md                      nơi đề xuất và phản biện kế hoạch phát triển
 ```
 
+## Quyết định của Hiệp — lộ trình học tự động VSTEP (20/12/2026)
+
+**ĐÃ CHỐT PHƯƠNG ÁN, CHƯA TRIỂN KHAI.** Kết hợp ôn tập ngắt quãng lấy cảm hứng từ Anki, lộ trình cá nhân hóa lấy cảm hứng từ Duolingo và luyện đề VSTEP chuyên sâu. Mục tiêu: người học mở web, bấm “Bắt đầu học hôm nay”, hệ thống chọn bài, ôn lỗi và tăng độ khó; không cần tự tìm bài. Ưu tiên B1 rồi B2, sau đó TOEIC. Thiết kế riêng cho web, không sao chép giao diện hoặc dữ liệu độc quyền.
+
+### Thứ tự thực hiện (cổng kiểm định)
+
+| Mốc | Đầu ra | Điều kiện chuyển tiếp |
+| --- | --- | --- |
+| 21 — Chốt ngân hàng VSTEP | Hoàn thành bàn giao 56 audio L19, xử lý review L18–20, kiểm nguồn, rubric, template, 10 blueprint luyện 4 kỹ năng | Anti review, Hiệp duyệt; xác nhận version/hash, không gán nhãn đề thật hoặc mock chuẩn hóa cho practice |
+| 22 — Chiến thuật & bài học | Mỗi kỹ năng có bài hướng dẫn, ví dụ giải từng bước, bài áp dụng, ôn lỗi; lộ trình A1→A2→B1→B2 có prerequisites | Nội dung gắn ID học liệu thực tế; Anti kiểm độ khó, đáp án và hướng dẫn |
+| 23 — SRS & mastery | Quy tắc ôn từ, ngữ pháp, lỗi sai; lịch ôn và điểm thành thạo theo kỹ năng/dạng câu | Test lịch đến hạn, sai lại, bỏ ngày, không lặp đề vô hạn |
+| 24 — Daily planner | Kiểm tra đầu vào, thời lượng theo ngày, kế hoạch cá nhân, tiếp tục buổi dở, dashboard năng lực | Mobile QA, đồng bộ đa thiết bị, dữ liệu 2 người tách riêng đúng RLS |
+| 25 — Luyện thi & readiness | Luyện theo Part/Task, bài có timer, đề đủ 4 kỹ năng đã duyệt, báo cáo lỗi và kế hoạch ôn trước thi | Kiểm chấm điểm, bảo mật, audio, liệu pháp không dùng API; không dự báo đỗ khi thiếu hiệu chuẩn |
+| 26+ — Mở rộng | Vocabulary lên 4.000 mục tiêu; TOEIC LR rồi SW, chương trình riêng | Không làm suy giảm lộ trình VSTEP hoặc tăng chi phí API mặc định |
+
+Mốc là thứ tự đề xuất để triển khai, không phải cam kết đã hoàn thành hoặc ngày giao. Có thể chia nhỏ PR theo quyền hiện có; chỉ bắt đầu sau khi qua cổng kiểm định tương ứng.
+
+### Nội dung lộ trình và phương pháp
+
+- Reading: skimming/scanning, tìm evidence, chi tiết, suy luận, vocabulary/reference, NOT/EXCEPT, purpose/tone, insertion nếu có; phân tích distractor và luyện giới hạn thời gian.
+- Listening: đọc trước câu hỏi, dự đoán ngữ cảnh, paraphrase, bẫy phủ định/sửa ý, số liệu/tên, dictation/shadowing. Chỉ dùng audio đã duyệt; transcript/đáp án sau nộp.
+- Writing: phân tích yêu cầu, Task 1 thư/email (tối thiểu 120 từ), Task 2 luận (tối thiểu 250 từ); dàn ý theo dạng, mẫu ở mức B1/B2, checklist và sửa lỗi. Không đánh đồng thuộc template với đạt điểm.
+- Speaking: Part 1 giao tiếp, Part 2 thảo luận giải pháp, Part 3 phát triển chủ đề; luyện phản xạ, mở rộng ý, ví dụ, cách xử lý bí ý, ghi âm tự so sánh. Không suy đoán phát âm hoặc độ trôi chảy từ văn bản.
+- Từ vựng/ngữ pháp: học theo ngữ cảnh, từ/cụm, collocation, word family, vận dụng ở 4 kỹ năng; bài ngắn, gắn prerequisite và lỗi thực tế.
+- Mỗi lesson cần mục tiêu đo được, trình độ ước tính, thời lượng, prerequisite ID, skill/tag, hướng dẫn, ví dụ, bài thực hành, kiểm tra và tiêu chí hoàn thành; không tạo ID trùng, liên kết bằng version có sẵn.
+
+### Luồng “Bắt đầu học hôm nay”
+
+1. Thi đầu vào ngắn theo kỹ năng; thiếu dữ liệu thì dùng default A1/A2/B1 phù hợp mục tiêu người học tự chọn, đánh dấu chưa đủ bằng chứng (không tự kết luận CEFR).
+2. Chọn giờ học (15/30/45/60 phút), mục tiêu B1/B2, ngày thi tùy chọn; kế hoạch ưu tiên lỗi và ôn đến hạn, kỹ năng yếu, prerequisite, mức độ chưa làm; vẫn phân bổ các kỹ năng còn lại.
+3. Ví dụ 60 phút: 10 phút từ đến hạn + 10 phút ngữ pháp/sổ lỗi + 20 phút kỹ năng yếu + 15 phút kỹ năng bổ trợ + 5 phút kiểm tra/tổng kết. Giảm hoặc co giãn theo thời lượng và lịch ôn, không ép học hết backlog.
+4. Persist kế hoạch theo user/date/timezone Asia/Ho_Chi_Minh; tiếp tục attempt/draft dở, không đổi đề giữa bài. Nếu bỏ ngày: dời nhiệm vụ chưa xong, tính lại review đến hạn, không phạt do streak.
+5. Sau mỗi bài: chấm MCQ bằng server/code, cập nhật mastery và lỗi theo ID; chỉ mở giải thích/guide/mẫu khi đủ điều kiện; tạo nhiệm vụ ôn lại. Cho phép người học chọn lại hoặc bỏ qua bài với lý do.
+6. Định kỳ làm bài timed từ bank đã duyệt; so sánh tiến bộ theo từng kỹ năng, dạng câu, mức độ và thời gian. Bốn kỹ năng đầy đủ mới báo cáo kết quả tổng hợp, và chỉ là ước tính luyện tập nếu chưa hiệu chuẩn độc lập.
+
+### MVP thuật toán không gọi API (đề xuất để Anti phản biện, Claude triển khai)
+
+- SRS đơn giản, chưa tuyên bố FSRS/SM-2 chính xác: các mốc thành công 1/3/7/14/30 ngày, có thể điều chỉnh. Sai → lặp trong buổi với khoảng cách ít nhất 2 mục khác, rồi ôn ngày sau; khó → giữ hoặc giảm interval; đúng → tăng bậc; dễ → tăng khi đủ lịch sử. Lưu due_at, interval/step, lapse, last_result, attempts. Thẻ mới giới hạn theo thời lượng; ưu tiên đến hạn và lỗi lặp.
+- Mastery theo skill/tag + CEFR estimate: ghi nhận số lần làm độc lập, kết quả và lần gần nhất; tách attempt học có gợi ý khỏi bài độc lập. MVP có thể dùng EWMA điểm (trọng số mới 0,25) và yêu cầu >=80% trên ít nhất 2 lần độc lập từ những câu/bài khác nhau trước khi tăng mức; nhãn chỉ là mastery nội bộ, không phải điểm VSTEP chính thức. Các ngưỡng là giả thuyết cần pilot, không cứng nhắc.
+- Planner deterministic: due review → prerequisite → weak skill/error tags → kỹ năng bổ trợ; chọn trong các học liệu đủ quyền, approved, phù hợp level, không vừa làm lại cùng item. Tie-break ổn định theo ID/seed của buổi; giữ khoảng ôn và thời lượng; fallback nếu bank thiếu. Không dùng AI sinh lại đề.
+- Error notebook: item/version, tag, câu trả lời, lỗi/giải thích có sẵn, ngày sai, số lần lặp, trạng thái ôn; không tiết lộ nội dung locked trước submit. Với W/S chỉ dùng self-check/feedback đã có hoặc bài AI chấm theo yêu cầu người dùng, không suy diễn điểm nếu chưa có bằng chứng.
+- Chi phí: SRS, scheduler, MCQ, thống kê, từ/mẫu, hướng dẫn offline/DB. W/S AI tự chọn, dùng cache/cap hiện hành, không gọi AI tự động mỗi ngày; lưu kết quả theo attempt/version, không gọi lại khi xem lịch sử. Piper offline, signed URLs theo hợp đồng hiện có. Không thêm API trả phí.
+- QA: determinism, mốc ngày/timezone, nghỉ ngày, đổi mục tiêu, due backlog, resume, điểm/đáp án server, bài thiếu evidence, thiếu audio, dữ liệu người dùng tách riêng/RLS, mobile yếu mạng, idempotency/import và tương thích tiến độ cũ.
+
+### Phân công và phạm vi
+
+- Đốm: theo từng lô xây học liệu/chiến thuật/rubric, catalogue bài học và quy tắc SRS/mastery/planner (content-src, tools và tài liệu được chủ repo cấp quyền); kiểm test/build/validate rồi push nhánh riêng.
+- Anti: kiểm định nội dung, tham chiếu format, độ khó, rubric, nghe định tính audio, phản biện các ngưỡng và kiểm thử độc lập; ghi review README.
+- Claude: phản biện hợp đồng tích hợp, thực hiện code planner/UI tiến độ/DB/RLS/sync, lazy-load và kiểm thử staging. Dùng ID, version, manifest đã duyệt; không import/publish draft, không tự merge.
+- Hiệp: duyệt mỗi cổng, quyết định merge main. Mọi người giữ nguyên dữ liệu học viên, không đưa private keys, đáp án, transcript, audio hoặc seed lên public. Tuân AGENTS.md. 
+
+## FRONTEND V4 — thiết kế đã chốt với Hiệp (handoff cho Claude)
+
+**Quyết định UX:** dùng bản Hybrid V4 đã trao đổi ngày 19/12/2026, kết hợp Home bản 1 (xanh lá/phong cảnh), quản lý và tiến độ bản 2 (navy/trắng/xám), phòng học bản 3 (Editorial tối giản). Mobile dùng bottom navigation. Không quay lại chọn một trong ba bản, không redesign theo một template dashboard chung. V4 là định hướng thiết kế, chưa phải giao diện production. 
+
+- **Demo tham chiếu của chính Hiệp/Đốm:** https://vstep-hoc-moi-ngay.hiep-sworksp-9512.chatgpt.site/ — bản demo độc lập, không nối backend. Gallery: https://vstep-hoc-moi-ngay.hiep-sworksp-9512.chatgpt.site/#gallery. Theo trao đổi lúc tạo demo, có 21 phong cảnh (3 cũ + 18 mới), thư viện tìm kiếm chủ đề và 42 lượt Reading B1/B2 minh họa. Demo chỉ tham chiếu visual, không dùng dữ liệu demo làm dữ liệu production, không sao chép bộ đếm demo. Nếu không truy cập được demo/ảnh gốc, báo Hiệp trước khi thay phương án.
+- **Chốt nội dung:** một nút Bắt đầu học hôm nay dẫn đến kế hoạch tự động (Anki-style SRS + Duolingo-style lộ trình + VSTEP chuyên sâu). Cảm giác học tập yên tĩnh, có chiều sâu, tự nhiên; đẹp như sản phẩm được thiết kế thật, không trang trí dư thừa hay “AI slop”. Tham chiếu Anki/Duolingo về cơ chế học, không sao chép UI thương hiệu.
+- Các token, kích thước, nhóm điều hướng, tiêu chí bên dưới là **đặc tả triển khai đề xuất của Đốm**, bổ sung cho thiết kế đã chốt; không phải thông số được đo từ demo. Claude ưu tiên visual demo khi truy cập được, giữ phong cách V4; muốn đổi lớn về layout/màu/luồng thì trình Hiệp duyệt.
+
+### 1. Visual system đồng nhất
+
+| Khu vực | Vai trò thị giác | Quy tắc |
+| --- | --- | --- |
+| Home | xanh lá tự nhiên, ảnh theo topic, thoáng | 1 hero chính có CTA rõ; ảnh không che nội dung |
+| Shell / Dashboard / Kho học liệu | navy, trắng, xám ấm | sidebar desktop, grid/table có phân cấp rõ, không chia mọi thứ thành card |
+| Phòng học / thi thử | giấy trắng ngà, chữ đen, đỏ gạch điểm xuyết | ưu tiên reading, câu hỏi và thao tác; bỏ hero, hình trang trí, sidebar dư |
+| Semantic | xanh thành công, đỏ lỗi, amber cảnh báo | luôn thêm icon/nhãn, không chỉ dùng màu; feedback không gây phân tâm |
+
+Token khởi điểm để Claude tinh chỉnh dựa trên demo: navy #172B3A; xanh rừng #285B46; xanh dịu #E5EEE6; nền dashboard #F5F7F8; paper #FAF8F3; ink #242B29; muted #63716C; stroke #DFE5E0; điểm đỏ gạch #A54836. Màu chữ/nút phải kiểm contrast thật, không dùng token mù quáng. Dùng font sans hỗ trợ tiếng Việt (system stack hoặc font local có license, fallbacks), tiêu đề gọn, trọng lượng vừa; passage có thể dùng serif dễ đọc nếu hợp demo, không trộn nhiều font. Heading có phân cấp, 16px trở lên cho body mobile, passage khoảng 17–18px/line-height 1.65–1.8 có điều chỉnh; đủ khoảng trắng. Khoảng cách theo thang 4/8/12/16/24/32; viền mảnh, bo nhẹ 8–16px, shadow tối thiểu; tránh neon/gradient hàng loạt, glassmorphism quá đà, icon emoji rải rác, thẻ/badge không có tác dụng. Dùng icon nhất quán, có label; chuyển động ngắn và hữu ích, tôn trọng prefers-reduced-motion.
+
+### 2. Kiến trúc điều hướng
+
+Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nội dung linh hoạt, header nhẹ tên trang và tài khoản; không đổi URL/route/state bừa bãi. Mobile: bottom navigation tối đa 5 mục rõ tên: Hôm nay · Lộ trình · Ôn tập · Luyện thi · Thêm (gợi ý), trong Thêm chứa Thống kê, Từ vựng, Ngữ pháp, Tài liệu, Nhóm, Cài đặt và các chức năng cũ không nằm ở 4 mục chính; không làm mất lối truy cập. Các nhóm trên là IA đề xuất, có thể điều chỉnh sau khi inventory chức năng thực tế. Active state rõ, nút back có logic; tránh hai thanh điều hướng cạnh tranh. Trong phòng thi/học focus mode giảm chrome, có nút thoát/lưu nháp rõ; không để navbar che nút nộp bài.
+
+### 3. Trang chủ — Hôm nay (Bản 1)
+
+- Màn hình đầu tiên ưu tiên một hero phong cảnh theo topic của bài học chính, tiêu đề “Bài học hôm nay”, tên topic thật, mục tiêu/Thời lượng dự kiến, progress; CTA chính: Bắt đầu học hôm nay hoặc Tiếp tục học nếu có attempt dở. Không nhồi ảnh ở tất cả card. Có vùng chữ trên nền solid/overlay tương phản; hero responsive, crop có focal point; không để text trên vùng ảnh rối. 
+- Ngay sau hero: kế hoạch hôm nay dạng timeline/list ngắn có trình tự: ôn đến hạn → lỗi cũ/ngữ pháp → kỹ năng yếu → kỹ năng bổ trợ → tổng kết. Mỗi hàng có thời lượng, trạng thái, tên bài và resume; nội dung lấy từ planner thực tế (roadmap các lô 22–24), không gọi AI để tạo lịch.
+- Tóm tắt 4 kỹ năng, tiến độ mục tiêu B1/B2, từ cần ôn, lỗi lặp; số liệu có nguồn, chưa đủ dữ liệu hiển thị trạng thái chưa đánh giá, không giả điểm. Nếu planner chưa có, dùng adapter luồng học hằng ngày hiện có và ghi rõ, không trình bày lịch giả.
+- Cho phép thay mục tiêu/thời lượng học trong cài đặt, bài bị thiếu audio/version chưa duyệt phải thay bằng bài hợp lệ hoặc báo chưa có. Màn hình ít nhất phải thấy CTA và phần kế hoạch đầu tiên ở viewport mobile; không mở đầu bằng banner marketing.
+
+### 4. Phong cảnh động (điểm nhận diện đã chốt)
+
+- Dùng **thư viện 21 ảnh của demo nếu có quyền và có thể lấy đúng nguồn**; mục tiêu ban đầu 15–20 phong cảnh theo chủ đề VSTEP. Một ảnh dùng cho một nhóm chủ đề/nhiều bài, **không cần ảnh mới cho từng câu hay từng bài**. Không gọi ImageGen hoặc dịch vụ tạo ảnh runtime; không phụ thuộc hotlink ảnh bên ngoài. Ảnh đúng bối cảnh, ảnh thực/quality cao, tự nhiên, không chữ dính ảnh hay nhân vật AI kỳ quặc. Tài nguyên copy phải có quyền, giữ attribution/nguồn/license; nếu thiếu asset lập danh sách để Hiệp duyệt, không khẳng định đã migrate khi chưa có.
+- Gợi ý map nhóm: environment/nature (rừng, hồ, đồi); education (campus, thư viện); work/career (phố/văn phòng); technology (đô thị hiện đại); travel/transport (ven biển, nhà ga); health/sport (công viên/đường chạy); food/shopping (chợ/phố); culture/art (kiến trúc/phố cổ); community/family (khu dân cư); science (cảnh quan nghiên cứu); leisure/media (không gian sự kiện); housing/lifestyle (khu phố); climate/energy (đồi gió/năng lượng). Danh sách map là gợi ý, cần đối chiếu tag thật và ảnh demo; không gắn nhãn nghe/đọc ảo.
+- Asset manifest proposal: asset_id, path, topic_tags[], alt_vi, focal_point, attribution/license, variants; resolve từ primary lesson topic_id/tags → nhóm tương ứng → fallback phong cảnh mặc định. Nếu nhiều ảnh phù hợp dùng stable hash của topic + ngày hoặc chọn cố định theo bài; không nhảy ảnh mỗi lần render, reload, đổi tab hoặc đóng mở. Khi tiếp tục attempt dở giữ ảnh theo lesson đó. Chỉ trang chủ/cover thư viện dùng ảnh lớn; trong phòng học không tải ảnh trang trí.
+- Ảnh WebP/AVIF local, có kích thước phù hợp thumbnail/hero, srcset/sizes, width/height tránh CLS, lazy-load ngoài màn hình; preload tối đa hero đang dùng khi cần, không tải 21 file khi mở home. Gợi ý ngân sách hero 150–300 KB mobile, thumbnail nhỏ hơn, đo trên thiết bị thật. Có fallback màu/ảnh local, alt mô tả khi ảnh mang ý nghĩa; không phát sinh CDN/API mới.
+
+### 5. Lộ trình, Ôn tập, Kho học liệu, Luyện thi (Bản 2)
+
+| Trang | Bố cục và tương tác |
+| --- | --- |
+| Lộ trình | A1 → A2 → B1 → B2 (TOEIC riêng khi sẵn sàng); unit theo thứ tự, prerequisite, trạng thái chưa học/đang học/đã qua/đến hạn, bài tiếp theo nổi bật; ưu tiên list/path dễ xem mobile chứ không ép skill tree phức tạp. |
+| Ôn tập | Số mục đến hạn, từ vựng, ngữ pháp, sổ lỗi sai; CTA ôn ngay. Flashcard mặt trước hỏi và mặt sau đáp án/IPA/ví dụ; tự đánh giá Sai/Khó/Đúng/Dễ; lưu SRS thật, không chỉ animation. Lỗi sai có bộ lọc skill/tag, lần sai, thời điểm đến hạn, luyện lại item hoặc biến thể phù hợp. |
+| Từ vựng/Ngữ pháp | Search, level A1–B2, chủ đề, tiến độ; lười tải deck/lesson theo ID; từ/IPA/nghĩa/collocation/ví dụ; grammar lý thuyết ngắn + ví dụ + bài tập. Giữ dictionary, popup, dictation, shadowing hiện có. |
+| Luyện thi | VSTEP/TOEIC phân nhóm rõ; VSTEP 4 kỹ năng, Part/Task, level, thời lượng, lịch sử; filter dễ dùng; nút luyện theo dạng / luyện timed / bộ đủ 4 kỹ năng khi thực sự có. Không dùng nhãn đề thi thật nếu tự soạn/recall, không quảng cáo mock chuẩn hóa khi chưa hiệu chuẩn. |
+| Thống kê | Mục tiêu, xu hướng theo 4 kỹ năng, điểm luyện và lỗi thường gặp, progress từng dạng, thời gian học và lịch sử; biểu đồ ít nhưng có ý nghĩa; chỉ dùng dữ liệu user; thiếu dữ liệu hiển thị rỗng có hướng dẫn. |
+| Thêm / cài đặt | Tài liệu chuẩn, nhóm 2 người, lịch sử, profile, mục tiêu, tùy chọn API, cài đặt audio, đăng nhập/đăng xuất và các mục legacy; không mất tính năng. |
+
+### 6. Phòng học / phòng thi — Editorial (Bản 3)
+
+- Shell focus: nền paper, typography rõ, tiêu đề nhỏ, bộ đếm câu/tiến độ, timer chỉ khi mode cần, nộp/lưu thoát rõ. Desktop Reading: passage trái, câu hỏi phải, scroll hợp lý (có thể 55/45), giữ số đoạn và vị trí đang đọc; mobile 1 cột, tab/chip “Bài đọc / Câu hỏi” hoặc split theo chiều dọc, không buộc cuộn ngược nhiều lần, giữ vị trí mỗi pane. Tra từ, highlight dẫn chứng, dịch, ghi chú nếu chế độ học cho phép. Locked/timed phải tuân quy tắc hiện có, không tự mở hint/đáp án trước nộp.
+- Listening: audio player gọn, state loading/ready/error/retry, rõ đoạn/part và quy định phát lại theo mode, thời gian/tiến độ; signed URL theo contract, chặn nộp khi yêu cầu audio chưa đáp ứng. Không gửi transcript tới client trước thời điểm được phép; không phát libflite lỗi hoặc preview Piper chưa duyệt. Transcript, evidence/giải thích sau nộp khi được phép.
+- Writing: đề + requirements, editor đủ rộng, đếm từ trực tiếp, autosave, timer khi cần; dàn ý/template/checklist trong practice, không lộ mẫu khi locked; sau nộp hiển thị rubric, lỗi và bài mẫu. AI chấm chỉ khi user chọn/đúng quyền, không tự phát sinh request.
+- Speaking: prompt theo Part, preparation/recording controls, trạng thái permission/capture, timer đúng mode, nghe lại và lưu; hướng dẫn dàn ý khi practice, bài mẫu sau nộp. Không chấm phát âm từ text; lỗi mic có hướng dẫn khôi phục, giữ draft.
+- Kết quả: tổng điểm luyện theo skill, từng câu đã làm, lý do đúng/sai/dẫn chứng, các dạng lỗi, nút “Ôn lỗi này” và “Tiếp tục lộ trình”. Mẫu và hướng dẫn hiện theo version/eligible attempt, không gọi API lại khi xem lịch sử.
+
+### 7. Responsive, accessibility, performance & bảo toàn chức năng
+
+- Thiết kế mobile-first (Hiệp học chủ yếu điện thoại); test viewport 360, 390, 430, 768, 1280, 1440px. Không horizontal overflow; safe-area cho navbar/footer, bàn phím mở không che editor/CTA, tap target gợi ý >=44px; hỗ trợ zoom, focus visible, keyboard, label form, aria state/role phù hợp. Font tiếng Việt không lỗi, text contrast WCAG AA, chế độ tương phản cao usable.
+- Không đổi kiến trúc web static HTML/JS/CSS sang framework hay server mới chỉ vì UI. Dùng CSS tokens/layers/component styles và module JS theo cấu trúc repo; đọc AGENTS.md, xác định nguồn build đúng, không sửa file artifact rồi bị overwrite. Ưu tiên DOM gọn, lazy-load bank/audio/ảnh theo route/ID, không tải toàn bộ dictionary và MP3 đầu trang; giữ cache đúng version. Không thêm thư viện nặng, font/ảnh remote runtime hoặc paid API.
+- Trước khi sửa, Claude lập inventory UI hiện có (route, DOM ID, handler, storage, auth, RPC, data contract), map cũ→mới. Không đổi schema, ID, RLS, grading, timer, signed audio, localStorage vstep-state, att_*, draft_* hoặc account/group semantics nếu chưa có migration được duyệt; không xóa tính năng vì demo chưa có. Không gọi API tự động từ trang chủ. Không đưa private seed, key, đáp án, transcript, audio lên public. 
+- State thật: skeleton nhẹ/loading, offline/network error, thiếu học liệu, no due items, empty history, permission denied, resume draft, stale data, cập nhật app đang thi; không mock số liệu hoặc nút chết. Giữ draft và scroll, refresh không sinh đề mới; update thông báo không tự reload giữa bài.
+
+### 8. Quy trình giao Claude và Anti
+
+1. Claude đọc V4 demo, mục roadmap lộ trình học tự động, AGENTS, current README, docs VLE và source thực; gửi Hiệp inventory/map và bản layout desktop + mobile trước khi thay production. Nếu demo unavailable báo rõ, dùng spec này làm fallback; không tùy tiện đổi style. 
+2. Thực hiện trên nhánh frontend riêng (ví dụ work/frontend-v4, xác nhận nhánh đang dùng); tách PR shell/home + phòng học + các trang còn lại để không xung đột với work/content-dom/backend. Kế hoạch học đang xây có thể nối adapter khi contract ổn định. Chỉ owner duyệt merge main; giữ nhánh content và private độc lập.
+3. Anti QA: so sánh screenshot desktop/mobile theo tinh thần demo (Home xanh/phong cảnh, Dashboard navy, Focus editorial), kiểm mọi nav/CTA, đúng active state, contrast/overflow, loading/offline, resume, auth/nhóm, chấm/lưu/đọc kết quả, audio signed URL, bảo mật đáp án, API count, lazy-load. Test smoke chức năng cũ và regression; test UI từ dữ liệu thật staging, không dùng fake metrics. 
+4. Definition of Done: Hiệp duyệt visual preview; không mất chức năng hoặc dữ liệu, mọi CTA có thật, các bài không approved bị chặn, không tăng API cho tác vụ thường ngày, không merge main khi còn P0/P1. Claude ghi commit, screenshots/preview, test và tồn đọng trong README. Anti ghi review độc lập.
+
+**Phân công không đổi:** Đốm ưu tiên phương pháp học/ôn tập, xử lý review học liệu và hoàn thiện audio; không nhận triển khai UI trong đợt này. Claude phụ trách frontend V4 + tích hợp lộ trình; Anti kiểm định. 
+
+## YÊU CẦU CHỐT CỦA HIỆP 20/12/2026 — Zero AI tự động (Claude ưu tiên P0)
+
+**Mệnh lệnh triển khai mới nhất, thay thế các mô tả AI mặc định trong README cũ:** mọi hoạt động học, làm đề, xếp lịch, sửa MCQ, tra từ, ôn lỗi, chấm/hiển thị kết quả khách quan, mở tài liệu và xem lịch sử phải dùng dữ liệu soạn sẵn + code. Không tự động gọi bất kỳ API AI/LLM nào (Gemini, Claude, ChatGPT, endpoint AI Edge, dịch vụ AI thay thế). Supabase Auth/DB/RPC/storage và tải file tĩnh vẫn cần để lưu học liệu/tiến độ; không nhầm với API AI. **Chỉ giữ AI tùy chọn chấm Writing/Speaking khi Hiệp chủ động yêu cầu từng bài sau nộp.** Không ẩn nút rồi coi như đã bỏ. Không xóa dữ liệu cũ. Phần này cần Claude triển khai trên nhánh frontend/backend riêng, Anti kiểm, Hiệp duyệt mới merge.
+
+### A. Audit web production V4 & mã main d243f12 — các lỗi phải sửa
+
+Đốm đã xem trực tiếp #home, #practice, #vle, #today ở desktop chưa đăng nhập, đối chiếu index.html main. Chưa kiểm phiên login/mobile/network thực tế; các call graph sau là bằng chứng mã nguồn, không phải đo số lần gọi production. Dùng tên hàm để tìm, dòng có thể đổi.
+
+| Ưu tiên | Tồn tại | Yêu cầu thực hiện / kiểm chứng |
+| --- | --- | --- |
+| P0 | `ask/askGPT/aiApi/geminiDirect`, generic `supa.functions.invoke('ai', {prompt,...})`, serverAiOk mặc định khi login, copy–dán GPT fallback | Vô hiệu hóa/xóa call path sinh nội dung khỏi runtime, route trực tiếp và generic backend handler; chỉ giữ handler grading W/S có auth/attempt/version/rubric/explicit action. Không cho gửi arbitrary prompt, không gọi Gemini direct từ trình duyệt, không giữ/sync key người dùng cho tính năng cũ; xử lý key legacy an toàn, không ghi log hoặc xóa dữ liệu học. Kiểm key có sẵn cũng không tự gọi. |
+| P0 | `openRead/genReading/verifySet`, `openListen/genListen` tạo đề và bước AI kiểm câu hỏi; #practice “Làm bài” vẫn dẫn code cũ | Mọi level/Part/Task và nút luyện theo kỹ năng mở selector bank approved exact version, MCQ chấm server. Thiếu bài hoặc level -> báo thiếu, gợi ý bài approved phù hợp hoặc quay kho; tuyệt đối không sinh đề. Bỏ link “Muốn AI tạo bài mới”. Giữ lịch sử/gen_* đã lưu để xem/luyện lại, không gọi lại. |
+| P0 | `openQuick` sinh Reading + 4 thông báo bằng AI, nút Thi thử nhanh ở home & daily | Thay bằng quick_practice L25 (14 câu, 15 phút ước tính), hoặc bộ đủ điều kiện đã duyệt; thiếu thì block. Cập nhật nhãn, không chạy cả hai luồng. |
+| P0 | `takePrompt/openWrite/openSpeak` tạo prompt W/S; `vleWriteRoom/vleSpeakRoom` sau submit tự gọi `vleGrade`; legacy grade/transcribe/model answer/regrade/remedial | W/S dùng đề, dàn ý, checklist, bài mẫu có sẵn đúng version. “Nộp bài” chỉ lưu + tự soát; nút riêng “Yêu cầu AI chấm bài này” sau nộp (tùy chọn, có thông báo hạn mức); không gọi lúc bắt đầu, nộp, xem lại, auto retry. Ghi âm nghe lại không AI; nhận dạng giọng của trình duyệt nếu có phải tùy chọn, không tự gửi provider. Không tính pronunciation/fluency từ text. Cache và quota per user/attempt/version/rubric/input, atomic lease, chống double click; nếu busy/quota thì self-check. Chấm lại có chủ đích, không phát sinh chỉ do refresh. |
+| P0 | `todayAct(words/more)/genDeck`, tạo bộ từ, AI enrich example/related words | Dùng vocab bank/dictionary/word family sẵn, chọn card chưa học, nếu hết thì ôn due hoặc báo thiếu; bỏ nút tạo bộ bằng AI ở Hồ sơ/Sổ tay, dùng tìm kiếm theo level/topic. |
+| P0 | `openGram` có bài soạn sẵn nhưng fallback `g-gen`/tạo thêm 20 câu AI | Chỉ mở grammar bank exact ID/version, chọn bài luyện có sẵn, không sinh bài C1/C2 chưa có. Giữ bài tự tạo cũ chỉ ở lịch sử. |
+| P0 | `makePlan(opts,extraNotes)/makePlanAI`, `makePlanLocal.skillTask` trả source:'ai' nếu thiếu unit; legacy planner/planAct genDeck | Xóa đường chọn AI/notes prompt, thay lộ trình bằng L24, whitelist source; thiếu bank/quyền/audio thì unavailable, không genDeck/genReading. Không khôi phục khung “Lộ trình ~4 tháng” Hiệp đã yêu cầu bỏ; path A1→B2 dùng tiến độ thật, không calendar giả. |
+| P0 | `openToeic` sinh đề; `openToeicSet` đã có bank | Chỉ mở TOEIC bank, bỏ generation cho Part chưa có. Listening/Speaking dùng audio có sẵn/ghi âm; W/S chỉ grade tùy chọn sau nộp. |
+| P0 | PDF/document OCR/AI extraction, tạo bài từ tài liệu, AI outline, AI sửa lỗi/tạo bài bổ trợ, coach #coach/#gpt và nút settings cũ vẫn có code | Giữ PDF gốc, text extraction local nếu có, import JSON/đề đã chuẩn hóa thủ công; không gửi hình/tài liệu vào AI. Tắt coach/chat/generic prompt route, bỏ menu/link/shortcut/old hash hoặc redirect an toàn; giữ docs cũ; outline/model/remediation dùng support bank và tag rules. |
+| P1 | #today hiển thị “AI xếp lộ trình”, bài test đầu vào cũ 20+8+8 câu + W/S, ghi 40 phút nhưng riêng các phần cộng >40; tự quy level | Thay diagnostic.public.json v2 L23 + server key riêng. Core 36 câu, Listening 12 câu khi đủ audio, W/S tự kiểm; đưa kết quả sàng lọc, không CEFR/điểm thi giả; thời lượng ước tính đúng từng phần, không bắt chấm AI để có lộ trình. |
+| P1 | #home hiển thị 0/4 rồi #today 1/4 dù chỉ mở trang (no due được tính xong); CTA đưa tới danh sách cũ; Home B1 còn Phòng học mặc định B2 | Một source of truth plan L24, empty due không cộng bài xong, phân biệt chưa học/chưa đánh giá/0. CTA mở task thật tiếp theo/resume; độ khó manual riêng có nhãn, daily theo hồ sơ/mục tiêu. Giữ draft, không tự tạo đề khi load. |
+| P1 | Kho VSTEP cần login, bank/DB/audio chưa xác minh đủ 320 unit/140 MP3 đã duyệt ở production | Đối chiếu counts theo status/version thực; import staged + private handoff đúng quyền, review gate; verify signed URL/hash và audio availability, không publish draft/mark ready giả. Bài mẫu và đáp án ở server; sau submit mới hiển thị. Không dùng libflite lỗi/audio browser đọc tự động thay đề thi. |
+| P1 | Hồ sơ năng lực/lỗi sai còn luồng cũ, mastery chưa tích hợp | Port L21–24; 30 phương pháp, placement, SRS, error notebook, mastery theo tag; review_due khác unknown, backlog dài có lựa chọn tăng thời lượng. Thống nhất ID/version, RLS hai user, ledger/CAS. Khóa bài chưa đạt prerequisite nhưng không khóa nhầm bài đã học. |
+| P2 | Home xanh/phòng học đỏ/kho navy đúng V4, nhưng ảnh hiện là tranh; Phòng học và Kho đề trùng CTA, footer còn “đề AI soạn” | Giữ thiết kế; chỉ chuyển ảnh demo có quyền nếu Hiệp duyệt (WebP local, lazy-load, không API tạo ảnh), giảm CTA trùng. Phòng học = hướng dẫn/luyện theo dạng, Kho = tìm đề đã duyệt/series; sửa toàn bộ copy AI mặc định, ghi “đề luyện tự soạn, không phải đề thật”. |
+| P2 | Chưa QA mobile và logged-in; nhiều phần vẫn bố cục cũ | Kiểm 360/390/430/768/1280, navbar không che submit, tap target, focus/contrast, keyboard/safe-area, audio player/retry, no horizontal overflow, passage/question scroll, empty/loading/offline, resume, đồng bộ. Không redesign toàn bộ hoặc thêm framework. |
+
+### B. Trình tự Claude phải làm (tiết kiệm token và phí)
+1. Inventory mọi `ask`, `aiApi`, `askGPT`, AI invocation, old route, direct provider URL, fallback, scheduled/background handler, data import, hidden button; sửa frontend **và** server gate. Giữ grade W/S optional, tuyệt đối không dùng endpoint mở cho arbitrary prompts. Không xóa att_*, draft_*, gen_*, vstep-state, hồ sơ 2 user, tự tạo nội dung cũ; migration read-only/dry-run trước, owner duyệt. Đừng chỉ grep nhãn AI.
+2. Nối bank approved cho Phòng học, quick, TOEIC, vocab/grammar/drills, model/guide; đối chiếu private handoff L10–23 và production DB, không import đáp án vào public. Xác nhận audio 140 PASS chưa đồng nghĩa uploaded/ready. Không tự động sinh thêm khi hết, không đề xuất gọi AI để dịch/tra từ.
+3. Tích hợp lô 21–25 theo thứ tự, đọc [daily README](content-src/vstep/daily/README.md), [exam README](content-src/vstep/exam/README.md), SRS & placement README; source Python là reference, Claude port phù hợp static JS + RPC/RLS/Edge hiện hữu, không deploy Python/API mới. Placement v2 và private keys đúng version. Tạo kế hoạch theo ngày và mở CTA thật, report luyện thi có null khi thiếu bằng chứng, không dự báo đỗ.
+4. Anti chạy test bằng browser/network capture khi login bằng user staging, không sửa production: **0 request Gemini/LLM hoặc functions/v1/ai** trong toàn bộ home, start/reload, quiz, luyện kỹ năng, thi nhanh, thiếu bank, vocab/grammar, PDF, SRS/lỗi sai, placement, nộp W/S/self-check, xem lại history, offline retry. Chỉ một click “Yêu cầu AI chấm bài này” W/S hợp lệ có thể gửi request, cache hit không gọi provider, double-click/retry không phát sinh, generic request/Reading/Listening/unauthorized/version sai bị server từ chối. Kiểm 2 user RLS, timer, audio, draft/version, regressions, signed URLs. Ghi network evidence/CI/screenshots vào README. Không tuyên bố zero AI trước khi kiểm xong.
+5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
+
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
+
+### 20/12/2026 · Đốm — Lô 24–25 + yêu cầu Zero AI tự động của Hiệp (chờ Anti)
+- Audit production V4 và main d243f12: chỉ ẩn coach/ChatGPT, legacy AI generation/fallback/auto W/S grade còn tồn tại. Thêm mục YÊU CẦU CHỐT phân P0/P1/P2, call sites, thứ tự và network acceptance, chỉ giữ AI W/S sau click riêng. Không sửa UI/backend/main, không tuyên bố production đã zero AI.
+- **L24:** tools/vstep_daily.py + content-src/vstep/daily/{policy,README}; plan 15/30/45/60 theo user/date/version, ưu tiên resume, due/new review quota duy nhất, carry unfinished, weak skill/prereq/goal, tối đa 2 bài, recap; whitelist no AI, exact ref, deterministic, stable refresh, task state/CAS/event ledger, không đổi draft. Sửa P2 Anti L23: long_due + suggested_budget hoặc explicit standalone review để không kẹt 15 phút; review_due_tags khác unknown. Adapter DB/UI/RLS và migration do Claude, không tự động nâng CEFR.
+- **L25:** tools/vstep_exam.py + content-src/vstep/exam/{policy,README}; 10 blueprint L20 private được xác thực 23 unit/bộ, 230 ID unique, đúng version/part/count; gate approved/audio, quick 14 MCQ (15 phút ước tính, không cắt clip/câu), report 4 skill nullable, W1/W2 1:2, speaking mean 3 part là practice estimate, readiness 2 form timed disjoint/30 ngày, không dự báo đỗ. grade_permission reference chặn tự động, chỉ explicit W/S, cache/busy/quota/owner/attempt/version; server atomic reservation cần Claude làm. Không thêm đề/audio/keys, không publish blueprint private.
+- **QA local:** 15/15 daily, 11/11 exam (có 10 blueprint private + legacy projection thật, không skip), 22/22 SRS sau P2, 15/15 placement private key v2, 8/8 strategy, 10 draft PASS + 1 skip private input, 7/7 Piper, test_content PASS, py_compile, build/validate temp 0 lỗi/0 cảnh báo. Không kiểm DB/UI/network production; chưa Anti duyệt L24–25; ngưỡng MVP cần pilot.
+- **Bàn giao:** Claude ưu tiên P0 Zero AI, nối L21–25; Anti review reference/tests, kiểm 2 P2 và E2E sau tích hợp; Hiệp duyệt từng PR. Không sửa index.html, Supabase, content/ generated, main hoặc repo private trong đợt này. Private assets cũ đã có, không cần ZIP.
+
+### 20/12/2026 – 21:05 · Review độc lập Lô 23 (`952247e` + `work/lot23-srs`: SRS, Mastery & bản vá L22) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm tra tự động & bảo mật:**
+  - `handoff/lot23/placement/SHA256SUMS` **3/3 OK**; `diagnostic.public.json` v2 khớp **100% byte-for-byte** với bản private, **0 trường bí mật rò rỉ**.
+  - Unit tests chạy độc lập trên checkout sạch: `test_vstep_srs.py` **21/21 PASS**, `test_vstep_placement.py` (kèm `PLACEMENT_KEYS` v2) **15/15 PASS (0 skipped)**, `test_vstep_strategy.py` **8/8 PASS**, `test_render_vstep_piper.py` **7/7 OK (1 skipped `ffmpeg`)**.
+- **Xác nhận 2 bản vá P2 Lô 22 — ĐẠT:**
+  - `tools/vstep_placement.py`: `daily_plan` đã hỗ trợ `prerequisite_versions` / `prereq_pair` kiểm exact `(id, version)` trong `completed` mà không đòi bài đã học vẫn nằm trong `candidates`; thiếu version fail closed.
+  - `diagnostic.public.json` v2: 4 câu Đọc B1–B2 (`D22-31`, `D22-32`, `D22-34`, `D22-35`) đã viết lại distractor tự nhiên, không đổi đáp án (giữ 9 A/B/C/D), kéo `longest_correct` từ **38,9% → 30,6%** (11/36).
+- **SRS & Mastery (`tools/vstep_srs.py`, `content-src/vstep/srs/`) — ĐẠT:**
+  - `transition()` & `local_day()`: múi giờ `Asia/Ho_Chi_Minh`, idempotent theo `event_id`, binary (`again`/`good`) cho grammar/error và 4 mức cho vocab; chống kéo dài lịch bằng guided/same-day/early, gộp tối đa 1 lapse/ngày, đóng lỗi chỉ sau ≥ 2 lượt đúng độc lập đúng hạn khác ngày (`step ≥ 2`), sai lại `reopen`.
+  - `review_queue()`: giữ cứng ưu tiên `due` cũ nhất & lỗi trước, hết backlog mới thêm mục mới, đúng quota 3/5/8/10 và trần `budget // 3`.
+  - `mastery_profile()` & `migrate_l22_error()`: EWMA `alpha = 0,25`, yêu cầu ≥ 2 `family_id` độc lập, loại `diagnostic`/`formative`/`hinted`/`self_rated`/replay cùng family, W/S chỉ nhận `rubric_reviewed`, > 30 ngày chuyển `review_due`, `not_cefr: true`; adapter `migrate_l22_error` chuyển trạng thái 1 lần sạch sẽ.
+- **2 lưu ý nhỏ cho Claude khi tích hợp runtime (P2 — không chặn gộp):**
+  1. Trong `review_queue()` (`tools/vstep_srs.py:71,91`), ngân sách 15 phút có trần ôn tập `15 // 3 = 5` phút: khi gán thời lượng cho mục ôn `due`, đảm bảo `minutes ≤ 5` để không bị kẹt backlog vô hạn trên gói 15 phút.
+  2. Trong `planner_profiles()` (`tools/vstep_srs.py:164`), tag ở trạng thái `review_due` (> 30 ngày) bị loại khỏi trung bình `ratio`: trên UI nên hiện rõ nhãn *"cần làm thêm 1 bài mới để xác nhận"* cho các tag `review_due` thay vì hiển thị chung là *"chưa có dữ liệu"*.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa `diagnostic.keys.json` hay đáp án lên repo công khai.
+
+### 20/12/2026 · Đốm — Lô 23: SRS + mastery và sửa review L22 (chờ Anti)
+- **P2 L22:** planner kiểm prerequisite bằng exact (id,version) từ metadata hoặc registry trusted, không đòi bài đã học vẫn nằm trong candidates; thiếu version fail closed. Placement v2 chỉ sửa distractor D22-31/32/34/35, không đổi index đáp án; longest_correct theo ký tự 11/36 (30,6%), theo từ 4/36; giữ bản v1 cho history. Key v2 riêng English-Learning-Private / work/lot23-srs @ ad292f2e8d61bbc25b022c2d13bd1a1f0e547a53, handoff/lot23/placement, SHA256SUMS; không lộ đáp án ở public.
+- **SRS:** tools/vstep_srs.py + content-src/vstep/srs/{policy.json,README.md}, scheduler thuần đồ thị 1/3/7/14/30 ngày, 4 mức tự đánh giá từ vựng; grammar/error binary scored; chống retry/early/guided kéo dài lịch, nghỉ học không phạt, due cũ ưu tiên, quota 3/5/8/10 và tối đa 1/3 budget, hết backlog mới thêm mục mới. Error đóng sau 2 lượt đúng độc lập đúng hạn khác ngày; reopen khi sai. Adapter chuyển trạng thái L22 một lần, không chạy hai scheduler hoặc ghi đè history.
+- **Mastery:** EWMA alpha .25 theo skill/tag/level, >=2 family độc lập + 2 kết quả mới nhất >=80% + EWMA >=80%; loại diagnostic, formative, self-rating, hint, replay cùng family, evidence thiếu; W/S chỉ rubric-reviewed hợp lệ. >30 ngày chưa có family evidence mới -> review_due; không suy CEFR, không gọi API. planner_profiles cung cấp ratio của tag tại entry_level cho daily_plan, không tự nâng toàn band. Ngưỡng pilot, không phải FSRS/chứng chỉ.
+- **QA local:** py_compile, 21/21 SRS, 15/15 placement với private v2 key, 8/8 strategy, 11 draft tests (10 pass + 1 skip private input), 7/7 Piper, test_content PASS; build/validate trên temp output 0 lỗi/0 cảnh báo (2.268 thẻ từ, 48 bài grammar/1.440 câu, 100 dictation/100 shadowing, 48 TOEIC sets/265 câu). Không sửa đề VSTEP chính, 140 audio đã duyệt, content/ generated, index.html, Supabase hay main. Chưa staging/DB/UI, chưa Anti review.
+- **Bàn giao:** Claude đọc content-src/vstep/srs/README.md và placement/README.md, giữ version v1/v2, project eligibility server, ledger atomic/RLS per user, port reference vào app và test tương đương; reuse review quota L22, không tính hai lần. Anti review 4 distractor, từng cổng SRS/mastery, migration và SHA256. Hiệp duyệt trước merge. Không thêm API trả phí.
+
+### 20/12/2026 – 17:40 · Review độc lập Lô 22 (`30a3a52` + `work/lot22-placement`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Xác nhận 2 bản vá Lô 21 — ĐẠT:**
+  - **P1 (`tools/vstep_strategy.py`):** đã đọc trực tiếp `content-src/` thay vì `content/manifest.json`; chạy `PYTHONPATH=tools python3 -m unittest tools/test_vstep_strategy.py` trên bản checkout sạch đạt **8/8 PASS** (không còn `KeyError: 'id'`).
+  - **P2 (`policy.json` / `lessons.json`):** đã đồng nhất Speaking `discourse` → `discourse_management` và thêm `ALIAS = {'discourse': 'discourse_management'}` trong `vstep_placement.py` để giữ tương thích dữ liệu lịch sử.
+- **Bộ kiểm tra đầu vào (`content-src/vstep/placement/diagnostic.public.json` + `handoff/lot22/placement/`) — ĐẠT:**
+  - `SHA256SUMS` **3/3 OK**; `diagnostic.public.json` khớp **100% byte-for-byte** với bản private, **0 trường bí mật rò rỉ**; `PLACEMENT_KEYS=... python3 -m unittest tools/test_vstep_placement.py` đạt **14/14 PASS (0 skipped)**.
+  - **Đã duyệt đủ 36/36 MCQ (`D22-01..36`, 12 Grammar / 12 Vocabulary / 12 Reading × A1–B2):** câu hỏi, đáp án, ngữ pháp và độ tăng dần A1→A2→B1→B2 chính xác **36/36**; phân bố đáp án cân bằng tuyệt đối **9 A / 9 B / 9 C / 9 D**; từ tuyệt đối ở nhiễu chỉ **1/108 (0,9%)**.
+  - 6 `listening_refs` (`L1-L19-01`, `02`, `17`, `18`, `L2-L19-01`, `07`, đều thuộc 56 audio Lô 19 đã nghe PASS) và 4 task W/S tự kiểm (`D22-W/S-A2/B1`) đúng quy ước screening thấp rủi ro, không gắn nhãn CEFR chính thức.
+- **Thuật toán cá nhân hóa & ôn lỗi tự động (`tools/vstep_placement.py`, `policy.json`) — ĐẠT:**
+  - `daily_plan`: tôn trọng ngân sách 15/30/45/60 phút, không cắt bài `resume`, giới hạn quota `due` (cũ trước, lỗi trước), chừa 2 phút `recap`, tối đa 2 bài mới, 0 gọi API.
+  - `apply_review` & `select_variant`: ledger idempotent theo `event_id`, chống gian lận lịch (guided / cùng ngày / trước hạn không giãn lịch), chỉ `resolved` sau ≥ 2 lần đúng độc lập khác ngày đúng hạn (`step ≥ 2`), sai lại `reopen`; chọn variant cùng `skill/tag`, khác `family_id`, không vượt `ceiling`.
+- **2 lưu ý nhỏ (P2 — không chặn Claude tích hợp):**
+  1. **Contract cho Claude (`tools/vstep_placement.py:153`):** `prereq_done(req)` kiểm `req in byid and done(byid[req])` với `byid` dựng từ `candidates` — khi nối adapter DB, Claude cần giữ các bài lesson đã học trong danh sách `candidates` (hoặc kiểm trực tiếp theo `completed`) để không vô tình chặn bài kế tiếp.
+  2. **Độ dài phương án ở 4 câu Đọc B1–B2 (`D22-31`, `D22-32`, `D22-34`, `D22-35`):** toàn bộ 36 câu có `longest_correct = 14/36 (38,9%)` (hơi cao nhẹ so với 25%, chủ yếu do thì hoàn thành ở ngữ pháp B2 và 4 câu đọc trên); không chặn dùng làm screening, có thể cân nhẹ độ dài nhiễu ở đợt hoàn thiện.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa `diagnostic.keys.json` hay đáp án lên repo công khai.
+
+### 20/12/2026 · Đốm — lô 22: vá review L21, placement, planner và ôn lỗi tự động (draft)
+- **Anti L21:** sửa P1 clean checkout trong tools/vstep_strategy.py: đọc vocab JSON và dictation/shadowing source trực tiếp, không cần content/manifest.json; test copy riêng content-src vào temp không có content/. P2 đổi Speaking discourse → discourse_management ở lesson/policy, task_coverage là tag dạy học (không phải tiêu chí rubric); alias đọc lịch sử, không xóa dữ liệu cũ. Giữ nguyên 140 audio đã PASS, không render lại.
+- **Placement:** content-src/vstep/placement/diagnostic.public.json có 36 MCQ mới (grammar/vocabulary/reading × A1/A2/B1/B2 × 3), 4 passage tự soạn, 6 Listening unit refs version 1 L19 đã qua Anti (12 câu B1/B2, chỉ mở khi DB approved/audio ready, nếu đã xem key không tính independent), 4 task W/S A2/B1 tự kiểm. Không thêm unit vào kho đề 320. Screening thấp rủi ro, ngưỡng 2/3 mỗi band, Listening 4/6, chỉ pass liên tục; không CEFR/điểm chứng chỉ; thiếu nghe A1/A2 và thiếu bằng chứng W/S ghi rõ. Không tự chấm W/S. Key/giải thích 36 mục riêng English-Learning-Private work/lot22-placement @ 03fecafc7b46efc55227ae48a8e0fe6708565588, handoff/lot22/placement; projection SHA256 exact, 9 A/B/C/D, không key trong public.
+- **Planner & error-review:** policy.json + tools/vstep_placement.py reference thuần: budget 15/30/45/60, resume không cắt, quota due (cũ trước, cùng ngày lỗi trước), prerequisite exact version, ưu tiên kỹ năng yếu, tối đa 2 lesson/practice mới, family khác và eligibility, unknown dùng orientation A1/A2 không gán trình độ; giữ plan theo user/date/version. Error event server, ledger idempotent, wrong → ngày mai, guided/same-day/early correct không giãn lịch; 2 thành công độc lập đúng hạn khác ngày và step>=2 mới resolved, sai lại reopen; variant cùng skill/tag khác family trong level phù hợp (không biết level thì không tự chọn), không suy điểm lỗi gốc từ variant. Không gọi API; reference chưa phải runtime, Claude nối adapter DB/RLS và V4.
+- **QA:** py_compile, 14/14 test placement với private key; clean source-only, toàn đúng/sai, incomplete, contiguous band, duplicate event, before-due/guided, resolve/reopen, eligibility, budget, prerequisite version, deterministic, resume. 8/8 strategy; test_vstep_draft 11 ca (1 skip private input tùy môi trường), 7/7 Piper, test_content PASS, build/validate 0 lỗi/0 cảnh báo; SHA256SUMS 3/3 private. Không sửa UI, Supabase, main, content/ generated; không import DB.
+- **Bàn giao:** Anti review độc lập câu hỏi/đáp án private, độ khó, rule và regression; Claude đọc content-src/vstep/placement/README.md để tích hợp server-authoritative key, daily plan, queue, RLS, đồng bộ và V4 sau owner duyệt. Chỉ sử dụng audio đã gắn DB đúng hash. Không đưa key/giải thích/answer vào UI trước nộp. Tiêu chí ngưỡng là MVP cần pilot. Phần hình V4 theo đặc tả trước: ưu tiên ảnh demo gốc có quyền, WebP local, không yêu cầu email/không đổi sang SVG khi chưa được Hiệp duyệt.
+
+### 20/12/2026 – 17:15 · Review độc lập Lô 21 (`fbd30bd`) & nghe duyệt đủ 48/48 MP3 Lô 19 còn lại — **140/140 audio Piper PASS**, 1 lỗi P1 test portability (Antigravity)
+- **48 MP3 Lô 19 còn lại (`Hiep-h/English-Learning-Private` nhánh `work/lot19-20`, `handoff/lot19/listening/audio-completion/`):**
+  - `SHA256SUMS` **51/51 OK**; `clipped_samples = 0` trên cả 56 file (`full-technical-review.csv`); tốc độ **136,9–163,4 wpm** (TB **150,1 wpm**), hợp VSTEP B1–B2.
+  - **Nghe trực tiếp đủ 48/48 MP3 còn lại → 48/48 PASS** (âm thanh sạch, tách giọng nam/nữ rõ, ngắt nghỉ tự nhiên, khớp transcript; đặc biệt `L3-L19-12` đọc chuẩn `"Chin period"` `/tʃɪn/` nhờ `overrides.json`).
+  - **Tổng kết toàn kho Piper:** **56/56 Lô 19 PASS** (8 sample + 48 completion, đã lưu `audio-piper/lot19-listening-review.csv` trên `review/anti-piper-lot16` @ `735a033`) + **84/84 `legacy` & `lot10–14` PASS** → **140/140 audio Listening VSTEP PASS (0 FAIL, 0 pending)**, sẵn sàng để Claude sinh SQL duyệt và Hiệp upload bucket `vle-unit-audio`.
+- **30 bài phương pháp học, chiến thuật VSTEP, quy tắc SRS & mastery (`content-src/vstep/strategy/`):**
+  - **Nội dung & quy tắc (`lessons.json`, `policy.json`) — ĐẠT:**
+    - Đủ 30 bài (`foundation` 6, `reading` 8, `listening` 6, `writing` 5, `speaking` 5; `A1` 3, `A2` 7, `B1` 12, `B2` 8), lộ trình prerequisite DAG sạch không vòng lặp, phân cấp tăng dần đúng thứ tự A1→A2→B1→B2.
+    - 30 câu `formative_check` cân bằng **10/10/10**, 48 `practice_links` (35 link VSTEP + vocab/grammar/drill) đều khớp ID/version khi đối chiếu bản build mới; 0 rò rỉ đáp án private.
+    - `policy.json` (SRS `[1, 3, 7, 14, 30]` ngày theo múi giờ `Asia/Ho_Chi_Minh`, chống lặp `same_session_retry`, `mastery` yêu cầu ≥ 2 `family_id` độc lập với `ratio ≥ 0.8` và `not_cefr: true`, `api_calls_for_planner: 0`) chặt chẽ, sát tinh thần Anki/Duolingo và không suy đoán CEFR.
+  - **1 lỗi P1 cần Đốm sửa ở `tools/vstep_strategy.py`:**
+    - `tools/vstep_strategy.py:35–37` đọc cứng `root/'content/manifest.json'` (`decks={x['id']:x for x in manifest['banks']['vocab']}`), nhưng trên `work/content-dom` thư mục `content/` không được build mới nên `manifest.json` cũ thiếu khóa `'id'` → chạy `PYTHONPATH=tools python3 -m unittest tools/test_vstep_strategy.py` bị lỗi `KeyError: 'id'` ngay trên bản checkout sạch. **Cách sửa:** đọc trực tiếp nguồn `content-src/vocab_*.json` (hoặc hỗ trợ biến môi trường `CONTENT_OUT` giống `validate_content.py`).
+  - **1 lưu ý P2 đồng nhất tag ở `policy.json:195–203`:**
+    - `error_tags.speaking` đang ghi `"discourse"` và `"task_fulfillment"`, trong khi `RUBRIC-V2.md` & `supabase/functions/ai/index.ts` dùng 5 khóa `"grammar"`, `"vocabulary"`, `"pronunciation"`, `"fluency"`, `"discourse_management"`. Đề xuất đổi `"discourse"` → `"discourse_management"` để nối vào `vle_progress` / `vleMergeTags` không bị tách đôi tag.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa transcript/đáp án/audio lên repo công khai.
+
+### 20/12/2026 · Đốm — lô 21: chốt bàn giao audio L19 + phương pháp học VSTEP (draft)
+- **Review Anti 16:40:** L18 v2/L19/L20 0 P0/P1; giữ nguyên nội dung đề, rubric v2, 8 mẫu Piper đã PASS. P2 map model-answers text → answer do Claude xử lý như lô 15–16; 4 blueprint L19 chỉ xuất bản khi đủ audio đã nghe duyệt, gắn đúng version.
+- **Audio hoàn tất bàn giao:** 48 MP3 còn thiếu trên private English-Learning-Private / work/lot19-20 @ 099ac792429e720dee8bbd1f9552147135e4784e, folder handoff/lot19/listening/audio-completion (48 MP3 + manifest, README, CSV full technical 56, SHA256SUMS). 8 audio-sample không đổi byte/hash. Verify original batches và repacked sample+completion: 56/56, 28,29 phút, 0 thiếu, 0 clip near full scale, WPM 136,86–163,4 theo Part; Qin override giữ nguyên. Anti nghe 48 mới; không tự mark PASS/ready, giữ seed missing. Tổng kho 140 audio đã có file (84 cũ + 56), 92 đã nghe duyệt theo Anti, 48 pending. Không upload storage/DB, không API.
+- **Bộ phương pháp học:** content-src/vstep/strategy/ (lessons.json, policy.json, README.md), 30 micro-lesson A1:3/A2:7/B1:12/B2:8; 6 foundation, 8 Reading, 6 Listening, 5 Writing, 5 Speaking; 30 ví dụ, 30 tự kiểm, 30 nhiệm vụ áp dụng; 48 link tới học liệu/selector (35 VSTEP unit duy nhất exact ID/version) + 309 phút dự kiến. MCQ tự kiểm công khai chỉ phục vụ dạy, không phải unit exam, không tính mastery. Không tăng số unit VSTEP, từ vựng hay TOEIC.
+- **Quy tắc học:** retrieval, spacing 1/3/7/14/30 (MVP không phải FSRS), sổ lỗi, xen kẽ, tuần 7 ngày, budget 15/30/45/60, ưu tiên resume/due/prerequisite/weak skill; mastery hai family độc lập gần nhất >=80% và EWMA >=.8, không dự báo B1/B2. Reference pure Python next_review/mastery + validator, không triển khai app; các link logical selector cần Claude nối và kiểm eligibility. Nguồn ULIS format + Dunlosky 2013 lưu policy; không coi mốc ngày/ngưỡng là nghiên cứu hiệu chuẩn, không coi practice audio là đề thi 40 phút thật.
+- **QA:** py_compile, test_vstep_strategy 8/8, test_vstep_draft 11/11 với private L19, test_render_vstep_piper 7/7, test_content PASS, build/validate 0 lỗi/0 cảnh báo; kiểm 30 lesson không trùng ID, prerequisite DAG theo level, 48 links (35 exact unit refs), cân vị trí formative 10/10/10. Audio SHA256SUMS 51/51, blob SHA xác nhận; nhánh private chỉ 52 file thêm, không đổi 8 cũ. Chưa kiểm human audio/lesson, staging DB/UI.
+- **Bàn giao:** Anti review 48 MP3 + lesson/policy (độ khó, nội dung, ví dụ, ngưỡng và gate); Claude đọc content-src/vstep/strategy/README.md, map contract vào lộ trình/Hybrid V4 sau duyệt, không mất dữ liệu cũ, không sinh đề hay gọi API hằng ngày. Không sửa index.html, supabase, content/ generated hoặc main; giữ scope content-src/tools/README.
+
+### 20/12/2026 · Đốm — đặc tả frontend Hybrid V4 theo quyết định Hiệp
+- Đã ghi đầy đủ bản thiết kế đã chốt (Home B1, Dashboard B2, phòng học B3, bottom navigation mobile, phong cảnh động theo nhóm chủ đề, 21 ảnh ở demo) + link demo/gallery, các màn hình lộ trình/SRS/VSTEP/TOEIC, tokens đề xuất và acceptance checklist cho Claude/Anti. Phân biệt phần đã chốt và chi tiết triển khai đề xuất; demo chưa nối backend, chưa kiểm lại live trong lượt này.
+- Chỉ sửa README trên work/content-dom, không code/DB/UI, không thêm API, không merge main. Claude làm frontend nhánh riêng sau inventory; Đốm tiếp tục audio, phương pháp học và lỗi review.
+
+### 20/12/2026 – 16:40 · Review độc lập Lô 18 v2 & Lô 19–20 (`work/content-dom` + `work/lot19-20`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm tra tự động & bảo mật:**
+  - `SHA256SUMS` đạt 100%: `handoff/lot18/reading-v2` (5/5 OK), `handoff/lot19/listening` (8/8 OK), `handoff/lot20/open-skills` (9/9 OK).
+  - Public projection & references (`lo18`/`lo19`/`lo20`) khớp **100% byte-for-byte** với private handoff, **0 trường bí mật rò rỉ**.
+  - `test_vstep_draft.py` **11/11 PASS** trên từng gói (`lot18/reading-v2`, `lot19/listening`, `lot20/open-skills`); `test_render_vstep_piper.py` **7/7 OK** (1 skipped `ffmpeg`).
+- **Reading Lô 18 v2 (`22 bài / 220 câu`, `version: 2`) — ĐẠT, xử lý triệt để mọi góp ý Lô 18:**
+  - Lệch độ dài đáp án giảm mạnh **57,3% → 30,0%** (66/220 dài nhất, 64/220 ngắn nhất); từ tuyệt đối ở nhiễu giảm **23,6% → 0,9%** (6/660); giữ cân bằng **55/55/55/55** và **220/220 evidence khớp nguyên văn**.
+  - Đã thêm **3 câu `not_mentioned`** và **5 câu `purpose`**; gắn nhãn **`B2–C1`** cho đúng 5 bài học thuật (`R-L18-04`, `08`, `19`, `20`, `22`); sửa gọn `R-L18-19-Q04` → `'Caused by'`.
+- **Lô 19 Listening (`56 unit / 140 MCQ`: 32 P1, 12 P2, 12 P3) & 8 audio mẫu Piper — ĐẠT phần đề & 8/8 mẫu nghe:**
+  - Cân bằng **35 A / 35 B / 35 C / 35 D**; **140/140 evidence khớp nguyên văn**; distractor rất sạch ngay từ đầu (`longest_correct = 23,6%`, từ tuyệt đối ở nhiễu **0,2%**); **0 lỗi nhãn người nói giữa dòng**; tên riêng `Qin` ở `L3-L19-12` đã có sẵn trong `overrides.json` (`tʃɪn`).
+  - **Nghe trực tiếp đủ 8/8 mẫu Piper (`handoff/lot19/listening/audio-sample/`):** `L1-L19-01`, `02`, `16`, `32`, `L2-L19-01`, `02`, `L3-L19-01`, `02` → **8/8 PASS** (sạch, `clipped=0`, WPM 143,6–163,4, tách nam/nữ rõ, khớp transcript). **48/56 bài còn lại chưa render MP3** (giữ `missing` trong seed, cần render offline kèm `overrides.json` và nghe kiểm tra trước khi xuất bản).
+- **Lô 20 Open-skills (`9 Speaking + 12 Writing`), Bài mẫu, Rubric v2 & 10 Blueprint 4 kỹ năng — ĐẠT:**
+  - Đủ **21 self-check guides** và **21 bài mẫu** (100% Writing đạt độ dài mục tiêu: 0 bài W1 < 120 từ, 0 bài W2 < 250 từ); `RUBRIC-V2.md` giữ nguyên bản đã đạt cho `C05`.
+  - **10 blueprint (`VSTEP-PRACTICE-20-01..10`):** đúng chuẩn **4R (40 câu, 1.900–2.039 từ) + 14L (35 câu) + 3S + 2W = 23 unit/bộ**; **230/230 ID duy nhất không trùng**, **100% `(id, version)` khớp tồn tại** trên kho `legacy`..`lot20`.
+- **2 lưu ý nhỏ (P2 — không chặn Claude nạp staging):**
+  1. `lot20/open-skills/model-answers.json` dùng khóa `text` (tương tự Lô 15–16) trong khi `vle_unit_support` dùng khóa `answer` → Claude map `text` → `answer` khi sinh SQL hỗ trợ.
+  2. 4 blueprint dùng Listening Lô 19 (`VSTEP-PRACTICE-20-07..10`) chỉ xuất bản sau khi render đủ 48 clip còn lại và nghe duyệt xong.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa đáp án/script/audio lên repo công khai.
+
+### 20/12/2026 · Hiệp + Đốm — chốt phương án lộ trình tự động
+- Hiệp đồng ý hướng SRS kiểu Anki + cá nhân hóa kiểu Duolingo + luyện VSTEP chuyên sâu, ưu tiên B1–B2 và hạn chế API. Xem mục “Quyết định của Hiệp — lộ trình học tự động VSTEP” ở trên.
+- Chỉ chỉnh README trên work/content-dom; chưa triển khai tính năng. Kế hoạch bắt đầu sau cổng review ngân hàng VSTEP; các ngưỡng mastery/SRS là MVP cần Anti phản biện và Claude test staging. Không thay đổi main, DB, UI hoặc bank hiện hành.
+
+### 20/12/2026 · Đốm – lô 19–20 + Reading lô 18 v2 (work/content-dom)
+- L19: +56 Listening/140 MCQ (32 P1, 12 P2, 12 P3; B1/B2 28 mỗi mức); 4 chuỗi 35 câu, 20 motif tham khảo hồi tưởng 2023–2026; câu/script tự soạn, không phải đề thật. Piper offline preview riêng, seed missing/null, không publish trước kiểm nghe.
+- L20: +9 Speaking, +12 Writing, 21 guide + 21 mẫu tự soạn; 10 blueprint luyện 4 kỹ năng (230 ID không trùng, ghim version). Tích lũy 60R/140L/60S/60W = 320 unit, 950 MCQ tính cả gốc; chưa xác minh DB, không phải mock chuẩn hóa; Listening ngắn hơn thời lượng thi thật.
+- Theo Anti L18: 22 Reading chuyển v2, không đổi key; correct longest 126/220 -> 66/220, shortest 34 -> 64; loại cue cực đoan theo danh sách 9 từ (149 -> 0); thêm 3 NOT, 5 purpose, 5 bài ghi B2–C1, sửa attributable to. Chưa thêm dạng insertion; cần review mù.
+- Private: repo English-Learning-Private, branch work/lot19-20, handoff/lot19/listening, handoff/lot20/open-skills, handoff/lot18/reading-v2. Dùng HEAD mới nhất, đối chiếu SHA256. Không đưa đáp án, script, audio, seed lên public. Không upload storage, import DB hay merge main.
+- QA: test_vstep_draft, test_render_vstep_piper, test_content, build_content và validate_content chạy local; mở rộng schema v2/profile 19/20. Anti phản biện nội dung, độ khó, rubrics, audio trước Claude staging; chấm MCQ bằng code, mẫu/guide sau nộp; không thêm API.
+
+### 20/12/2026 – 16:15 · Review độc lập Lô 18 (`bd52c2e` + `work/lot18-reading`: 22 Reading / 220 MCQ) — cần sửa P1 về distractor trước khi xuất bản (Antigravity)
+- **Điểm đạt (0 lỗi P0 — cấu trúc, bảo mật & nguồn đề rất sạch):**
+  - `handoff/lot18/reading/SHA256SUMS` **8/8 OK**; `lo18.public.json == units.public.json` và `lo18.references.json == references.json` khớp 100% byte-for-byte; **0 trường bí mật rò rỉ**; `test_vstep_draft.py` **10/10 PASS**.
+  - **Độ dài & đáp án:** 22 bài (473–510 từ/bài, tổng 10.672 từ; 5 nhóm 4 bài đều 1.913–1.971 từ, khớp khung ULIS/QĐ 729 1.900–2.050 từ); phân bố đáp án cân bằng tuyệt đối **55 A / 55 B / 55 C / 55 D**; **220/220 câu** có `evidence` khớp nguyên văn đúng đoạn; **0 câu trích sai số đoạn**; duyệt mù `R-L18-19` khớp **10/10** đáp án gốc.
+  - **Nguồn đề 2023–2026 (`lo18.references.json`):** 22/22 bài có đủ `topic_id`, `occurrence_id`, `source_url`, `source_locator`, ghi trung thực `original_verified: false`, **0 trùng `topic_id`** với lô 13–16 (phân bố năm: 2023: 1, 2024: 3, 2025: 3, 2026: 15).
+- **Lỗi & điểm cần Đốm sửa (2 P1 + 1 P2 — không chặn lưu nháp, nhưng nên sửa trước khi mở xuất bản):**
+  1. **P1 — Lệch độ dài đáp án & lạm dụng từ tuyệt đối ở distractor (dễ đoán mẹo không cần đọc bài):**
+     - **Lệch độ dài:** **126/220 câu (57,3%)** có đáp án đúng là phương án **dài nhất tuyệt đối** (mức ngẫu nhiên 25%; tỉ lệ dài TB đúng/nhiễu = 1,19×). Nặng nhất (≥ 7/10 câu dài nhất là đúng) gồm **8 bài:** `R-L18-03` (8/10), `R-L18-10` (8/10), `R-L18-04`, `R-L18-05`, `R-L18-08`, `R-L18-14`, `R-L18-18`, `R-L18-20` (đều 7/10).
+     - **Từ tuyệt đối làm lộ nhiễu:** các từ cực đoan (`always`, `never`, `every`, `only`, `impossible`, `all`, `none`, `entirely`, `completely`…) xuất hiện ở **156/660 nhiễu (23,6%)** nhưng chỉ **3/220 đáp án đúng (1,4%)** (lệch ~17×). Nặng nhất (≥ 9/30 nhiễu) gồm **6 bài:** `R-L18-12` (14/30), `R-L18-07` (13/30), `R-L18-16` (12/30), `R-L18-20` (10/30), `R-L18-04` (9/30), `R-L18-11` (9/30).
+     - **Cách sửa:** cân lại độ dài phương án ở 8–10 bài lệch nặng nhất (đưa tỉ lệ "dài nhất là đúng" toàn lô về ≤ 35%) và thay nhiễu dùng từ tuyệt đối bằng nhiễu bám chi tiết có thật trong bài (lệch quan hệ/thời điểm/chủ thể).
+  2. **P1 — Độ sát format câu hỏi VSTEP thực tế (thiếu dạng câu đặc trưng bài 3–4):**
+     - 220 câu hiện chỉ dùng 5 dạng: `detail` (85), `inference` (75), `vocabulary` (22), `main_idea` (22), `reference` (16); chưa có dạng **phủ định (`NOT mentioned / EXCEPT`)**, **mục đích/giọng điệu (`purpose/tone`)**, hoặc **chèn câu (`sentence insertion`)** vốn thường xuất hiện ở Bài 3–4 đề VSTEP thật. Đề xuất bổ sung xen kẽ 1–2 câu `NOT/EXCEPT` hoặc `purpose/tone` trên nhóm bài B2 (đặc biệt khi đóng gói thành đề luyện 4 bài 40 câu).
+  3. **P2 — Tinh chỉnh nhãn CEFR & 1 chi tiết từ vựng:**
+     - **CEFR:** 11 bài B1 phân tách rất tốt (Flesch-Kincaid TB 8,64; 7,4–10,0). Trong 11 bài gắn B2 (FK TB 12,72), có **5 bài đạt ngưỡng học thuật B2+ / C1**: `R-L18-19` (FK 14,6), `R-L18-20` (13,7), `R-L18-04` (13,3), `R-L18-08` (13,0), `R-L18-22` (13,0) — bài viết tốt và sát Passage 4 đề thật, nên đổi `target` sang `B2–C1 practice; CEFR estimated` cho minh bạch.
+     - **Chi tiết nhỏ:** `R-L18-19-Q04` hỏi nghĩa `'attributable to'` trong cụm `"might be attributable to"` nhưng phương án đúng đang gộp cả nghĩa của `"might be"`; nên viết gọn tương đương `"caused by"` cho chính xác tuyệt đối.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa đáp án/evidence lên repo công khai.
+
+### 20/12/2026 · Đốm — Lô 18: chốt 60 bài Reading VSTEP (draft)
+- Theo yêu cầu trực tiếp Hiệp, +22 Reading/220 MCQ, 11 B1 + 11 B2 dự kiến, 474–510 từ/bài, 10.672 từ. Năm nhóm 4 passage/40 câu/60 phút lần lượt 1.913/1.971/1.961/1.939/1.930 từ, 2 bài lẻ. Đối chiếu format ULIS (PDF 1.900–2.050 từ, trang tiếng Anh 1.900–2.500; 4 bài/40 câu/60 phút). Kho ưu tiên B1–B2, kỳ thi thật có C1; đây là practice chưa hiệu chuẩn, không phải đề thi chuẩn hóa.
+- 22 chủ đề/22 lượt candidate recall 2023–2026 (1/3/3/15 theo năm), truy vết đầy đủ lo18.references.json; không trùng topic ID lô 13–16. Tự soạn mới, không sao chép/ngụy nhận đề thi thật, nguồn recall không xác minh độc lập nguyên bản. Tổng nguồn 243 unit/810 MCQ (60 Reading/600, 84 Listening/210, 51 Speaking, 48 Writing; gồm 43 legacy), chưa kiểm số DB.
+- QA: test_vstep_draft 10/10 với private input, py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo; 55 đáp án mỗi vị trí; 10/vị trí mỗi nhóm, 2–3/vị trí mỗi bài; không quá 2 đáp án cùng vị trí liên tiếp trong bài. 0 trùng ID/family/text/prompt/title toàn kho nguồn, max 5-word shingle Jaccard ~0,00126. Evidence khớp nguyên văn, giải thích Việt; Anti còn cần duyệt mù/độ khó/distractor. 0 trường đáp án/evidence trong projection public.
+- Private: Hiep-h/English-Learning-Private nhánh work/lot18-reading @ a14adfa, handoff/lot18/reading có source/keys/seed draft/blueprint/QA/SHA256 (8/8 OK). Claude nhập staging sau Anti/Hiệp duyệt; chấm MCQ bằng code, thang 0–10 tham khảo, không thêm API. Rubric v2 và 84/84 audio Piper PASS theo review Anti 15:45 được giữ nguyên. Không thay vocab/TOEIC, UI, DB, content/ hay main.
+
+### 20/12/2026 – 15:45 · Review độc lập Lô 17 (`d8a66f2`) & 7 audio Piper vá — **84/84 PASS**, đạt chuẩn bàn giao Claude (Antigravity)
+- **7 audio Piper vá (`Hiep-h/English-Learning-Private` nhánh `work/lot17-patch`, `handoff/lot17/audio-piper-fix/`):**
+  - `SHA256SUMS` **12/12 OK**; `script_sha256` khớp 100% nguồn DB trên cả 7 file; `clipped_samples = 0`; WPM `139.8–159.8`.
+  - **Giữ nguyên 77 audio đã PASS:** đã đối chiếu SHA-256 trên đĩa cho toàn bộ 77 file trong `audio-piper/` → **0 sai lệch**.
+  - **Nghe trực tiếp đủ 7/7 clip vá — 7/7 PASS:**
+    - `L1-03` & `L1-06` (`legacy`): tách sạch 2 giọng nam/nữ, hết hẳn đọc nhãn `"Clerk"` / `"Customer"`.
+    - `L1-L11-08` (`lot11`): giọng nam đọc rõ `"copier"` (`/ˈkɑːpiəɹ/`), hết lỗi `"copper"`.
+    - `L1-L14-04` & `L3-L14-02` (`lot14`): đọc chuẩn `"Chin-period"` / `"Chin period"` (`/tʃɪn/`).
+    - `L1-L14-05` & `L3-L14-03` (`lot14`): đọc rõ `"ASEAN"` (`/ˈɑːsiɑːn/`), hết lỗi `"ashen"`.
+  - Đã cập nhật bảng `audio-piper/listening-review.csv` lên **84/84 PASS, 0 FAIL, 0 pending** (cập nhật `audio_sha256` mới của 7 file vá, giữ nguyên 77 file cũ) tại `English-Learning-Private` nhánh `review/anti-piper-lot16` @ `7a68ad3`.
+- **150 thẻ từ vựng A1–A2 mới (`vocab_a1/a2_foundation_01..05_17.json`) + 3 thẻ lô 16 đã sửa (`blog.n.1`, `background.n.1`, `birth.n.1`):**
+  - **0 trùng `(w, pos)`** toàn kho (2.268 thẻ, 4.946 dạng tra từ); 150/150 `accent: "BrE"` và IPA chuẩn Oxford Learner's Dictionary (0 lỗi rhotic Mỹ); phân cấp 75 A1 + 75 A2 khớp Oxford 3000/EVP; 150/150 ví dụ chứa từ khóa/biến thể. 3 thẻ lô 16 đã sửa đúng góp ý và tăng `version: 2`.
+  - Build/validate (vào thư mục tạm): **0 lỗi, 0 cảnh báo**; `test_content.py` **PASS**; `test_render_vstep_piper.py` **7/7 OK (1 skipped)**; `test_vstep_draft.py` với `writing-lot16-v2/units.json` **9/9 PASS**.
+- **3 đề Writing lô 16 đã sửa (`W1-L16-01`, `W1-L16-03`, `W1-L16-04`, `version: 2`):**
+  - Đã bỏ sạch cụm lặp `"Write an email..."`, giữ nguyên `family_id`, `target_words: 120`, 3 `requirements`; `writing-lot16-v2/SHA256SUMS` **7/7 OK**; `lo16.public.json` khớp 100% byte-for-byte với `units.public.json`.
+- **Đặc tả `content-src/vstep/RUBRIC-V2.md` (`DX-14` / `D08` cho Claude `C05`):**
+  - **Đạt chuẩn bàn giao:** khớp 100% tên khóa tiêu chí với `supabase/functions/ai/index.ts` (Writing 4 khóa, Speaking 5 khóa), đủ bảng descriptors 0–10 cho 5 dạng bài (W T1/2, S P1/2/3), quy tắc `null` khi thiếu audio, không phạt accent, và đủ 10 ca test bắt buộc trước merge.
+- **Kết luận:** **Lô 17 ĐẠT (0 lỗi P0/P1)**, sẵn sàng để Claude gộp staging/C05 và sinh SQL duyệt đủ **84/84 audio Piper PASS** (77 file gốc + 7 file vá `handoff/lot17/audio-piper-fix/`). Không merge `main`, không sửa `index.html`/`supabase/`/`content/`.
+
+### 20/12/2026 · Đốm — Lô 17: bản vá 7 audio + D03 + Rubric v2
+- Đã xử lý review Anti 13:35: 77/84 PASS, 7/84 FAIL. Sửa parser tách nhãn người nói giữa dòng (Clerk/Customer/Waiter), 2 clip legacy; thêm phonetic override cho copier, Qin, ASEAN, 5 clip. Giữ nguyên hash transcript và source version, audio revision 2 riêng, 77 clip PASS cũ không đổi. Bản vá 7 file ở Hiep-h/English-Learning-Private nhánh work/lot17-patch, handoff/lot17/audio-piper-fix. Chờ Anti nghe lại, chưa chuyển ready; không upload DB.
+- Sửa nghĩa/VD background, blog, birth: 2 deck lô 16 version 2, giữ card ID. Bỏ lặp hướng dẫn 3 W1-L16-01/03/04, unit version 2, giữ family/requirements. Nguồn private + SQL delta chỉ 3 unit và self-check guide version tương ứng tại handoff/lot17/writing-lot16-v2. Claude đối chiếu staging, không ghi đè lịch sử.
+- D03: +150 thẻ A1 +75, A2 +75 (10 deck) đối chiếu headword/POS Oxford 3000, nội dung tự soạn; IPA/CEFR sense chờ Anti. Tổng 2.268, A1 534/700 còn 166, A2 478/900 còn 422; B1 671, B2 573, C1 8, C2 4; dictionary 4.946. TOEIC/ngữ pháp/Listening/Speaking mới không đổi.
+- DX-14 / D08: content-src/vstep/RUBRIC-V2.md, descriptors riêng Writing Task 1/2, Speaking Part 1/2/3, giữ tên tiêu chí/thang 0–10 tham khảo, null nếu thiếu bằng chứng, không suy âm từ chữ, cache/cap như C05 và test cases. Chưa hiệu chuẩn/triển khai.
+- Kiểm: py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo, test_vstep_draft 9/9 với v2, test_render_vstep_piper 7/7; 84 script hash khớp nguồn cũ, chỉ 2 word count thay đổi do loại nhãn; 0 trùng lemma/POS toàn kho. Không sử dụng API trả phí; không chỉnh UI/DB/main. Anti review 7 clip vá + lô 17, Claude tích hợp staging sau duyệt.
+
+### 20/12/2026 – 13:35 · Chốt nghe trực tiếp 84/84 audio Piper (77 PASS, 7 FAIL, 0 pending) — danh sách 7 clip cần Đốm render lại (Antigravity)
+- **Kết quả nghe trực tiếp đủ 84/84 clip** (chi tiết từng clip ở repo private `Hiep-h/English-Learning-Private`, nhánh `review/anti-piper-lot16` @ `6e84f4d`, `audio-piper/listening-review.csv` và `REVIEW-PIPER-LOT16.md`):
+  - **77/84 PASS:** `legacy` 12/14, `lot10` 14/14, `lot11` 13/14, `lot12` 14/14, `lot13` 14/14, `lot14` 10/14 (âm thanh sạch, hết rè kim loại, phân biệt giọng nam/nữ rõ).
+  - **7/84 FAIL** (tăng thêm **3 clip FAIL mới** so với mốc 20/84 lúc 12:57 — gồm **2 P0 ở `legacy`** và **1 P1 ở `lot11`**):
+    1. **`L1-03` (`legacy/L1-03-v1.mp3`, P0):** đọc thành tiếng nhãn người nói `"Clerk."` và dùng chung 1 giọng nữ cho cả 2 vai do script viết liền 1 dòng (`Customer: ... Clerk: ...`).
+    2. **`L1-06` (`legacy/L1-06-v1.mp3`, P0):** đọc thành tiếng nhãn người nói `"Customer."` và dùng chung 1 giọng nam cho cả 2 vai do script viết liền 1 dòng (`Waiter: ... Customer: ...`). *(Quét regex toàn bộ 84 script xác nhận chỉ duy nhất `L1-03` và `L1-06` bị lỗi nhãn giữa dòng.)*
+    3. **`L1-L11-08` (`lot11/L1-L11-08-v1.mp3`, P1):** giọng nam đọc sai từ khóa `"copier"` thành `"copper"` (thiếu âm `/i/`, dễ gây nhầm cho thí sinh B1).
+    4. **`L1-L14-04` (`lot14/L1-L14-04-v1.mp3`, P1):** đọc sai `"Qin-period"` → `"Ken-period"`.
+    5. **`L3-L14-02` (`lot14/L3-L14-02-v1.mp3`, P1):** đọc sai `"Qin period"` → `"Ken period"`.
+    6. **`L1-L14-05` (`lot14/L1-L14-05-v1.mp3`, P1):** đọc sai `"ASEAN"` → `"ashen"`.
+    7. **`L3-L14-03` (`lot14/L3-L14-03-v1.mp3`, P1):** đọc sai `"ASEAN"` → `"asien/ashen"`.
+- **Yêu cầu xử lý cho Đốm (gộp làm 1 lượt):**
+  1. Sửa parser trong `tools/render_vstep_piper.py` để tách được nhãn người nói nằm giữa dòng (cho `L1-03`, `L1-06`, giữ nguyên `script_sha256` khớp DB) + thêm phonetic override cho `copier`, `Qin`, `ASEAN` (giữ nguyên transcript gốc).
+  2. Render lại đủ **7 clip FAIL** trên (cập nhật manifest + `SHA256SUMS` gói audio riêng cho Hiệp), gửi lại để Antigravity nghe kiểm tra 7 clip vá.
+  3. Giữ nguyên các đầu việc khác từ mốc 12:57 (3 góp ý P2 lô 16, `D03` nền A1–A2, rồi `DX-14`/`D08` Rubric v2).
+
+### 20/12/2026 – 12:57 · Điều phối & Phân công cho Đốm (chuyển kết quả nghe duyệt Piper & PR #5 `C07`)
+- **Cập nhật chéo từ PR #5 (`claude/project-thread-4a6ayv` @ `8614c9b`) và `review/anti-lot16` (`dcd36e1`):**
+  - Claude đã gộp lô 15–16 (2.118 thẻ) và hoàn thành **`C07`** (migration 006 `vle_unit_audio`, bucket riêng `vle-unit-audio`, trình phát phòng Nghe, màn tải audio admin, E2E 58/58 PASS), đang chờ Hiệp duyệt lên production.
+  - Kết quả nghe duyệt trực tiếp 20/84 clip Piper: **16/20 PASS** (âm thanh sạch, hết rè kim loại), **4/20 FAIL (P1) đều ở `lot14`**: `L1-L14-04` & `L3-L14-02` đọc sai tên riêng `Qin` (nghe như `Ken`), `L1-L14-05` & `L3-L14-03` đọc sai viết tắt `ASEAN` (nghe như `ashen/asien`). Quét toàn bộ 84 script không còn lỗi tương tự.
+- **Phân công cụ thể cho Đốm ngay bây giờ (theo thứ tự):**
+  1. **Render lại 4 clip Piper FAIL ở `lot14`** (`L1-L14-04`, `L3-L14-02`, `L1-L14-05`, `L3-L14-03`) dùng phonetic override cho `Qin` và `ASEAN`, xuất bản vá gói audio riêng + SHA256 mới cho Hiệp.
+  2. **Sửa 3 góp ý P2 lô 16** (tăng `version: 2` nếu sửa): trau chuốt nghĩa Việt cho `background.n.1` (`"nền, hậu cảnh"`), `blog.n.1` (`"blog, nhật ký trực tuyến"`), `birth.n.1` (bổ sung ngữ cảnh `date of birth`), và rút gọn cụm lặp `"Write an email..."` ở `W1-L16-01`, `W1-L16-03`, `W1-L16-04`.
+  3. **Tiếp tục `D03` (ưu tiên chính):** hoàn tất nốt nền **A1** (còn 241) và **A2** (còn 497); sau đó soạn đặc tả **Rubric v2 (`DX-14`/`D08`)** cho Claude làm `C05`.
 
 ### 20/12/2026 · Claude — Bỏ khung "Lộ trình ~4 tháng" (Hiệp yêu cầu)
 - Xoá khung checklist "Lộ trình ~4 tháng (10–12 giờ/tuần)" ở trang Tiến độ và số "Lộ trình 4 tháng" ở cuối Trang chủ. Dữ liệu tích cũ (`state.road`) vẫn giữ trong máy, không xoá. BUILD='1797766270'. E2E 59/59 PASS.

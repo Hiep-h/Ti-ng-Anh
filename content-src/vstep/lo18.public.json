@@ -1,0 +1,2778 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L18-01",
+      "family_id": "R-L18-01",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Travel in Britain",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A slower trip through northern England",
+      "text": "[1] When Hana planned her first holiday in Britain, her friends recommended spending the whole week in London. She had already seen many pictures of the capital, however, and wanted to discover smaller towns. A colleague suggested taking a train north and staying in three places rather than booking a different hotel every night. Hana liked the idea because she could leave her suitcase at each hotel while exploring the area. She bought a rail pass before leaving home, but it did not include local buses. She therefore kept a little extra money for journeys between villages.\n\n[2] Her first stop was a town beside a river. The tourist office gave her a map showing two walking routes. One followed the river and was suitable for visitors who had little experience of walking in the countryside. The other climbed a hill and took nearly four hours. Hana chose the shorter route on arrival day because her train had been delayed. Along the river she met a volunteer who explained how the old bridge had once been used by traders. The visitor centre was closed that afternoon, so the conversation made the walk more interesting than she had expected.\n\n[3] At her second destination, Hana booked a room in a family-run guesthouse. Breakfast was served between seven and nine, but the owner offered to prepare a packed breakfast for guests leaving earlier. Hana accepted this offer on the day she joined a guided walk. The guide asked everyone to bring waterproof clothing, although the sky was clear when they left. During the walk the weather changed suddenly, and Hana was glad she had followed his advice. She also learned that the guide checked the route every morning because some paths became slippery after heavy rain.\n\n[4] Her last stop was near the coast. She had planned to take a boat trip, but it was cancelled because of strong winds. Instead of waiting for the next trip, Hana visited a small museum recommended by the guesthouse owner. Its display showed photographs and letters from people who had worked in the fishing industry. There was no entrance charge, but visitors could make a donation. Hana spent more than two hours there and bought a postcard to send to her colleague. The museum became her favourite unexpected discovery of the holiday.\n\n[5] Back home, Hana described her trip to friends. She did not say that visiting London was a bad idea. In fact, she hoped to go there the following year. What she especially enjoyed was having enough time to change her plans without losing an entire day. She had booked accommodation in advance but had left several afternoons free. For future trips, she would keep that balance between preparation and freedom. She also advised friends to ask people who lived in the area for suggestions rather than relying entirely on travel websites.",
+      "questions": [
+        {
+          "id": "R-L18-01-Q01",
+          "qtype": "detail",
+          "q": "Why did Hana choose three bases for the holiday?",
+          "options": [
+            "To leave luggage at each base",
+            "To avoid using trains",
+            "To stay near several village bus routes",
+            "To receive a discount on London hotels"
+          ]
+        },
+        {
+          "id": "R-L18-01-Q02",
+          "qtype": "detail",
+          "q": "What was not covered by the rail pass?",
+          "options": [
+            "The journey north",
+            "Local bus travel",
+            "The train to the coast",
+            "Rail travel between towns"
+          ]
+        },
+        {
+          "id": "R-L18-01-Q03",
+          "qtype": "inference",
+          "q": "Why was the river route appropriate on Hana's first day?",
+          "options": [
+            "The volunteer had booked it for her.",
+            "The hill route had been closed.",
+            "She wanted a four-hour walk.",
+            "She had less time than originally expected."
+          ]
+        },
+        {
+          "id": "R-L18-01-Q04",
+          "qtype": "detail",
+          "q": "What did the volunteer contribute to her visit?",
+          "options": [
+            "Advice about hotel prices",
+            "Information about the history of the bridge",
+            "A map of the hill route",
+            "A free ticket to the visitor centre"
+          ]
+        },
+        {
+          "id": "R-L18-01-Q05",
+          "qtype": "detail",
+          "q": "How did the guesthouse help early travellers?",
+          "options": [
+            "By making breakfast they could take with them",
+            "By opening the museum early",
+            "By moving the guided walk to nine",
+            "By providing free waterproof jackets"
+          ]
+        },
+        {
+          "id": "R-L18-01-Q06",
+          "qtype": "inference",
+          "q": "What did Hana discover about the guide's clothing advice?",
+          "options": [
+            "It was unnecessary once they left the village.",
+            "It was intended to identify the group.",
+            "It was useful even when the morning looked fine.",
+            "It was mainly relevant to winter trips."
+          ]
+        },
+        {
+          "id": "R-L18-01-Q07",
+          "qtype": "vocabulary",
+          "q": "The word 'cancelled' in paragraph 4 is closest in meaning to",
+          "options": [
+            "set aside",
+            "put on display",
+            "sold out",
+            "called off"
+          ]
+        },
+        {
+          "id": "R-L18-01-Q08",
+          "qtype": "detail",
+          "q": "What was true about admission to the museum?",
+          "options": [
+            "Residents received a special discount.",
+            "A boat ticket was required.",
+            "Payment was optional.",
+            "Visitors had to purchase a postcard."
+          ]
+        },
+        {
+          "id": "R-L18-01-Q09",
+          "qtype": "inference",
+          "q": "What is Hana's attitude towards visiting London?",
+          "options": [
+            "She is still interested in it.",
+            "She believes it is unsuitable for beginners.",
+            "She would prefer to revisit the coast next year.",
+            "She regards it as a waste of money."
+          ]
+        },
+        {
+          "id": "R-L18-01-Q10",
+          "qtype": "main_idea",
+          "q": "What does the passage mainly illustrate?",
+          "options": [
+            "The role of local museums in northern tourism",
+            "The benefits of flexible holiday planning",
+            "How advance bookings affect the total cost of a holiday",
+            "Choosing between city breaks and coastal destinations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-02",
+      "family_id": "R-L18-02",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Renewing friendships",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The Saturday coffee group",
+      "text": "[1] For several years after finishing school, Leo rarely contacted his old classmates. He moved to another city for work, and most of his friends were busy starting careers or looking after families. They sometimes reacted to photographs on social media, but they did not have long conversations. One evening, Leo found a photograph of the class preparing for a school concert. He sent it to a friend named Ben, who suggested arranging a meeting for anyone who still lived nearby. Rather than organizing a large reunion immediately, they decided to start with a simple cup of coffee.\n\n[2] Ben chose a café close to a railway station because people could reach it without a car. He created a group message and invited twelve classmates. Some replied immediately, while others did not respond for several days. A few explained that Saturday mornings were difficult because of work or family commitments. Instead of changing the date repeatedly, Ben announced that the first meeting would take place on the original Saturday and that there would be another opportunity later. He wanted the meeting to feel like an invitation, not an obligation for anyone who received it.\n\n[3] Six people came to the first meeting. At the beginning, they talked about their teachers and laughed at stories from school. Soon they began discussing their present lives. One classmate was studying again, and another was caring for an elderly parent. Leo was surprised by how much they had changed. He had assumed that everyone still enjoyed the same interests as before. He discovered that asking about current experiences was more useful than trying to return to the past. The group stayed until lunchtime, although they had originally planned to meet for only an hour.\n\n[4] After the meeting, Leo suggested creating a monthly schedule. The others preferred a more flexible arrangement, since choosing a fixed weekend might exclude people who worked irregular hours. They agreed to send a new message about two weeks before each meeting. They also decided that someone different would choose the location each time. This made it possible to meet in different neighbourhoods and reduced the amount of work Ben had to do. On one occasion, the group met in a public park because a participant wanted to bring her young child with her.\n\n[5] A year later, the coffee group was still going. It had not become a large organization, and nobody recorded attendance or collected membership fees. Sometimes only three people could come. At other times, former classmates travelling from other cities joined them. Leo said the meetings had taught him that maintaining friendships did not always require an impressive event. Regular chances to talk mattered more. He also accepted that not every old friendship would become close again. For him, the important change was that contacting old friends no longer felt like a difficult task.",
+      "questions": [
+        {
+          "id": "R-L18-02-Q01",
+          "qtype": "main_idea",
+          "q": "Which title best captures the writer's message?",
+          "options": [
+            "Why friendships change when people move to a new city",
+            "Rebuilding friendships through regular informal meetings",
+            "Organizing a reunion around the interests of former classmates",
+            "Using a group message to arrange a special annual gathering"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q02",
+          "qtype": "detail",
+          "q": "What first led Leo to contact Ben?",
+          "options": [
+            "Moving back to his hometown",
+            "Meeting a classmate at work",
+            "Receiving an invitation to a concert",
+            "Finding a picture from school"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q03",
+          "qtype": "detail",
+          "q": "Why was the café selected?",
+          "options": [
+            "It offered a convenient Saturday opening time.",
+            "It had belonged to their teacher.",
+            "It was easy to reach by train.",
+            "It offered free meals for groups."
+          ]
+        },
+        {
+          "id": "R-L18-02-Q04",
+          "qtype": "inference",
+          "q": "Why did Ben keep the original meeting date?",
+          "options": [
+            "Most classmates had requested that date.",
+            "The school had set that date.",
+            "He could organize another meeting for those who missed it.",
+            "The café refused any change."
+          ]
+        },
+        {
+          "id": "R-L18-02-Q05",
+          "qtype": "vocabulary",
+          "q": "In paragraph 2, an 'obligation' is something a person",
+          "options": [
+            "does for payment",
+            "finds easy to forget",
+            "learns by accident",
+            "feels required to do"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q06",
+          "qtype": "detail",
+          "q": "How many people attended the first meeting?",
+          "options": [
+            "Twelve",
+            "Three",
+            "Nine",
+            "Six"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q07",
+          "qtype": "inference",
+          "q": "What surprised Leo about his classmates?",
+          "options": [
+            "They wanted to leave after an hour.",
+            "Several had returned to their earlier jobs.",
+            "Their interests and circumstances had developed.",
+            "They preferred discussing school memories."
+          ]
+        },
+        {
+          "id": "R-L18-02-Q08",
+          "qtype": "detail",
+          "q": "How did the group decide when to meet?",
+          "options": [
+            "By announcing each meeting approximately two weeks in advance",
+            "By fixing the first Saturday of the month",
+            "By checking with the school office",
+            "By meeting on the same weekend each month"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q09",
+          "qtype": "reference",
+          "q": "What does 'This' in paragraph 4 refer to?",
+          "options": [
+            "Having different members choose meeting places",
+            "Meeting at a railway station",
+            "Choosing a park where children could come",
+            "Creating a fixed calendar"
+          ]
+        },
+        {
+          "id": "R-L18-02-Q10",
+          "qtype": "inference",
+          "q": "What does Leo accept by the end of the passage?",
+          "options": [
+            "Online messages ought to be avoided.",
+            "Some former friendships may remain less close.",
+            "Large reunions are more effective than coffee meetings.",
+            "Regular attendance should be recorded."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-03",
+      "family_id": "R-L18-03",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Educational technology",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "When the tablet stays closed",
+      "text": "[1] At a fictional secondary school, a project team set out to test whether digital devices could improve classroom learning. Instead of comparing schools with and without technology, the team examined how the same devices were used in different lessons. Every teacher already had access to a set of tablets, and pupils knew how to operate them. The project therefore focused on decisions about when to introduce a device and when to leave it unused. The team wanted to avoid treating the mere presence of technology as evidence of educational progress. Its first interviews revealed that teachers had very different expectations.\n\n[2] In a history lesson, pupils received several short documents concerning a local event. The tablet allowed them to enlarge photographs and check unfamiliar terms. Yet the teacher noticed that some pupils moved rapidly from one document to another without considering whether their accounts agreed. She changed the activity so that the screens were closed once the initial reading was complete. Groups then had to justify which document they trusted most and record their reasoning on paper. When the devices were reopened, pupils used them to locate evidence for particular claims rather than simply collecting more information.\n\n[3] A mathematics teacher made a different choice. She used an application that could display several examples of the same relationship within seconds. Pupils predicted what would happen when one value changed, then compared their predictions with the display. The application was particularly helpful when pupils held an incorrect assumption that would have been difficult to challenge using a single example. However, she still required them to explain the relationship without the application at the end. Her objective was to determine whether they had understood a principle, not whether they could operate a convenient tool.\n\n[4] The researchers also found that examining test scores alone could conceal important differences. Some pupils completed exercises faster when a device offered hints, but their explanations remained incomplete. Others worked more slowly because they were investigating an interesting question in depth. To distinguish these patterns, the team examined written explanations alongside short test results. It also asked pupils to describe what had helped them solve a difficult problem. These accounts did not provide perfect measures, but they gave teachers a more informative picture than a count of completed exercises.\n\n[5] The project did not produce a rule stating that screens should be used for a particular percentage of each lesson. Instead, it proposed that teachers identify the learning goal before choosing a tool and specify what pupils should be able to do afterwards without assistance. This recommendation challenged the assumption that improving access to devices must be followed by increasing the amount of time spent using them. Access remained important, particularly for pupils who could not use a device at home. Nevertheless, the research team argued that purposeful selection was a better indicator of effective teaching than uninterrupted screen time.",
+      "questions": [
+        {
+          "id": "R-L18-03-Q01",
+          "qtype": "detail",
+          "q": "What did the project team principally compare?",
+          "options": [
+            "Ways of using the same devices",
+            "Pupils' ownership of mobile phones",
+            "Tablets produced by different companies",
+            "Schools with different budgets"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q02",
+          "qtype": "inference",
+          "q": "What problem did the history teacher observe?",
+          "options": [
+            "The documents had identical accounts.",
+            "Pupils gathered material without evaluating it carefully.",
+            "The pupils refused to read printed sources.",
+            "Pupils could not enlarge the photographs."
+          ]
+        },
+        {
+          "id": "R-L18-03-Q03",
+          "qtype": "detail",
+          "q": "What did groups do while the screens were closed?",
+          "options": [
+            "Calculated the price of the tablets",
+            "Prepared a new digital photograph",
+            "Listed unfamiliar words in alphabetical order",
+            "Justified which document to trust"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q04",
+          "qtype": "reference",
+          "q": "What does 'them' in 'required them to explain' refer to?",
+          "options": [
+            "The relationships",
+            "The mathematics pupils",
+            "The applications",
+            "The researchers"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q05",
+          "qtype": "main_idea",
+          "q": "What is the central argument of the passage?",
+          "options": [
+            "Using digital exercises to increase the speed of learning",
+            "How written explanations can supplement classroom test scores",
+            "Selecting digital tools to match learning goals",
+            "Comparing the effectiveness of devices across school subjects"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q06",
+          "qtype": "inference",
+          "q": "Why was the final explanation important in mathematics?",
+          "options": [
+            "It allowed the school to charge for the software.",
+            "It showed whether pupils had memorized the interface.",
+            "It assessed the speed of students’ written solutions.",
+            "It tested understanding independent of the application."
+          ]
+        },
+        {
+          "id": "R-L18-03-Q07",
+          "qtype": "vocabulary",
+          "q": "The word 'conceal' in paragraph 4 is closest in meaning to",
+          "options": [
+            "hide",
+            "measure",
+            "cause",
+            "reduce"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q08",
+          "qtype": "not_mentioned",
+          "q": "Which of the following was NOT used by the team to examine learning in paragraph 4?",
+          "options": [
+            "Pupils’ written explanations",
+            "Short test results",
+            "Parents’ assessments of homework",
+            "Pupils’ descriptions of solving problems"
+          ]
+        },
+        {
+          "id": "R-L18-03-Q09",
+          "qtype": "inference",
+          "q": "Why might faster exercise completion be misleading?",
+          "options": [
+            "Hints may make task completion slower.",
+            "Pupils may spend extra time exploring a question.",
+            "Speed need not indicate understanding.",
+            "Written explanations may show detailed reasoning."
+          ]
+        },
+        {
+          "id": "R-L18-03-Q10",
+          "qtype": "inference",
+          "q": "What position does the writer take towards access to technology?",
+          "options": [
+            "It matters, but access alone does not establish learning quality.",
+            "Access should be the main measure of educational improvement.",
+            "The main benefit comes from greater time spent using devices.",
+            "Access should be assessed separately from lesson planning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-04",
+      "family_id": "R-L18-04",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Environmentally friendly materials",
+      "target": "B2–C1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A package beyond the label",
+      "text": "[1] A small manufacturer of household goods decided to review the environmental impact of its packaging. Its popular products arrived in boxes that contained both cardboard and protective plastic. Customers frequently wrote to ask whether the company could replace the plastic with a material described as environmentally friendly. The management initially assumed that identifying one suitable alternative would be relatively straightforward. However, the team responsible for transport pointed out that packaging served several purposes at once, including preventing breakage and keeping products dry. Changing the material without considering those functions could potentially create a different form of waste.\n\n[2] The team began by comparing samples of protective material under ordinary delivery conditions. One type made from plant fibres performed well when it was dry but lost much of its strength after exposure to moisture. Another material required less space inside a box but was hard for customers to separate from the surrounding cardboard. A third alternative worked satisfactorily if the product was positioned in a particular way. The company could adopt that option without buying new equipment, although employees would need clear instructions to pack each order consistently. The trials helped eliminate alternatives that looked promising in a brochure.\n\n[3] Consideration of disposal introduced another complication. The packaging supplier described certain materials as compostable, meaning that they could break down under specified conditions. The manufacturer discovered that those conditions were not necessarily available to every customer. Some local collection services accepted industrially compostable packaging, while others did not. A general claim that the material could simply be composted would therefore give an incomplete impression. The team decided that concise disposal instructions should accompany any environmental claim and should distinguish between conditions at home and at specialist facilities. The wording would need revision if collection arrangements changed.\n\n[4] The company also reviewed the size of its boxes. It had previously relied on a limited selection of standard sizes for simplicity and speed. Introducing several intermediate sizes would reduce unnecessary empty space in many deliveries. That adjustment could lower the amount of protective material required even without replacing all the materials currently in use. Nevertheless, stocking additional box sizes would take up room in the warehouse. The team tested the change with its best-selling products first so that it could observe whether savings in packaging were sufficient to justify the additional storage requirements.\n\n[5] Ultimately, the manufacturer adopted a combination of different measures rather than a single replacement material. It reduced empty space where possible, selected protective material according to the product and included specific instructions about disposal. The management also arranged to record reports of damaged goods after the changes, since an increase in breakage might cancel out some environmental benefits. The case illustrates why choosing packaging involves evaluating the entire system in which it is used. An attractive environmental label may be a useful starting point for a conversation, but it is not by itself a complete assessment of a packaging decision.",
+      "questions": [
+        {
+          "id": "R-L18-04-Q01",
+          "qtype": "detail",
+          "q": "What concern did the transport team express?",
+          "options": [
+            "Replacement packaging might fail to protect the goods.",
+            "Customers would stop reading the labels.",
+            "Existing boxes could not carry any plastic.",
+            "Cardboard suppliers would refuse new orders."
+          ]
+        },
+        {
+          "id": "R-L18-04-Q02",
+          "qtype": "detail",
+          "q": "What weakness did the plant-fibre sample display?",
+          "options": [
+            "It was difficult to separate from the cardboard.",
+            "It became weaker when exposed to moisture.",
+            "It required careful positioning of products.",
+            "It increased the space required inside each box."
+          ]
+        },
+        {
+          "id": "R-L18-04-Q03",
+          "qtype": "inference",
+          "q": "What would the third protective material require?",
+          "options": [
+            "A new transport company",
+            "Consistent positioning of goods by staff",
+            "Additional moisture protection during transport",
+            "The elimination of cardboard"
+          ]
+        },
+        {
+          "id": "R-L18-04-Q04",
+          "qtype": "vocabulary",
+          "q": "In paragraph 2, 'eliminate' means",
+          "options": [
+            "deliver to customers",
+            "increase in quantity",
+            "exclude from consideration",
+            "describe in detail"
+          ]
+        },
+        {
+          "id": "R-L18-04-Q05",
+          "qtype": "detail",
+          "q": "Why was a general compostability claim inadequate?",
+          "options": [
+            "Plant fibre required a different transport arrangement.",
+            "The claim depended on the supplier’s choice of box size.",
+            "Some customers preferred transport protection to disposal information.",
+            "Facilities meeting the necessary conditions varied between areas."
+          ]
+        },
+        {
+          "id": "R-L18-04-Q06",
+          "qtype": "reference",
+          "q": "What does 'That adjustment' in paragraph 4 refer to?",
+          "options": [
+            "Replacing the existing protective materials",
+            "Separating cardboard at home",
+            "Removing warehouse instructions",
+            "Adding intermediate box sizes"
+          ]
+        },
+        {
+          "id": "R-L18-04-Q07",
+          "qtype": "inference",
+          "q": "Why test the new box sizes on popular products first?",
+          "options": [
+            "To assess savings before wider use",
+            "To avoid introducing any additional sizes",
+            "To prevent customers buying less popular items",
+            "To remove the need to monitor breakage"
+          ]
+        },
+        {
+          "id": "R-L18-04-Q08",
+          "qtype": "detail",
+          "q": "What did the company plan to monitor after implementation?",
+          "options": [
+            "The popularity of the old packaging label",
+            "Reports of damaged merchandise",
+            "The price of household goods in rival stores",
+            "The number of advertisements printed"
+          ]
+        },
+        {
+          "id": "R-L18-04-Q09",
+          "qtype": "inference",
+          "q": "What is the writer's view of environmental labels?",
+          "options": [
+            "The label can substitute for disposal instructions.",
+            "The label should carry more weight than actual performance.",
+            "Useful, but insufficient by itself",
+            "Labels should focus primarily on warehouse storage requirements."
+          ]
+        },
+        {
+          "id": "R-L18-04-Q10",
+          "qtype": "main_idea",
+          "q": "Which statement best summarizes the passage?",
+          "options": [
+            "Improving consumer understanding of compostable materials",
+            "Reducing material costs by redesigning warehouse operations",
+            "Replacing plastic packaging with plant-based products",
+            "Assessing packaging across its whole lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-05",
+      "family_id": "R-L18-05",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Travel in Ipoh",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A different way to explore Ipoh",
+      "text": "[1] Before a short visit to Ipoh in Malaysia, Amir made a list of places he wanted to see. His list was based on a guidebook that included several buildings, markets and places to eat. He intended to visit as many of them as possible during his two-day stay. At the hotel, however, a receptionist suggested using the first morning to explore one neighbourhood on foot. She gave him a map and marked a shaded route that passed several shops. Amir decided to follow it, even though it meant postponing a visit to a building on the opposite side of town.\n\n[2] Outside a bakery, he noticed an old photograph in the window. It showed the same street many years earlier, when the buildings looked similar but the traffic was much lighter. The baker explained that the shop had been in her family for a long time. Some of the neighbouring businesses had changed several times, while other families had continued working in the same area. Amir asked whether he could take a photograph of the display. The baker agreed but requested that he avoid photographing customers inside the shop. He understood her concern and took a picture from the pavement instead.\n\n[3] Later that morning, Amir visited a small exhibition about neighbourhood life. Entry was free and the information was presented in more than one language. He had expected the exhibition to contain mainly objects, but it also included recordings of local residents discussing their memories. Visitors could listen to a recording through headphones and then read a brief explanation. Amir found the recordings especially interesting because different people described the same street in different ways. The exhibition did not attempt to present a single version of life in the area. It encouraged visitors to compare the accounts and notice how experiences varied.\n\n[4] In the afternoon, the temperature rose and Amir returned to his hotel for a rest. He asked the receptionist about a place serving food that was popular with local residents. She warned him that the place he had found online closed before dinner. Instead, she recommended another business within walking distance. Amir arrived early enough to avoid the busiest period and was able to ask the owner about unfamiliar dishes on the menu. He chose a meal that the owner described as a regular family favourite rather than the dish that appeared in most photographs on the internet.\n\n[5] On the second day, Amir visited two more places from his original list. He did not manage to see everything he had planned, but he was satisfied with what he had learned. His best memories were not necessarily of the places with the most impressive buildings. They were of conversations that had helped him understand the everyday life of the city. When he wrote a short account of his visit, he included advice about leaving enough time to explore a small area properly. He hoped others would discover their own favourite places.",
+      "questions": [
+        {
+          "id": "R-L18-05-Q01",
+          "qtype": "main_idea",
+          "q": "What is the main message of the passage?",
+          "options": [
+            "How neighbourhood exhibitions preserve local residents' memories",
+            "Comparing guidebooks and recommendations from hotels",
+            "Discovering local life through unhurried exploration",
+            "Planning an efficient itinerary for a short city visit"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q02",
+          "qtype": "detail",
+          "q": "How did the receptionist change Amir's initial plan?",
+          "options": [
+            "She recommended a neighbourhood walk.",
+            "She moved his hotel to another district.",
+            "She suggested a guided tour of the buildings on his list.",
+            "She arranged a two-day bus pass."
+          ]
+        },
+        {
+          "id": "R-L18-05-Q03",
+          "qtype": "detail",
+          "q": "What did the photograph show?",
+          "options": [
+            "The hotel before renovation",
+            "The street in an earlier period",
+            "The baker's customers that morning",
+            "An unfamiliar dish"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q04",
+          "qtype": "inference",
+          "q": "Why did Amir stay outside to take the picture?",
+          "options": [
+            "To respect the baker's request about customer privacy",
+            "Because the bakery was closed",
+            "Because photographs of buildings were forbidden",
+            "Because he needed to catch a bus"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q05",
+          "qtype": "detail",
+          "q": "What could visitors do at the exhibition?",
+          "options": [
+            "Watch a live cooking demonstration",
+            "Buy recordings of foreign music",
+            "Interview the hotel staff",
+            "Hear residents' memories"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q06",
+          "qtype": "vocabulary",
+          "q": "The word 'accounts' in paragraph 3 refers to",
+          "options": [
+            "lists of street names",
+            "timetables for visitors",
+            "records of payments",
+            "descriptions of experiences"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q07",
+          "qtype": "inference",
+          "q": "What made the recordings valuable to Amir?",
+          "options": [
+            "They were made by famous actors.",
+            "They showed different perspectives on the same place.",
+            "They clarified which buildings had changed most.",
+            "They contained instructions for sightseeing."
+          ]
+        },
+        {
+          "id": "R-L18-05-Q08",
+          "qtype": "detail",
+          "q": "Why did the receptionist recommend a different place to eat?",
+          "options": [
+            "The first place had no printed menus.",
+            "The second place was inside the hotel.",
+            "The first restaurant closed early.",
+            "Amir had already eaten there."
+          ]
+        },
+        {
+          "id": "R-L18-05-Q09",
+          "qtype": "reference",
+          "q": "What does 'She' in paragraph 4 refer to?",
+          "options": [
+            "The restaurant owner",
+            "The hotel receptionist",
+            "A visitor at the exhibition",
+            "The baker"
+          ]
+        },
+        {
+          "id": "R-L18-05-Q10",
+          "qtype": "inference",
+          "q": "How did Amir feel about not completing his original list?",
+          "options": [
+            "He was content with the experience he had gained.",
+            "He decided to avoid walking tours.",
+            "He regretted following the map.",
+            "He blamed the hotel for the delay."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-06",
+      "family_id": "R-L18-06",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Restaurant reviews",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A fair review of the Corner Table",
+      "text": "[1] Ella had been asked to write a short restaurant review for a community newspaper. The editor wanted the article to be useful to people living in the neighbourhood, rather than simply providing a list of the writer's favourite dishes. Ella chose a new restaurant called the Corner Table because it was within walking distance of several offices and apartment buildings. She decided to visit twice before writing her article. Her first visit would be during a busy lunch period, and her second would be on a quieter evening. She paid for both meals herself and did not tell the staff about the newspaper.\n\n[2] During her lunchtime visit, most tables were occupied. A waiter explained that she would have to wait about ten minutes for a table. Ella accepted and looked at the menu while she waited. The menu included several meals at a fixed price and clearly indicated which dishes did not contain meat. Once seated, Ella ordered a vegetable dish from the lunch menu. The waiter brought it quite quickly, but her glass of water arrived only after she reminded him. She noted that the food was warm and freshly prepared. She also recorded the fact that service had been less consistent than she had expected.\n\n[3] On her second visit, Ella brought her sister, who had difficulty reading small print. The evening menu was different, with more expensive choices and some longer descriptions. Her sister had trouble reading the menu because the letters were small and the lighting over their table was rather low. A staff member noticed the problem and offered to explain each dish aloud. Ella appreciated the assistance, but she still felt that a menu with larger letters would make ordering easier for many customers. She wrote down both the positive response and the practical difficulty.\n\n[4] Before leaving, Ella asked whether larger groups needed to book in advance. The restaurant advised callers to reserve at weekends, particularly if they needed a large table. Groups of fewer people could usually find a table without booking during the week. The staff also mentioned that the restaurant planned to introduce an online reservation system later in the year. Ella decided not to include the future system as an existing service. She could mention the plan, but she could not assess a feature she had not personally used or seen in operation.\n\n[5] When Ella finished her article, she gave examples of who might enjoy the restaurant and explained the differences between lunch and dinner. She avoided claiming that the slow arrival of a glass of water meant the service was always poor. Equally, she did not ignore the problem just because her evening visit had been pleasant. The editor praised the review for showing both strengths and areas for improvement. Ella realized that a useful review was less about giving a dramatic opinion and more about helping readers make a decision based on clear observations.",
+      "questions": [
+        {
+          "id": "R-L18-06-Q01",
+          "qtype": "detail",
+          "q": "Why did Ella plan two visits?",
+          "options": [
+            "To test the new online system",
+            "To interview the head chef twice",
+            "To qualify for a customer discount",
+            "To observe the restaurant under different conditions"
+          ]
+        },
+        {
+          "id": "R-L18-06-Q02",
+          "qtype": "inference",
+          "q": "Why did she not identify herself to staff?",
+          "options": [
+            "The newspaper refused to pay her.",
+            "She wanted a typical customer's experience.",
+            "She was not allowed to order food.",
+            "She had forgotten the editor's name."
+          ]
+        },
+        {
+          "id": "R-L18-06-Q03",
+          "qtype": "detail",
+          "q": "What information was easy to find on the lunch menu?",
+          "options": [
+            "Which dishes contained no meat",
+            "How long the advertised meals would take",
+            "Which staff members would serve lunch",
+            "The price of weekend reservations"
+          ]
+        },
+        {
+          "id": "R-L18-06-Q04",
+          "qtype": "detail",
+          "q": "What service problem occurred at lunch?",
+          "options": [
+            "The waiter forgot to offer her a menu.",
+            "She received a different vegetable dish.",
+            "She had to ask again for her water.",
+            "Her meal was cold."
+          ]
+        },
+        {
+          "id": "R-L18-06-Q05",
+          "qtype": "main_idea",
+          "q": "What makes a restaurant review useful according to the passage?",
+          "options": [
+            "Explaining the benefits of restaurant reservations",
+            "Comparing the cost of meals at different times of day",
+            "Writing fair reviews from direct observation",
+            "Making restaurant menus accessible to more customers"
+          ]
+        },
+        {
+          "id": "R-L18-06-Q06",
+          "qtype": "inference",
+          "q": "What was the limitation of the evening menu?",
+          "options": [
+            "It lacked any description of food.",
+            "It was not equally accessible to all readers.",
+            "It offered too few dishes for the staff.",
+            "It contained inaccurate prices."
+          ]
+        },
+        {
+          "id": "R-L18-06-Q07",
+          "qtype": "vocabulary",
+          "q": "In paragraph 3, 'assistance' most nearly means",
+          "options": [
+            "advertising",
+            "permission",
+            "payment",
+            "help"
+          ]
+        },
+        {
+          "id": "R-L18-06-Q08",
+          "qtype": "detail",
+          "q": "When did the staff particularly recommend booking?",
+          "options": [
+            "During busy weekday lunch periods",
+            "After the online system opened",
+            "For individuals booking weekday lunch",
+            "At weekends for larger groups"
+          ]
+        },
+        {
+          "id": "R-L18-06-Q09",
+          "qtype": "inference",
+          "q": "Why did Ella distinguish the planned reservation system from current services?",
+          "options": [
+            "The system was not available yet.",
+            "She had tested the system elsewhere.",
+            "She wanted to prevent customers reserving tables.",
+            "She disapproved of Internet bookings."
+          ]
+        },
+        {
+          "id": "R-L18-06-Q10",
+          "qtype": "inference",
+          "q": "What is the writer's attitude to one instance of slow service?",
+          "options": [
+            "It matters more than accessibility.",
+            "It should be omitted if the food is good.",
+            "Report it without generalizing.",
+            "It proves everyone will receive poor service."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-07",
+      "family_id": "R-L18-07",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Seafloor spreading",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Reading patterns on the ocean floor",
+      "text": "[1] For a long time, explaining the shape of the ocean floor presented a problem for geologists. Much of the surface could not be observed directly, and early maps depended on measurements made at widely separated locations. As measurement techniques improved, researchers could identify long underwater mountain systems and examine their relationship to the surrounding rock. One influential explanation proposed that new oceanic crust was being produced at these ridges and moving gradually away from them. This proposal raised a question: what evidence could distinguish moving crust from an ocean floor that had simply formed in its present arrangement?\n\n[2] One approach involved measuring the magnetic properties of rocks. As molten rock cools, magnetic minerals can preserve information about the direction of the Earth's magnetic field at the time they become fixed within the rock. The field has changed its orientation repeatedly over geological history. Researchers therefore anticipated that oceanic rock produced at different times might display different magnetic signatures. By taking measurements along routes crossing a ridge, they could look for organized changes in these signatures. This method did not require them to see molten rock forming at every point along the underwater mountain system.\n\n[3] A striking feature of the results was the appearance of approximately matching magnetic patterns on opposite sides of ridges. Areas with a particular signature on one side often corresponded to areas with a similar signature on the other. A spreading model offered a natural explanation for this symmetry: new crust created near the ridge could carry a record of the prevailing field in both directions. There were irregularities in actual observations, since geological processes and local conditions were not identical everywhere. Nevertheless, the broad patterns provided a more persuasive argument than isolated measurements would have done.\n\n[4] Another relevant line of evidence involved the age of the rock and sediments covering it. If crust forms at a ridge and then moves away, material farther from the ridge should commonly be older than material close to it. Sampling programmes made it possible to examine that prediction. Different types of measurements were valuable because they did not all depend on the same assumption or instrument. An apparent pattern detected through magnetism, for instance, became more convincing if an independent examination of the age of the seabed was consistent with the proposed process.\n\n[5] The importance of this case extends beyond the history of ocean research. Scientists often investigate processes that are too slow, too distant or too large to watch directly from beginning to end. They can instead ask what traces a proposed mechanism would be expected to leave and design studies around those predictions. No individual trace has to contain a complete account of the process. In the case of seafloor spreading, the relationship between the position, age and magnetic properties of oceanic rock allowed researchers to test an idea about movement. The explanation gained strength from the agreement between several kinds of evidence.",
+      "questions": [
+        {
+          "id": "R-L18-07-Q01",
+          "qtype": "detail",
+          "q": "What question did the spreading proposal raise?",
+          "options": [
+            "How to distinguish movement from a fixed original arrangement",
+            "How to compare the scales of earlier maps",
+            "How ridges could be mapped without rock samples",
+            "Whether the ocean contained any mountains"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q02",
+          "qtype": "detail",
+          "q": "What information can magnetic minerals record?",
+          "options": [
+            "The orientation of Earth's field when they become fixed",
+            "The temperature of the ocean today",
+            "The depth of the ridge where a sample was collected",
+            "The chemical composition of seawater"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q03",
+          "qtype": "inference",
+          "q": "Why did researchers expect different signatures in different rocks?",
+          "options": [
+            "Magnetic minerals were expected to form at different depths.",
+            "Research teams used instruments with different orientations.",
+            "The ridges were expected to contain different amounts of sediment.",
+            "The direction of the field varied over geological time."
+          ]
+        },
+        {
+          "id": "R-L18-07-Q04",
+          "qtype": "vocabulary",
+          "q": "The word 'prevailing' in paragraph 3 is closest to",
+          "options": [
+            "permanently unchanged",
+            "recently established",
+            "existing at that time",
+            "recently measured"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q05",
+          "qtype": "detail",
+          "q": "What was particularly notable in the magnetic results?",
+          "options": [
+            "The strongest signatures appeared in the deepest areas.",
+            "Signatures gradually weakened away from the ridge.",
+            "The patterns differed systematically on opposite sides.",
+            "Matching patterns across ridges"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q06",
+          "qtype": "inference",
+          "q": "Why did irregularities not destroy the argument?",
+          "options": [
+            "The unusual readings were concentrated near sampling routes.",
+            "The proposed model mainly explained local geological conditions.",
+            "The general pattern remained meaningful across observations.",
+            "Rock ages explained the local variations in the field."
+          ]
+        },
+        {
+          "id": "R-L18-07-Q07",
+          "qtype": "detail",
+          "q": "What age pattern would a spreading model predict?",
+          "options": [
+            "Rock nearest the ridge is generally older.",
+            "Rock farther from a ridge is generally older.",
+            "Rock age depends primarily on magnetic intensity.",
+            "Rock age varies independently of distance from the ridge."
+          ]
+        },
+        {
+          "id": "R-L18-07-Q08",
+          "qtype": "purpose",
+          "q": "Why does the author introduce rock-age evidence in paragraph 4?",
+          "options": [
+            "To explain the formation of magnetic minerals",
+            "To describe a difficulty in mapping underwater ridges",
+            "To illustrate independent support for the model",
+            "To introduce the irregularities in local magnetic patterns"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q09",
+          "qtype": "reference",
+          "q": "What does 'those predictions' in paragraph 5 refer to?",
+          "options": [
+            "The expected traces of a proposed mechanism",
+            "The complete accounts of earlier geologists",
+            "The directions researchers travelled",
+            "The dates printed on early ocean maps"
+          ]
+        },
+        {
+          "id": "R-L18-07-Q10",
+          "qtype": "main_idea",
+          "q": "What broader lesson does the writer draw?",
+          "options": [
+            "Describing the influence of ocean ridges on sediment formation",
+            "Testing slow processes through converging evidence",
+            "Mapping the ocean floor using modern measuring instruments",
+            "Explaining how magnetic minerals preserve geological records"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-08",
+      "family_id": "R-L18-08",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Tea in Japan",
+      "target": "B2–C1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Objects and practices in a tea exhibition",
+      "text": "[1] A museum preparing an exhibition about tea in Japan faced a difficulty familiar to many cultural institutions. It owned a number of attractive bowls, containers and other objects associated with tea, but displaying them separately would not necessarily communicate the practices in which they were used. The exhibition organizers wanted visitors to understand tea as part of everyday and ceremonial life, rather than simply as a collection of valuable possessions. They therefore decided to arrange the exhibition around activities and relationships. Objects would be introduced in connection with the people who made them, used them and passed on knowledge about them.\n\n[2] The first section compared familiar uses of tea with more formal occasions. Instead of suggesting that there was only one correct way to prepare or serve tea, it explained that different settings could involve different expectations. A host welcoming guests in a carefully arranged ceremonial space might make decisions about the choice of utensils, the order of activities and the way guests were received. Such decisions had meaning within a particular tradition. They did not imply that everyone drinking tea at home followed precisely the same sequence. The section invited visitors to consider how ordinary actions can acquire additional social significance in a formal context.\n\n[3] In another room, bowls were displayed alongside evidence of their production. Visitors could see photographs of materials and stages of making a bowl, as well as explanations of why two apparently similar objects might be valued differently. The organizers emphasized that appearance was only one consideration. The history of an object, its relationship to other objects and the circumstances in which it was used could also matter. The exhibition was designed to challenge the idea that a visitor could understand the significance of an unfamiliar object merely by deciding whether it looked attractive. Some information was deliberately conveyed through questions rather than long labels.\n\n[4] A demonstration space presented a further challenge. The museum could not reproduce every feature of an actual gathering within a room visited by hundreds of people each day. It offered short demonstrations instead, with presenters explaining which aspects could be illustrated and which could not. Visitors were encouraged to observe the movements and the arrangement of objects, but nobody was told that watching a brief presentation was equivalent to participating in a whole ceremony. This distinction was important to the organizers because they wanted the exhibition to be informative without overstating what a museum visit could provide.\n\n[5] At the end of the exhibition, a small display invited visitors to write about a practice from their own lives that involved welcoming someone. The museum did not suggest that all such customs had the same history or meaning. Its intention was to offer a point of connection that might help visitors ask more thoughtful questions about unfamiliar traditions. The exhibition's overall approach was thus to combine specific information about tea with an invitation to reflect on the social roles of objects and repeated actions. The organizers hoped that visitors would leave with curiosity rather than a simple list of rules to memorize.",
+      "questions": [
+        {
+          "id": "R-L18-08-Q01",
+          "qtype": "main_idea",
+          "q": "Which best describes the purpose of the passage?",
+          "options": [
+            "Comparing everyday tea drinking and formal ceremonies",
+            "Presenting cultural practices through objects and context",
+            "Using museum demonstrations to teach traditional skills",
+            "Explaining why handmade objects may have different values"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q02",
+          "qtype": "detail",
+          "q": "What limitation did the organizers see in a display of separate objects?",
+          "options": [
+            "It would require visitors to buy tea.",
+            "It could not be fitted into the museum building.",
+            "It might place excessive emphasis on their age.",
+            "It might fail to explain the practices surrounding the objects."
+          ]
+        },
+        {
+          "id": "R-L18-08-Q03",
+          "qtype": "detail",
+          "q": "How did the organizers structure the exhibition?",
+          "options": [
+            "Around activities and relationships",
+            "By the monetary value of objects",
+            "Around the names of museum visitors",
+            "By the weight of individual bowls"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q04",
+          "qtype": "inference",
+          "q": "What distinction does the first section emphasize?",
+          "options": [
+            "Everyday drinking is based on the formal sequence.",
+            "Formal practices differ primarily in the value of their utensils.",
+            "Formal customs need not describe ordinary tea drinking.",
+            "Formal customs have less social meaning than domestic practices."
+          ]
+        },
+        {
+          "id": "R-L18-08-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'utensils' in paragraph 2 refers to",
+          "options": [
+            "buildings for exhibitions",
+            "descriptions of traditions",
+            "people receiving guests",
+            "Tools for preparing or serving tea"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q06",
+          "qtype": "detail",
+          "q": "What did visitors see alongside the bowls?",
+          "options": [
+            "A collection of tea plantation maps",
+            "Records showing how bowls were produced",
+            "Price labels from modern supermarkets",
+            "Instructions for constructing museum rooms"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q07",
+          "qtype": "purpose",
+          "q": "Why does paragraph 3 contrast a bowl’s appearance with its history and use?",
+          "options": [
+            "To show that visual appeal is insufficient",
+            "To compare the value of bowls and tea containers",
+            "To explain the actual process of making a bowl",
+            "To identify the objects chosen for demonstrations"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q08",
+          "qtype": "detail",
+          "q": "What was the museum's solution for the demonstration room?",
+          "options": [
+            "A recording describing a formal gathering in detail",
+            "An exhibit without any objects or presenters",
+            "A reconstructed ceremony with visitors taking part",
+            "Short presentations with clearly explained limits"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q09",
+          "qtype": "reference",
+          "q": "What does 'This distinction' in paragraph 4 refer to?",
+          "options": [
+            "The division between two museum floors",
+            "The difference in prices of tea bowls",
+            "The difference between observing a demonstration and participating fully",
+            "The relationship between questions and long labels"
+          ]
+        },
+        {
+          "id": "R-L18-08-Q10",
+          "qtype": "inference",
+          "q": "Why did the final display ask about visitors' own customs?",
+          "options": [
+            "To collect evidence of common historical origins.",
+            "To encourage thoughtful engagement without claiming traditions were identical",
+            "To compare the amount of time spent on different customs.",
+            "To gather examples of formal tea-making techniques."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-09",
+      "family_id": "R-L18-09",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Film studio visits",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Behind the scenes on a studio tour",
+      "text": "[1] A group of college students signed up for a tour of a small television studio. Their media teacher had arranged the trip because the students were preparing to make a short programme of their own. Many expected to meet actors, but the teacher explained that the purpose of the visit was to learn about jobs that audiences rarely see. The studio sent a message the day before the tour asking the students to arrive fifteen minutes early. It also requested that they leave large bags at college because they would be moving through some narrow working areas.\n\n[2] The tour began in a room containing several screens. A technician showed the students how pictures from different cameras appeared at the same time. During a recording, a member of staff decided which picture should be shown next and sent instructions to the camera operators. The technician demonstrated what could happen if the instructions were unclear or arrived too late. The students were surprised that a conversation appearing simple on television could involve several people working together. They tried choosing pictures for a short practice scene and found that even a small delay could make the result look confusing.\n\n[3] Next they visited a room where scenery was prepared. Some objects that looked heavy on camera were made of light materials. This made them easier to move between recordings, but it did not mean that every object could be picked up safely. The guide asked the students not to touch anything without permission. He explained that objects were often designed for a particular camera angle. An imitation window might appear quite realistic from the front, for example, although it looked very different when viewed from the side. The students began noticing details that they would probably have ignored while watching at home.\n\n[4] A sound engineer then invited them to record the same short sentence in two places. In the first room, a fan could be heard in the background. In the second, the sound was much clearer. The engineer explained that recording a voice clearly at the beginning often saved time later. Although software could remove some unwanted sounds, it could not solve every problem without affecting the voice itself. The students wrote down several suggestions for finding a quiet room at college and listening to a brief test recording before beginning their own programme.\n\n[5] At the end of the tour, the teacher asked each student to choose one job that had seemed especially interesting. Some chose camera work, while others selected sound or scenery. Nobody had met a famous performer, but that did not disappoint the group as much as the teacher had expected. The students had gained a better idea of the preparation needed to make a programme. They agreed to assign clear responsibilities before their next class project and to make a short test recording before filming the complete scene.",
+      "questions": [
+        {
+          "id": "R-L18-09-Q01",
+          "qtype": "detail",
+          "q": "Why had the teacher arranged the visit?",
+          "options": [
+            "To help with the students' own programme project",
+            "To arrange a television interview",
+            "To attract performers to the college",
+            "To purchase studio equipment"
+          ]
+        },
+        {
+          "id": "R-L18-09-Q02",
+          "qtype": "detail",
+          "q": "Why were large bags discouraged?",
+          "options": [
+            "The building had no entrance.",
+            "Some working areas were narrow.",
+            "The bags might be mistaken for studio equipment.",
+            "The studio sold bags on site."
+          ]
+        },
+        {
+          "id": "R-L18-09-Q03",
+          "qtype": "inference",
+          "q": "What did the practice scene demonstrate?",
+          "options": [
+            "Actors could choose the next camera view.",
+            "Camera selection requires good timing.",
+            "The studio needed a dedicated camera for each speaker.",
+            "Changing pictures more slowly produced a clearer result."
+          ]
+        },
+        {
+          "id": "R-L18-09-Q04",
+          "qtype": "detail",
+          "q": "Why were some apparently heavy objects actually light?",
+          "options": [
+            "So visitors could take them home",
+            "So they produced louder noise",
+            "So staff could alter the camera angle more easily",
+            "So staff could move them more easily"
+          ]
+        },
+        {
+          "id": "R-L18-09-Q05",
+          "qtype": "main_idea",
+          "q": "Which is the most suitable title?",
+          "options": [
+            "Finding different opportunities in the television industry",
+            "Choosing suitable scenery for a television recording",
+            "Learning about the work behind television",
+            "Preparing a complete programme during a college class"
+          ]
+        },
+        {
+          "id": "R-L18-09-Q06",
+          "qtype": "vocabulary",
+          "q": "An 'imitation' window in paragraph 3 is",
+          "options": [
+            "a window made to resemble a real one",
+            "a window designed to circulate air",
+            "a broken window waiting for repair",
+            "a window built for a large audience"
+          ]
+        },
+        {
+          "id": "R-L18-09-Q07",
+          "qtype": "inference",
+          "q": "What does the example of the window illustrate?",
+          "options": [
+            "Windows can provide natural lighting during filming.",
+            "Studio workers do not need to consider cameras.",
+            "Studio scenery is intended to look realistic from both sides.",
+            "A prop can be designed to look convincing from a specific viewpoint."
+          ]
+        },
+        {
+          "id": "R-L18-09-Q08",
+          "qtype": "detail",
+          "q": "What affected the first sound recording?",
+          "options": [
+            "Music played by the guide",
+            "A faulty television screen",
+            "Noise from a fan",
+            "An actor speaking too fast"
+          ]
+        },
+        {
+          "id": "R-L18-09-Q09",
+          "qtype": "inference",
+          "q": "Why is recording sound clearly at first desirable?",
+          "options": [
+            "It makes assigning roles unnecessary.",
+            "Later processing may not completely fix poor sound.",
+            "It eliminates the need for a script.",
+            "It guarantees that visual scenes are perfect."
+          ]
+        },
+        {
+          "id": "R-L18-09-Q10",
+          "qtype": "detail",
+          "q": "What did the group decide to do before filming its complete scene?",
+          "options": [
+            "Assign roles and record a test",
+            "Record the whole scene outdoors",
+            "Find a famous performer",
+            "Buy scenery from the studio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-10",
+      "family_id": "R-L18-10",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Choosing a party venue",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A room for a family celebration",
+      "text": "[1] Maya and her brother were organizing a celebration for their grandparents. They expected about thirty guests, including relatives travelling from several towns. At first, they considered holding the party at Maya's home. However, her living room could comfortably seat fewer than half the guests, and there was no nearby place for visitors to leave their cars. Her brother suggested hiring a room instead. They agreed on a maximum amount they could spend on the room and food together before beginning to look at possible venues. This helped them avoid becoming interested in places they could not afford.\n\n[2] Their first visit was to a restaurant with a private room. The manager offered a set meal for thirty people and said the price included the use of the room. This made the total cost easy to calculate. Unfortunately, the private room was on the floor above the restaurant and could be reached only by stairs. One of their grandparents sometimes found stairs difficult, so Maya felt that the restaurant would not be suitable. The manager suggested a smaller space downstairs, but its tables could not be rearranged to accommodate their expected number of guests. They thanked him and continued looking.\n\n[3] The next option was a sports club. Its largest room was more spacious and could be entered directly from the car park. The hire charge looked quite reasonable at first. However, the price did not include food, cleaning or the use of the kitchen. The club allowed guests to bring their own food, provided that everything was cleared away before the hire period ended. Maya wrote down the additional expenses and realized that comparing room prices alone was not enough. There was also a question of who would prepare and serve the food while the family was trying to enjoy the celebration.\n\n[4] Finally they visited a community centre that had recently improved its main room. The centre could supply tables and chairs, and it had a small kitchen available at an additional fixed charge. A local catering business offered to deliver a simple meal and collect the serving equipment after the party. The combined cost was slightly below Maya's budget. The centre manager showed her a separate area where children could play quietly while adults were talking. The room was available for an extra hour after the meal, giving the family enough time to leave without rushing.\n\n[5] Before confirming the booking, Maya made a short list of the arrangements that had been discussed. She asked the centre manager and the caterer to confirm their responsibilities by email. Her brother checked transport information and sent the guests the address with a note about parking. The party took place without any major difficulty. Afterwards, the two organizers agreed that choosing a venue had involved much more than finding an attractive room. Knowing what guests needed and which services were included had made it easier to select a practical arrangement.",
+      "questions": [
+        {
+          "id": "R-L18-10-Q01",
+          "qtype": "detail",
+          "q": "What problem ruled out Maya's home?",
+          "options": [
+            "Limited seating and parking",
+            "A lack of cooking equipment",
+            "A ban on evening celebrations",
+            "Its distance from the grandparents' home"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q02",
+          "qtype": "detail",
+          "q": "What did they decide before visiting venues?",
+          "options": [
+            "The menu they would serve at the celebration",
+            "Which caterer would prepare the meal",
+            "A deadline of one day",
+            "A combined budget for food and space"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q03",
+          "qtype": "inference",
+          "q": "Why was the restaurant unsuitable despite a clear price?",
+          "options": [
+            "The private room was already occupied.",
+            "The restaurant refused to serve a set meal.",
+            "The guests wanted to prepare their own meals.",
+            "Neither available space met the family's access and capacity needs."
+          ]
+        },
+        {
+          "id": "R-L18-10-Q04",
+          "qtype": "detail",
+          "q": "What was not included in the sports club's room charge?",
+          "options": [
+            "Access from the car park",
+            "Food, cleaning and use of the kitchen",
+            "Use of the main room",
+            "Space for the expected guests"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'accommodate' in paragraph 2 means",
+          "options": [
+            "prepare a meal for",
+            "send an invitation to",
+            "provide enough room for",
+            "make payment for"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q06",
+          "qtype": "inference",
+          "q": "Why was self-catering potentially inconvenient?",
+          "options": [
+            "No cooking was possible anywhere.",
+            "Some guests had requested a more elaborate meal.",
+            "Family members might have to work during their own celebration.",
+            "The club prohibited food from outside."
+          ]
+        },
+        {
+          "id": "R-L18-10-Q07",
+          "qtype": "detail",
+          "q": "What did the catering business offer to do?",
+          "options": [
+            "Arrange children's activities",
+            "Clean the entire community centre",
+            "Provide a larger car park",
+            "Deliver food and collect its equipment later"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q08",
+          "qtype": "reference",
+          "q": "What does 'their responsibilities' in paragraph 5 refer to?",
+          "options": [
+            "The grandparents' invitation list",
+            "The manager's and caterer's duties",
+            "The guests' travel arrangements",
+            "The sports club's future repairs"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q09",
+          "qtype": "inference",
+          "q": "Why did Maya request written confirmation?",
+          "options": [
+            "To obtain a new price from the restaurant",
+            "To avoid contacting her brother",
+            "To clarify agreed responsibilities",
+            "To make guests pay for the hire"
+          ]
+        },
+        {
+          "id": "R-L18-10-Q10",
+          "qtype": "main_idea",
+          "q": "What does the passage mainly emphasize?",
+          "options": [
+            "Choosing a venue around guests, budget and services",
+            "Preparing written directions for guests travelling from other towns",
+            "Comparing the advantages of self-catering and restaurant meals",
+            "Organizing a family celebration in a private home"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-11",
+      "family_id": "R-L18-11",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Port trade",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The changing role of a regional port",
+      "text": "[1] In a fictional coastal region, the town of Marlow developed around a harbour that served both nearby farms and merchants travelling from distant markets. Its earliest warehouses were located close to the water, allowing goods to be transferred with relatively little land transport. Over time, businesses specializing in storage, repairs and the supply of provisions appeared near the harbour. A local history project examined how changes in trade affected these businesses rather than treating the port simply as a point on a map. The researchers were particularly interested in the relationship between commercial activity and the organization of the surrounding town.\n\n[2] One important change occurred when merchants began to require more predictable delivery arrangements. A ship arriving unexpectedly could create difficulties for warehouse operators, who needed workers and available storage space at the appropriate time. Merchants had a similar problem if goods arrived at the harbour before a suitable vessel was ready to carry them. Local businesses responded by sharing information about expected arrivals and reserving space in advance. These arrangements did not prevent delays due to weather or other disruptions, but they helped reduce avoidable uncertainty. The value of the port increasingly depended on the coordination of activities on land as well as on facilities at sea.\n\n[3] Later, as larger vessels became more common, some commercial operations moved to a newly developed site outside the original town centre. The new site had more space for storage and better connections to roads. Yet the shift did not benefit every business equally. Shops that had depended on visits from crews working near the old harbour began to lose customers. Some adapted by serving residents instead, while others relocated. The history project found that describing the change merely as growth concealed the effects on particular streets and occupations. An improvement in regional trade could coincide with a difficult adjustment for individual businesses.\n\n[4] The researchers also studied the variety of goods handled by the port. Trading networks allowed producers to reach markets they could not have served directly. However, relying heavily on a small range of products created a risk if demand changed or a supplier experienced difficulties. Some warehouse operators attempted to reduce this vulnerability by offering services to several industries. Their ability to do so depended partly on whether their equipment and buildings could be adapted to different uses. The history project therefore considered flexibility to be a significant feature of the port's commercial development, alongside investment in physical infrastructure.\n\n[5] Today, visitors to Marlow can still see former warehouses near the old harbour. Several contain businesses unrelated to shipping, while others have been converted into public spaces. The history project uses these buildings to demonstrate that the influence of a port cannot be measured only by the volume of goods it handles. Trade affects patterns of employment, the demand for land and the development of services. Its consequences may persist even after the main commercial activity has moved elsewhere. Understanding those changes requires looking at the town and the wider transport system together.",
+      "questions": [
+        {
+          "id": "R-L18-11-Q01",
+          "qtype": "main_idea",
+          "q": "What is the primary focus of the passage?",
+          "options": [
+            "Why port operators need to improve shipping schedules",
+            "The benefits of larger vessels for regional merchants",
+            "How the reuse of old warehouses attracts visitors",
+            "How changing trade reshapes a port town"
+          ]
+        },
+        {
+          "id": "R-L18-11-Q02",
+          "qtype": "detail",
+          "q": "Why were early warehouses built near the water?",
+          "options": [
+            "To minimize land transport during transfers",
+            "To prevent farms selling goods abroad",
+            "To attract customers to public parks",
+            "To provide repairs for vessels close to shore"
+          ]
+        },
+        {
+          "id": "R-L18-11-Q03",
+          "qtype": "inference",
+          "q": "What problem was shared by merchants and warehouse operators?",
+          "options": [
+            "A mismatch in the timing of goods, workers and vessels",
+            "A lack of any demand for storage",
+            "An agreement to refuse unexpected ships",
+            "An inability to locate the town on maps"
+          ]
+        },
+        {
+          "id": "R-L18-11-Q04",
+          "qtype": "detail",
+          "q": "How did firms respond to the need for predictable deliveries?",
+          "options": [
+            "They guaranteed that storms would not cause delays.",
+            "They hired additional storage near their suppliers.",
+            "They stopped accepting goods from farms.",
+            "They shared arrival information and booked space."
+          ]
+        },
+        {
+          "id": "R-L18-11-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'coincide' in paragraph 3 is closest in meaning to",
+          "options": [
+            "interrupt a process",
+            "occur together",
+            "be measured precisely",
+            "disappear slowly"
+          ]
+        },
+        {
+          "id": "R-L18-11-Q06",
+          "qtype": "detail",
+          "q": "Why did some operations move outside the centre?",
+          "options": [
+            "New warehouses had to stand beside shops.",
+            "Commercial facilities in the original centre were being converted.",
+            "The new site offered space and improved road links.",
+            "The port no longer received vessels."
+          ]
+        },
+        {
+          "id": "R-L18-11-Q07",
+          "qtype": "inference",
+          "q": "Why was growth an inadequate description of the relocation?",
+          "options": [
+            "Regional trade had grown while the new site offered less space.",
+            "The relocation benefited old shops more than the new port.",
+            "Benefits at a regional level could hide losses for local businesses.",
+            "The changes primarily affected warehouse design rather than occupations."
+          ]
+        },
+        {
+          "id": "R-L18-11-Q08",
+          "qtype": "detail",
+          "q": "How did some warehouse operators address reliance on limited products?",
+          "options": [
+            "They served multiple industries.",
+            "They specialized in the goods most frequently traded.",
+            "They demanded that producers stop changing products.",
+            "They sold their facilities to one supplier."
+          ]
+        },
+        {
+          "id": "R-L18-11-Q09",
+          "qtype": "reference",
+          "q": "What does 'Their ability to do so' refer to?",
+          "options": [
+            "Visitors' ability to enter old buildings",
+            "Farmers' ability to reach the harbour",
+            "Serving different industries",
+            "Merchants' ability to predict the weather"
+          ]
+        },
+        {
+          "id": "R-L18-11-Q10",
+          "qtype": "inference",
+          "q": "What do the reused buildings demonstrate?",
+          "options": [
+            "The old harbour has become the primary trading site again.",
+            "Effects of trade may continue after shipping moves away.",
+            "New public spaces have no connection with local history.",
+            "Warehouses are still mainly used for commercial storage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-12",
+      "family_id": "R-L18-12",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Leopard conservation",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Interpreting evidence of wildlife presence",
+      "text": "[1] A wildlife research team working in a hypothetical reserve wanted to learn more about how leopards used areas near its boundary. Direct observations were uncommon, partly because the animals could be difficult to detect in dense vegetation. The researchers decided to use automatically activated cameras as one source of information. They did not expect the cameras to record every animal that entered the reserve. Instead, the team planned to compare patterns of recorded activity at a number of locations. The design of the study was important because a lack of photographs could easily be mistaken for proof that no animals were present.\n\n[2] The team selected several sites along routes that animals might use and installed cameras at comparable heights. It recorded the condition of each site, including features that could influence the likelihood of obtaining a photograph. At some locations, vegetation moved frequently in front of the lens and triggered the equipment without any animal being present. At others, the camera had a narrow view of the surrounding ground. The researchers kept a record of times when equipment failed or could not produce useful images. This allowed them to distinguish periods of proper operation from periods in which an absence of records was less informative.\n\n[3] Another challenge was deciding what individual records represented. A series of photographs taken close together might show the same animal rather than several different animals. The researchers could sometimes identify particular leopards from visible markings, but some photographs lacked sufficient detail for confident identification. They therefore used different categories for confirmed identities and uncertain records. A photograph that could not establish an identity was not necessarily useless. It could still provide evidence that a leopard had passed a location, provided that the animal itself could be identified reliably. The categories helped the researchers avoid presenting a greater degree of certainty than the images supported.\n\n[4] The researchers also held discussions with people who lived near the reserve. Residents described situations in which they had noticed unusual activity and explained how local paths and access routes were used throughout the year. Such information could help the team choose where to conduct further observations. However, it was treated separately from a confirmed photographic record. A person's account might contain a valuable observation without specifying the exact animal involved. Combining the two sources did not require assuming that both provided identical kinds of evidence. Rather, each could contribute to different aspects of the investigation.\n\n[5] When presenting their findings, the team explained that its cameras covered only a portion of the reserve. It reported locations and periods with confirmed records but avoided converting the number of images directly into an exact population estimate. The report also identified areas where further investigation would be useful because the existing data were limited. The aim was to inform subsequent research and conservation decisions without creating a false impression of complete knowledge. The study illustrates how careful interpretation can be as important as the equipment used to collect information.",
+      "questions": [
+        {
+          "id": "R-L18-12-Q01",
+          "qtype": "detail",
+          "q": "What was the principal aim of using cameras?",
+          "options": [
+            "To compare camera monitoring with direct visual observations",
+            "To identify areas of dense vegetation along the boundary",
+            "To compare recorded activity across locations",
+            "To estimate the number of individually recognizable animals"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q02",
+          "qtype": "inference",
+          "q": "What danger is associated with interpreting no photographs?",
+          "options": [
+            "A camera's location may be mistaken for a record of activity.",
+            "Animals may be present but remain undetected.",
+            "The reserve must contain too many leopards.",
+            "Differences in camera placement may be overlooked in comparisons."
+          ]
+        },
+        {
+          "id": "R-L18-12-Q03",
+          "qtype": "detail",
+          "q": "What sometimes triggered cameras without animals?",
+          "options": [
+            "Residents' written accounts",
+            "Markings on an animal's skin",
+            "A shortage of storage buildings",
+            "Moving vegetation"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q04",
+          "qtype": "detail",
+          "q": "Why did researchers record equipment failures?",
+          "options": [
+            "To compare the technical cost of cameras at different sites.",
+            "To assess which animals caused equipment failures.",
+            "To identify unreliable observation periods",
+            "To record how residents used paths during the study."
+          ]
+        },
+        {
+          "id": "R-L18-12-Q05",
+          "qtype": "main_idea",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "The use of animal markings to identify individual leopards",
+            "Selecting appropriate locations for wildlife cameras",
+            "How residents contribute to wildlife conservation decisions",
+            "Interpreting incomplete evidence in wildlife monitoring"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q06",
+          "qtype": "vocabulary",
+          "q": "The word 'sufficient' in paragraph 3 is closest in meaning to",
+          "options": [
+            "adequate",
+            "unnecessary",
+            "unusual",
+            "additional"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q07",
+          "qtype": "not_mentioned",
+          "q": "Which of the following is NOT mentioned as a limitation of the photographic records in paragraph 3?",
+          "options": [
+            "Repeated images of one animal",
+            "An unclear date on a photograph",
+            "Insufficient detail for individual identification",
+            "Uncertain identity despite a confirmed species"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q08",
+          "qtype": "detail",
+          "q": "How could an image without an individual identity still be useful?",
+          "options": [
+            "It could establish the time between visits by an identified animal.",
+            "It could estimate the age of a leopard from its markings.",
+            "It could link the photograph to a specific resident report.",
+            "It could confirm local presence."
+          ]
+        },
+        {
+          "id": "R-L18-12-Q09",
+          "qtype": "reference",
+          "q": "What does 'Such information' in paragraph 4 refer to?",
+          "options": [
+            "Residents' descriptions of activity and access routes",
+            "The technical design of the cameras",
+            "The markings seen in clear images",
+            "The population estimate printed in the report"
+          ]
+        },
+        {
+          "id": "R-L18-12-Q10",
+          "qtype": "inference",
+          "q": "Why did the researchers avoid calculating a precise population from image counts?",
+          "options": [
+            "The cameras mainly observed areas where residents reported activity.",
+            "Incomplete coverage and repeated images",
+            "Some photographic records lacked enough detail to identify the species.",
+            "The study used similar camera heights at its measurement sites."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-13",
+      "family_id": "R-L18-13",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Vietnam traffic",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A visitor learns to travel around a city",
+      "text": "[1] When Robin arrived in a Vietnamese city for a month-long language course, the streets were one of the first things he noticed. There were many different kinds of vehicles, and the busiest roads seemed more difficult to understand than those near his home. His first journey from his accommodation to the language centre took much longer than expected. Although the two buildings were not very far apart, he had chosen a route based only on the distance shown on a map. He had not checked whether there were convenient places for pedestrians to cross the larger roads.\n\n[2] A classmate suggested exploring the neighbourhood during a quieter period of the day. Robin accompanied her on a walk to a local market. She pointed out where they could cross at marked pedestrian crossings and where they would need to change direction to reach one. She also showed him the location of a bus stop that was missing from the map he had downloaded. Robin began making his own notes about the area. He realized that a map showing the shortest possible route was not necessarily the most helpful guide for someone unfamiliar with the streets.\n\n[3] Later in the week, he decided to use a bus for a journey to a museum. The language centre had provided a printed list of routes, but some of the information was no longer current. Robin checked the latest timetable before leaving and found that the bus he had intended to take used a different stop from the one described on the sheet. He arrived early and asked a member of staff at the museum which bus to use for the return journey. This was easier than attempting to read unfamiliar route names while standing in a crowded street.\n\n[4] Over the following weeks, Robin heard quite different opinions about transport from the people he met. A shop owner preferred a motorbike because it allowed her to make several deliveries in a short period. A fellow student chose a bus because she could read on the way to college. Another student walked whenever the weather and distance made that practical. None of these choices explained how everyone in the city travelled. Robin was interested in the reasons people gave, rather than simply asking them to identify the single best form of transport.\n\n[5] At the end of his stay, Robin wrote a short guide for future students. He included links to current transport information, descriptions of several familiar journeys and suggestions for allowing extra time during busy periods. He did not claim that he had become an expert on the city's traffic. Instead, he explained which choices had worked well for him and pointed out that other students might have different needs. He also planned to ask the language centre to review the guide regularly so that outdated directions would not become a new source of difficulty.",
+      "questions": [
+        {
+          "id": "R-L18-13-Q01",
+          "qtype": "detail",
+          "q": "What had Robin overlooked on his first journey?",
+          "options": [
+            "Suitable pedestrian crossings",
+            "The time of his language class",
+            "The distance between the buildings",
+            "The cost of the accommodation"
+          ]
+        },
+        {
+          "id": "R-L18-13-Q02",
+          "qtype": "detail",
+          "q": "What useful information was absent from Robin's downloaded map?",
+          "options": [
+            "The position of a bus stop",
+            "The address of his accommodation",
+            "The existence of his language centre",
+            "The name of the local market"
+          ]
+        },
+        {
+          "id": "R-L18-13-Q03",
+          "qtype": "inference",
+          "q": "What did the walk with his classmate teach him?",
+          "options": [
+            "Walking through the market was quicker than the bus.",
+            "A practical route may differ from the shortest route.",
+            "The centre is best reached via a particular bus stop.",
+            "The downloaded route was unsuitable because the map was inaccurate."
+          ]
+        },
+        {
+          "id": "R-L18-13-Q04",
+          "qtype": "detail",
+          "q": "Why did Robin check the latest timetable?",
+          "options": [
+            "He wanted to book a seat in advance.",
+            "The printed list was outdated.",
+            "The museum had changed its opening hours.",
+            "The bus fare had increased."
+          ]
+        },
+        {
+          "id": "R-L18-13-Q05",
+          "qtype": "vocabulary",
+          "q": "In paragraph 3, 'current' is closest in meaning to",
+          "options": [
+            "complete",
+            "crowded",
+            "difficult to read",
+            "up to date"
+          ]
+        },
+        {
+          "id": "R-L18-13-Q06",
+          "qtype": "detail",
+          "q": "Why did the shop owner prefer a motorbike?",
+          "options": [
+            "Her deliveries were mainly to the language centre.",
+            "She travelled exclusively to the museum.",
+            "It allowed her to read during journeys.",
+            "It suited her need to make several deliveries quickly."
+          ]
+        },
+        {
+          "id": "R-L18-13-Q07",
+          "qtype": "reference",
+          "q": "What does 'these choices' in paragraph 4 refer to?",
+          "options": [
+            "The types of pedestrian crossings",
+            "The museums Robin had considered visiting",
+            "The different transport preferences described by residents and students",
+            "The updates to the printed timetable"
+          ]
+        },
+        {
+          "id": "R-L18-13-Q08",
+          "qtype": "inference",
+          "q": "How did Robin's approach to residents' opinions differ from looking for one best vehicle?",
+          "options": [
+            "He assumed that everyone travelled alike.",
+            "He ignored the reasons for their choices.",
+            "He considered their individual circumstances.",
+            "He judged transport solely by distance."
+          ]
+        },
+        {
+          "id": "R-L18-13-Q09",
+          "qtype": "inference",
+          "q": "Why did Robin want the centre to review his guide regularly?",
+          "options": [
+            "The guide would become a language examination.",
+            "Travel information might change over time.",
+            "Future students would not need directions.",
+            "He wanted new students to add details of their own trips."
+          ]
+        },
+        {
+          "id": "R-L18-13-Q10",
+          "qtype": "main_idea",
+          "q": "Which idea best summarizes Robin's experience?",
+          "options": [
+            "Learning to navigate through local knowledge",
+            "How visitors can reduce the length of their journeys",
+            "Comparing different ways of commuting in a Vietnamese city",
+            "Creating an accurate map of local bus stops"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-14",
+      "family_id": "R-L18-14",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "University tuition",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Planning the real cost of a semester",
+      "text": "[1] Linh had received offers from two degree programmes in Ho Chi Minh City. She liked both subjects and wanted to compare the costs before accepting one of the offers. The universities advertised tuition fees on their websites, but they presented the information differently. One listed a fee for the expected number of courses in a semester, while the other gave a price for each course credit. Linh initially compared the two figures directly and thought the second programme was much cheaper. Her older cousin explained that she would need to calculate the expected number of credits before making a meaningful comparison.\n\n[2] Linh downloaded the suggested course plans for the first year of each programme. Some courses carried more credits than others and there were differences in the number of required credits. She contacted both admissions offices to make sure her interpretation was correct. At one university, she learned that certain laboratory courses involved an additional charge for materials. The other university included these materials in its published tuition fee. Linh added a separate column to her spreadsheet for costs that were not included in the advertised figures. She wanted to avoid counting the same expense twice.\n\n[3] She also looked at the timing of payments. A friend studying at one of the universities had been able to pay tuition in two instalments. Linh had assumed that every student automatically qualified for that arrangement. However, the admissions office explained that students had to request it by a specified date and meet the current conditions. Linh wrote down the relevant deadline and asked what would happen if her request was not approved. Her parents could help with part of her tuition, but several smaller payments would be easier for the family to manage than one large payment.\n\n[4] The next part of her comparison concerned expenses outside the classroom. One programme was close enough to her home for Linh to travel there each day. The other was farther away, and she might need to rent a room near campus. A friend offered to share a room with her, but Linh did not include that possibility as a definite saving because the friend's application was still being considered. She prepared two estimates for the second programme, one with a shared room and one without. This gave her a clearer picture of how the uncertain housing decision could affect her finances.\n\n[5] When she finally chose a programme, Linh did not simply select the option with the lowest advertised fee. She considered the subjects offered, her likely travel time and her family's ability to pay at the required dates. Her spreadsheet did not predict every future expense, but it made her assumptions visible. She could revise it if she received new information about housing or financial support. Linh later shared the method with a younger student, reminding him that the actual amounts would depend on his own course plan and circumstances.",
+      "questions": [
+        {
+          "id": "R-L18-14-Q01",
+          "qtype": "main_idea",
+          "q": "Which best expresses the main lesson?",
+          "options": [
+            "Choosing suitable accommodation near a university campus",
+            "How fee instalments affect students' ability to enrol",
+            "Comparing education costs using realistic estimates",
+            "Comparing the subjects offered by different universities"
+          ]
+        },
+        {
+          "id": "R-L18-14-Q02",
+          "qtype": "detail",
+          "q": "Why was the second advertised figure difficult to compare directly?",
+          "options": [
+            "It had already included rent.",
+            "It covered the final year of the degree.",
+            "It was printed in another language.",
+            "It was a fee per credit rather than a semester amount."
+          ]
+        },
+        {
+          "id": "R-L18-14-Q03",
+          "qtype": "detail",
+          "q": "What additional expense did one university mention?",
+          "options": [
+            "The cost of applying for a room",
+            "A fee for creating a spreadsheet",
+            "Daily bus tickets",
+            "Laboratory materials"
+          ]
+        },
+        {
+          "id": "R-L18-14-Q04",
+          "qtype": "inference",
+          "q": "Why did she add a separate column for extra expenses?",
+          "options": [
+            "To compare laboratory charges with the number of courses",
+            "To compare course subjects alphabetically",
+            "To distinguish included charges from additional ones",
+            "To avoid asking admissions staff about tuition"
+          ]
+        },
+        {
+          "id": "R-L18-14-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'instalments' in paragraph 3 means",
+          "options": [
+            "documents listing admission requirements",
+            "extra courses taken in one semester",
+            "Reductions in the published tuition price",
+            "separate payments made over time"
+          ]
+        },
+        {
+          "id": "R-L18-14-Q06",
+          "qtype": "detail",
+          "q": "What did Linh learn about paying in instalments?",
+          "options": [
+            "Students needed to request it and satisfy conditions.",
+            "Students qualified if they paid part of the fee immediately.",
+            "The arrangement was no longer available.",
+            "Students sharing accommodation were given priority."
+          ]
+        },
+        {
+          "id": "R-L18-14-Q07",
+          "qtype": "inference",
+          "q": "Why did the timing of tuition payments matter?",
+          "options": [
+            "The family could manage smaller payments more easily.",
+            "The course plan depended on the payment date.",
+            "The university would provide free accommodation.",
+            "The family could obtain a discount by paying in advance."
+          ]
+        },
+        {
+          "id": "R-L18-14-Q08",
+          "qtype": "detail",
+          "q": "Why was the friend's offer to share a room uncertain?",
+          "options": [
+            "The friend had moved to another city.",
+            "The room was already occupied by Linh's parents.",
+            "The friend's application was not yet decided.",
+            "Shared rooms were prohibited by the university."
+          ]
+        },
+        {
+          "id": "R-L18-14-Q09",
+          "qtype": "reference",
+          "q": "What does 'This' in paragraph 4 refer to?",
+          "options": [
+            "Treating the shared room as definite",
+            "Preparing separate estimates with and without sharing",
+            "Travelling daily to the nearer campus",
+            "Accepting both degree offers"
+          ]
+        },
+        {
+          "id": "R-L18-14-Q10",
+          "qtype": "inference",
+          "q": "What advantage did the spreadsheet offer after her decision?",
+          "options": [
+            "It determined which subject she enjoyed most.",
+            "She could update it when her circumstances changed.",
+            "It removed the need for payment deadlines.",
+            "It allowed her to confirm the cost of her planned accommodation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-15",
+      "family_id": "R-L18-15",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Historical pollution events",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Reconstructing an old industrial problem",
+      "text": "[1] A local history society began investigating a period when a river running through a former industrial district had been heavily polluted. The society's members had collected photographs showing discoloured water and newspaper reports containing complaints about unpleasant smells. However, they wanted to establish more than the existence of a problem. They were interested in discovering how residents, businesses and local authorities understood the pollution at the time. That required distinguishing evidence about conditions in the river from evidence about what people believed or were willing to acknowledge. The society invited a university researcher to help organize the material.\n\n[2] The earliest documents included records kept by several businesses. These contained information about production methods and the materials used, although they were not designed to provide an environmental assessment. Some production records were incomplete and others did not specify where waste was discharged. The researcher warned against assuming that a company had caused a particular incident merely because its factory stood near the river. Establishing a stronger connection would require evidence about both the timing and the nature of the discharge. Documents from different organizations might need to be compared before a reliable conclusion could be reached.\n\n[3] Another collection consisted of letters sent by residents to local officials. Some described specific changes in the appearance of the river on particular days. Others expressed a general concern about the health of the neighbourhood without identifying an event or substance. Both kinds of letters were useful, but they answered different questions. A detailed description could help reconstruct an incident, whereas a more general statement might reveal the level of public anxiety. The researcher encouraged the society to preserve that distinction in its exhibition instead of selecting only the most dramatic comments.\n\n[4] The researchers also examined changes introduced by local authorities. A new reporting procedure, for example, might produce a sudden increase in recorded complaints even if conditions had not become noticeably worse. Previously, residents might have been required to submit a written letter in person, while the new procedure made reporting more convenient. An increase in the number of records could therefore reflect improved access to a reporting system. The society decided not to use the annual total of complaints as a direct measure of changes in water quality. It looked for independent observations that could help explain the pattern.\n\n[5] The resulting exhibition presented a timeline of documented events and clearly identified uncertainties. Some visitors initially found this less satisfying than a simple account naming one cause and one turning point. However, the organizers explained that historical research involves reconstructing processes from sources created for different purposes. They hoped the exhibition would demonstrate the importance of keeping reliable environmental records in the present as well as improving understanding of the past. A careful account of incomplete evidence could be more informative than a confident explanation that ignored the limitations of its sources.",
+      "questions": [
+        {
+          "id": "R-L18-15-Q01",
+          "qtype": "detail",
+          "q": "What did the society want to establish beyond the existence of pollution?",
+          "options": [
+            "How different groups understood the problem",
+            "The present market price of riverfront land",
+            "Whether photographs could be printed cheaply",
+            "The exact biographies of newspaper editors"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q02",
+          "qtype": "inference",
+          "q": "Why were production records limited as environmental evidence?",
+          "options": [
+            "They were mainly concerned with recording residents’ complaints.",
+            "They focused on measuring changes in water quality.",
+            "They were collected for different purposes and sometimes lacked discharge information.",
+            "They had been produced as part of the exhibition project."
+          ]
+        },
+        {
+          "id": "R-L18-15-Q03",
+          "qtype": "detail",
+          "q": "What would strengthen a connection between a factory and an incident?",
+          "options": [
+            "The age of its warehouse buildings",
+            "The popularity of its products",
+            "Evidence about when and what it discharged",
+            "Its distance from the nearest residential street alone"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q04",
+          "qtype": "vocabulary",
+          "q": "The word 'acknowledge' in paragraph 1 is closest in meaning to",
+          "options": [
+            "recognize or admit",
+            "record secretly",
+            "prevent or reduce",
+            "measure precisely"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q05",
+          "qtype": "main_idea",
+          "q": "What is the passage mainly concerned with?",
+          "options": [
+            "Interpreting diverse records of past pollution",
+            "How improved reporting procedures influence local complaints",
+            "Identifying the environmental effects of industrial development",
+            "Using historical exhibitions to encourage community involvement"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q06",
+          "qtype": "detail",
+          "q": "What could a detailed resident's letter help researchers do?",
+          "options": [
+            "Design a new industrial production process",
+            "Calculate the total annual cost of water",
+            "Reconstruct a particular incident",
+            "Identify the businesses located near the river"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q07",
+          "qtype": "inference",
+          "q": "Why were general statements worth keeping?",
+          "options": [
+            "They provided exact measures of water quality.",
+            "They revealed public concern.",
+            "They proved a single factory was responsible.",
+            "They were easier to compare with annual complaint totals."
+          ]
+        },
+        {
+          "id": "R-L18-15-Q08",
+          "qtype": "reference",
+          "q": "What does 'the new procedure' in paragraph 4 refer to?",
+          "options": [
+            "A new method of manufacturing products",
+            "The society's method of printing photographs",
+            "A system for measuring chemical concentrations",
+            "A more accessible way of reporting complaints"
+          ]
+        },
+        {
+          "id": "R-L18-15-Q09",
+          "qtype": "inference",
+          "q": "Why might complaint counts rise without more pollution?",
+          "options": [
+            "Businesses had stopped keeping records.",
+            "Reporting could have become easier.",
+            "Residents had lost access to officials.",
+            "Researchers measured the river less frequently."
+          ]
+        },
+        {
+          "id": "R-L18-15-Q10",
+          "qtype": "inference",
+          "q": "What is the writer's attitude toward uncertainty in historical accounts?",
+          "options": [
+            "It can be removed by using the most dramatic reports.",
+            "It makes historical investigation pointless.",
+            "It suggests the exhibition ought to focus on more recent events.",
+            "It should be made explicit rather than concealed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-16",
+      "family_id": "R-L18-16",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Soil",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Why one soil sample is not enough",
+      "text": "[1] A community gardening organization was offered the use of an area of unused land. Before deciding how to develop the site, its organizers asked a soil specialist to help them understand the ground conditions. The land looked fairly uniform from a distance, but it had previously been used for several different activities. Part of it had contained buildings, another part had been covered with grass, and a vehicle access route had passed along one edge. The specialist explained that apparently similar ground surfaces could conceal significant differences beneath them. A sampling plan would therefore need to reflect the history and proposed use of the site.\n\n[2] The team initially considered collecting a single large sample from the middle of the land. This would have been cheap and simple, but it would provide little information about variation across the site. Instead, the specialist suggested dividing the area into sections based on its known history and physical features. Separate samples could then be collected from several points within each section, using a consistent procedure. The team recorded where each sample had been collected and how deep the material had been taken from. The labels mattered because a result without a reliable location would have limited practical value.\n\n[3] In addition to collecting material for analysis, the volunteers recorded observations about the condition of the ground. They noticed that water remained on the surface longer near the former vehicle route than in some grassy areas. The specialist pointed out that this observation alone could not identify every factor responsible for poor drainage. Compacted soil might contribute to the problem, but the shape of the ground and conditions below the sampled depth could also influence it. Further investigation would be needed before choosing a particular improvement. The volunteers were encouraged to describe what they observed before attempting to explain its cause.\n\n[4] The specialist later explained how the results should be interpreted. An average value calculated from samples covering the whole site could be useful for some purposes, but it might hide a problem restricted to a small area. Conversely, an unusual result from one point did not automatically establish that the same conditions existed everywhere. If a result suggested a possible concern, additional sampling could help determine its extent. The organization therefore kept the individual results as well as calculating summary figures. This allowed it to make decisions about different sections rather than treating the entire piece of land as identical.\n\n[5] The gardening organization used the investigation to revise its initial plans and identify questions requiring professional advice. It did not regard a single set of measurements as a guarantee that every possible issue had been resolved. The specialist also suggested keeping a record of later changes to the ground, because new activities could alter its condition over time. What had started as a request for a simple description of the soil became an exercise in understanding variation and uncertainty. The organization recognized the value of asking questions that its sampling design could actually answer.",
+      "questions": [
+        {
+          "id": "R-L18-16-Q01",
+          "qtype": "detail",
+          "q": "Why did the organization ask for specialist help?",
+          "options": [
+            "To advertise the garden to nearby shops",
+            "To understand conditions before developing the land",
+            "To calculate membership charges",
+            "To determine which areas should be covered with new soil"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q02",
+          "qtype": "inference",
+          "q": "Why might ground that looks uniform differ beneath the surface?",
+          "options": [
+            "Some sections had recently experienced different rainfall.",
+            "The samples were taken at different depths without a plan.",
+            "The land had been divided by different soil specialists.",
+            "Different areas had been used in different ways."
+          ]
+        },
+        {
+          "id": "R-L18-16-Q03",
+          "qtype": "detail",
+          "q": "How were the proposed sampling sections chosen?",
+          "options": [
+            "According to the order in which volunteers arrived",
+            "According to previous uses and physical features",
+            "According to one average result",
+            "According to the specialist's preferred plants"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q04",
+          "qtype": "inference",
+          "q": "Why did sample labels include location and depth?",
+          "options": [
+            "They allowed the team to calculate a single value without other records.",
+            "They identified the planned location of each garden activity.",
+            "They allowed the team to estimate how long the land had been unused.",
+            "They allowed results to be linked to particular conditions on the site."
+          ]
+        },
+        {
+          "id": "R-L18-16-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'compacted' in paragraph 3 most nearly means",
+          "options": [
+            "mixed with additional water",
+            "removed from the surface",
+            "pressed together more tightly",
+            "separated into fine layers"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q06",
+          "qtype": "detail",
+          "q": "What observation did the volunteers make near the former vehicle route?",
+          "options": [
+            "The ground dried more quickly than the grassy areas.",
+            "The ground surface was particularly uniform in colour.",
+            "Plants were absent from the entire site.",
+            "Surface water took longer to disappear."
+          ]
+        },
+        {
+          "id": "R-L18-16-Q07",
+          "qtype": "purpose",
+          "q": "Why does the author mention the shape of the ground in paragraph 3?",
+          "options": [
+            "To introduce another possible cause of poor drainage",
+            "To explain the earlier division of sampling sections",
+            "To show why water measurements were taken after planting",
+            "To describe how the specialist measured soil depth"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q08",
+          "qtype": "detail",
+          "q": "What did the organization retain alongside summary figures?",
+          "options": [
+            "The first proposed sampling plan",
+            "Individual sampling results",
+            "Records of the vehicles previously using the route",
+            "Records of unrelated gardens"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q09",
+          "qtype": "inference",
+          "q": "Why might further sampling be needed after an unusual result?",
+          "options": [
+            "To replace separate results with a more reliable overall average",
+            "To guarantee that the same result occurs everywhere",
+            "To find out how widely the condition extends",
+            "To make summary calculations unnecessary"
+          ]
+        },
+        {
+          "id": "R-L18-16-Q10",
+          "qtype": "main_idea",
+          "q": "What is the central principle illustrated by the passage?",
+          "options": [
+            "Accounting for variation in soil sampling",
+            "Recording the history of previously developed land",
+            "Planning gardening activities around drainage problems",
+            "How soil specialists select appropriate sampling equipment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-17",
+      "family_id": "R-L18-17",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Dining etiquette",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A dinner with unfamiliar customs",
+      "text": "[1] When Nari joined an international exchange programme, her host family invited her to a meal with several neighbours. She had read a few articles about behaviour at formal dinners, but she was uncertain which rules applied to an ordinary family gathering. At home, people often placed several dishes in the middle of the table and helped themselves. In some of the articles she had read, each person was served a complete meal on a separate plate. Nari decided that observing the people around her and asking polite questions would be more helpful than memorizing all the rules she had found online.\n\n[2] On the evening of the dinner, Nari arrived a few minutes before the agreed time. Her host welcomed her but explained that the other guests were still on their way. Rather than sitting immediately at the dining table, they waited in another room and talked. Nari offered to help carry food from the kitchen. Her host thanked her but asked her to leave the hot dishes to the people who knew the layout of the kitchen. She was instead invited to take glasses to the table. Nari appreciated having a small job that allowed her to contribute without getting in the way.\n\n[3] Once everyone was seated, the host explained that some dishes would be shared and others would be served individually. One guest had asked in advance to avoid a particular ingredient. The host had prepared a suitable plate for that guest, and the others did not take food from it. When Nari was unsure which spoon to use for a shared dish, she quietly asked the person sitting beside her. He pointed to a serving spoon and explained that it was separate from the utensils people used to eat. The question was answered easily, and the conversation continued.\n\n[4] During the meal, Nari noticed that people sometimes offered food more than once. At first, she worried that refusing another helping would seem unfriendly. Her host explained that the guests were welcome to eat as much or as little as they wished. Nari thanked her and politely declined another portion because she was already full. Later she offered to help clear the table. This time, several guests were doing the same thing, and the host showed her where to place used plates. Nari found that the most useful information came from the people actually taking part.\n\n[5] The following day, Nari wrote in her diary about the dinner. She did not conclude that all families in the country would behave in the same way. She had learned instead that customs depended on the occasion, the household and the needs of individual guests. General advice could help someone prepare, but it could not answer every question in advance. She felt much more confident about accepting another invitation. If something was unfamiliar, she would ask rather than pretending to know exactly what was expected.",
+      "questions": [
+        {
+          "id": "R-L18-17-Q01",
+          "qtype": "main_idea",
+          "q": "What is the main lesson of the passage?",
+          "options": [
+            "Comparing formal and informal ways of serving food",
+            "Understanding dining customs through context",
+            "Preparing for differences in ingredients at shared meals",
+            "Learning how to help during an international family gathering"
+          ]
+        },
+        {
+          "id": "R-L18-17-Q02",
+          "qtype": "inference",
+          "q": "Why did Nari prefer asking questions to memorizing rules?",
+          "options": [
+            "The articles described her own family exactly.",
+            "She had already attended an identical dinner.",
+            "She disliked reading about other cultures.",
+            "Online rules might not fit this particular family gathering."
+          ]
+        },
+        {
+          "id": "R-L18-17-Q03",
+          "qtype": "detail",
+          "q": "What did the guests do before eating?",
+          "options": [
+            "Visited the neighbours' kitchens",
+            "Read the articles Nari had found",
+            "Waited and talked in another room",
+            "Sat down and began serving themselves"
+          ]
+        },
+        {
+          "id": "R-L18-17-Q04",
+          "qtype": "detail",
+          "q": "What task was Nari given?",
+          "options": [
+            "Taking glasses to the table",
+            "Welcoming the other guests outside",
+            "Carrying the hot dishes",
+            "Preparing a separate meal"
+          ]
+        },
+        {
+          "id": "R-L18-17-Q05",
+          "qtype": "inference",
+          "q": "Why did the host ask Nari not to carry hot dishes?",
+          "options": [
+            "The dishes had already been served.",
+            "Others knew the kitchen better.",
+            "Nari had offered to prepare a different meal.",
+            "The host preferred guests to arrange the table first."
+          ]
+        },
+        {
+          "id": "R-L18-17-Q06",
+          "qtype": "detail",
+          "q": "Why was one plate kept separate?",
+          "options": [
+            "It met a particular guest's ingredient request.",
+            "It contained everyone's shared food.",
+            "It was intended for the host after dinner.",
+            "It had been prepared for a late neighbour."
+          ]
+        },
+        {
+          "id": "R-L18-17-Q07",
+          "qtype": "vocabulary",
+          "q": "In paragraph 4, a 'helping' means",
+          "options": [
+            "a household rule",
+            "a polite question",
+            "a kitchen tool",
+            "a portion of food"
+          ]
+        },
+        {
+          "id": "R-L18-17-Q08",
+          "qtype": "reference",
+          "q": "What does 'it' in 'it was separate from the utensils' refer to?",
+          "options": [
+            "The shared dish",
+            "The serving spoon",
+            "The conversation",
+            "The guest's separate plate"
+          ]
+        },
+        {
+          "id": "R-L18-17-Q09",
+          "qtype": "inference",
+          "q": "What did Nari discover about refusing more food?",
+          "options": [
+            "She was expected to take a smaller portion after refusing.",
+            "She needed to explain a special ingredient request.",
+            "She could politely refuse extra food.",
+            "Guests needed permission to leave food on their plates."
+          ]
+        },
+        {
+          "id": "R-L18-17-Q10",
+          "qtype": "detail",
+          "q": "What did Nari plan to do at future gatherings?",
+          "options": [
+            "Ask when she was uncertain",
+            "Check online advice with the hosts before arriving",
+            "Bring a private set of utensils",
+            "Avoid accepting invitations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-18",
+      "family_id": "R-L18-18",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Reality television",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "What viewers do not see",
+      "text": "[1] Every Friday evening, three friends watched a television competition in which ordinary people completed creative tasks. They enjoyed discussing the performances, and each had a favourite participant. In one episode, a contestant appeared to finish a task extremely quickly. The programme showed him beginning the activity, speaking briefly to another contestant and then presenting his finished work. One friend concluded that he must have been much faster than everyone else. Another pointed out that the programme lasted less than an hour, although the competition itself had taken most of the day. They began wondering how much the editing affected their impressions.\n\n[2] The following week, their media club invited a local video editor to explain her work. She showed them a short recording of a group preparing a display for an exhibition. The recording contained conversations, periods of waiting and several unsuccessful attempts to arrange the objects. She then played an edited version that lasted only two minutes. Both versions used events that had actually occurred, but the shorter one concentrated on moments that helped tell a clear story. The editor explained that leaving out routine parts of an activity was often necessary if viewers were to remain interested.\n\n[3] Next she showed two different versions of an interview with one member of the group. In the longer version, the woman explained why she disagreed with a particular suggestion and then described another idea that she supported. In the shorter version, only the disagreement was included. Nothing in that short extract had been invented, but it gave a less complete impression of the woman's contribution. The club members realized that using genuine material did not guarantee that an edited programme gave a balanced account of everything that had happened during the recording.\n\n[4] The video editor asked the students to create their own short programme from several clips. They had to show what the group was trying to achieve and include at least one difficulty it faced. The students quickly discovered that deciding what to leave out was harder than putting the clips in order. One team wanted to use only amusing moments, while another preferred to explain the group's progress step by step. They discussed which choices would help a viewer understand the activity without requiring the entire original recording. The editor encouraged them to think about both entertainment and fairness.\n\n[5] When the three friends watched their usual competition again, they still enjoyed it. However, they became more careful about judging how much effort a contestant had made or how well contestants worked together. They recognized that the programme had selected moments to fit a particular amount of time and tell an interesting story. They did not assume that every edited scene was dishonest. Instead, they treated the programme as a partial view of a longer event and remained open to information that might not have appeared on the screen.",
+      "questions": [
+        {
+          "id": "R-L18-18-Q01",
+          "qtype": "detail",
+          "q": "What initially made a friend think a contestant was unusually fast?",
+          "options": [
+            "A judge had published the exact completion time.",
+            "The programme compressed the task.",
+            "The other contestants had left the competition.",
+            "The task had been repeated without editing."
+          ]
+        },
+        {
+          "id": "R-L18-18-Q02",
+          "qtype": "inference",
+          "q": "Why did another friend question that impression?",
+          "options": [
+            "The contestant had admitted cheating.",
+            "The episode contained no actual events.",
+            "The real competition lasted much longer than the broadcast.",
+            "The programme showed the entire day without interruption."
+          ]
+        },
+        {
+          "id": "R-L18-18-Q03",
+          "qtype": "detail",
+          "q": "What was the original recording shown at the media club about?",
+          "options": [
+            "A judge choosing a television winner",
+            "Friends discussing Friday television",
+            "Students interviewing an actor",
+            "People preparing an exhibition display"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q04",
+          "qtype": "vocabulary",
+          "q": "The word 'routine' in paragraph 2 is closest in meaning to",
+          "options": [
+            "extremely dangerous",
+            "recently invented",
+            "Regular and ordinary",
+            "difficult to understand"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q05",
+          "qtype": "main_idea",
+          "q": "What is the most appropriate title?",
+          "options": [
+            "How editing shapes viewers' impressions",
+            "Learning practical video production through media club activities",
+            "Comparing the time requirements of television competitions",
+            "Creating entertaining stories from authentic recordings"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q06",
+          "qtype": "detail",
+          "q": "What was omitted from the shorter interview?",
+          "options": [
+            "Her disagreement with a suggestion",
+            "Her description of the earlier preparation process",
+            "A question about the competition time",
+            "The woman's description of an idea she supported"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q07",
+          "qtype": "inference",
+          "q": "What does the interview example demonstrate?",
+          "options": [
+            "Real statements can give an incomplete picture when selected without context.",
+            "The shorter recording made the disagreement less noticeable.",
+            "The woman’s preferred idea was more important in the edited recording.",
+            "The interviewer changed the order of the woman’s statements."
+          ]
+        },
+        {
+          "id": "R-L18-18-Q08",
+          "qtype": "detail",
+          "q": "What difficulty did the students discover when editing?",
+          "options": [
+            "Obtaining permission from the contestants",
+            "Deciding which material to omit",
+            "Finding any clip of the group's activity",
+            "Learning to operate a television remote"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q09",
+          "qtype": "inference",
+          "q": "What two considerations did the editor encourage students to balance?",
+          "options": [
+            "Broadcast length and camera price",
+            "Personal popularity and advertising income",
+            "The time of day and number of participants",
+            "Entertainment and fair representation"
+          ]
+        },
+        {
+          "id": "R-L18-18-Q10",
+          "qtype": "inference",
+          "q": "How had the friends' attitude changed at the end?",
+          "options": [
+            "They suspected that the competition results were unreliable.",
+            "They refused to watch any edited material.",
+            "They enjoyed it but judged more carefully.",
+            "They assumed that the full event appeared on television."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-19",
+      "family_id": "R-L18-19",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Biohybrid robots",
+      "target": "B2–C1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Judging a biohybrid prototype",
+      "text": "[1] Imagine an engineering laboratory investigating a prototype that combines living cells with a flexible artificial structure. The researchers hope that changes within the biological component could eventually be used to produce controlled movement. At the current stage, however, their objective is much narrower. They want to establish whether a small movement can be measured repeatedly under specified laboratory conditions. A demonstration that attracts attention is not necessarily sufficient for this purpose. The team must distinguish between the performance of the biological component, the properties of the artificial support and effects caused by other features of the experimental arrangement.\n\n[2] In an initial series of trials, the researchers observed movement after applying a particular stimulus to the prototype. They also noticed that some movement occurred in a comparison structure which did not contain the living component. The result suggested that part of the observed effect might be attributable to the artificial material or the equipment used to deliver the stimulus. The team therefore redesigned the comparison procedure. It planned to examine several otherwise similar structures under the same conditions. By recording measurements before and after the stimulus, the researchers hoped to isolate effects more convincingly rather than attributing all movement to the cells.\n\n[3] Repetition presented another issue. The prototype that produced the largest movement during an early trial did not consistently perform in the same way during subsequent trials. A second prototype produced a smaller effect but did so more reliably. For a future device, either the maximum movement or the consistency of the response might be important, depending on its intended function. The researchers decided to report both features instead of ranking prototypes exclusively according to their strongest individual result. They also recorded changes over time so that deteriorating performance would not be hidden within a single average figure.\n\n[4] The team considered how to explain its research to visitors who were interested in the idea of a robot with biological components. It prepared an illustration showing the relationship between the structure, the living material and the measuring equipment. The researchers avoided describing the prototype as an independent machine that could already perform useful tasks outside the laboratory. They explained that even a repeatable response under controlled conditions would leave many questions about durability, energy requirements and practical operation unanswered. Those questions belonged to later stages of investigation and required different experimental designs.\n\n[5] The laboratory's report eventually identified a number of promising observations and limitations in the current method. Its authors presented improvements to the comparison procedure as an important outcome of the project, even though the measurements had not yet justified a claim about practical deployment. Their experience illustrates the difference between demonstrating an interesting effect and establishing that a device can meet a defined requirement. In early engineering research, progress may consist of developing a more reliable way to evaluate a concept before making larger claims about what the technology might achieve.",
+      "questions": [
+        {
+          "id": "R-L18-19-Q01",
+          "qtype": "detail",
+          "q": "What was the team's immediate research objective?",
+          "options": [
+            "To compare the properties of different living materials",
+            "To manufacture a commercial device for visitors",
+            "To measure a repeatable small movement under defined conditions",
+            "To deploy independent robots outside the laboratory"
+          ]
+        },
+        {
+          "id": "R-L18-19-Q02",
+          "qtype": "inference",
+          "q": "Why was an impressive demonstration not sufficient?",
+          "options": [
+            "The movement exceeded the researchers’ measuring range.",
+            "It might not establish which component produced the measured effect.",
+            "The demonstration showed durability rather than movement.",
+            "The living material responded more consistently than expected."
+          ]
+        },
+        {
+          "id": "R-L18-19-Q03",
+          "qtype": "detail",
+          "q": "What unexpected observation led to a redesigned procedure?",
+          "options": [
+            "The prototype ceased moving before any stimulus.",
+            "The prototype stopped responding when a stimulus was applied again.",
+            "A structure without living cells also showed some movement.",
+            "The stimulus could not be applied to the living material."
+          ]
+        },
+        {
+          "id": "R-L18-19-Q04",
+          "qtype": "vocabulary",
+          "q": "The phrase 'attributable to' in paragraph 2 means",
+          "options": [
+            "Caused by",
+            "separated from",
+            "measured separately from",
+            "designed specifically for"
+          ]
+        },
+        {
+          "id": "R-L18-19-Q05",
+          "qtype": "inference",
+          "q": "Why compare otherwise similar structures under the same conditions?",
+          "options": [
+            "To investigate whether larger movement improves durability.",
+            "To compare how different environments affect the prototype.",
+            "To select the structure with the strongest individual result.",
+            "To reduce alternative explanations for differences in movement"
+          ]
+        },
+        {
+          "id": "R-L18-19-Q06",
+          "qtype": "detail",
+          "q": "How did the second prototype differ from the first?",
+          "options": [
+            "Its movement was smaller but more consistent.",
+            "Its movements were not measured during repeated trials.",
+            "It had already been tested outside the laboratory.",
+            "Its strongest result was larger and more consistent."
+          ]
+        },
+        {
+          "id": "R-L18-19-Q07",
+          "qtype": "not_mentioned",
+          "q": "Which issue is NOT listed in paragraph 4 as requiring further investigation?",
+          "options": [
+            "The cost of packaging the prototype",
+            "The durability of the prototype",
+            "Its energy requirements",
+            "Practical operation outside controlled conditions"
+          ]
+        },
+        {
+          "id": "R-L18-19-Q08",
+          "qtype": "reference",
+          "q": "What does 'Those questions' in paragraph 4 refer to?",
+          "options": [
+            "The details of the original comparison procedure",
+            "Unresolved issues about durability, energy and operation",
+            "Questions about the name of the laboratory",
+            "The audience's opinions of artificial materials"
+          ]
+        },
+        {
+          "id": "R-L18-19-Q09",
+          "qtype": "inference",
+          "q": "What attitude does the report express towards methodological improvements?",
+          "options": [
+            "They indicate that the current device meets its practical requirements.",
+            "They are chiefly useful for communicating the device to visitors.",
+            "They are valuable before practical deployment.",
+            "They should be assessed after a prototype is deployed."
+          ]
+        },
+        {
+          "id": "R-L18-19-Q10",
+          "qtype": "main_idea",
+          "q": "What is the central distinction drawn in the passage?",
+          "options": [
+            "How engineers can present laboratory research to visitors",
+            "Assessing consistency as a measure of prototype performance",
+            "Comparing the performance of living and artificial materials",
+            "Distinguishing prototype effects from demonstrated capability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-20",
+      "family_id": "R-L18-20",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Disaster compensation",
+      "target": "B2–C1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Testing the clarity of a recovery programme",
+      "text": "[1] A fictional regional authority preparing for future floods examined how a temporary recovery payment could be administered. Its planning team recognized that designing the payment involved more than setting an amount of money. Residents would need to understand who was eligible, what information was required and how a decision could be questioned. The authority therefore created a simulated application process before adopting any actual programme. Volunteers were asked to imagine different household circumstances and attempt to complete the proposed forms. The aim was to identify difficulties at a stage when the process could still be changed relatively easily.\n\n[2] The first version of the form assumed that applicants had immediate access to documents describing their homes and financial circumstances. Several participants pointed out that documents might be difficult to retrieve after a serious flood. Others noted that people renting a room or living with relatives might not hold the same records as property owners. The planning team did not respond by abandoning all verification requirements. Instead, it examined whether alternative forms of evidence could be accepted in particular situations. It also identified questions that would require specialist legal advice before an actual programme could be introduced.\n\n[3] Another part of the simulation concerned the language used to explain decisions. The initial notices referred to several categories by their administrative names without explaining the differences between them. Participants were sometimes unable to determine whether they had selected the wrong category or whether their circumstances did not match the intended purpose of the payment. The team revised the notices to state the reason for each simulated decision and explain which additional information might be relevant. It also separated instructions for correcting an incomplete application from information about requesting a review of a decision.\n\n[4] The authority explored how the proposed system might operate when communication services were temporarily unavailable. An online process had obvious advantages for some applicants, including the ability to send documents without travelling. However, the team recognized that a digital service could become difficult to access if electricity or internet connections were interrupted. It considered alternative contact points and ways of recording applications made outside the online system. Any such records would eventually need to be reconciled to avoid duplicate decisions. The planning exercise exposed the importance of addressing that administrative task rather than simply offering several application channels.\n\n[5] At the conclusion of the simulation, the team recommended that the authority test a revised process before finalizing its proposal. The exercise had not demonstrated that a particular level of financial support would be adequate or that every possible household could be served. It had instead revealed how the design of procedures could affect whether people understood and accessed a programme. The planners regarded that information as useful even though it did not resolve questions about the wider recovery policy. Their case illustrates the need to examine both intended public benefits and the practical arrangements through which those benefits would be delivered.",
+      "questions": [
+        {
+          "id": "R-L18-20-Q01",
+          "qtype": "main_idea",
+          "q": "Which best expresses the passage's argument?",
+          "options": [
+            "Comparing ways to determine the amount of recovery support",
+            "How online services can improve recovery administration",
+            "Designing accessible public programme procedures",
+            "The role of documents in assessing household circumstances"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q02",
+          "qtype": "detail",
+          "q": "Why did the authority conduct a simulation?",
+          "options": [
+            "To identify procedural difficulties before adopting a programme",
+            "To choose which existing recovery arrangement to retain",
+            "To calculate future flood damage precisely",
+            "To distribute compensation to real applicants immediately"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q03",
+          "qtype": "inference",
+          "q": "Which assumption of the first form was problematic?",
+          "options": [
+            "Officials would have no need to consider evidence.",
+            "Applicants could readily obtain the expected documents.",
+            "Household circumstances would remain confidential from applicants themselves.",
+            "Applicants would find an in-person application more convenient."
+          ]
+        },
+        {
+          "id": "R-L18-20-Q04",
+          "qtype": "detail",
+          "q": "How did the team respond to document difficulties?",
+          "options": [
+            "It retained the form and expanded the instructions for property owners.",
+            "It considered acceptable alternatives in certain circumstances.",
+            "It postponed verification until after payments were made.",
+            "It created a single alternative document for applicants."
+          ]
+        },
+        {
+          "id": "R-L18-20-Q05",
+          "qtype": "inference",
+          "q": "Why were the initial decision notices confusing?",
+          "options": [
+            "They emphasized alternative contact points rather than decision categories.",
+            "They explained the process for correcting incomplete applications.",
+            "They did not explain administrative categories clearly.",
+            "They described the documents provided rather than the relevant categories."
+          ]
+        },
+        {
+          "id": "R-L18-20-Q06",
+          "qtype": "detail",
+          "q": "What distinction was introduced into the revised notices?",
+          "options": [
+            "Online applications versus applications from property owners",
+            "Correcting missing information versus requesting a decision review",
+            "Filling in an application versus calculating flood water levels",
+            "Temporary payments versus long-term employment contracts"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q07",
+          "qtype": "vocabulary",
+          "q": "The word 'reconciled' in paragraph 4 is closest in meaning to",
+          "options": [
+            "sent back without examination",
+            "published under different names",
+            "destroyed without review",
+            "checked and made consistent with one another"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q08",
+          "qtype": "purpose",
+          "q": "Why does the author mention electricity and internet interruptions in paragraph 4?",
+          "options": [
+            "To explain the need for alternatives to online access",
+            "To demonstrate the advantages of electronic documents",
+            "To describe how residents’ documents might be verified",
+            "To explain why duplicate records had already been created"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q09",
+          "qtype": "reference",
+          "q": "What does 'that administrative task' in paragraph 4 refer to?",
+          "options": [
+            "Measuring the depth of flood water",
+            "Writing administrative names for categories",
+            "Choosing the amount of financial support",
+            "Matching offline records with other records to prevent duplicate decisions"
+          ]
+        },
+        {
+          "id": "R-L18-20-Q10",
+          "qtype": "inference",
+          "q": "What limitation did the team acknowledge?",
+          "options": [
+            "The team could not identify ways to improve the application process.",
+            "The simulation failed to show why notices were confusing.",
+            "The team had not assessed the value of electronic submissions.",
+            "The simulation could not establish the adequacy of payment amounts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-21",
+      "family_id": "R-L18-21",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Theft and lost property",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The missing exhibition bag",
+      "text": "[1] A group of students attended an exhibition in a large public hall. Before entering, they were asked not to leave personal items beside the displays because many visitors would be moving through the building. One student, Tom, carried a small bag containing a notebook and some personal belongings. He stopped at several stands to ask questions and took notes about the products on display. Near the end of the visit, he discovered that he was no longer carrying the bag. He immediately worried that someone had taken it, although he could not remember exactly where he had last seen it.\n\n[2] Tom told the teacher who was accompanying the group. She suggested reporting the missing bag to the information desk rather than trying to question other visitors. The staff member asked him to describe the bag and identify an item inside it that another person would be unlikely to know about. Tom remembered writing his name on the inside cover of his notebook. He also described a particular sticker attached to the notebook. The staff member wrote down his description and took a contact number so that she could reach him if the bag was found after the group had left.\n\n[3] While waiting, Tom tried to reconstruct his visit. He remembered buying a drink at a small café but was fairly sure he had carried his bag out of that area. Later, a presenter had invited several visitors to sit down while examining some samples. Tom recalled placing his notebook on his knees during that presentation, although he could not remember whether the bag had been next to him. The teacher reminded him that these memories could help staff look in appropriate areas but did not establish what had happened to the missing item. Tom agreed not to make accusations without evidence.\n\n[4] A short time later, the information desk received a bag that had been handed in by a member of the cleaning team. It had been found underneath a chair in one of the presentation areas. Several bags of the same colour were quite common, so the staff member checked the details of the notebook before returning it. Tom was relieved to discover that his belongings appeared to be complete. He thanked the information desk staff and asked them to pass on his thanks to the person who had brought the bag to them.\n\n[5] Back at college, Tom described the incident to his classmates. He realized that he had been too quick to assume that a theft had occurred. He also appreciated the value of giving staff a precise description rather than simply saying that a bag was missing. For future visits, he planned to check his belongings whenever he moved to another activity. His teacher used the story to remind the group about the appropriate way to report a problem in a public venue without reaching conclusions before the facts were known.",
+      "questions": [
+        {
+          "id": "R-L18-21-Q01",
+          "qtype": "detail",
+          "q": "When did Tom first realize the bag was missing?",
+          "options": [
+            "While checking in at the information desk",
+            "Before entering the hall",
+            "Near the end of the exhibition visit",
+            "On the journey back to college"
+          ]
+        },
+        {
+          "id": "R-L18-21-Q02",
+          "qtype": "inference",
+          "q": "Why was the cause of the loss initially uncertain?",
+          "options": [
+            "Staff had already found the person responsible.",
+            "The bag was known to be damaged.",
+            "He had lent the bag to a particular visitor.",
+            "Tom could not remember his last encounter with the bag."
+          ]
+        },
+        {
+          "id": "R-L18-21-Q03",
+          "qtype": "detail",
+          "q": "What did the teacher recommend?",
+          "options": [
+            "Return to college without reporting it.",
+            "Report the missing bag to the information desk.",
+            "Ask nearby exhibitors if they had seen a visitor with the bag.",
+            "Phone the exhibition presenter directly."
+          ]
+        },
+        {
+          "id": "R-L18-21-Q04",
+          "qtype": "detail",
+          "q": "What identifying detail did Tom give about his notebook?",
+          "options": [
+            "It had a particular sticker and his name inside.",
+            "Its cover showed the college timetable.",
+            "It had been signed by an exhibition presenter.",
+            "It had a differently coloured cover from his other notebooks."
+          ]
+        },
+        {
+          "id": "R-L18-21-Q05",
+          "qtype": "main_idea",
+          "q": "What is the main lesson of the story?",
+          "options": [
+            "How staff manage lost property at public events",
+            "Planning precautions before visiting a crowded exhibition",
+            "Reporting loss without premature accusations",
+            "Identifying personal possessions by their distinctive features"
+          ]
+        },
+        {
+          "id": "R-L18-21-Q06",
+          "qtype": "inference",
+          "q": "Why did staff request his contact number?",
+          "options": [
+            "The teacher had forgotten how to call him.",
+            "The bag might be found after the group departed.",
+            "He needed to pay for reporting a missing item.",
+            "The notebook did not contain any writing."
+          ]
+        },
+        {
+          "id": "R-L18-21-Q07",
+          "qtype": "vocabulary",
+          "q": "The word 'reconstruct' in paragraph 3 most nearly means",
+          "options": [
+            "Piece together again",
+            "repeat at the same speed",
+            "break into parts",
+            "record without looking"
+          ]
+        },
+        {
+          "id": "R-L18-21-Q08",
+          "qtype": "inference",
+          "q": "What did the teacher say about Tom's memories?",
+          "options": [
+            "They proved that another student had taken the bag.",
+            "They established that the café was responsible.",
+            "They were too detailed for staff to use.",
+            "They were useful leads but not proof of a cause."
+          ]
+        },
+        {
+          "id": "R-L18-21-Q09",
+          "qtype": "detail",
+          "q": "Who handed the bag in?",
+          "options": [
+            "An exhibition presenter",
+            "A cleaner",
+            "The teacher",
+            "A café customer"
+          ]
+        },
+        {
+          "id": "R-L18-21-Q10",
+          "qtype": "inference",
+          "q": "Why did staff check the contents before returning the bag?",
+          "options": [
+            "Its colour alone could not establish that it belonged to Tom.",
+            "They wanted to remove the sticker.",
+            "The notebook needed to be checked for damage.",
+            "Tom had changed his contact details."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L18-22",
+      "family_id": "R-L18-22",
+      "version": 2,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "AI in Vietnam",
+      "target": "B2–C1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Testing AI in a bilingual help desk",
+      "text": "[1] A fictional service organization in Viet Nam considered introducing an artificial intelligence tool to assist staff who answered questions in Vietnamese and English. Its management had seen demonstrations in which a system produced clear responses almost immediately. However, it wanted to evaluate whether the tool performed reliably on the types of questions its own staff received. Instead of allowing the system to communicate with customers from the beginning, the organization arranged a limited internal trial. Employees would review suggested responses and record the kinds of changes needed before any response could be considered suitable for use.\n\n[2] The trial used invented examples based on common categories of enquiry, rather than submitting customers' actual messages to an external service. The examples included simple requests for information, questions containing several conditions and messages whose meaning depended on an earlier exchange. Some were written in informal language typical of everyday communication. The aim was not merely to see whether the system could produce grammatically correct sentences. The reviewers needed to establish whether it could identify the information requested, preserve important qualifications and recognize when a question required clarification rather than a direct answer.\n\n[3] Early results showed a distinction between fluency and reliability. Some suggestions were well written but included claims that were not supported by the organization's published information. In other cases, an accurate answer was accompanied by unnecessary material that made the response difficult to follow. The reviewers recorded factual accuracy separately from clarity and tone. They also distinguished harmless wording changes from revisions that altered a significant part of the answer. This prevented a single overall score from hiding the particular difficulties that would matter in a real conversation with a customer.\n\n[4] The team paid special attention to questions that involved information changing over time. A response about an opening schedule, for instance, could sound convincing while relying on details that were no longer current. The team proposed connecting any future system to a maintained collection of approved information. It would also need a way to indicate when an answer could not be supported by that collection. Employees would remain responsible for deciding how to respond when a question fell outside the approved material. The trial consequently examined the surrounding procedures as well as the quality of the generated text.\n\n[5] At the end of the exercise, the managers decided that further testing was needed before extending the system to direct communication. They considered whether drafting assistance for a limited set of routine questions could be useful while staff retained responsibility for the final answers. The trial had not demonstrated that every enquiry could be handled without human judgement. Nevertheless, it had provided a more specific description of where assistance might be appropriate and what safeguards would be required. The organization regarded that outcome as more useful than an impressive demonstration with questions unrelated to its own work.",
+      "questions": [
+        {
+          "id": "R-L18-22-Q01",
+          "qtype": "detail",
+          "q": "What was the management's main concern when evaluating the demonstrations?",
+          "options": [
+            "Whether the demonstrations contained attractive images",
+            "Whether the organization could replace both languages with one",
+            "Whether the tool would work reliably on its own enquiries",
+            "Whether the staff could produce equally rapid demonstrations"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q02",
+          "qtype": "inference",
+          "q": "Why was the initial trial conducted internally?",
+          "options": [
+            "Staff could evaluate and correct suggestions before customers received them.",
+            "Staff wanted to compare languages before selecting one for the service.",
+            "The management needed to collect actual customer messages for the trial.",
+            "The system had been approved for routine responses first."
+          ]
+        },
+        {
+          "id": "R-L18-22-Q03",
+          "qtype": "detail",
+          "q": "How were the test examples obtained?",
+          "options": [
+            "They were selected solely from public system demonstrations.",
+            "They were copied from confidential customer messages.",
+            "They were invented to reflect common enquiry categories.",
+            "They were translated from a set of published English questions."
+          ]
+        },
+        {
+          "id": "R-L18-22-Q04",
+          "qtype": "inference",
+          "q": "Why were examples with contextual dependencies included?",
+          "options": [
+            "To prevent the reviewers assessing clarity",
+            "To assess responses to enquiries with several conditions",
+            "To determine which language had shorter sentences",
+            "To test understanding beyond isolated grammatical sentences"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q05",
+          "qtype": "vocabulary",
+          "q": "The word 'qualifications' in paragraph 2 refers to",
+          "options": [
+            "Conditions or limitations",
+            "educational certificates held by staff",
+            "languages used in public demonstrations",
+            "scores awarded to the system"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q06",
+          "qtype": "detail",
+          "q": "What did reviewers assess separately from clarity and tone?",
+          "options": [
+            "The number of languages customers spoke",
+            "Factual accuracy",
+            "The cost of the help desk building",
+            "The time of each manager's arrival"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q07",
+          "qtype": "purpose",
+          "q": "Why are harmless wording changes distinguished from substantive revisions in paragraph 3?",
+          "options": [
+            "To establish which language produces longer drafts",
+            "To compare the speed of responding to different enquiries",
+            "To determine which staff member wrote the original text",
+            "To identify the severity of different errors"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q08",
+          "qtype": "reference",
+          "q": "What does 'that collection' in paragraph 4 refer to?",
+          "options": [
+            "A list of employee responsibilities",
+            "The invented examples alone",
+            "A set of public demonstrations",
+            "The approved information collection"
+          ]
+        },
+        {
+          "id": "R-L18-22-Q09",
+          "qtype": "inference",
+          "q": "What position did the managers adopt after the trial?",
+          "options": [
+            "Routine requests were suitable for direct automated responses.",
+            "A convincing demonstration was sufficient evidence for deployment.",
+            "Limited drafting assistance might be useful with staff oversight.",
+            "The system was ready for unrestricted direct communication."
+          ]
+        },
+        {
+          "id": "R-L18-22-Q10",
+          "qtype": "main_idea",
+          "q": "Which statement best expresses the passage's argument?",
+          "options": [
+            "How approved information improves response accuracy",
+            "Evaluating AI reliability within real workflows",
+            "Comparing human and automated writing styles",
+            "Designing bilingual questions for technology demonstrations"
+          ]
+        }
+      ]
+    }
+  ]
+}

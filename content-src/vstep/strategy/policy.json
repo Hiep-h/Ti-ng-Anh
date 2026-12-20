@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "draft_review_required",
+  "source_note": "Practice testing and distributed practice evidence; proposed intervals and thresholds for pilot, not validated VSTEP scoring or exact Anki/FSRS.",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "sources": [
+    {
+      "id": "ULIS-VSTEP-2023",
+      "url": "https://ulis.vnu.edu.vn/files/uploads/2023/03/Th%C3%B4ng-b%C3%A1o-L%E1%BB%8Bch-thi-VSTEP-d%C3%A0nh-cho-th%C3%AD-sinh-THPT-x%C3%A9t-tuy%E1%BB%83n-%C4%90%E1%BA%A1i-h%E1%BB%8Dc-2023.pdf#page=5",
+      "use": "Format reference; verify venue instructions"
+    },
+    {
+      "id": "DUNLOSKY2013",
+      "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/",
+      "doi": "10.1177/1529100612453266",
+      "use": "Practice testing and distributed practice; interleaving conditional"
+    }
+  ],
+  "exam_format": {
+    "reading": {
+      "minutes": 60,
+      "passages": 4,
+      "questions": 40
+    },
+    "listening": {
+      "minutes_approx": 40,
+      "parts": 3,
+      "questions": 35,
+      "bank_part_counts": [
+        8,
+        12,
+        15
+      ],
+      "bank_audio_is_short_practice": true
+    },
+    "writing": {
+      "minutes": 60,
+      "tasks": 2,
+      "practice_min_words": [
+        120,
+        250
+      ],
+      "task_weights": [
+        1,
+        2
+      ]
+    },
+    "speaking": {
+      "minutes": 12,
+      "parts": 3
+    }
+  },
+  "daily_minutes": [
+    {
+      "total": 15,
+      "review": 4,
+      "grammar_error": 3,
+      "weak_skill": 6,
+      "secondary_skill": 0,
+      "recap": 2
+    },
+    {
+      "total": 30,
+      "review": 6,
+      "grammar_error": 5,
+      "weak_skill": 12,
+      "secondary_skill": 5,
+      "recap": 2
+    },
+    {
+      "total": 45,
+      "review": 8,
+      "grammar_error": 7,
+      "weak_skill": 17,
+      "secondary_skill": 10,
+      "recap": 3
+    },
+    {
+      "total": 60,
+      "review": 10,
+      "grammar_error": 10,
+      "weak_skill": 20,
+      "secondary_skill": 15,
+      "recap": 5
+    }
+  ],
+  "week_cycle": [
+    {
+      "day": 1,
+      "focus": "diagnose_and_plan"
+    },
+    {
+      "day": 2,
+      "focus": "weak_skill"
+    },
+    {
+      "day": 3,
+      "focus": "writing_or_speaking"
+    },
+    {
+      "day": 4,
+      "focus": "weak_skill_transfer"
+    },
+    {
+      "day": 5,
+      "focus": "mixed_practice"
+    },
+    {
+      "day": 6,
+      "focus": "timed_approved_practice"
+    },
+    {
+      "day": 7,
+      "focus": "review_and_adjust_or_rest"
+    }
+  ],
+  "review": {
+    "interval_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "ratings": [
+      "again",
+      "hard",
+      "good",
+      "easy"
+    ],
+    "again": {
+      "reset_step": 0,
+      "next_days": 1,
+      "same_session_after_other_items": 2,
+      "max_immediate_retries": 1,
+      "retry_cannot_postpone_next_day": true
+    },
+    "hard": "decrease_one_step_floor_zero",
+    "good": "advance_one_step_if_previously_seen_else_zero",
+    "easy": "advance_two_steps_only_after_two_independent_successes_else_good",
+    "overdue": "next_due_relative_to_actual_review_local_date",
+    "new_item_cap_by_minutes": {
+      "15": 3,
+      "30": 5,
+      "45": 8,
+      "60": 10
+    },
+    "distinct_retrieval_required": true
+  },
+  "mastery": {
+    "min_independent_attempts": 2,
+    "min_ratio": 0.8,
+    "distinct_families": true,
+    "exclude": [
+      "hinted",
+      "repeat_same_family",
+      "formative_check",
+      "missing_evidence",
+      "incomplete"
+    ],
+    "score_alpha": 0.25,
+    "not_cefr": true,
+    "latest_two_min_ratio": 0.8
+  },
+  "error_tags": {
+    "reading": [
+      "main_idea",
+      "detail",
+      "inference",
+      "vocabulary",
+      "reference",
+      "not_mentioned",
+      "purpose",
+      "timing"
+    ],
+    "listening": [
+      "detail",
+      "inference",
+      "main_idea",
+      "preview",
+      "sound_chunk",
+      "speaker",
+      "timing",
+      "dictation",
+      "shadowing"
+    ],
+    "writing": [
+      "task_fulfillment",
+      "organization",
+      "vocabulary",
+      "grammar",
+      "timing"
+    ],
+    "speaking": [
+      "task_coverage",
+      "discourse_management",
+      "grammar",
+      "vocabulary",
+      "pronunciation",
+      "fluency",
+      "timing"
+    ],
+    "foundation": [
+      "retrieval",
+      "spacing",
+      "error_review",
+      "vocabulary",
+      "grammar",
+      "interleaving"
+    ]
+  },
+  "planner": {
+    "priority": [
+      "resume",
+      "due_review",
+      "prerequisite",
+      "weak_skill",
+      "secondary_skill",
+      "recap"
+    ],
+    "eligible_only": [
+      "approved",
+      "authorized",
+      "exact_version",
+      "audio_ready_if_listening"
+    ],
+    "do_not_repeat_same_family_for_mastery": true,
+    "max_new_lessons_per_day": 2,
+    "missing_data": "show_not_enough_evidence",
+    "overdue": "cap_by_time_and_carry_forward",
+    "api_calls_for_planner": 0
+  },
+  "modes": {
+    "learn": "show_example_then_formative_check",
+    "practice": "feedback_after_eligible_submit",
+    "timed": "respect_existing_aids_and_audio_contract",
+    "mock": "no_public_practice_as_secure_holdout"
+  },
+  "level_routes": {
+    "A1": [
+      "study-recall",
+      "study-spacing",
+      "study-vocab"
+    ],
+    "A2": [
+      "study-error",
+      "study-grammar",
+      "read-01",
+      "listen-01",
+      "listen-05",
+      "write-01",
+      "speak-01"
+    ],
+    "B1": [
+      "study-mixed",
+      "read-02",
+      "read-03",
+      "read-04",
+      "read-05",
+      "listen-02",
+      "listen-03",
+      "write-02",
+      "write-03",
+      "speak-02",
+      "speak-03",
+      "speak-04"
+    ],
+    "B2": [
+      "read-06",
+      "read-07",
+      "read-08",
+      "listen-04",
+      "listen-06",
+      "write-04",
+      "write-05",
+      "speak-05"
+    ]
+  },
+  "interpretation_notes": [
+    "Independent mastery requires distinct family attempts; formative check is a precondition for lesson completion only.",
+    "Intervals measured in local calendar dates Asia/Ho_Chi_Minh; no midnight UTC drift.",
+    "Practice audio includes shorter clips; official timing cannot be inferred from the 28.29 minutes of L19 source audio.",
+    "Static pilot-labelled decks may be used only if independently reviewed and owner-authorized for learning."
+  ]
+}

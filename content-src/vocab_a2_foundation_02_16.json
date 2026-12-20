@@ -1,6 +1,6 @@
 {
   "id": "a2-foundation-02-16",
-  "version": 1,
+  "version": 2,
   "lvl": "A2",
   "cat": "topic",
   "topic": "Daily life & routines",
@@ -120,9 +120,9 @@
       "lvl": "A2",
       "ipa": "/ˈbækɡraʊnd/",
       "accent": "BrE",
-      "vi": "nền",
+      "vi": "nền, hậu cảnh",
       "ex": "There are trees in the background.",
-      "ex_vi": "Có cây ở phía nền.",
+      "ex_vi": "Có cây ở hậu cảnh.",
       "col": [
         "in the background",
         "dark background"
@@ -309,7 +309,7 @@
       "lvl": "A2",
       "ipa": "/bɜːθ/",
       "accent": "BrE",
-      "vi": "sự ra đời",
+      "vi": "sự ra đời, sự sinh; trong date of birth: ngày sinh",
       "ex": "Write your date of birth here.",
       "ex_vi": "Hãy ghi ngày sinh tại đây.",
       "col": [
@@ -327,7 +327,7 @@
       "forms": [
         "births"
       ],
-      "def": "the event of a baby being born"
+      "def": "the event of a baby being born; used in date of birth to mean the day someone was born"
     },
     {
       "id": "biscuit.n.1",

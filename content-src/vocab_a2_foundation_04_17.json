@@ -1,0 +1,422 @@
+{
+  "id": "a2-foundation-04-17",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "contain.v.1",
+      "w": "contain",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kənˈteɪn/",
+      "accent": "BrE",
+      "vi": "chứa",
+      "def": "to have something inside",
+      "ex": "This box contains old photos.",
+      "ex_vi": "Hộp này chứa ảnh cũ.",
+      "col": [
+        "contain information",
+        "contain water"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "include",
+          "type": "liên quan",
+          "vi": "bao gồm"
+        }
+      ],
+      "forms": [
+        "contains",
+        "contained",
+        "containing"
+      ]
+    },
+    {
+      "id": "continent.n.1",
+      "w": "continent",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒntɪnənt/",
+      "accent": "BrE",
+      "vi": "châu lục",
+      "def": "one of the very large land areas of the world",
+      "ex": "Asia is a large continent.",
+      "ex_vi": "Châu Á là một châu lục lớn.",
+      "col": [
+        "Asian continent",
+        "different continents"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "country",
+          "type": "liên quan",
+          "vi": "quốc gia"
+        }
+      ],
+      "forms": [
+        "continents"
+      ]
+    },
+    {
+      "id": "control.v.1",
+      "w": "control",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kənˈtrəʊl/",
+      "accent": "BrE",
+      "vi": "điều khiển",
+      "def": "to direct how something works or behaves",
+      "ex": "Use this button to control the light.",
+      "ex_vi": "Dùng nút này để điều khiển đèn.",
+      "col": [
+        "control speed",
+        "control a machine"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "manage",
+          "type": "liên quan",
+          "vi": "quản lý"
+        }
+      ],
+      "forms": [
+        "controls",
+        "controlled",
+        "controlling"
+      ]
+    },
+    {
+      "id": "cooker.n.1",
+      "w": "cooker",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkʊkə/",
+      "accent": "BrE",
+      "vi": "bếp nấu",
+      "def": "a piece of equipment for cooking food",
+      "ex": "The cooker is next to the sink.",
+      "ex_vi": "Bếp nấu ở cạnh bồn rửa.",
+      "col": [
+        "electric cooker",
+        "gas cooker"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "oven",
+          "type": "liên quan",
+          "vi": "lò nướng"
+        }
+      ],
+      "forms": [
+        "cookers"
+      ]
+    },
+    {
+      "id": "copy.n.1",
+      "w": "copy",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒpi/",
+      "accent": "BrE",
+      "vi": "bản sao",
+      "def": "something made to be the same as another thing",
+      "ex": "Keep a copy of the receipt.",
+      "ex_vi": "Hãy giữ một bản sao biên lai.",
+      "col": [
+        "make a copy",
+        "keep a copy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "original",
+          "type": "liên quan",
+          "vi": "bản gốc"
+        }
+      ],
+      "forms": [
+        "copies"
+      ]
+    },
+    {
+      "id": "correctly.adv.1",
+      "w": "correctly",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/kəˈrektli/",
+      "accent": "BrE",
+      "vi": "đúng cách",
+      "def": "without mistakes",
+      "ex": "Make sure you spell it correctly.",
+      "ex_vi": "Hãy chắc chắn bạn viết đúng chính tả.",
+      "col": [
+        "answer correctly",
+        "write correctly"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "incorrectly",
+          "type": "liên quan",
+          "vi": "sai"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "couple.n.1",
+      "w": "couple",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkʌpl/",
+      "accent": "BrE",
+      "vi": "cặp đôi",
+      "def": "two people who are in a relationship",
+      "ex": "A young couple lives next door.",
+      "ex_vi": "Một cặp đôi trẻ sống bên cạnh.",
+      "col": [
+        "young couple",
+        "married couple"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "partner",
+          "type": "liên quan",
+          "vi": "bạn đời"
+        }
+      ],
+      "forms": [
+        "couples"
+      ]
+    },
+    {
+      "id": "cover.v.1",
+      "w": "cover",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈkʌvə/",
+      "accent": "BrE",
+      "vi": "che phủ",
+      "def": "to put something over another thing",
+      "ex": "Cover the bowl with a lid.",
+      "ex_vi": "Hãy đậy bát bằng nắp.",
+      "col": [
+        "cover a bowl",
+        "cover with"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lid",
+          "type": "liên quan",
+          "vi": "nắp"
+        }
+      ],
+      "forms": [
+        "covers",
+        "covered",
+        "covering"
+      ]
+    },
+    {
+      "id": "creative.adj.1",
+      "w": "creative",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/kriˈeɪtɪv/",
+      "accent": "BrE",
+      "vi": "sáng tạo",
+      "def": "able to make new and imaginative things",
+      "ex": "We need a creative solution.",
+      "ex_vi": "Chúng ta cần một giải pháp sáng tạo.",
+      "col": [
+        "creative idea",
+        "creative work"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "create",
+          "type": "liên quan",
+          "vi": "tạo ra"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "credit.n.1",
+      "w": "credit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkredɪt/",
+      "accent": "BrE",
+      "vi": "tín dụng",
+      "def": "money available to borrow or spend before paying later",
+      "ex": "The shop offers credit to customers.",
+      "ex_vi": "Cửa hàng cho khách hàng mua trả sau.",
+      "col": [
+        "credit card",
+        "buy on credit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "loan",
+          "type": "liên quan",
+          "vi": "khoản vay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "crime.n.1",
+      "w": "crime",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kraɪm/",
+      "accent": "BrE",
+      "vi": "tội phạm, hành vi phạm pháp",
+      "def": "an act that is against the law",
+      "ex": "The police are investigating the crime.",
+      "ex_vi": "Cảnh sát đang điều tra vụ phạm pháp.",
+      "col": [
+        "commit a crime",
+        "serious crime"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "law",
+          "type": "liên quan",
+          "vi": "luật"
+        }
+      ],
+      "forms": [
+        "crimes"
+      ]
+    },
+    {
+      "id": "cross.v.1",
+      "w": "cross",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/krɒs/",
+      "accent": "BrE",
+      "vi": "băng qua",
+      "def": "to go from one side to another",
+      "ex": "Cross the street at the lights.",
+      "ex_vi": "Hãy băng qua đường ở chỗ có đèn.",
+      "col": [
+        "cross the road",
+        "cross a bridge"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "across",
+          "type": "liên quan",
+          "vi": "qua"
+        }
+      ],
+      "forms": [
+        "crosses",
+        "crossed",
+        "crossing"
+      ]
+    },
+    {
+      "id": "crowd.n.1",
+      "w": "crowd",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kraʊd/",
+      "accent": "BrE",
+      "vi": "đám đông",
+      "def": "a large group of people together",
+      "ex": "A crowd waited outside the theatre.",
+      "ex_vi": "Một đám đông đợi ngoài nhà hát.",
+      "col": [
+        "large crowd",
+        "crowd of people"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "group",
+          "type": "liên quan",
+          "vi": "nhóm"
+        }
+      ],
+      "forms": [
+        "crowds"
+      ]
+    },
+    {
+      "id": "curly.adj.1",
+      "w": "curly",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈkɜːli/",
+      "accent": "BrE",
+      "vi": "xoăn",
+      "def": "having many curls",
+      "ex": "She has curly hair.",
+      "ex_vi": "Cô ấy có mái tóc xoăn.",
+      "col": [
+        "curly hair",
+        "short curly hair"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "straight",
+          "type": "liên quan",
+          "vi": "thẳng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cycle.v.1",
+      "w": "cycle",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈsaɪkl/",
+      "accent": "BrE",
+      "vi": "đạp xe",
+      "def": "to travel by bicycle",
+      "ex": "We cycle to the park every Sunday.",
+      "ex_vi": "Chúng tôi đạp xe đến công viên mỗi Chủ nhật.",
+      "col": [
+        "cycle to work",
+        "cycle home"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bike",
+          "type": "liên quan",
+          "vi": "xe đạp"
+        }
+      ],
+      "forms": [
+        "cycles",
+        "cycled",
+        "cycling"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa, IPA, ví dụ, collocations tự soạn; nghĩa và IPA chờ duyệt độc lập."
+  }
+}
