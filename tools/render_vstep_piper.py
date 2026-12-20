@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Owner-only CPU Piper rendering. No network calls, no DB writes.
+Run --plan to validate input; real rendering requires local, licensed models.
+"""
+import argparse
+import hashlib
+import importlib
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+import wave
+import os
+
+ROOT = Path(__file__).resolve().parents[1]
+ROLES = {'woman':'female','maya':'female','ella':'female','nina':'female',
+         'man':'male','tom':'male','leo':'male','ben':'male','customer':'female','waiter':'male'}
+RATE = 22050
+def need(ok, msg):
+    if not ok: raise ValueError(msg)
+def sha(path):
+    h=hashlib.sha256()
+    with path.open('rb') as f:
+        for chunk in iter(lambda:f.read(1<<20),b''):h.update(chunk)
+    return h.hexdigest()
+def outside(path):
+    p=Path(path).resolve();need(not p.is_relative_to(ROOT),'Private input/output must be outside repo');return p
+def split_turns(script):
+    rows=[]
+    for line in script.splitlines():
+        if not line.strip():continue
+        m=re.match(r'^([A-Za-z ]{1,20}):\s*(.+)$',line.strip())
+        if m:
+            speaker=m.group(1).casefold()
+            need(speaker in ROLES,'Unknown speaker; add explicit mapping only after review')
+            rows.append((ROLES[speaker],m.group(2)))
+        else:rows.append(('female',line.strip()))
+    need(bool(rows),'No speech')
+    return rows
+def word_count(turns):
+    return sum(len(re.findall(r"\b[\w]+(?:['’-][\w]+)*\b",s)) for _,s in turns)
+def load_units(paths):
+    result=[];seen=set()
+    for path in paths:
+        for u in json.loads(outside(path).read_text())['units']:
+            if u['skill']!='listening':continue
+            uid=u['id'];v=u['version'];part=u['part']
+            need(re.fullmatch(r'L[123]-(?:L(?:10|11|12)-)?\d{2}',uid) is not None,'Unexpected unit ID')
+            need(type(v) is int and v>=1 and type(part) is int and part in (1,2,3),'Bad metadata')
+            need(uid.startswith(f'L{part}-'),'ID/part mismatch')
+            need((uid,v) not in seen,'Duplicate ID/version')
+            seen.add((uid,v))
+            need(u.get('split')=='practice' and u.get('audio_status')=='missing','Only missing practice audio may be rendered')
+            turns=split_turns(u['script'])
+            result.append(dict(id=uid,source_version=v,part=part,turns=turns,words=word_count(turns),
+                               script_sha256=hashlib.sha256(u['script'].encode()).hexdigest()))
+    need(result,'No listening units')
+    return result
+def run(args):
+    # Never place transcript in external command args or tool logs.
+    subprocess.run(args,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+def render_wav(unit, dest, synth, scale, temp):
+    # Normalize to mono PCM; pause between turns, not between final audio and silence.
+    frames=[]
+    for i,(role,txt) in enumerate(unit['turns']):
+        w=temp/f'turn{i}.wav';pcm=temp/f'turn{i}.pcm.wav'
+        synth(role,txt,w,scale)
+        run(['ffmpeg','-v','error','-y','-i',str(w),'-ar',str(RATE),'-ac','1','-c:a','pcm_s16le',str(pcm)])
+        with wave.open(str(pcm),'rb') as f:
+            frames.append(f.readframes(f.getnframes()))
+    with wave.open(str(dest),'wb') as f:
+        f.setnchannels(1);f.setsampwidth(2);f.setframerate(RATE)
+        f.writeframes((b'\0\0'*int(RATE*.25)).join(frames))
+    with wave.open(str(dest),'rb') as f:return f.getnframes()/f.getframerate()
+def render_one(unit,dest,synth,temp):
+    lo,hi=(135,155) if unit['part'] in (1,2) else (145,165)
+    target=(lo+hi)/2;scale=1.0;w=temp/'whole.wav'
+    for _ in range(4):
+        duration=render_wav(unit,w,synth,scale,temp)
+        need(duration>0,'Empty synthesis')
+        wpm=unit['words']*60/duration
+        if lo<=wpm<=hi:break
+        scale=max(.5,min(2.0,scale*wpm/target))
+    else:raise ValueError(f"{unit['id']}: unable to reach speed range; tune voice manually")
+    run(['ffmpeg','-v','error','-y','-i',str(w),'-af','loudnorm=I=-19:TP=-2:LRA=9','-ar',str(RATE),'-ac','1','-b:a','64k',str(dest)])
+    run(['ffmpeg','-v','error','-i',str(dest),'-f','null','-'])
+    dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',str(dest)]))
+    wpm=unit['words']*60/dur
+    need(lo<=wpm<=hi,'Encoded audio outside target WPM; tune again')
+    return dict(id=unit['id'],source_version=unit['source_version'],part=unit['part'],script_sha256=unit['script_sha256'],
+                words=unit['words'],duration_seconds=round(dur,3),wpm=round(wpm,2),length_scale=round(scale,4),
+                path=dest.name,bytes=dest.stat().st_size,sha256=sha(dest),status='generated_preview_not_reviewed')
+def load_voice(model, card):
+    model=outside(model);card=outside(card)
+    cfg=Path(str(model)+'.json')
+    need(model.suffix=='.onnx' and model.is_file() and cfg.is_file() and card.is_file(),'Local ONNX, .onnx.json and model card required')
+    need(json.loads(cfg.read_text()).get('language',{}).get('code','').startswith('en_'),'English model required')
+    need(card.read_text().strip(),'Empty model card')
+    return model,dict(model=model.name,model_sha256=sha(model),config_sha256=sha(cfg),model_card_sha256=sha(card))
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('units',nargs='+',type=Path)
+    p.add_argument('--plan',action='store_true')
+    p.add_argument('--output',type=Path)
+    for role in ('female','male'):
+        p.add_argument('--'+role+'-model',type=Path);p.add_argument('--'+role+'-card',type=Path)
+    p.add_argument('--licenses-reviewed',action='store_true',help='Owner confirms permission for intended use')
+    a=p.parse_args();units=load_units(a.units)
+    if a.plan:
+        print(json.dumps({'count':len(units),'ids':[u['id'] for u in units],'status':'plan_only_no_audio'}));return
+    need(a.output and a.licenses_reviewed and all(getattr(a,r+'_'+f) for r in ('female','male') for f in ('model','card')),'Output, two local models/cards and license review required')
+    out=outside(a.output);need(not out.exists(),'Use a new output directory')
+    need(shutil.which('ffmpeg') and shutil.which('ffprobe'),'FFmpeg/ffprobe required')
+    models={};metadata={}
+    for role in ('female','male'):
+        models[role],metadata[role]=load_voice(getattr(a,role+'_model'),getattr(a,role+'_card'))
+    need(metadata['male']['model_sha256']!=metadata['female']['model_sha256'],'Two distinct voices required')
+    try:api=importlib.import_module('piper_tts')
+    except ImportError:
+        try:api=importlib.import_module('piper')
+        except ImportError:raise SystemExit('Piper not installed; use approved offline environment')
+    voices={r:api.PiperVoice.load(str(m),use_cuda=False) for r,m in models.items()}
+    def synth(role,txt,dest,scale):
+        with wave.open(str(dest),'wb') as f:
+            voices[role].synthesize_wav(txt,f,syn_config=api.SynthesisConfig(length_scale=scale))
+    out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='.piper-',dir=out.parent) as d:
+        stage=Path(d)/'preview';stage.mkdir()
+        entries=[]
+        for u in units:
+            with tempfile.TemporaryDirectory(dir=d) as tmp:
+                entries.append(render_one(u,stage/f"{u['id']}-v{u['source_version']}.mp3",synth,Path(tmp)))
+        (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
+        os.rename(stage,out)
+    print(f'Rendered {len(entries)} private previews; listen before publishing. No DB change.')
+if __name__=='__main__':main()

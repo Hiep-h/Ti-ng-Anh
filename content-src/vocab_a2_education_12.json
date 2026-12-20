@@ -1,0 +1,346 @@
+{
+  "id": "a2-education-12",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Education & learning",
+  "cards": [
+    {
+      "id": "classmate.n.1",
+      "w": "classmate",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈklɑːsmeɪt/",
+      "accent": "BrE",
+      "vi": "bạn cùng lớp",
+      "def": "a person in the same class",
+      "ex": "I asked my classmate for help.",
+      "ex_vi": "Tôi nhờ bạn cùng lớp giúp.",
+      "col": [
+        "talk to a classmate",
+        "former classmate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "class",
+          "type": "liên quan",
+          "vi": "lớp"
+        }
+      ],
+      "forms": [
+        "classmates"
+      ]
+    },
+    {
+      "id": "course.n.1",
+      "w": "course",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kɔːs/",
+      "accent": "BrE",
+      "vi": "khóa học",
+      "def": "a series of lessons about one subject",
+      "ex": "She signed up for a cooking course.",
+      "ex_vi": "Cô ấy đăng ký khóa học nấu ăn.",
+      "col": [
+        "take a course",
+        "finish a course"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lesson",
+          "type": "liên quan",
+          "vi": "bài học"
+        }
+      ],
+      "forms": [
+        "courses"
+      ]
+    },
+    {
+      "id": "exam.n.1",
+      "w": "exam",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɪɡˈzæm/",
+      "accent": "BrE",
+      "vi": "kỳ thi",
+      "def": "a formal test of knowledge",
+      "ex": "The exam starts at nine.",
+      "ex_vi": "Kỳ thi bắt đầu lúc chín giờ.",
+      "col": [
+        "pass an exam",
+        "take an exam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "test",
+          "type": "liên quan",
+          "vi": "bài kiểm tra"
+        }
+      ],
+      "forms": [
+        "exams"
+      ]
+    },
+    {
+      "id": "mark.n.1",
+      "w": "mark",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/mɑːk/",
+      "accent": "BrE",
+      "vi": "điểm",
+      "def": "a score given for a piece of work",
+      "ex": "He lost one mark for spelling.",
+      "ex_vi": "Anh ấy mất một điểm vì chính tả.",
+      "col": [
+        "high mark",
+        "full marks"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "score",
+          "type": "liên quan",
+          "vi": "điểm số"
+        }
+      ],
+      "forms": [
+        "marks"
+      ]
+    },
+    {
+      "id": "pass.v.1",
+      "w": "pass",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/pɑːs/",
+      "accent": "BrE",
+      "vi": "thi đỗ",
+      "def": "to succeed in a test",
+      "ex": "I hope to pass the English exam.",
+      "ex_vi": "Tôi hy vọng thi đỗ kỳ thi tiếng Anh.",
+      "col": [
+        "pass a test",
+        "pass an exam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fail",
+          "type": "liên quan",
+          "vi": "thi trượt"
+        }
+      ],
+      "forms": [
+        "passes",
+        "passed",
+        "passing"
+      ]
+    },
+    {
+      "id": "practise.v.1",
+      "w": "practise",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈpræktɪs/",
+      "accent": "BrE",
+      "vi": "luyện tập",
+      "def": "to do something repeatedly to improve",
+      "ex": "I practise speaking English every evening.",
+      "ex_vi": "Tôi luyện nói tiếng Anh mỗi tối.",
+      "col": [
+        "practise speaking",
+        "practise daily"
+      ],
+      "fam": "practice (n)",
+      "rel": [
+        {
+          "w": "practice",
+          "type": "liên quan",
+          "vi": "sự luyện tập"
+        }
+      ],
+      "forms": [
+        "practises",
+        "practised",
+        "practising",
+        "practice"
+      ]
+    },
+    {
+      "id": "explain.v.1",
+      "w": "explain",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ɪkˈspleɪn/",
+      "accent": "BrE",
+      "vi": "giải thích",
+      "def": "to make something clear to another person",
+      "ex": "Could you explain this question?",
+      "ex_vi": "Bạn có thể giải thích câu hỏi này không?",
+      "col": [
+        "explain a rule",
+        "explain clearly"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "understand",
+          "type": "liên quan",
+          "vi": "hiểu"
+        }
+      ],
+      "forms": [
+        "explains",
+        "explained",
+        "explaining"
+      ]
+    },
+    {
+      "id": "repeat.v.1",
+      "w": "repeat",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rɪˈpiːt/",
+      "accent": "BrE",
+      "vi": "lặp lại",
+      "def": "to say or do something again",
+      "ex": "Please repeat the sentence slowly.",
+      "ex_vi": "Hãy lặp lại câu một cách chậm rãi.",
+      "col": [
+        "repeat a question",
+        "repeat a word"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "again",
+          "type": "liên quan",
+          "vi": "lại"
+        }
+      ],
+      "forms": [
+        "repeats",
+        "repeated",
+        "repeating"
+      ]
+    },
+    {
+      "id": "meaning.n.1",
+      "w": "meaning",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmiːnɪŋ/",
+      "accent": "BrE",
+      "vi": "ý nghĩa",
+      "def": "what a word or sign expresses",
+      "ex": "I do not know the meaning of this word.",
+      "ex_vi": "Tôi không biết nghĩa của từ này.",
+      "col": [
+        "word meaning",
+        "exact meaning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "definition",
+          "type": "liên quan",
+          "vi": "định nghĩa"
+        }
+      ],
+      "forms": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "grammar.n.1",
+      "w": "grammar",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡræmə/",
+      "accent": "BrE",
+      "vi": "ngữ pháp",
+      "def": "the rules for forming sentences in a language",
+      "ex": "This book helps me learn grammar.",
+      "ex_vi": "Cuốn sách này giúp tôi học ngữ pháp.",
+      "col": [
+        "grammar rule",
+        "study grammar"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sentence",
+          "type": "liên quan",
+          "vi": "câu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "vocabulary.n.1",
+      "w": "vocabulary",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/vəˈkæbjələri/",
+      "accent": "BrE",
+      "vi": "vốn từ vựng",
+      "def": "the words known or used in a language",
+      "ex": "I learn new vocabulary each week.",
+      "ex_vi": "Tôi học từ vựng mới mỗi tuần.",
+      "col": [
+        "learn vocabulary",
+        "English vocabulary"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "word",
+          "type": "liên quan",
+          "vi": "từ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "study.v.1",
+      "w": "study",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈstʌdi/",
+      "accent": "BrE",
+      "vi": "học",
+      "def": "to spend time learning a subject",
+      "ex": "I study at the library after class.",
+      "ex_vi": "Tôi học tại thư viện sau giờ học.",
+      "col": [
+        "study English",
+        "study for an exam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "learn",
+          "type": "liên quan",
+          "vi": "học"
+        }
+      ],
+      "forms": [
+        "studies",
+        "studied",
+        "studying"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Tự soạn cho nền tiếng Anh A1–A2 và VSTEP; CEFR ước tính, chưa hiệu chuẩn."
+  }
+}

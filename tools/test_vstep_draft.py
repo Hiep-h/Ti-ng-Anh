@@ -18,7 +18,15 @@ class DraftTests(unittest.TestCase):
     def test_lot11_and_cross_lot(self):
         new=json.loads((ROOT/'content-src/vstep/lo11.public.json').read_text())
         self.assertEqual(validate(new),{'units':40,'questions':95,'by_skill':{'reading':6,'listening':14,'speaking':12,'writing':8}})
-        combined=self.pub['units']+new['units']
+        lot12=json.loads((ROOT/'content-src/vstep/lo12.public.json').read_text())
+        self.assertEqual(validate(lot12),{'units':33,'questions':75,'by_skill':{'reading':4,'listening':14,'speaking':9,'writing':6}})
+        bad=copy.deepcopy(lot12)
+        for u in bad['units']:
+            if u['skill']=='reading':
+                # shorten all passages without breaking their basic min length
+                u['text']="[1] "+("word "*320)
+        with self.assertRaises(ValueError):validate(bad)
+        combined=self.pub['units']+new['units']+lot12['units']
         for field in ('id','family_id'):
             self.assertEqual(len({u[field] for u in combined}),len(combined))
         for field in ('text','prompt'):

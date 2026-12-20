@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1800)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1876)
             self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
             self.assertGreaterEqual(m['counts']['dictation'], 100)
             self.assertGreaterEqual(m['counts']['shadowing'], 100)
             self.assertGreaterEqual(m['counts']['grammar_lessons'], 48)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':651,'B2':561}.items():
+            for level, minimum in {'A1':318,'A2':302,'B1':651,'B2':561}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()

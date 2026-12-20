@@ -1,0 +1,691 @@
+{
+  "id": "a1-time-calendar-12",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "monday.n.1",
+      "w": "Monday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmʌndeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Hai",
+      "def": "the day after Sunday",
+      "ex": "I have English on Monday.",
+      "ex_vi": "Tôi học tiếng Anh vào thứ Hai.",
+      "col": [
+        "on Monday",
+        "Monday morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Mondays"
+      ]
+    },
+    {
+      "id": "tuesday.n.1",
+      "w": "Tuesday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈtjuːzdeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Ba",
+      "def": "the day after Monday",
+      "ex": "We play tennis on Tuesday.",
+      "ex_vi": "Chúng tôi chơi quần vợt vào thứ Ba.",
+      "col": [
+        "on Tuesday",
+        "Tuesday afternoon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Tuesdays"
+      ]
+    },
+    {
+      "id": "wednesday.n.1",
+      "w": "Wednesday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈwenzdeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Tư",
+      "def": "the day after Tuesday",
+      "ex": "The shop closes early on Wednesday.",
+      "ex_vi": "Cửa hàng đóng cửa sớm vào thứ Tư.",
+      "col": [
+        "on Wednesday",
+        "Wednesday evening"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Wednesdays"
+      ]
+    },
+    {
+      "id": "thursday.n.1",
+      "w": "Thursday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈθɜːzdeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Năm",
+      "def": "the day after Wednesday",
+      "ex": "My friend arrives on Thursday.",
+      "ex_vi": "Bạn tôi đến vào thứ Năm.",
+      "col": [
+        "on Thursday",
+        "Thursday morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Thursdays"
+      ]
+    },
+    {
+      "id": "friday.n.1",
+      "w": "Friday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfraɪdeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Sáu",
+      "def": "the day after Thursday",
+      "ex": "We eat together on Friday.",
+      "ex_vi": "Chúng tôi ăn cùng nhau vào thứ Sáu.",
+      "col": [
+        "on Friday",
+        "Friday night"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Fridays"
+      ]
+    },
+    {
+      "id": "saturday.n.1",
+      "w": "Saturday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsætədeɪ/",
+      "accent": "BrE",
+      "vi": "thứ Bảy",
+      "def": "the day after Friday",
+      "ex": "I visit my aunt on Saturday.",
+      "ex_vi": "Tôi thăm dì vào thứ Bảy.",
+      "col": [
+        "on Saturday",
+        "Saturday afternoon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Saturdays"
+      ]
+    },
+    {
+      "id": "sunday.n.1",
+      "w": "Sunday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsʌndeɪ/",
+      "accent": "BrE",
+      "vi": "Chủ nhật",
+      "def": "the day after Saturday",
+      "ex": "The park is busy on Sunday.",
+      "ex_vi": "Công viên đông người vào Chủ nhật.",
+      "col": [
+        "on Sunday",
+        "Sunday morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "Sundays"
+      ]
+    },
+    {
+      "id": "january.n.1",
+      "w": "January",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈdʒænjuəri/",
+      "accent": "BrE",
+      "vi": "tháng Một",
+      "def": "the first month of the year",
+      "ex": "My birthday is in January.",
+      "ex_vi": "Sinh nhật tôi vào tháng Một.",
+      "col": [
+        "in January",
+        "early January"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "february.n.1",
+      "w": "February",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfebruəri/",
+      "accent": "BrE",
+      "vi": "tháng Hai",
+      "def": "the second month of the year",
+      "ex": "February is a short month.",
+      "ex_vi": "Tháng Hai là một tháng ngắn.",
+      "col": [
+        "in February",
+        "late February"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "march.n.1",
+      "w": "March",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/mɑːtʃ/",
+      "accent": "BrE",
+      "vi": "tháng Ba",
+      "def": "the third month of the year",
+      "ex": "Our school trip is in March.",
+      "ex_vi": "Chuyến đi của trường tôi vào tháng Ba.",
+      "col": [
+        "in March",
+        "early March"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "april.n.1",
+      "w": "April",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈeɪprəl/",
+      "accent": "BrE",
+      "vi": "tháng Tư",
+      "def": "the fourth month of the year",
+      "ex": "Flowers grow in April.",
+      "ex_vi": "Hoa mọc vào tháng Tư.",
+      "col": [
+        "in April",
+        "late April"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "may.n.1",
+      "w": "May",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/meɪ/",
+      "accent": "BrE",
+      "vi": "tháng Năm",
+      "def": "the fifth month of the year",
+      "ex": "We have a test in May.",
+      "ex_vi": "Chúng tôi có bài kiểm tra vào tháng Năm.",
+      "col": [
+        "in May",
+        "early May"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "june.n.1",
+      "w": "June",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dʒuːn/",
+      "accent": "BrE",
+      "vi": "tháng Sáu",
+      "def": "the sixth month of the year",
+      "ex": "My holiday starts in June.",
+      "ex_vi": "Kỳ nghỉ của tôi bắt đầu vào tháng Sáu.",
+      "col": [
+        "in June",
+        "late June"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "july.n.1",
+      "w": "July",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dʒuˈlaɪ/",
+      "accent": "BrE",
+      "vi": "tháng Bảy",
+      "def": "the seventh month of the year",
+      "ex": "It is hot here in July.",
+      "ex_vi": "Ở đây nóng vào tháng Bảy.",
+      "col": [
+        "in July",
+        "early July"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "august.n.1",
+      "w": "August",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɔːɡəst/",
+      "accent": "BrE",
+      "vi": "tháng Tám",
+      "def": "the eighth month of the year",
+      "ex": "We visit our family in August.",
+      "ex_vi": "Chúng tôi thăm gia đình vào tháng Tám.",
+      "col": [
+        "in August",
+        "late August"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "september.n.1",
+      "w": "September",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/sepˈtembə/",
+      "accent": "BrE",
+      "vi": "tháng Chín",
+      "def": "the ninth month of the year",
+      "ex": "School begins in September.",
+      "ex_vi": "Trường bắt đầu năm học vào tháng Chín.",
+      "col": [
+        "in September",
+        "early September"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "october.n.1",
+      "w": "October",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɒkˈtəʊbə/",
+      "accent": "BrE",
+      "vi": "tháng Mười",
+      "def": "the tenth month of the year",
+      "ex": "The weather is cool in October.",
+      "ex_vi": "Thời tiết mát vào tháng Mười.",
+      "col": [
+        "in October",
+        "late October"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "november.n.1",
+      "w": "November",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/nəʊˈvembə/",
+      "accent": "BrE",
+      "vi": "tháng Mười một",
+      "def": "the eleventh month of the year",
+      "ex": "The festival is in November.",
+      "ex_vi": "Lễ hội diễn ra vào tháng Mười một.",
+      "col": [
+        "in November",
+        "early November"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "december.n.1",
+      "w": "December",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dɪˈsembə/",
+      "accent": "BrE",
+      "vi": "tháng Mười hai",
+      "def": "the twelfth month of the year",
+      "ex": "We go home in December.",
+      "ex_vi": "Chúng tôi về nhà vào tháng Mười hai.",
+      "col": [
+        "in December",
+        "late December"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "year.n.1",
+      "w": "year",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/jɪə/",
+      "accent": "BrE",
+      "vi": "năm",
+      "def": "a period of twelve months",
+      "ex": "I am nineteen this year.",
+      "ex_vi": "Năm nay tôi mười chín tuổi.",
+      "col": [
+        "this year",
+        "next year"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "month",
+          "type": "liên quan",
+          "vi": "tháng"
+        }
+      ],
+      "forms": [
+        "years"
+      ]
+    },
+    {
+      "id": "month.n.1",
+      "w": "month",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/mʌnθ/",
+      "accent": "BrE",
+      "vi": "tháng",
+      "def": "one of the twelve parts of a year",
+      "ex": "I read one book each month.",
+      "ex_vi": "Tôi đọc một cuốn sách mỗi tháng.",
+      "col": [
+        "every month",
+        "last month"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "year",
+          "type": "liên quan",
+          "vi": "năm"
+        }
+      ],
+      "forms": [
+        "months"
+      ]
+    },
+    {
+      "id": "week.n.1",
+      "w": "week",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/wiːk/",
+      "accent": "BrE",
+      "vi": "tuần",
+      "def": "a period of seven days",
+      "ex": "I work five days a week.",
+      "ex_vi": "Tôi làm việc năm ngày một tuần.",
+      "col": [
+        "next week",
+        "each week"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": [
+        "weeks"
+      ]
+    },
+    {
+      "id": "hour.n.1",
+      "w": "hour",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/aʊə/",
+      "accent": "BrE",
+      "vi": "giờ",
+      "def": "a period of sixty minutes",
+      "ex": "The class lasts one hour.",
+      "ex_vi": "Lớp học kéo dài một giờ.",
+      "col": [
+        "half an hour",
+        "an hour later"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "minute",
+          "type": "liên quan",
+          "vi": "phút"
+        }
+      ],
+      "forms": [
+        "hours"
+      ]
+    },
+    {
+      "id": "minute.n.1",
+      "w": "minute",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmɪnɪt/",
+      "accent": "BrE",
+      "vi": "phút",
+      "def": "a period of sixty seconds",
+      "ex": "Please wait one minute.",
+      "ex_vi": "Xin chờ một phút.",
+      "col": [
+        "five minutes",
+        "wait a minute"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hour",
+          "type": "liên quan",
+          "vi": "giờ"
+        }
+      ],
+      "forms": [
+        "minutes"
+      ]
+    },
+    {
+      "id": "yesterday.adv.1",
+      "w": "yesterday",
+      "pos": "adv",
+      "lvl": "A1",
+      "ipa": "/ˈjestədeɪ/",
+      "accent": "BrE",
+      "vi": "hôm qua",
+      "def": "on the day before today",
+      "ex": "I saw her yesterday.",
+      "ex_vi": "Tôi gặp cô ấy hôm qua.",
+      "col": [
+        "yesterday morning",
+        "yesterday evening"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "today",
+          "type": "liên quan",
+          "vi": "hôm nay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "night.n.1",
+      "w": "night",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/naɪt/",
+      "accent": "BrE",
+      "vi": "đêm",
+      "def": "the dark part of the day",
+      "ex": "I read at night.",
+      "ex_vi": "Tôi đọc sách vào ban đêm.",
+      "col": [
+        "at night",
+        "last night"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "evening",
+          "type": "liên quan",
+          "vi": "buổi tối"
+        }
+      ],
+      "forms": [
+        "nights"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Tự soạn cho nền tiếng Anh A1–A2 và VSTEP; CEFR ước tính, chưa hiệu chuẩn."
+  }
+}
