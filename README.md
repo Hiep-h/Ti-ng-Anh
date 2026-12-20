@@ -54,7 +54,8 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - **Trang chủ:** lời chào, thẻ "Bài học hôm nay" có tranh theo chủ đề (21 chủ đề, khớp từ khoá, không khớp thì đổi theo ngày), dải 3 ô (Kế hoạch · Hồ sơ năng lực · Sổ lỗi sai), "Luyện theo kỹ năng" và "Kế hoạch hôm nay". Chỉ đọc dữ liệu có sẵn trong máy, không gọi API.
 - **Chữ:** Be Vietnam Pro + Lora tự host trong `assets/fonts/` (giấy phép OFL), bỏ Google Fonts. Bỏ giao diện tối (demo chỉ có nền sáng).
 - **Bỏ:** `tools/build_landscapes.py` (không cần nữa vì đã có tranh demo); nút AI/ChatGPT vẫn ẩn như đợt trước.
-- **Không đổi:** chức năng, dữ liệu học viên (`vstep-state`, `att_*`, `draft_*`), Supabase, Edge Function, BUILD.
+- **Không đổi:** chức năng, dữ liệu học viên (`vstep-state`, `att_*`, `draft_*`), Supabase, Edge Function.
+- **Gộp main:** Hiệp duyệt 20/12 18:22, đổi BUILD='1797765772'.
 - **Kiểm thử:** E2E 59/59 PASS; không tràn ngang ở 390/768/1024/1280/1440.
 
 ### 20/12/2026 · Claude — Frontend V4 đợt 1: khung điều hướng, Trang chủ “Hôm nay”, Ôn tập, phòng học editorial (nhánh `claude/project-thread-j0k2ol`, chờ Hiệp duyệt)
