@@ -95,9 +95,85 @@ Mốc là thứ tự đề xuất để triển khai, không phải cam kết đ
 - Claude: phản biện hợp đồng tích hợp, thực hiện code planner/UI tiến độ/DB/RLS/sync, lazy-load và kiểm thử staging. Dùng ID, version, manifest đã duyệt; không import/publish draft, không tự merge.
 - Hiệp: duyệt mỗi cổng, quyết định merge main. Mọi người giữ nguyên dữ liệu học viên, không đưa private keys, đáp án, transcript, audio hoặc seed lên public. Tuân AGENTS.md. 
 
+## FRONTEND V4 — thiết kế đã chốt với Hiệp (handoff cho Claude)
+
+**Quyết định UX:** dùng bản Hybrid V4 đã trao đổi ngày 19/12/2026, kết hợp Home bản 1 (xanh lá/phong cảnh), quản lý và tiến độ bản 2 (navy/trắng/xám), phòng học bản 3 (Editorial tối giản). Mobile dùng bottom navigation. Không quay lại chọn một trong ba bản, không redesign theo một template dashboard chung. V4 là định hướng thiết kế, chưa phải giao diện production. 
+
+- **Demo tham chiếu của chính Hiệp/Đốm:** https://vstep-hoc-moi-ngay.hiep-sworksp-9512.chatgpt.site/ — bản demo độc lập, không nối backend. Gallery: https://vstep-hoc-moi-ngay.hiep-sworksp-9512.chatgpt.site/#gallery. Theo trao đổi lúc tạo demo, có 21 phong cảnh (3 cũ + 18 mới), thư viện tìm kiếm chủ đề và 42 lượt Reading B1/B2 minh họa. Demo chỉ tham chiếu visual, không dùng dữ liệu demo làm dữ liệu production, không sao chép bộ đếm demo. Nếu không truy cập được demo/ảnh gốc, báo Hiệp trước khi thay phương án.
+- **Chốt nội dung:** một nút Bắt đầu học hôm nay dẫn đến kế hoạch tự động (Anki-style SRS + Duolingo-style lộ trình + VSTEP chuyên sâu). Cảm giác học tập yên tĩnh, có chiều sâu, tự nhiên; đẹp như sản phẩm được thiết kế thật, không trang trí dư thừa hay “AI slop”. Tham chiếu Anki/Duolingo về cơ chế học, không sao chép UI thương hiệu.
+- Các token, kích thước, nhóm điều hướng, tiêu chí bên dưới là **đặc tả triển khai đề xuất của Đốm**, bổ sung cho thiết kế đã chốt; không phải thông số được đo từ demo. Claude ưu tiên visual demo khi truy cập được, giữ phong cách V4; muốn đổi lớn về layout/màu/luồng thì trình Hiệp duyệt.
+
+### 1. Visual system đồng nhất
+
+| Khu vực | Vai trò thị giác | Quy tắc |
+| --- | --- | --- |
+| Home | xanh lá tự nhiên, ảnh theo topic, thoáng | 1 hero chính có CTA rõ; ảnh không che nội dung |
+| Shell / Dashboard / Kho học liệu | navy, trắng, xám ấm | sidebar desktop, grid/table có phân cấp rõ, không chia mọi thứ thành card |
+| Phòng học / thi thử | giấy trắng ngà, chữ đen, đỏ gạch điểm xuyết | ưu tiên reading, câu hỏi và thao tác; bỏ hero, hình trang trí, sidebar dư |
+| Semantic | xanh thành công, đỏ lỗi, amber cảnh báo | luôn thêm icon/nhãn, không chỉ dùng màu; feedback không gây phân tâm |
+
+Token khởi điểm để Claude tinh chỉnh dựa trên demo: navy #172B3A; xanh rừng #285B46; xanh dịu #E5EEE6; nền dashboard #F5F7F8; paper #FAF8F3; ink #242B29; muted #63716C; stroke #DFE5E0; điểm đỏ gạch #A54836. Màu chữ/nút phải kiểm contrast thật, không dùng token mù quáng. Dùng font sans hỗ trợ tiếng Việt (system stack hoặc font local có license, fallbacks), tiêu đề gọn, trọng lượng vừa; passage có thể dùng serif dễ đọc nếu hợp demo, không trộn nhiều font. Heading có phân cấp, 16px trở lên cho body mobile, passage khoảng 17–18px/line-height 1.65–1.8 có điều chỉnh; đủ khoảng trắng. Khoảng cách theo thang 4/8/12/16/24/32; viền mảnh, bo nhẹ 8–16px, shadow tối thiểu; tránh neon/gradient hàng loạt, glassmorphism quá đà, icon emoji rải rác, thẻ/badge không có tác dụng. Dùng icon nhất quán, có label; chuyển động ngắn và hữu ích, tôn trọng prefers-reduced-motion.
+
+### 2. Kiến trúc điều hướng
+
+Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nội dung linh hoạt, header nhẹ tên trang và tài khoản; không đổi URL/route/state bừa bãi. Mobile: bottom navigation tối đa 5 mục rõ tên: Hôm nay · Lộ trình · Ôn tập · Luyện thi · Thêm (gợi ý), trong Thêm chứa Thống kê, Từ vựng, Ngữ pháp, Tài liệu, Nhóm, Cài đặt và các chức năng cũ không nằm ở 4 mục chính; không làm mất lối truy cập. Các nhóm trên là IA đề xuất, có thể điều chỉnh sau khi inventory chức năng thực tế. Active state rõ, nút back có logic; tránh hai thanh điều hướng cạnh tranh. Trong phòng thi/học focus mode giảm chrome, có nút thoát/lưu nháp rõ; không để navbar che nút nộp bài.
+
+### 3. Trang chủ — Hôm nay (Bản 1)
+
+- Màn hình đầu tiên ưu tiên một hero phong cảnh theo topic của bài học chính, tiêu đề “Bài học hôm nay”, tên topic thật, mục tiêu/Thời lượng dự kiến, progress; CTA chính: Bắt đầu học hôm nay hoặc Tiếp tục học nếu có attempt dở. Không nhồi ảnh ở tất cả card. Có vùng chữ trên nền solid/overlay tương phản; hero responsive, crop có focal point; không để text trên vùng ảnh rối. 
+- Ngay sau hero: kế hoạch hôm nay dạng timeline/list ngắn có trình tự: ôn đến hạn → lỗi cũ/ngữ pháp → kỹ năng yếu → kỹ năng bổ trợ → tổng kết. Mỗi hàng có thời lượng, trạng thái, tên bài và resume; nội dung lấy từ planner thực tế (roadmap các lô 22–24), không gọi AI để tạo lịch.
+- Tóm tắt 4 kỹ năng, tiến độ mục tiêu B1/B2, từ cần ôn, lỗi lặp; số liệu có nguồn, chưa đủ dữ liệu hiển thị trạng thái chưa đánh giá, không giả điểm. Nếu planner chưa có, dùng adapter luồng học hằng ngày hiện có và ghi rõ, không trình bày lịch giả.
+- Cho phép thay mục tiêu/thời lượng học trong cài đặt, bài bị thiếu audio/version chưa duyệt phải thay bằng bài hợp lệ hoặc báo chưa có. Màn hình ít nhất phải thấy CTA và phần kế hoạch đầu tiên ở viewport mobile; không mở đầu bằng banner marketing.
+
+### 4. Phong cảnh động (điểm nhận diện đã chốt)
+
+- Dùng **thư viện 21 ảnh của demo nếu có quyền và có thể lấy đúng nguồn**; mục tiêu ban đầu 15–20 phong cảnh theo chủ đề VSTEP. Một ảnh dùng cho một nhóm chủ đề/nhiều bài, **không cần ảnh mới cho từng câu hay từng bài**. Không gọi ImageGen hoặc dịch vụ tạo ảnh runtime; không phụ thuộc hotlink ảnh bên ngoài. Ảnh đúng bối cảnh, ảnh thực/quality cao, tự nhiên, không chữ dính ảnh hay nhân vật AI kỳ quặc. Tài nguyên copy phải có quyền, giữ attribution/nguồn/license; nếu thiếu asset lập danh sách để Hiệp duyệt, không khẳng định đã migrate khi chưa có.
+- Gợi ý map nhóm: environment/nature (rừng, hồ, đồi); education (campus, thư viện); work/career (phố/văn phòng); technology (đô thị hiện đại); travel/transport (ven biển, nhà ga); health/sport (công viên/đường chạy); food/shopping (chợ/phố); culture/art (kiến trúc/phố cổ); community/family (khu dân cư); science (cảnh quan nghiên cứu); leisure/media (không gian sự kiện); housing/lifestyle (khu phố); climate/energy (đồi gió/năng lượng). Danh sách map là gợi ý, cần đối chiếu tag thật và ảnh demo; không gắn nhãn nghe/đọc ảo.
+- Asset manifest proposal: asset_id, path, topic_tags[], alt_vi, focal_point, attribution/license, variants; resolve từ primary lesson topic_id/tags → nhóm tương ứng → fallback phong cảnh mặc định. Nếu nhiều ảnh phù hợp dùng stable hash của topic + ngày hoặc chọn cố định theo bài; không nhảy ảnh mỗi lần render, reload, đổi tab hoặc đóng mở. Khi tiếp tục attempt dở giữ ảnh theo lesson đó. Chỉ trang chủ/cover thư viện dùng ảnh lớn; trong phòng học không tải ảnh trang trí.
+- Ảnh WebP/AVIF local, có kích thước phù hợp thumbnail/hero, srcset/sizes, width/height tránh CLS, lazy-load ngoài màn hình; preload tối đa hero đang dùng khi cần, không tải 21 file khi mở home. Gợi ý ngân sách hero 150–300 KB mobile, thumbnail nhỏ hơn, đo trên thiết bị thật. Có fallback màu/ảnh local, alt mô tả khi ảnh mang ý nghĩa; không phát sinh CDN/API mới.
+
+### 5. Lộ trình, Ôn tập, Kho học liệu, Luyện thi (Bản 2)
+
+| Trang | Bố cục và tương tác |
+| --- | --- |
+| Lộ trình | A1 → A2 → B1 → B2 (TOEIC riêng khi sẵn sàng); unit theo thứ tự, prerequisite, trạng thái chưa học/đang học/đã qua/đến hạn, bài tiếp theo nổi bật; ưu tiên list/path dễ xem mobile chứ không ép skill tree phức tạp. |
+| Ôn tập | Số mục đến hạn, từ vựng, ngữ pháp, sổ lỗi sai; CTA ôn ngay. Flashcard mặt trước hỏi và mặt sau đáp án/IPA/ví dụ; tự đánh giá Sai/Khó/Đúng/Dễ; lưu SRS thật, không chỉ animation. Lỗi sai có bộ lọc skill/tag, lần sai, thời điểm đến hạn, luyện lại item hoặc biến thể phù hợp. |
+| Từ vựng/Ngữ pháp | Search, level A1–B2, chủ đề, tiến độ; lười tải deck/lesson theo ID; từ/IPA/nghĩa/collocation/ví dụ; grammar lý thuyết ngắn + ví dụ + bài tập. Giữ dictionary, popup, dictation, shadowing hiện có. |
+| Luyện thi | VSTEP/TOEIC phân nhóm rõ; VSTEP 4 kỹ năng, Part/Task, level, thời lượng, lịch sử; filter dễ dùng; nút luyện theo dạng / luyện timed / bộ đủ 4 kỹ năng khi thực sự có. Không dùng nhãn đề thi thật nếu tự soạn/recall, không quảng cáo mock chuẩn hóa khi chưa hiệu chuẩn. |
+| Thống kê | Mục tiêu, xu hướng theo 4 kỹ năng, điểm luyện và lỗi thường gặp, progress từng dạng, thời gian học và lịch sử; biểu đồ ít nhưng có ý nghĩa; chỉ dùng dữ liệu user; thiếu dữ liệu hiển thị rỗng có hướng dẫn. |
+| Thêm / cài đặt | Tài liệu chuẩn, nhóm 2 người, lịch sử, profile, mục tiêu, tùy chọn API, cài đặt audio, đăng nhập/đăng xuất và các mục legacy; không mất tính năng. |
+
+### 6. Phòng học / phòng thi — Editorial (Bản 3)
+
+- Shell focus: nền paper, typography rõ, tiêu đề nhỏ, bộ đếm câu/tiến độ, timer chỉ khi mode cần, nộp/lưu thoát rõ. Desktop Reading: passage trái, câu hỏi phải, scroll hợp lý (có thể 55/45), giữ số đoạn và vị trí đang đọc; mobile 1 cột, tab/chip “Bài đọc / Câu hỏi” hoặc split theo chiều dọc, không buộc cuộn ngược nhiều lần, giữ vị trí mỗi pane. Tra từ, highlight dẫn chứng, dịch, ghi chú nếu chế độ học cho phép. Locked/timed phải tuân quy tắc hiện có, không tự mở hint/đáp án trước nộp.
+- Listening: audio player gọn, state loading/ready/error/retry, rõ đoạn/part và quy định phát lại theo mode, thời gian/tiến độ; signed URL theo contract, chặn nộp khi yêu cầu audio chưa đáp ứng. Không gửi transcript tới client trước thời điểm được phép; không phát libflite lỗi hoặc preview Piper chưa duyệt. Transcript, evidence/giải thích sau nộp khi được phép.
+- Writing: đề + requirements, editor đủ rộng, đếm từ trực tiếp, autosave, timer khi cần; dàn ý/template/checklist trong practice, không lộ mẫu khi locked; sau nộp hiển thị rubric, lỗi và bài mẫu. AI chấm chỉ khi user chọn/đúng quyền, không tự phát sinh request.
+- Speaking: prompt theo Part, preparation/recording controls, trạng thái permission/capture, timer đúng mode, nghe lại và lưu; hướng dẫn dàn ý khi practice, bài mẫu sau nộp. Không chấm phát âm từ text; lỗi mic có hướng dẫn khôi phục, giữ draft.
+- Kết quả: tổng điểm luyện theo skill, từng câu đã làm, lý do đúng/sai/dẫn chứng, các dạng lỗi, nút “Ôn lỗi này” và “Tiếp tục lộ trình”. Mẫu và hướng dẫn hiện theo version/eligible attempt, không gọi API lại khi xem lịch sử.
+
+### 7. Responsive, accessibility, performance & bảo toàn chức năng
+
+- Thiết kế mobile-first (Hiệp học chủ yếu điện thoại); test viewport 360, 390, 430, 768, 1280, 1440px. Không horizontal overflow; safe-area cho navbar/footer, bàn phím mở không che editor/CTA, tap target gợi ý >=44px; hỗ trợ zoom, focus visible, keyboard, label form, aria state/role phù hợp. Font tiếng Việt không lỗi, text contrast WCAG AA, chế độ tương phản cao usable.
+- Không đổi kiến trúc web static HTML/JS/CSS sang framework hay server mới chỉ vì UI. Dùng CSS tokens/layers/component styles và module JS theo cấu trúc repo; đọc AGENTS.md, xác định nguồn build đúng, không sửa file artifact rồi bị overwrite. Ưu tiên DOM gọn, lazy-load bank/audio/ảnh theo route/ID, không tải toàn bộ dictionary và MP3 đầu trang; giữ cache đúng version. Không thêm thư viện nặng, font/ảnh remote runtime hoặc paid API.
+- Trước khi sửa, Claude lập inventory UI hiện có (route, DOM ID, handler, storage, auth, RPC, data contract), map cũ→mới. Không đổi schema, ID, RLS, grading, timer, signed audio, localStorage vstep-state, att_*, draft_* hoặc account/group semantics nếu chưa có migration được duyệt; không xóa tính năng vì demo chưa có. Không gọi API tự động từ trang chủ. Không đưa private seed, key, đáp án, transcript, audio lên public. 
+- State thật: skeleton nhẹ/loading, offline/network error, thiếu học liệu, no due items, empty history, permission denied, resume draft, stale data, cập nhật app đang thi; không mock số liệu hoặc nút chết. Giữ draft và scroll, refresh không sinh đề mới; update thông báo không tự reload giữa bài.
+
+### 8. Quy trình giao Claude và Anti
+
+1. Claude đọc V4 demo, mục roadmap lộ trình học tự động, AGENTS, current README, docs VLE và source thực; gửi Hiệp inventory/map và bản layout desktop + mobile trước khi thay production. Nếu demo unavailable báo rõ, dùng spec này làm fallback; không tùy tiện đổi style. 
+2. Thực hiện trên nhánh frontend riêng (ví dụ work/frontend-v4, xác nhận nhánh đang dùng); tách PR shell/home + phòng học + các trang còn lại để không xung đột với work/content-dom/backend. Kế hoạch học đang xây có thể nối adapter khi contract ổn định. Chỉ owner duyệt merge main; giữ nhánh content và private độc lập.
+3. Anti QA: so sánh screenshot desktop/mobile theo tinh thần demo (Home xanh/phong cảnh, Dashboard navy, Focus editorial), kiểm mọi nav/CTA, đúng active state, contrast/overflow, loading/offline, resume, auth/nhóm, chấm/lưu/đọc kết quả, audio signed URL, bảo mật đáp án, API count, lazy-load. Test smoke chức năng cũ và regression; test UI từ dữ liệu thật staging, không dùng fake metrics. 
+4. Definition of Done: Hiệp duyệt visual preview; không mất chức năng hoặc dữ liệu, mọi CTA có thật, các bài không approved bị chặn, không tăng API cho tác vụ thường ngày, không merge main khi còn P0/P1. Claude ghi commit, screenshots/preview, test và tồn đọng trong README. Anti ghi review độc lập.
+
+**Phân công không đổi:** Đốm ưu tiên phương pháp học/ôn tập, xử lý review học liệu và hoàn thiện audio; không nhận triển khai UI trong đợt này. Claude phụ trách frontend V4 + tích hợp lộ trình; Anti kiểm định. 
+
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
+
+### 20/12/2026 · Đốm — đặc tả frontend Hybrid V4 theo quyết định Hiệp
+- Đã ghi đầy đủ bản thiết kế đã chốt (Home B1, Dashboard B2, phòng học B3, bottom navigation mobile, phong cảnh động theo nhóm chủ đề, 21 ảnh ở demo) + link demo/gallery, các màn hình lộ trình/SRS/VSTEP/TOEIC, tokens đề xuất và acceptance checklist cho Claude/Anti. Phân biệt phần đã chốt và chi tiết triển khai đề xuất; demo chưa nối backend, chưa kiểm lại live trong lượt này.
+- Chỉ sửa README trên work/content-dom, không code/DB/UI, không thêm API, không merge main. Claude làm frontend nhánh riêng sau inventory; Đốm tiếp tục audio, phương pháp học và lỗi review.
 
 ### 20/12/2026 – 16:40 · Review độc lập Lô 18 v2 & Lô 19–20 (`work/content-dom` + `work/lot19-20`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
 - **Kiểm tra tự động & bảo mật:**
