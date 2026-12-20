@@ -174,8 +174,8 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 | Mục | Giá trị |
 | --- | --- |
 | Preview theo nhánh (luôn là bản mới nhất) | https://review-web-staging.tu-hoc-tieng-anh.pages.dev |
-| Preview cố định của commit | https://02aece90.tu-hoc-tieng-anh.pages.dev |
-| Commit đã deploy | `ff2ab85` (Cloudflare Pages: Deploy successful, 20/12/2026 22:2x giờ VN) |
+| Preview cố định của commit | xem bình luận Cloudflare trong PR #11 (mỗi commit một link) |
+| Commit đã deploy | `29b3fe5` (sửa 4 P1 + 5 P2 review Anti 22:22); trước đó `ff2ab85` |
 | Gốc | `main` @ `8375c1a` (VSTEP v1.0 + Zero AI, PR #10) |
 | Thêm so với main | Học liệu Lô 26 Anti đã duyệt (`893e1db`, duyệt `a93865c`): 26 thẻ từ (2.268 → 2.294), 2 set TOEIC 12 câu (265 → 277); WEB-REVIEW.md; tools/validate_vstep_model_addendum.py |
 | Backend | **Chưa có Supabase staging riêng.** Mọi bản preview `*.tu-hoc-tieng-anh.pages.dev` không nối CSDL production (index.html: `IS_STAGING`, `STAGING_SUPA` để trống, chặn cấu hình trỏ về `cuhuatjgrskpafdebgpb`), góc trên có nhãn STAGING. Dữ liệu chỉ lưu trong trình duyệt. Web chính `tu-hoc-tieng-anh.pages.dev` vẫn dùng CSDL thật như cũ. |
@@ -187,10 +187,10 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 
 | ID | Trạng thái @ `ff2ab85` | Ghi chú |
 |---|---|---|
-| R01 Zero AI | Claude: ĐẠT phần tĩnh | E2E 65/65 (có 3 ca ZERO-AI). Mở preview ở 360/390/768/1280px: 0 request tới Supabase/functions/Gemini, 0 lỗi JS. Chờ Anti kiểm network; luồng W/S chờ backend staging. |
+| R01 Zero AI | Claude: ĐẠT phần tĩnh; đã gỡ link key Gemini (`29b3fe5`) | E2E 65/65 (có 3 ca ZERO-AI). Mở preview ở 360/390/768/1280px: 0 request tới Supabase/functions/Gemini, 0 lỗi JS. Chờ Anti kiểm network; luồng W/S chờ backend staging. |
 | R02 Tách staging, RLS | Một phần | Preview không thể ghi production (đã kiểm). RLS 2 tài khoản chờ backend staging. |
-| R03 Mobile V4 | Chờ Đốm + Anti | 360/390/768px không tràn ngang (Claude đo trang chủ). |
-| R04 Học hôm nay | Chờ backend staging | Kế hoạch VSTEP lưu máy chủ. |
+| R03 Mobile V4 | Chờ Anti retest `29b3fe5` | Đã sửa P1 thanh chọn bị cắt + P2 TOEIC Part, nhãn, nút 44px. 360/390/768px không tràn ngang. |
+| R04 Học hôm nay | Chờ Anti retest `29b3fe5` (phần khách) | Đã sửa lệch 0/5–1/5, tab Hôm nay, khoá Phòng học cho khách. Kế hoạch VSTEP lưu máy chủ chưa review được (không có CSDL staging, Hiệp bỏ qua). |
 | R05 Học liệu | Chờ Đốm + Anti | build/validate 0 lỗi, test_content PASS: 2.294 thẻ, 277 câu TOEIC. Bank 320 unit/140 audio nằm ở CSDL. |
 | R06 Thi thử | Chờ backend staging | |
 | R07 Mastery/SRS | Chờ backend staging | |
@@ -231,6 +231,14 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+### 20/12/2026 — Claude: sửa 4 P1 + 5 P2 từ review bản live V4 của Antigravity (22:22) trên `review/web-staging` (`29b3fe5`, chưa gộp main)
+- P1 `[WEB-R03]` thanh Danh sách/Thẻ nhớ/Luyện tập và mọi thanh chọn (`.seg`) xuống dòng trên màn ≤600px, nút cao 44px, không còn bị cắt.
+- P1 `[WEB-R01]` bỏ link "⚙ Dán key Gemini" (modal Đăng nhập) và nút "Key Gemini của tôi" (modal Tài khoản).
+- P1 `[WEB-R04]` trang chủ tính mục "Ôn thẻ đến hạn" giống #today (không còn lệch 0/5 và 1/5); tab "Hồ sơ" đổi thành "Hôm nay" (icon lịch), menu và tiêu đề theo.
+- P1 `[WEB-R04]` Phòng học: khi chưa đăng nhập, nút hiện ổ khoá "· cần đăng nhập" và có ghi chú liệt kê phần dùng được không cần tài khoản.
+- P2: meta hero giữ cụm icon + chữ; TOEIC Part xuống dòng (không khuất P7); nhãn "Thử nghiệm" không ngắt; bỏ câu chữ "AI đã tạo", "bản trên Claude", "mục Luyện đề"; Nghe chép xếp A1 trước; bộ từ trùng chủ đề hiện "· bộ 1/2…"; ẩn thanh tab rỗng (dấu chấm ở #vle).
+- Kiểm: E2E 65/65; chụp lại #vocab, #toeic, #home, #practice, #vle ở 390px và 1280px; preview không gọi Supabase/AI. Anti retest các mục trên ở preview nhánh.
 
 ### 20/12/2026 — Claude: dựng nhánh staging review/web-staging + Cloudflare Preview (chưa gộp main)
 - Nhánh `review/web-staging` từ main `8375c1a`, thêm học liệu Lô 26 đã Anti duyệt, preview không nối CSDL thật. Chi tiết, URL và bảng R01–R09 ở mục STAGING REVIEW phía trên. Kiểm: E2E 65/65, build/validate 0 lỗi, test_content PASS, Cloudflare Pages deploy thành công `ff2ab85`.
