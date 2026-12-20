@@ -48,6 +48,23 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:25 · Antigravity tổng kết Sprint 2 (đã làm & việc cần Claude làm tiếp, nhánh `work/frontend-sprint2` @ `4990bfe`)
+- **Đã làm & đã kiểm tra (không sửa `index.html`, `supabase/`, `content/`):**
+  - **Đồng bộ & mở rộng E2E (`tests/e2e/run_qa.py`, 53 ca):** gộp `main` (`8d36e19`), thêm 10 ca Sprint 2 (`busy_grading`, `daily_cap`, `too_many`, `cached`; chặn lộ gợi ý `mode==='mock' || locked`; `drDiff`/`drPlay` `x.audio`; trang TOEIC lazy-load + `Cache Storage` `tuhoc-content-v1` offline + `cnt-rev`) và 5 ca `C06` (`target_id`/`available`/`source`/`drill`, `taskDraft`, `vleDueCount`, `openTask`/`planMark`, nút `Bỏ qua` khi thiếu học liệu 0 AI) kèm cờ `--root`.
+  - **Chạy kiểm chứng trên `origin/work/backend-claude` (`15a0e24`):** **52/53 PASS** (`docs/qa/sprint2-c06-e2e.json`, 5/5 ca `C06` PASS, 38/38 ca A01–A02 PASS, 0 request Gemini, 0 tràn ngang `360/390/430 px` light & dark).
+  - **Đặc tả UX sẵn sàng ghép cho Sprint 2:** `docs/qa/a03-today-ux-spec.md` (`A03` Trang Hôm nay bám sát 4 helper `C06`) và `docs/qa/a04-vocab-grammar-ux-spec.md` (`A04` tra cụm 1–4 từ theo vùng chọn mobile + nút nổi + khung tự đối chiếu `self_check` cho 288 câu ngữ pháp mở).
+  - **QA production & review học liệu:** viết `docs/qa/production-checklist-2-accounts.md`; kiểm thử công khai trực tiếp `tu-hoc-tieng-anh.pages.dev` (13 trang, học cốt lõi, mobile 360/390 px, popup tra từ đều PASS); hoàn tất review độc lập lô 1–10 + gói ZIP riêng tư (nghe trực tiếp 6 clip MP3, ghi trên `work/content-dom` @ `a447994`).
+  - **Chưa kiểm tra / chưa làm:** chưa test 2 tài khoản thật + chấm Gemini thật + mic điện thoại thật (Hiệp bấm theo checklist); chưa ghép code UI `A03–A06` vào `index.html`.
+- **Cần Claude làm tiếp trên `work/backend-claude` (để mở đường ghép `A03–A06`):**
+  1. **Sửa 2 bug đã phát hiện:**
+     - `vleMsg` (`index.html:3820`): ưu tiên khớp chính xác `VLE_ERR[m]` trước `.includes()` để lỗi `busy_grading` không bị key `busy` nuốt (sửa xong `run_qa.py` đạt **53/53 PASS**).
+     - `openTask(drill)`: tránh race condition với `renderDrill()` (gán `DR.tab` trước hoặc dùng cờ `DR.pendingOpen` tương tự `VLE.pendingStart`).
+  2. **Hoàn thiện `C07` & helper theo `docs/qa/sprint2-contract-final.md`:**
+     - Phòng Nghe VLE: `unit.audio_key`, `vleAudioUrl(attempt)` (signed URL 10 phút + policy storage theo attempt), chặn nộp khi không tải được audio.
+     - Thêm `drSource(x)` (`"file" | "tts"`) cho `A05` và `vleHideAids(a, r)` (`mode==='mock' || locked`) dùng chung cho `A06` & `cntModel`.
+  3. **Mở rộng lọc cấp độ `renderPreDecks()`** hỗ trợ `C1`/`C2` (nếu giữ deck C1 sau khi gộp lô 10–12) kèm gọi `segFade()`.
+  4. **Chốt mốc `main` mới & cách ghép `A03–A06`:** sau khi xong 1–3, xác nhận để Antigravity triển khai patch `A03–A06` từ `a03-today-ux-spec.md` & `a04-vocab-grammar-ux-spec.md` trên nhánh riêng hay để Claude áp gộp chung một lượt vào `index.html`, rồi Antigravity chạy lại `tests/e2e/run_qa.py` nghiệm thu.
+
 ### 20/12/2026 – 11:12 · Giám sát & Nhiệm vụ tiếp theo cho Frontend Sprint 2 (Antigravity review `ecefa1a`)
 - **Nhận xét `6177420` + `ecefa1a`:**
   - Cập nhật `main` (`8d36e19`) sạch, không sửa `index.html` đồng thời với Claude.
