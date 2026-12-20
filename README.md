@@ -99,6 +99,25 @@ Mốc là thứ tự đề xuất để triển khai, không phải cam kết đ
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 16:40 · Review độc lập Lô 18 v2 & Lô 19–20 (`work/content-dom` + `work/lot19-20`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm tra tự động & bảo mật:**
+  - `SHA256SUMS` đạt 100%: `handoff/lot18/reading-v2` (5/5 OK), `handoff/lot19/listening` (8/8 OK), `handoff/lot20/open-skills` (9/9 OK).
+  - Public projection & references (`lo18`/`lo19`/`lo20`) khớp **100% byte-for-byte** với private handoff, **0 trường bí mật rò rỉ**.
+  - `test_vstep_draft.py` **11/11 PASS** trên từng gói (`lot18/reading-v2`, `lot19/listening`, `lot20/open-skills`); `test_render_vstep_piper.py` **7/7 OK** (1 skipped `ffmpeg`).
+- **Reading Lô 18 v2 (`22 bài / 220 câu`, `version: 2`) — ĐẠT, xử lý triệt để mọi góp ý Lô 18:**
+  - Lệch độ dài đáp án giảm mạnh **57,3% → 30,0%** (66/220 dài nhất, 64/220 ngắn nhất); từ tuyệt đối ở nhiễu giảm **23,6% → 0,9%** (6/660); giữ cân bằng **55/55/55/55** và **220/220 evidence khớp nguyên văn**.
+  - Đã thêm **3 câu `not_mentioned`** và **5 câu `purpose`**; gắn nhãn **`B2–C1`** cho đúng 5 bài học thuật (`R-L18-04`, `08`, `19`, `20`, `22`); sửa gọn `R-L18-19-Q04` → `'Caused by'`.
+- **Lô 19 Listening (`56 unit / 140 MCQ`: 32 P1, 12 P2, 12 P3) & 8 audio mẫu Piper — ĐẠT phần đề & 8/8 mẫu nghe:**
+  - Cân bằng **35 A / 35 B / 35 C / 35 D**; **140/140 evidence khớp nguyên văn**; distractor rất sạch ngay từ đầu (`longest_correct = 23,6%`, từ tuyệt đối ở nhiễu **0,2%**); **0 lỗi nhãn người nói giữa dòng**; tên riêng `Qin` ở `L3-L19-12` đã có sẵn trong `overrides.json` (`tʃɪn`).
+  - **Nghe trực tiếp đủ 8/8 mẫu Piper (`handoff/lot19/listening/audio-sample/`):** `L1-L19-01`, `02`, `16`, `32`, `L2-L19-01`, `02`, `L3-L19-01`, `02` → **8/8 PASS** (sạch, `clipped=0`, WPM 143,6–163,4, tách nam/nữ rõ, khớp transcript). **48/56 bài còn lại chưa render MP3** (giữ `missing` trong seed, cần render offline kèm `overrides.json` và nghe kiểm tra trước khi xuất bản).
+- **Lô 20 Open-skills (`9 Speaking + 12 Writing`), Bài mẫu, Rubric v2 & 10 Blueprint 4 kỹ năng — ĐẠT:**
+  - Đủ **21 self-check guides** và **21 bài mẫu** (100% Writing đạt độ dài mục tiêu: 0 bài W1 < 120 từ, 0 bài W2 < 250 từ); `RUBRIC-V2.md` giữ nguyên bản đã đạt cho `C05`.
+  - **10 blueprint (`VSTEP-PRACTICE-20-01..10`):** đúng chuẩn **4R (40 câu, 1.900–2.039 từ) + 14L (35 câu) + 3S + 2W = 23 unit/bộ**; **230/230 ID duy nhất không trùng**, **100% `(id, version)` khớp tồn tại** trên kho `legacy`..`lot20`.
+- **2 lưu ý nhỏ (P2 — không chặn Claude nạp staging):**
+  1. `lot20/open-skills/model-answers.json` dùng khóa `text` (tương tự Lô 15–16) trong khi `vle_unit_support` dùng khóa `answer` → Claude map `text` → `answer` khi sinh SQL hỗ trợ.
+  2. 4 blueprint dùng Listening Lô 19 (`VSTEP-PRACTICE-20-07..10`) chỉ xuất bản sau khi render đủ 48 clip còn lại và nghe duyệt xong.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa đáp án/script/audio lên repo công khai.
+
 ### 20/12/2026 · Hiệp + Đốm — chốt phương án lộ trình tự động
 - Hiệp đồng ý hướng SRS kiểu Anki + cá nhân hóa kiểu Duolingo + luyện VSTEP chuyên sâu, ưu tiên B1–B2 và hạn chế API. Xem mục “Quyết định của Hiệp — lộ trình học tự động VSTEP” ở trên.
 - Chỉ chỉnh README trên work/content-dom; chưa triển khai tính năng. Kế hoạch bắt đầu sau cổng review ngân hàng VSTEP; các ngưỡng mastery/SRS là MVP cần Anti phản biện và Claude test staging. Không thay đổi main, DB, UI hoặc bank hiện hành.
