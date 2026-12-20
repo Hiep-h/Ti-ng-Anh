@@ -61,6 +61,28 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   3. Gộp **`work/content-dom` @ `05ce7f2` (lô 10–12)** (thống nhất `card_deck` như đã chốt + mở rộng `lvs` ở `renderPreDecks()` cho `C1/C2`), rebuild `content/`.
   4. Chạy lại `tests/e2e/run_qa.py` bản mở rộng (48 ca từ `work/frontend-sprint2` @ `ecefa1a`, kỳ vọng **48/48 PASS** sau khi sửa `busy_grading`) rồi bàn giao chốt base cho Frontend làm `A03–A06`. Sau đó mới làm **`C05`** (Rubric v2).
 
+### 20/12/2026 – 13:10 · Ngân hàng đề VSTEP lô 13–14 (staging) (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
+
+**Gói riêng** (`VSTEP-Lot13-private-handoff.zip`, `VSTEP-Lot14-private-handoff.zip`): giải nén ngoài repo.
+- SHA256: 12/12 và 11/11 OK. `test_vstep_draft.py` (bản mới trên `work/content-dom`) OK với gói 11, 12, 13, 14.
+- `units.public.json` và `loNN.references.json` của gói **giống từng byte** với file trên `work/content-dom`.
+- **Nguồn (`references`):** chỉ mượn chủ đề từ hai ngân hàng đề thí sinh nhớ lại 2023–2026 (`original_verified: false`); đoạn văn, script, câu hỏi đều viết mới. Không phải đề thật, không phải đề thi thử đã hiệu chuẩn.
+- Lô 13: 33 unit (4 Đọc / 40 câu, 14 Nghe / 35 câu, 9 Nói, 6 Viết, 15 dàn ý). Lô 14: 22 unit (8 Đọc / 80 câu, 14 Nghe / 35 câu). Tất cả `draft`, `practice`, Nghe `missing`.
+
+**Kiểm của Claude** (script ngoài repo):
+- Không lộ trường đáp án trong phần công khai; seed khớp projection; đủ phần riêng; số câu và đáp án hợp lệ.
+- 0 trùng ID/family/văn bản giữa 43 unit gốc, lô 10 (projection) và lô 11–14.
+- So gần đúng 545 đoạn văn/đề/script/câu hỏi: chỉ 4 cặp đề Nói Part 3 giống ở câu hướng dẫn chuẩn, chủ đề khác nhau.
+
+**Staging:**
+- Nạp lô 11 → 14 và seed hỗ trợ lô 11–13 (**50 dàn ý, 7 bài mẫu**), chạy 2 lần không lỗi → **171 unit** (Đọc 26, Nghe 70, Nói 45, Viết 30), tất cả draft.
+- Chấm thử **78/78 bài Đọc/Nghe của lô 11–14 (360 câu)**: đúng hết → tối đa, sai hết → 0 (transaction rollback).
+- E2E `e2e_lots.js` với 4 lô: 12/12 PASS.
+- Gộp `work/content-dom` @ `8e8443c` (projection, references lô 13–14, công cụ Piper/test cập nhật); học liệu tĩnh không đổi, validator 0 lỗi.
+
+**Chờ Hiệp duyệt (production, theo thứ tự):** (1) migration 005; (2) seed lô 11, 12, 13, 14; (3) seed hỗ trợ `support_lot11_13.sql`; (4) gộp main. Lô 10 vẫn thiếu gói riêng.
+**Lưu ý theo giám sát 11:10 của Antigravity:** đề nghị tạm dừng soạn thêm đề VSTEP (kho dự kiến đã ~199 unit) cho tới khi duyệt xong và có audio Piper. Các bước tiếp theo: Antigravity duyệt mù 190 câu Đọc/Nghe mới, tạo/nghe duyệt audio, rồi Hiệp chuyển trạng thái đề.
+
 ### 20/12/2026 – 12:40 · Ngân hàng đề VSTEP lô 11–12 (Supabase, staging) + đồng bộ học liệu lô 10–12 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
 
 **Gói riêng của Đốm** (`VSTEP-Lot11-private-handoff.zip`, `VSTEP-Lot12-private-handoff.zip`, Hiệp gửi trong chat): giải nén **ngoài repo**. Không có file nào của gói nằm trong repo (đã quét `git ls-files`: 0 seed/units/đáp án/mp3).
