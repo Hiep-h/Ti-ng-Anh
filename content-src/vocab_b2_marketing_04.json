@@ -1,0 +1,414 @@
+{
+  "id": "b2-marketing-04",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "brand-awareness.phr.1",
+      "w": "brand awareness",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈbrænd əˌweənəs/",
+      "accent": "BrE",
+      "vi": "mức độ nhận biết thương hiệu",
+      "def": "the extent to which people recognise a brand",
+      "ex": "The campaign aims to increase brand awareness.",
+      "ex_vi": "Chiến dịch nhằm tăng mức độ nhận biết thương hiệu.",
+      "col": [
+        "increase brand awareness",
+        "build brand awareness"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "recognition",
+          "type": "liên quan",
+          "vi": "sự nhận biết"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "target-audience.phr.1",
+      "w": "target audience",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˌtɑːɡɪt ˈɔːdiəns/",
+      "accent": "BrE",
+      "vi": "đối tượng mục tiêu",
+      "def": "the group of people a message is intended to reach",
+      "ex": "We need to understand our target audience better.",
+      "ex_vi": "Chúng ta cần hiểu đối tượng mục tiêu rõ hơn.",
+      "col": [
+        "identify a target audience",
+        "reach a target audience"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "consumer",
+          "type": "liên quan",
+          "vi": "người tiêu dùng"
+        }
+      ],
+      "forms": [
+        "target audiences"
+      ]
+    },
+    {
+      "id": "endorsement.n.1",
+      "w": "endorsement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈdɔːsmənt/",
+      "accent": "BrE",
+      "vi": "sự công khai ủng hộ",
+      "def": "a public expression of support for a product or idea",
+      "ex": "The advertisement features an athlete's endorsement.",
+      "ex_vi": "Quảng cáo có sự chứng thực của một vận động viên.",
+      "col": [
+        "celebrity endorsement",
+        "public endorsement"
+      ],
+      "fam": "endorse (v)",
+      "rel": [
+        {
+          "w": "recommendation",
+          "type": "liên quan",
+          "vi": "đề xuất"
+        }
+      ],
+      "forms": [
+        "endorsements"
+      ]
+    },
+    {
+      "id": "testimonial.n.1",
+      "w": "testimonial",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌtestɪˈməʊniəl/",
+      "accent": "BrE",
+      "vi": "lời chứng thực của khách hàng",
+      "def": "a statement recommending a product or service based on experience",
+      "ex": "The brochure includes a customer's testimonial.",
+      "ex_vi": "Tờ giới thiệu có lời chứng thực của khách hàng.",
+      "col": [
+        "customer testimonial",
+        "written testimonial"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "review",
+          "type": "liên quan",
+          "vi": "đánh giá"
+        }
+      ],
+      "forms": [
+        "testimonials"
+      ]
+    },
+    {
+      "id": "launch.n.1",
+      "w": "launch",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/lɔːntʃ/",
+      "accent": "BrE",
+      "vi": "sự ra mắt",
+      "def": "the introduction of a new product or service",
+      "ex": "The product launch is scheduled for September.",
+      "ex_vi": "Buổi ra mắt sản phẩm được lên lịch vào tháng Chín.",
+      "col": [
+        "product launch",
+        "official launch"
+      ],
+      "fam": "launch (v)",
+      "rel": [
+        {
+          "w": "introduction",
+          "type": "liên quan",
+          "vi": "sự giới thiệu"
+        }
+      ],
+      "forms": [
+        "launches"
+      ]
+    },
+    {
+      "id": "promotional.adj.1",
+      "w": "promotional",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/prəˈməʊʃənəl/",
+      "accent": "BrE",
+      "vi": "mang tính quảng bá",
+      "def": "designed to advertise or increase sales",
+      "ex": "We prepared promotional materials for the exhibition.",
+      "ex_vi": "Chúng tôi chuẩn bị tài liệu quảng bá cho triển lãm.",
+      "col": [
+        "promotional material",
+        "promotional offer"
+      ],
+      "fam": "promote (v); promotion (n)",
+      "rel": [
+        {
+          "w": "advertising",
+          "type": "liên quan",
+          "vi": "quảng cáo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "publicity.n.1",
+      "w": "publicity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/pʌbˈlɪsəti/",
+      "accent": "BrE",
+      "vi": "sự quảng bá, chú ý công chúng",
+      "def": "public attention attracted by a person or product",
+      "ex": "The event received considerable publicity.",
+      "ex_vi": "Sự kiện nhận được nhiều sự chú ý của công chúng.",
+      "col": [
+        "generate publicity",
+        "media publicity"
+      ],
+      "fam": "publicise (v)",
+      "rel": [
+        {
+          "w": "coverage",
+          "type": "liên quan",
+          "vi": "đưa tin"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "brochure.n.1",
+      "w": "brochure",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbrəʊʃə/",
+      "accent": "BrE",
+      "vi": "tập tài liệu giới thiệu",
+      "def": "a small booklet giving information about a product or service",
+      "ex": "The brochure describes all our travel packages.",
+      "ex_vi": "Tập tài liệu giới thiệu mô tả mọi gói du lịch của chúng tôi.",
+      "col": [
+        "travel brochure",
+        "product brochure"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "leaflet",
+          "type": "liên quan",
+          "vi": "tờ giới thiệu"
+        }
+      ],
+      "forms": [
+        "brochures"
+      ]
+    },
+    {
+      "id": "leaflet.n.1",
+      "w": "leaflet",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈliːflət/",
+      "accent": "BrE",
+      "vi": "tờ rơi",
+      "def": "a printed sheet giving information or advertising something",
+      "ex": "Each visitor received a leaflet about the exhibition.",
+      "ex_vi": "Mỗi khách nhận tờ giới thiệu về triển lãm.",
+      "col": [
+        "information leaflet",
+        "distribute leaflets"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "brochure",
+          "type": "liên quan",
+          "vi": "tập giới thiệu"
+        }
+      ],
+      "forms": [
+        "leaflets"
+      ]
+    },
+    {
+      "id": "survey-response.phr.1",
+      "w": "survey response",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈsɜːveɪ rɪˌspɒns/",
+      "accent": "BrE",
+      "vi": "phản hồi khảo sát",
+      "def": "an answer provided by a survey participant",
+      "ex": "Each survey response was reviewed by the team.",
+      "ex_vi": "Mỗi phản hồi khảo sát được nhóm xem xét.",
+      "col": [
+        "analyse survey responses",
+        "collect survey responses"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "feedback",
+          "type": "liên quan",
+          "vi": "phản hồi"
+        }
+      ],
+      "forms": [
+        "survey responses"
+      ]
+    },
+    {
+      "id": "conversion-rate.phr.1",
+      "w": "conversion rate",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/kənˈvɜːʃən reɪt/",
+      "accent": "BrE",
+      "vi": "tỷ lệ chuyển đổi",
+      "def": "the percentage of users who complete a desired action",
+      "ex": "The website's conversion rate improved after the redesign.",
+      "ex_vi": "Tỷ lệ chuyển đổi của trang web cải thiện sau thiết kế lại.",
+      "col": [
+        "increase conversion rate",
+        "measure conversion rate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "purchase",
+          "type": "liên quan",
+          "vi": "việc mua"
+        }
+      ],
+      "forms": [
+        "conversion rates"
+      ]
+    },
+    {
+      "id": "segment.n.1",
+      "w": "segment",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈseɡmənt/",
+      "accent": "BrE",
+      "vi": "phân khúc",
+      "def": "a part of a market or population with shared characteristics",
+      "ex": "This market segment is particularly sensitive to price.",
+      "ex_vi": "Phân khúc thị trường này đặc biệt nhạy cảm về giá.",
+      "col": [
+        "market segment",
+        "customer segment"
+      ],
+      "fam": "segmentation (n)",
+      "rel": [
+        {
+          "w": "consumer",
+          "type": "liên quan",
+          "vi": "người tiêu dùng"
+        }
+      ],
+      "forms": [
+        "segments"
+      ]
+    },
+    {
+      "id": "positioning.n.1",
+      "w": "positioning",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/pəˈzɪʃənɪŋ/",
+      "accent": "BrE",
+      "vi": "định vị",
+      "def": "the way a product or brand is presented in relation to competitors",
+      "ex": "The company changed its brand positioning.",
+      "ex_vi": "Công ty thay đổi cách định vị thương hiệu.",
+      "col": [
+        "brand positioning",
+        "market positioning"
+      ],
+      "fam": "position (v)",
+      "rel": [
+        {
+          "w": "strategy",
+          "type": "liên quan",
+          "vi": "chiến lược"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "differentiate.v.1",
+      "w": "differentiate",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌdɪfəˈrenʃieɪt/",
+      "accent": "BrE",
+      "vi": "tạo khác biệt, phân biệt",
+      "def": "to show how something differs from others",
+      "ex": "We differentiate our service through faster delivery.",
+      "ex_vi": "Chúng tôi tạo khác biệt cho dịch vụ nhờ giao nhanh hơn.",
+      "col": [
+        "differentiate a product",
+        "differentiate from competitors"
+      ],
+      "fam": "differentiation (n)",
+      "rel": [
+        {
+          "w": "distinguish",
+          "type": "liên quan",
+          "vi": "phân biệt"
+        }
+      ],
+      "forms": [
+        "differentiates",
+        "differentiated",
+        "differentiating"
+      ]
+    },
+    {
+      "id": "competitive-advantage.phr.1",
+      "w": "competitive advantage",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/kəmˌpetətɪv ədˈvɑːntɪdʒ/",
+      "accent": "BrE",
+      "vi": "lợi thế cạnh tranh",
+      "def": "a feature that helps a business compete successfully",
+      "ex": "Reliable delivery gives us a competitive advantage.",
+      "ex_vi": "Giao hàng đáng tin cậy tạo lợi thế cạnh tranh cho chúng tôi.",
+      "col": [
+        "gain a competitive advantage",
+        "sustain a competitive advantage"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "competitiveness",
+          "type": "liên quan",
+          "vi": "năng lực cạnh tranh"
+        }
+      ],
+      "forms": [
+        "competitive advantages"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

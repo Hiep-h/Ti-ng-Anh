@@ -1,0 +1,795 @@
+{
+  "id": "b2-environment-01",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Environment & climate",
+  "cards": [
+    {
+      "id": "adaptation.n.1",
+      "w": "adaptation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌædæpˈteɪʃən/",
+      "accent": "BrE",
+      "vi": "sự thích nghi",
+      "def": "a change made to deal with new conditions",
+      "ex": "Adaptation to hotter summers is a priority for cities.",
+      "ex_vi": "Thích nghi với mùa hè nóng hơn là ưu tiên của đô thị.",
+      "col": [
+        "climate adaptation",
+        "adaptation measures"
+      ],
+      "fam": "adapt (v) – adaptive (adj)",
+      "rel": [
+        {
+          "w": "adjustment",
+          "type": "liên quan",
+          "vi": "sự điều chỉnh"
+        }
+      ],
+      "forms": [
+        "adaptations"
+      ]
+    },
+    {
+      "id": "biodiversity.n.1",
+      "w": "biodiversity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "accent": "BrE",
+      "vi": "đa dạng sinh học",
+      "def": "the variety of living organisms in an area",
+      "ex": "Wetlands can support rich biodiversity.",
+      "ex_vi": "Đất ngập nước có thể duy trì đa dạng sinh học phong phú.",
+      "col": [
+        "protect biodiversity",
+        "biodiversity loss"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ecosystem",
+          "type": "liên quan",
+          "vi": "hệ sinh thái"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "carbon-footprint.n.1",
+      "w": "carbon footprint",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+      "accent": "BrE",
+      "vi": "dấu chân carbon",
+      "def": "the greenhouse gas emissions associated with an activity or person",
+      "ex": "Repairing products may reduce their carbon footprint.",
+      "ex_vi": "Sửa chữa sản phẩm có thể giảm dấu chân carbon của chúng.",
+      "col": [
+        "reduce a carbon footprint",
+        "carbon footprint of travel"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "emissions",
+          "type": "liên quan",
+          "vi": "lượng phát thải"
+        }
+      ],
+      "forms": [
+        "carbon footprints"
+      ]
+    },
+    {
+      "id": "conservation.n.1",
+      "w": "conservation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌkɒnsəˈveɪʃən/",
+      "accent": "BrE",
+      "vi": "bảo tồn",
+      "def": "the protection of nature or limited resources",
+      "ex": "Conservation efforts helped protect the wetland.",
+      "ex_vi": "Các nỗ lực bảo tồn giúp bảo vệ vùng đất ngập nước.",
+      "col": [
+        "wildlife conservation",
+        "water conservation"
+      ],
+      "fam": "conserve (v)",
+      "rel": [
+        {
+          "w": "preservation",
+          "type": "liên quan",
+          "vi": "sự gìn giữ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "consumption.n.1",
+      "w": "consumption",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˈsʌmpʃən/",
+      "accent": "BrE",
+      "vi": "sự tiêu thụ",
+      "def": "the act or amount of using resources, goods or energy",
+      "ex": "The building reduced its electricity consumption.",
+      "ex_vi": "Tòa nhà giảm mức tiêu thụ điện.",
+      "col": [
+        "energy consumption",
+        "reduce consumption"
+      ],
+      "fam": "consume (v) – consumer (n)",
+      "rel": [
+        {
+          "w": "demand",
+          "type": "liên quan",
+          "vi": "nhu cầu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "contamination.n.1",
+      "w": "contamination",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˌtæmɪˈneɪʃən/",
+      "accent": "BrE",
+      "vi": "sự nhiễm bẩn",
+      "def": "the presence of unwanted or harmful substances",
+      "ex": "Regular checks help detect water contamination.",
+      "ex_vi": "Kiểm tra thường xuyên giúp phát hiện ô nhiễm nước.",
+      "col": [
+        "water contamination",
+        "prevent contamination"
+      ],
+      "fam": "contaminate (v) – contaminated (adj)",
+      "rel": [
+        {
+          "w": "pollution",
+          "type": "liên quan",
+          "vi": "ô nhiễm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "degradation.n.1",
+      "w": "degradation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌdeɡrəˈdeɪʃən/",
+      "accent": "BrE",
+      "vi": "sự suy thoái",
+      "def": "the process of becoming damaged or losing quality",
+      "ex": "Soil degradation can reduce crop yields.",
+      "ex_vi": "Suy thoái đất có thể làm giảm năng suất cây trồng.",
+      "col": [
+        "environmental degradation",
+        "soil degradation"
+      ],
+      "fam": "degrade (v)",
+      "rel": [
+        {
+          "w": "damage",
+          "type": "liên quan",
+          "vi": "thiệt hại"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "drought.n.1",
+      "w": "drought",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/draʊt/",
+      "accent": "BrE",
+      "vi": "hạn hán",
+      "def": "a long period with very little rainfall",
+      "ex": "Farmers faced a severe drought last year.",
+      "ex_vi": "Nông dân đối mặt hạn hán nghiêm trọng năm ngoái.",
+      "col": [
+        "severe drought",
+        "prolonged drought"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "water shortage",
+          "type": "liên quan",
+          "vi": "thiếu nước"
+        }
+      ],
+      "forms": [
+        "droughts"
+      ]
+    },
+    {
+      "id": "ecosystem.n.1",
+      "w": "ecosystem",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈiːkəʊsɪstəm/",
+      "accent": "BrE",
+      "vi": "hệ sinh thái",
+      "def": "a community of organisms interacting with their environment",
+      "ex": "A healthy ecosystem depends on many different species.",
+      "ex_vi": "Hệ sinh thái khỏe mạnh phụ thuộc vào nhiều loài khác nhau.",
+      "col": [
+        "marine ecosystem",
+        "protect an ecosystem"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "habitat",
+          "type": "liên quan",
+          "vi": "môi trường sống"
+        }
+      ],
+      "forms": [
+        "ecosystems"
+      ]
+    },
+    {
+      "id": "emission.n.1",
+      "w": "emission",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪˈmɪʃən/",
+      "accent": "BrE",
+      "vi": "sự phát thải",
+      "def": "the release of gas, heat or another substance",
+      "ex": "Carbon emissions from the factory declined.",
+      "ex_vi": "Lượng carbon phát thải từ nhà máy đã giảm.",
+      "col": [
+        "carbon emissions",
+        "reduce emissions"
+      ],
+      "fam": "emit (v)",
+      "rel": [
+        {
+          "w": "pollution",
+          "type": "liên quan",
+          "vi": "ô nhiễm"
+        }
+      ],
+      "forms": [
+        "emissions"
+      ]
+    },
+    {
+      "id": "endangered.adj.1",
+      "w": "endangered",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ɪnˈdeɪndʒəd/",
+      "accent": "BrE",
+      "vi": "bị đe dọa tuyệt chủng",
+      "def": "at risk of disappearing as a species",
+      "ex": "The forest is home to several endangered birds.",
+      "ex_vi": "Khu rừng là nơi sống của một số loài chim có nguy cơ tuyệt chủng.",
+      "col": [
+        "endangered species",
+        "critically endangered"
+      ],
+      "fam": "endanger (v) – danger (n)",
+      "rel": [
+        {
+          "w": "extinction",
+          "type": "liên quan",
+          "vi": "sự tuyệt chủng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "erosion.n.1",
+      "w": "erosion",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪˈrəʊʒən/",
+      "accent": "BrE",
+      "vi": "xói mòn",
+      "def": "the gradual removal of soil or rock by water, wind or other forces",
+      "ex": "Plant roots help prevent soil erosion.",
+      "ex_vi": "Rễ cây giúp ngăn xói mòn đất.",
+      "col": [
+        "coastal erosion",
+        "soil erosion"
+      ],
+      "fam": "erode (v)",
+      "rel": [
+        {
+          "w": "soil",
+          "type": "liên quan",
+          "vi": "đất"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "exhaust.n.1",
+      "w": "exhaust",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪɡˈzɔːst/",
+      "accent": "BrE",
+      "vi": "khí thải động cơ",
+      "def": "gases released by a motor or engine",
+      "ex": "Vehicle exhaust can affect air quality.",
+      "ex_vi": "Khí thải xe cộ có thể ảnh hưởng chất lượng không khí.",
+      "col": [
+        "exhaust fumes",
+        "vehicle exhaust"
+      ],
+      "fam": "exhaust (v)",
+      "rel": [
+        {
+          "w": "emission",
+          "type": "liên quan",
+          "vi": "sự phát thải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "extinction.n.1",
+      "w": "extinction",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪkˈstɪŋkʃən/",
+      "accent": "BrE",
+      "vi": "sự tuyệt chủng",
+      "def": "the disappearance of a species when none of its members remain alive",
+      "ex": "Habitat loss can increase the risk of extinction.",
+      "ex_vi": "Mất môi trường sống có thể tăng nguy cơ tuyệt chủng.",
+      "col": [
+        "risk of extinction",
+        "prevent extinction"
+      ],
+      "fam": "extinct (adj)",
+      "rel": [
+        {
+          "w": "endangered",
+          "type": "liên quan",
+          "vi": "bị đe dọa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "fossil-fuel.n.1",
+      "w": "fossil fuel",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈfɒsəl ˌfjuːəl/",
+      "accent": "BrE",
+      "vi": "nhiên liệu hóa thạch",
+      "def": "fuel such as coal, oil or natural gas formed from ancient organic material",
+      "ex": "Many industries still rely on fossil fuels.",
+      "ex_vi": "Nhiều ngành vẫn phụ thuộc nhiên liệu hóa thạch.",
+      "col": [
+        "burn fossil fuels",
+        "reduce fossil fuel use"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "renewable energy",
+          "type": "liên quan",
+          "vi": "năng lượng tái tạo"
+        }
+      ],
+      "forms": [
+        "fossil fuels"
+      ]
+    },
+    {
+      "id": "habitat.n.1",
+      "w": "habitat",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈhæbɪtæt/",
+      "accent": "BrE",
+      "vi": "môi trường sống",
+      "def": "the natural place where an organism lives",
+      "ex": "The marsh provides a habitat for many birds.",
+      "ex_vi": "Đầm lầy tạo môi trường sống cho nhiều loài chim.",
+      "col": [
+        "natural habitat",
+        "habitat loss"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ecosystem",
+          "type": "liên quan",
+          "vi": "hệ sinh thái"
+        }
+      ],
+      "forms": [
+        "habitats"
+      ]
+    },
+    {
+      "id": "infrastructure.n.1",
+      "w": "infrastructure",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈɪnfrəstrʌktʃə/",
+      "accent": "BrE",
+      "vi": "cơ sở hạ tầng",
+      "def": "the basic systems that support a society or organisation",
+      "ex": "Cities need infrastructure that can withstand floods.",
+      "ex_vi": "Các đô thị cần cơ sở hạ tầng chịu được lũ.",
+      "col": [
+        "transport infrastructure",
+        "improve infrastructure"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "facilities",
+          "type": "liên quan",
+          "vi": "cơ sở vật chất"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "landfill.n.1",
+      "w": "landfill",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈlændfɪl/",
+      "accent": "BrE",
+      "vi": "bãi chôn lấp rác",
+      "def": "a place where waste is buried in the ground",
+      "ex": "Separating food waste reduces the amount sent to landfill.",
+      "ex_vi": "Phân loại rác thực phẩm giảm lượng rác đưa đến bãi chôn lấp.",
+      "col": [
+        "landfill site",
+        "send waste to landfill"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "waste",
+          "type": "liên quan",
+          "vi": "rác thải"
+        }
+      ],
+      "forms": [
+        "landfills"
+      ]
+    },
+    {
+      "id": "mitigation.n.1",
+      "w": "mitigation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+      "accent": "BrE",
+      "vi": "sự giảm nhẹ",
+      "def": "action taken to reduce the severity or effect of a problem",
+      "ex": "Climate mitigation requires reductions in greenhouse gas emissions.",
+      "ex_vi": "Giảm nhẹ biến đổi khí hậu đòi hỏi giảm phát thải khí nhà kính.",
+      "col": [
+        "climate mitigation",
+        "mitigation measures"
+      ],
+      "fam": "mitigate (v)",
+      "rel": [
+        {
+          "w": "adaptation",
+          "type": "liên quan",
+          "vi": "sự thích nghi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "offset.v.1",
+      "w": "offset",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/ˌɒfˈset/",
+      "accent": "BrE",
+      "vi": "bù đắp",
+      "def": "to balance or reduce the effect of something negative",
+      "ex": "The savings may offset some of the initial cost.",
+      "ex_vi": "Khoản tiết kiệm có thể bù một phần chi phí ban đầu.",
+      "col": [
+        "offset costs",
+        "offset emissions"
+      ],
+      "fam": "offset (n)",
+      "rel": [
+        {
+          "w": "compensate",
+          "type": "liên quan",
+          "vi": "bù đắp"
+        }
+      ],
+      "forms": [
+        "offsets",
+        "offset",
+        "offsetting"
+      ]
+    },
+    {
+      "id": "pollutant.n.1",
+      "w": "pollutant",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/pəˈluːtənt/",
+      "accent": "BrE",
+      "vi": "chất ô nhiễm",
+      "def": "a substance that harms the environment when released into it",
+      "ex": "The monitoring station measures several air pollutants.",
+      "ex_vi": "Trạm quan trắc đo một số chất ô nhiễm không khí.",
+      "col": [
+        "air pollutant",
+        "harmful pollutant"
+      ],
+      "fam": "pollute (v) – pollution (n)",
+      "rel": [
+        {
+          "w": "contamination",
+          "type": "liên quan",
+          "vi": "sự nhiễm bẩn"
+        }
+      ],
+      "forms": [
+        "pollutants"
+      ]
+    },
+    {
+      "id": "preserve.v.1",
+      "w": "preserve",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/prɪˈzɜːv/",
+      "accent": "BrE",
+      "vi": "gìn giữ",
+      "def": "to protect something from damage or loss",
+      "ex": "The project aims to preserve native plant species.",
+      "ex_vi": "Dự án nhằm gìn giữ các loài thực vật bản địa.",
+      "col": [
+        "preserve habitats",
+        "preserve biodiversity"
+      ],
+      "fam": "preservation (n)",
+      "rel": [
+        {
+          "w": "protect",
+          "type": "liên quan",
+          "vi": "bảo vệ"
+        }
+      ],
+      "forms": [
+        "preserves",
+        "preserved",
+        "preserving"
+      ]
+    },
+    {
+      "id": "renewable.adj.1",
+      "w": "renewable",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/rɪˈnjuːəbəl/",
+      "accent": "BrE",
+      "vi": "có thể tái tạo",
+      "def": "able to be replenished naturally within a useful time scale",
+      "ex": "The community invested in renewable energy.",
+      "ex_vi": "Cộng đồng đầu tư vào năng lượng tái tạo.",
+      "col": [
+        "renewable energy",
+        "renewable resources"
+      ],
+      "fam": "renew (v)",
+      "rel": [
+        {
+          "w": "non-renewable",
+          "type": "liên quan",
+          "vi": "không tái tạo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "resilience.n.1",
+      "w": "resilience",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rɪˈzɪliəns/",
+      "accent": "BrE",
+      "vi": "khả năng chống chịu",
+      "def": "the ability to recover from or adapt to difficult conditions",
+      "ex": "Better drainage can improve a city's resilience to flooding.",
+      "ex_vi": "Thoát nước tốt hơn có thể tăng khả năng chống chịu lũ của đô thị.",
+      "col": [
+        "climate resilience",
+        "build resilience"
+      ],
+      "fam": "resilient (adj)",
+      "rel": [
+        {
+          "w": "adaptability",
+          "type": "liên quan",
+          "vi": "khả năng thích nghi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "scarcity.n.1",
+      "w": "scarcity",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈskeəsəti/",
+      "accent": "BrE",
+      "vi": "sự khan hiếm",
+      "def": "a situation in which there is not enough of something",
+      "ex": "Water scarcity affects many farming communities.",
+      "ex_vi": "Khan hiếm nước ảnh hưởng nhiều cộng đồng nông nghiệp.",
+      "col": [
+        "water scarcity",
+        "resource scarcity"
+      ],
+      "fam": "scarce (adj)",
+      "rel": [
+        {
+          "w": "shortage",
+          "type": "liên quan",
+          "vi": "sự thiếu hụt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "single-use.adj.1",
+      "w": "single-use",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌsɪŋɡəl ˈjuːs/",
+      "accent": "BrE",
+      "vi": "dùng một lần",
+      "def": "intended to be used once and then thrown away",
+      "ex": "The café no longer offers single-use plastic cups.",
+      "ex_vi": "Quán không còn cung cấp cốc nhựa dùng một lần.",
+      "col": [
+        "single-use plastic",
+        "single-use packaging"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "reusable",
+          "type": "liên quan",
+          "vi": "có thể tái sử dụng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sustainable.adj.1",
+      "w": "sustainable",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/səˈsteɪnəbəl/",
+      "accent": "BrE",
+      "vi": "bền vững",
+      "def": "able to continue over time without exhausting resources or causing unacceptable harm",
+      "ex": "We need more sustainable ways to travel.",
+      "ex_vi": "Chúng ta cần các cách đi lại bền vững hơn.",
+      "col": [
+        "sustainable development",
+        "sustainable transport"
+      ],
+      "fam": "sustain (v) – sustainability (n)",
+      "rel": [
+        {
+          "w": "renewable",
+          "type": "liên quan",
+          "vi": "có thể tái tạo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "transition.n.1",
+      "w": "transition",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/trænˈzɪʃən/",
+      "accent": "BrE",
+      "vi": "sự chuyển đổi",
+      "def": "the process of changing from one state or system to another",
+      "ex": "The transition to cleaner energy will require investment.",
+      "ex_vi": "Việc chuyển đổi sang năng lượng sạch hơn sẽ cần đầu tư.",
+      "col": [
+        "energy transition",
+        "gradual transition"
+      ],
+      "fam": "transition (v)",
+      "rel": [
+        {
+          "w": "change",
+          "type": "liên quan",
+          "vi": "sự thay đổi"
+        }
+      ],
+      "forms": [
+        "transitions"
+      ]
+    },
+    {
+      "id": "vulnerable.adj.1",
+      "w": "vulnerable",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈvʌlnərəbəl/",
+      "accent": "BrE",
+      "vi": "dễ bị tổn thương",
+      "def": "at risk of being harmed or affected by something",
+      "ex": "Low-lying villages are vulnerable to flooding.",
+      "ex_vi": "Các làng ở vùng thấp dễ bị ảnh hưởng bởi lũ.",
+      "col": [
+        "vulnerable communities",
+        "vulnerable to flooding"
+      ],
+      "fam": "vulnerability (n)",
+      "rel": [
+        {
+          "w": "at risk",
+          "type": "liên quan",
+          "vi": "có nguy cơ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "emission-target.n.1",
+      "w": "emission target",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪˈmɪʃən ˌtɑːɡɪt/",
+      "accent": "BrE",
+      "vi": "mục tiêu phát thải",
+      "def": "a planned level of emissions to be achieved by a certain date",
+      "ex": "The organisation set a new emission target for its buildings.",
+      "ex_vi": "Tổ chức đặt mục tiêu phát thải mới cho các tòa nhà.",
+      "col": [
+        "set an emission target",
+        "meet an emission target"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "emission",
+          "type": "liên quan",
+          "vi": "sự phát thải"
+        }
+      ],
+      "forms": [
+        "emission targets"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

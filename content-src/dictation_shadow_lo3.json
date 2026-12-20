@@ -1,0 +1,1352 @@
+{
+  "dictation": [
+    {
+      "id": "dc-a1-lo3-01",
+      "level": "A1",
+      "topic": "Daily life & routines",
+      "title": "Morning routine",
+      "segments": [
+        "I get up at seven.",
+        "I wash my face and have breakfast.",
+        "Then I walk to the bus stop.",
+        "My bus leaves at eight."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "get up",
+          "vi": "ra khỏi giường"
+        },
+        {
+          "w": "bus stop",
+          "vi": "điểm dừng xe buýt"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a1-lo3-02",
+      "level": "A1",
+      "topic": "Food & cooking",
+      "title": "At the market",
+      "segments": [
+        "I need two eggs and some bread.",
+        "The apples are next to the bananas.",
+        "How much is this bag of rice?",
+        "Here is your change."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "a bag of rice",
+          "vi": "một túi gạo"
+        },
+        {
+          "w": "change",
+          "vi": "tiền thừa"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a1-lo3-03",
+      "level": "A1",
+      "topic": "Family & relationships",
+      "title": "Family visit",
+      "segments": [
+        "My aunt comes to our house on Saturday.",
+        "She brings a cake for my sister.",
+        "We eat lunch in the kitchen.",
+        "After lunch, we play a game."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "aunt",
+          "vi": "dì, cô"
+        },
+        {
+          "w": "bring",
+          "vi": "mang"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a1-lo3-04",
+      "level": "A1",
+      "topic": "Housing & cities",
+      "title": "A new room",
+      "segments": [
+        "There is a small bed near the window.",
+        "The desk is next to the door.",
+        "My books are on the desk.",
+        "I like my new room."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "near",
+          "vi": "gần"
+        },
+        {
+          "w": "desk",
+          "vi": "bàn học"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a1-lo3-05",
+      "level": "A1",
+      "topic": "Sport & leisure",
+      "title": "Football practice",
+      "segments": [
+        "Our next football game is on Sunday.",
+        "Please wear your blue shirt.",
+        "Bring a bottle of water.",
+        "We meet at the school gate at nine."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "bottle",
+          "vi": "chai"
+        },
+        {
+          "w": "school gate",
+          "vi": "cổng trường"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo3-06",
+      "level": "A2",
+      "topic": "Travel & tourism",
+      "title": "Hotel check-in",
+      "segments": [
+        "Good afternoon. Do you have a reservation?",
+        "Your room is on the second floor.",
+        "Breakfast is served from seven until ten.",
+        "Please return your key when you leave."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "reservation",
+          "vi": "đặt chỗ"
+        },
+        {
+          "w": "second floor",
+          "vi": "tầng hai"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo3-07",
+      "level": "A2",
+      "topic": "Education & learning",
+      "title": "Library notice",
+      "segments": [
+        "The library will close early this Friday.",
+        "You can return books before four o'clock.",
+        "The reading room is open until three.",
+        "We apologise for the inconvenience."
+      ],
+      "accept": {
+        "1": [
+          "You can return books before four o’clock."
+        ]
+      },
+      "gloss": [
+        {
+          "w": "return",
+          "vi": "trả lại"
+        },
+        {
+          "w": "inconvenience",
+          "vi": "sự bất tiện"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo3-08",
+      "level": "A2",
+      "topic": "Health & fitness",
+      "title": "An exercise class",
+      "segments": [
+        "The exercise class starts at half past five.",
+        "You don't need to bring any equipment.",
+        "Wear comfortable clothes and bring some water.",
+        "Tell the instructor if you need to rest."
+      ],
+      "accept": {
+        "0": [
+          "The exercise class starts at 5:30."
+        ],
+        "1": [
+          "You do not need to bring any equipment."
+        ]
+      },
+      "gloss": [
+        {
+          "w": "equipment",
+          "vi": "thiết bị"
+        },
+        {
+          "w": "instructor",
+          "vi": "người hướng dẫn"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo3-09",
+      "level": "A2",
+      "topic": "Money & shopping",
+      "title": "A shop exchange",
+      "segments": [
+        "Please keep your receipt if you want to exchange an item.",
+        "You have fourteen days to bring it back.",
+        "The item must be clean and unused.",
+        "Our customer service desk is near the entrance."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "receipt",
+          "vi": "hóa đơn"
+        },
+        {
+          "w": "exchange",
+          "vi": "đổi hàng"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-a2-lo3-10",
+      "level": "A2",
+      "topic": "Communication & language",
+      "title": "A language club",
+      "segments": [
+        "Our language club meets every Wednesday evening.",
+        "Each member brings one short conversation topic.",
+        "You can practise speaking with different partners.",
+        "New members are always welcome."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "member",
+          "vi": "thành viên"
+        },
+        {
+          "w": "partner",
+          "vi": "bạn cùng luyện"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo3-11",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "Office orientation",
+      "segments": [
+        "Your first day will begin with a short tour of the office.",
+        "After that, your manager will explain your main responsibilities.",
+        "Please ask questions if anything is unclear.",
+        "You will have lunch with the rest of the team."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "orientation",
+          "vi": "buổi định hướng"
+        },
+        {
+          "w": "responsibilities",
+          "vi": "trách nhiệm"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo3-12",
+      "level": "B1",
+      "topic": "Environment & climate",
+      "title": "Recycling at home",
+      "segments": [
+        "Our building has introduced a new recycling system.",
+        "Paper and cardboard should go into the blue bin.",
+        "Please rinse empty containers before putting them in the green bin.",
+        "Food waste must be kept separate from recyclable materials."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "cardboard",
+          "vi": "bìa cứng"
+        },
+        {
+          "w": "rinse",
+          "vi": "tráng rửa"
+        },
+        {
+          "w": "separate",
+          "vi": "tách riêng"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo3-13",
+      "level": "B1",
+      "topic": "Technology & the internet",
+      "title": "An online meeting",
+      "segments": [
+        "Please join the online meeting five minutes before it starts.",
+        "Check that your microphone works and keep it muted when you are not speaking.",
+        "The host will share a document during the discussion.",
+        "We will send a summary by email afterwards."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "muted",
+          "vi": "tắt mic"
+        },
+        {
+          "w": "summary",
+          "vi": "bản tóm tắt"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo3-14",
+      "level": "B1",
+      "topic": "Society & social issues",
+      "title": "A volunteer event",
+      "segments": [
+        "The community centre is looking for volunteers to help with a weekend event.",
+        "You can choose to welcome visitors or help organise the activities.",
+        "No previous experience is necessary because training will be provided.",
+        "Please complete the form by Thursday evening."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "volunteer",
+          "vi": "tình nguyện viên"
+        },
+        {
+          "w": "previous experience",
+          "vi": "kinh nghiệm trước đây"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b1-lo3-15",
+      "level": "B1",
+      "topic": "Travel & tourism",
+      "title": "A train replacement",
+      "segments": [
+        "Due to railway maintenance, there will be no trains on this route on Sunday.",
+        "A replacement bus service will run from the main station.",
+        "Passengers should allow extra time for their journey.",
+        "Existing train tickets will be accepted on the buses."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "maintenance",
+          "vi": "bảo trì"
+        },
+        {
+          "w": "replacement",
+          "vi": "thay thế"
+        },
+        {
+          "w": "passenger",
+          "vi": "hành khách"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo3-16",
+      "level": "B2",
+      "topic": "Environment & climate",
+      "title": "Urban tree planting",
+      "segments": [
+        "The local council plans to plant trees along several busy streets to provide additional shade.",
+        "Residents can suggest locations where pavements are particularly exposed to the sun.",
+        "The project team will assess each site before deciding which species are suitable.",
+        "Regular maintenance will be necessary to ensure the trees survive."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "shade",
+          "vi": "bóng râm"
+        },
+        {
+          "w": "species",
+          "vi": "loài"
+        },
+        {
+          "w": "assess",
+          "vi": "đánh giá"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo3-17",
+      "level": "B2",
+      "topic": "Education & learning",
+      "title": "Evaluating sources",
+      "segments": [
+        "Students often consult online articles when preparing assignments, but not every source is equally reliable.",
+        "Before citing a claim, check whether the author provides evidence and identifies the original source.",
+        "Comparing independent reports can reveal gaps or disagreements in the available information.",
+        "Keep a record of the sources you have consulted so that readers can check them later."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "citing",
+          "vi": "trích dẫn"
+        },
+        {
+          "w": "claim",
+          "vi": "nhận định"
+        },
+        {
+          "w": "reliable",
+          "vi": "đáng tin"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo3-18",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "A customer survey",
+      "segments": [
+        "A local business has launched a survey to understand why some customers have stopped using its services.",
+        "Participants can comment on prices, service quality and the accessibility of the online booking system.",
+        "The results will be reviewed alongside sales figures before any changes are introduced.",
+        "Customers who provide contact details may be invited to a follow-up interview."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "survey",
+          "vi": "khảo sát"
+        },
+        {
+          "w": "accessibility",
+          "vi": "khả năng tiếp cận"
+        },
+        {
+          "w": "follow-up",
+          "vi": "tiếp nối"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo3-19",
+      "level": "B2",
+      "topic": "Media & entertainment",
+      "title": "A community film night",
+      "segments": [
+        "The community cinema is introducing a monthly screening followed by a discussion with local filmmakers.",
+        "Tickets will be offered at a reduced price for students and other residents on limited budgets.",
+        "Organisers hope the discussions will encourage audiences to consider different perspectives.",
+        "A short survey after each event will help them choose future films."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "screening",
+          "vi": "buổi chiếu"
+        },
+        {
+          "w": "perspective",
+          "vi": "góc nhìn"
+        },
+        {
+          "w": "reduced price",
+          "vi": "giá giảm"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "dc-b2-lo3-20",
+      "level": "B2",
+      "topic": "Culture & traditions",
+      "title": "A museum exhibition",
+      "segments": [
+        "The museum's new exhibition focuses on objects donated by families who have lived in the town for generations.",
+        "Visitors will be able to hear recordings of residents explaining the stories behind selected objects.",
+        "The curators have invited school groups to contribute questions and reflections.",
+        "The exhibition aims to present local history through a range of personal experiences rather than a single narrative."
+      ],
+      "accept": {},
+      "gloss": [
+        {
+          "w": "exhibition",
+          "vi": "triển lãm"
+        },
+        {
+          "w": "curator",
+          "vi": "người phụ trách trưng bày"
+        },
+        {
+          "w": "narrative",
+          "vi": "câu chuyện"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    }
+  ],
+  "shadowing": [
+    {
+      "id": "sh-a1-lo3-01",
+      "level": "A1",
+      "topic": "Daily life & routines",
+      "title": "At the bus stop",
+      "segments": [
+        {
+          "text": "I leave home early.",
+          "stress": [
+            "leave",
+            "early"
+          ]
+        },
+        {
+          "text": "I wait for the bus outside the shop.",
+          "stress": [
+            "wait",
+            "bus",
+            "shop"
+          ]
+        },
+        {
+          "text": "It takes ten minutes to get to school.",
+          "stress": [
+            "ten",
+            "school"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn các thông tin thời gian và địa điểm, nói từng cụm.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a1-lo3-02",
+      "level": "A1",
+      "topic": "Food & cooking",
+      "title": "Making a sandwich",
+      "segments": [
+        {
+          "text": "First, | I put some cheese on the bread.",
+          "stress": [
+            "first",
+            "cheese",
+            "bread"
+          ]
+        },
+        {
+          "text": "Then I add tomatoes and a little salt.",
+          "stress": [
+            "tomatoes",
+            "salt"
+          ]
+        },
+        {
+          "text": "My lunch is ready.",
+          "stress": [
+            "lunch",
+            "ready"
+          ]
+        }
+      ],
+      "tip_vi": "Nói chậm, nhấn các nguyên liệu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a1-lo3-03",
+      "level": "A1",
+      "topic": "Family & relationships",
+      "title": "My family",
+      "segments": [
+        {
+          "text": "I live with my parents and my younger brother.",
+          "stress": [
+            "parents",
+            "brother"
+          ]
+        },
+        {
+          "text": "We often eat together in the evening.",
+          "stress": [
+            "eat",
+            "evening"
+          ]
+        },
+        {
+          "text": "On Sundays, | we visit our grandparents.",
+          "stress": [
+            "Sundays",
+            "grandparents"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn danh từ gia đình và thời gian.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a1-lo3-04",
+      "level": "A1",
+      "topic": "Housing & cities",
+      "title": "Describing my home",
+      "segments": [
+        {
+          "text": "My flat is small, | but it is bright.",
+          "stress": [
+            "flat",
+            "small",
+            "bright"
+          ]
+        },
+        {
+          "text": "There is a kitchen and a living room.",
+          "stress": [
+            "kitchen",
+            "living room"
+          ]
+        },
+        {
+          "text": "I often read by the window.",
+          "stress": [
+            "read",
+            "window"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt nhẹ sau small.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a1-lo3-05",
+      "level": "A1",
+      "topic": "Sport & leisure",
+      "title": "My favourite activity",
+      "segments": [
+        {
+          "text": "I like playing badminton with my friends.",
+          "stress": [
+            "badminton",
+            "friends"
+          ]
+        },
+        {
+          "text": "We play in a park near my house.",
+          "stress": [
+            "park",
+            "house"
+          ]
+        },
+        {
+          "text": "It is fun, | and I feel good afterwards.",
+          "stress": [
+            "fun",
+            "good"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn hoạt động và cảm xúc.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo3-06",
+      "level": "A2",
+      "topic": "Travel & tourism",
+      "title": "Planning a day trip",
+      "segments": [
+        {
+          "text": "We're going to visit a small town by train.",
+          "stress": [
+            "town",
+            "train"
+          ]
+        },
+        {
+          "text": "We'll take some sandwiches and a map.",
+          "stress": [
+            "sandwiches",
+            "map"
+          ]
+        },
+        {
+          "text": "If the weather is good, | we'll walk by the river.",
+          "stress": [
+            "weather",
+            "river"
+          ]
+        }
+      ],
+      "tip_vi": "Nối we are → we're, nhấn điểm đến.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo3-07",
+      "level": "A2",
+      "topic": "Education & learning",
+      "title": "Studying at the library",
+      "segments": [
+        {
+          "text": "I prefer studying at the library because it is quiet.",
+          "stress": [
+            "library",
+            "quiet"
+          ]
+        },
+        {
+          "text": "I bring my notebook and choose a desk near the window.",
+          "stress": [
+            "notebook",
+            "desk",
+            "window"
+          ]
+        },
+        {
+          "text": "When I need a break, | I walk outside for five minutes.",
+          "stress": [
+            "break",
+            "outside",
+            "minutes"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau because it is quiet và cuối câu.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo3-08",
+      "level": "A2",
+      "topic": "Health & fitness",
+      "title": "Walking after class",
+      "segments": [
+        {
+          "text": "I try to walk for half an hour after class.",
+          "stress": [
+            "walk",
+            "half an hour",
+            "class"
+          ]
+        },
+        {
+          "text": "It helps me relax after sitting for a long time.",
+          "stress": [
+            "relax",
+            "sitting"
+          ]
+        },
+        {
+          "text": "Sometimes my friend comes with me.",
+          "stress": [
+            "friend",
+            "me"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn khoảng thời gian; nối for a.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo3-09",
+      "level": "A2",
+      "topic": "Money & shopping",
+      "title": "Buying a jacket",
+      "segments": [
+        {
+          "text": "I need a jacket for the cold weather.",
+          "stress": [
+            "jacket",
+            "cold"
+          ]
+        },
+        {
+          "text": "I will compare the prices in two shops before I buy one.",
+          "stress": [
+            "compare",
+            "prices"
+          ]
+        },
+        {
+          "text": "I also want to make sure it fits comfortably.",
+          "stress": [
+            "fits",
+            "comfortably"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn jacket và những tiêu chí chọn mua.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-a2-lo3-10",
+      "level": "A2",
+      "topic": "Communication & language",
+      "title": "Practising English",
+      "segments": [
+        {
+          "text": "I sometimes practise English with a friend online.",
+          "stress": [
+            "English",
+            "friend",
+            "online"
+          ]
+        },
+        {
+          "text": "We choose an everyday topic and ask each other questions.",
+          "stress": [
+            "topic",
+            "questions"
+          ]
+        },
+        {
+          "text": "If I make a mistake, | my friend helps me correct it.",
+          "stress": [
+            "mistake",
+            "correct"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt nhẹ sau mistake.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo3-11",
+      "level": "B1",
+      "topic": "Work & careers",
+      "title": "First day at work",
+      "segments": [
+        {
+          "text": "On my first day at work, | I felt nervous about meeting new colleagues.",
+          "stress": [
+            "first day",
+            "nervous",
+            "colleagues"
+          ]
+        },
+        {
+          "text": "However, | my manager introduced me to everyone and explained what I needed to do.",
+          "stress": [
+            "manager",
+            "explained"
+          ]
+        },
+        {
+          "text": "By the end of the afternoon, | I felt much more comfortable.",
+          "stress": [
+            "end",
+            "comfortable"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau mệnh đề thời gian, nhấn cảm xúc thay đổi.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo3-12",
+      "level": "B1",
+      "topic": "Environment & climate",
+      "title": "Reducing waste",
+      "segments": [
+        {
+          "text": "I used to buy a plastic bottle every time I went out.",
+          "stress": [
+            "used to",
+            "plastic bottle"
+          ]
+        },
+        {
+          "text": "Now I carry a reusable one and refill it during the day.",
+          "stress": [
+            "reusable",
+            "refill"
+          ]
+        },
+        {
+          "text": "This small change saves money and produces less waste.",
+          "stress": [
+            "saves",
+            "waste"
+          ]
+        },
+        {
+          "text": "It is also easy to remember once it becomes a habit.",
+          "stress": [
+            "easy",
+            "habit"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn cặp tương phản used to và now.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo3-13",
+      "level": "B1",
+      "topic": "Technology & the internet",
+      "title": "Using a study app",
+      "segments": [
+        {
+          "text": "A study app helps me review words during short breaks.",
+          "stress": [
+            "study app",
+            "review",
+            "breaks"
+          ]
+        },
+        {
+          "text": "Instead of learning a long list at once, | I practise a few words every day.",
+          "stress": [
+            "instead",
+            "few",
+            "every day"
+          ]
+        },
+        {
+          "text": "I also record difficult words so I can revisit them later.",
+          "stress": [
+            "difficult",
+            "revisit"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt ở Instead of..., nhấn ý ôn tập đều đặn.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo3-14",
+      "level": "B1",
+      "topic": "Society & social issues",
+      "title": "Helping the community",
+      "segments": [
+        {
+          "text": "Volunteering can help students learn outside the classroom.",
+          "stress": [
+            "volunteering",
+            "students",
+            "classroom"
+          ]
+        },
+        {
+          "text": "For instance, | helping at a local event gives them a chance to meet different people.",
+          "stress": [
+            "event",
+            "meet"
+          ]
+        },
+        {
+          "text": "They can also develop practical skills while doing something useful.",
+          "stress": [
+            "practical skills",
+            "useful"
+          ]
+        },
+        {
+          "text": "These experiences can be valuable when they apply for jobs.",
+          "stress": [
+            "experiences",
+            "jobs"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn từ nội dung, ngắt sau For instance.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b1-lo3-15",
+      "level": "B1",
+      "topic": "Travel & tourism",
+      "title": "Choosing public transport",
+      "segments": [
+        {
+          "text": "I usually take the bus when I travel across the city.",
+          "stress": [
+            "bus",
+            "city"
+          ]
+        },
+        {
+          "text": "Although the journey sometimes takes longer, | I don't have to look for a parking space.",
+          "stress": [
+            "longer",
+            "parking space"
+          ]
+        },
+        {
+          "text": "I can also read or listen to a podcast on the way.",
+          "stress": [
+            "read",
+            "podcast"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau mệnh đề although.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo3-16",
+      "level": "B2",
+      "topic": "Environment & climate",
+      "title": "Greener neighbourhoods",
+      "segments": [
+        {
+          "text": "Planting more trees can make neighbourhoods more comfortable, | especially during hot weather.",
+          "stress": [
+            "trees",
+            "comfortable",
+            "hot"
+          ]
+        },
+        {
+          "text": "However, | selecting suitable species and allowing enough space for their roots are equally important.",
+          "stress": [
+            "species",
+            "roots",
+            "important"
+          ]
+        },
+        {
+          "text": "A well-planned scheme can improve public spaces without creating maintenance problems.",
+          "stress": [
+            "well-planned",
+            "public spaces",
+            "maintenance"
+          ]
+        }
+      ],
+      "tip_vi": "Đối chiếu lợi ích với điều kiện thực hiện.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo3-17",
+      "level": "B2",
+      "topic": "Education & learning",
+      "title": "Learning independently",
+      "segments": [
+        {
+          "text": "Independent learning requires more than simply collecting information from the internet.",
+          "stress": [
+            "independent",
+            "collecting",
+            "information"
+          ]
+        },
+        {
+          "text": "Learners need to set realistic goals, | evaluate evidence and reflect on their mistakes.",
+          "stress": [
+            "realistic",
+            "evidence",
+            "mistakes"
+          ]
+        },
+        {
+          "text": "By doing so, | they gradually become less dependent on constant guidance.",
+          "stress": [
+            "gradually",
+            "dependent",
+            "guidance"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn ba động từ song song: set, evaluate, reflect.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo3-18",
+      "level": "B2",
+      "topic": "Business & economy",
+      "title": "Listening to feedback",
+      "segments": [
+        {
+          "text": "Customer feedback can reveal problems that are not obvious from sales figures alone.",
+          "stress": [
+            "feedback",
+            "problems",
+            "sales figures"
+          ]
+        },
+        {
+          "text": "Nevertheless, | businesses should distinguish isolated complaints from issues that affect many customers.",
+          "stress": [
+            "distinguish",
+            "complaints",
+            "issues"
+          ]
+        },
+        {
+          "text": "Combining several sources of evidence makes it easier to decide which improvements deserve priority.",
+          "stress": [
+            "evidence",
+            "improvements",
+            "priority"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt sau Nevertheless; nhấn cấu trúc distinguish A from B.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo3-19",
+      "level": "B2",
+      "topic": "Media & entertainment",
+      "title": "Choosing reliable news",
+      "segments": [
+        {
+          "text": "When reading news online, | I try not to react to a headline immediately.",
+          "stress": [
+            "news",
+            "headline",
+            "immediately"
+          ]
+        },
+        {
+          "text": "I prefer to examine the evidence and compare how different outlets report the same event.",
+          "stress": [
+            "evidence",
+            "outlets",
+            "event"
+          ]
+        },
+        {
+          "text": "This habit does not guarantee that I will avoid every mistake, | but it reduces the risk of misunderstanding.",
+          "stress": [
+            "guarantee",
+            "risk",
+            "misunderstanding"
+          ]
+        }
+      ],
+      "tip_vi": "Ngắt trước but, nhấn risk và misunderstanding.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "sh-b2-lo3-20",
+      "level": "B2",
+      "topic": "Culture & traditions",
+      "title": "Preserving local culture",
+      "segments": [
+        {
+          "text": "Preserving local culture does not necessarily mean keeping every tradition unchanged.",
+          "stress": [
+            "preserving",
+            "tradition",
+            "unchanged"
+          ]
+        },
+        {
+          "text": "Communities can adapt practices to new circumstances while retaining their meaning.",
+          "stress": [
+            "adapt",
+            "circumstances",
+            "meaning"
+          ]
+        },
+        {
+          "text": "Involving younger generations in these decisions makes cultural preservation more sustainable.",
+          "stress": [
+            "younger generations",
+            "preservation",
+            "sustainable"
+          ]
+        },
+        {
+          "text": "The aim is to keep traditions meaningful rather than turning them into a performance.",
+          "stress": [
+            "meaningful",
+            "performance"
+          ]
+        }
+      ],
+      "tip_vi": "Nhấn contrast giữa adapting và retaining.",
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null
+      }
+    }
+  ]
+}

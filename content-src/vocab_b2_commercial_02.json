@@ -1,0 +1,329 @@
+{
+  "id": "b2-commercial-02",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "procurement.n.1",
+      "w": "procurement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/prəˈkjʊəmənt/",
+      "accent": "BrE",
+      "vi": "hoạt động thu mua",
+      "def": "the process of obtaining goods or services for an organisation",
+      "ex": "Procurement is handled by a separate team.",
+      "ex_vi": "Hoạt động thu mua do một nhóm riêng phụ trách.",
+      "col": [
+        "procurement process",
+        "procurement department"
+      ],
+      "fam": "procure (v)",
+      "rel": [
+        {
+          "w": "purchasing",
+          "type": "liên quan",
+          "vi": "mua sắm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "inventory.n.1",
+      "w": "inventory",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈɪnvəntəri/",
+      "accent": "BrE",
+      "vi": "danh mục hàng tồn kho",
+      "def": "a list or stock of goods held by a business",
+      "ex": "We review the inventory at the end of each month.",
+      "ex_vi": "Chúng tôi kiểm kê hàng tồn cuối mỗi tháng.",
+      "col": [
+        "inventory management",
+        "check inventory"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stock",
+          "type": "liên quan",
+          "vi": "hàng tồn"
+        }
+      ],
+      "forms": [
+        "inventories"
+      ]
+    },
+    {
+      "id": "quotation.n.1",
+      "w": "quotation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kwəʊˈteɪʃən/",
+      "accent": "BrE",
+      "vi": "báo giá",
+      "def": "a statement of the expected price of work or goods",
+      "ex": "The quotation includes delivery costs.",
+      "ex_vi": "Báo giá gồm chi phí giao hàng.",
+      "col": [
+        "request a quotation",
+        "written quotation"
+      ],
+      "fam": "quote (v/n)",
+      "rel": [
+        {
+          "w": "estimate",
+          "type": "liên quan",
+          "vi": "ước tính"
+        }
+      ],
+      "forms": [
+        "quotations"
+      ]
+    },
+    {
+      "id": "reimbursement.n.1",
+      "w": "reimbursement",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌriːɪmˈbɜːsmənt/",
+      "accent": "BrE",
+      "vi": "sự hoàn trả chi phí",
+      "def": "repayment of money someone has spent",
+      "ex": "Keep all receipts for reimbursement.",
+      "ex_vi": "Giữ mọi biên lai để được hoàn chi phí.",
+      "col": [
+        "travel reimbursement",
+        "claim reimbursement"
+      ],
+      "fam": "reimburse (v)",
+      "rel": [
+        {
+          "w": "expense",
+          "type": "liên quan",
+          "vi": "chi phí"
+        }
+      ],
+      "forms": [
+        "reimbursements"
+      ]
+    },
+    {
+      "id": "overdue.adj.1",
+      "w": "overdue",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˌəʊvəˈdjuː/",
+      "accent": "BrE",
+      "vi": "quá hạn",
+      "def": "not paid or done by the expected time",
+      "ex": "The invoice is now overdue.",
+      "ex_vi": "Hóa đơn hiện đã quá hạn.",
+      "col": [
+        "overdue payment",
+        "overdue invoice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "deadline",
+          "type": "liên quan",
+          "vi": "hạn chót"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "outstanding.adj.1",
+      "w": "outstanding",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/aʊtˈstændɪŋ/",
+      "accent": "BrE",
+      "vi": "chưa thanh toán, chưa giải quyết",
+      "def": "still needing to be paid or dealt with",
+      "ex": "Please pay the outstanding balance by Friday.",
+      "ex_vi": "Vui lòng thanh toán số dư còn nợ trước thứ Sáu.",
+      "col": [
+        "outstanding debt",
+        "outstanding balance"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "overdue",
+          "type": "liên quan",
+          "vi": "quá hạn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "instalment.n.1",
+      "w": "instalment",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ɪnˈstɔːlmənt/",
+      "accent": "BrE",
+      "vi": "khoản trả góp",
+      "def": "one of several regular payments towards a total cost",
+      "ex": "The first instalment is due in May.",
+      "ex_vi": "Khoản trả góp đầu đến hạn tháng Năm.",
+      "col": [
+        "monthly instalment",
+        "pay in instalments"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "payment",
+          "type": "liên quan",
+          "vi": "thanh toán"
+        }
+      ],
+      "forms": [
+        "instalments",
+        "installment",
+        "installments"
+      ]
+    },
+    {
+      "id": "wholesale.adj.1",
+      "w": "wholesale",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/ˈhəʊlseɪl/",
+      "accent": "BrE",
+      "vi": "bán buôn",
+      "def": "relating to goods sold in large quantities to businesses",
+      "ex": "The wholesale price is lower than the retail price.",
+      "ex_vi": "Giá bán buôn thấp hơn giá bán lẻ.",
+      "col": [
+        "wholesale price",
+        "wholesale market"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "retail",
+          "type": "liên quan",
+          "vi": "bán lẻ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "retailer.n.1",
+      "w": "retailer",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈriːteɪlə/",
+      "accent": "BrE",
+      "vi": "nhà bán lẻ",
+      "def": "a business selling goods directly to consumers",
+      "ex": "The retailer offers free returns.",
+      "ex_vi": "Nhà bán lẻ cho phép trả hàng miễn phí.",
+      "col": [
+        "online retailer",
+        "major retailer"
+      ],
+      "fam": "retail (n/v)",
+      "rel": [
+        {
+          "w": "wholesaler",
+          "type": "liên quan",
+          "vi": "nhà bán buôn"
+        }
+      ],
+      "forms": [
+        "retailers"
+      ]
+    },
+    {
+      "id": "defective.adj.1",
+      "w": "defective",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/dɪˈfektɪv/",
+      "accent": "BrE",
+      "vi": "có lỗi, bị hỏng",
+      "def": "having a fault that prevents proper operation",
+      "ex": "We replaced the defective product.",
+      "ex_vi": "Chúng tôi thay sản phẩm bị lỗi.",
+      "col": [
+        "defective item",
+        "defective equipment"
+      ],
+      "fam": "defect (n)",
+      "rel": [
+        {
+          "w": "faulty",
+          "type": "liên quan",
+          "vi": "bị lỗi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "warranty.n.1",
+      "w": "warranty",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈwɒrənti/",
+      "accent": "BrE",
+      "vi": "bảo hành",
+      "def": "a written promise to repair or replace a faulty product under stated conditions",
+      "ex": "The laptop comes with a two-year warranty.",
+      "ex_vi": "Máy tính có bảo hành hai năm.",
+      "col": [
+        "extended warranty",
+        "warranty period"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "guarantee",
+          "type": "liên quan",
+          "vi": "bảo đảm"
+        }
+      ],
+      "forms": [
+        "warranties"
+      ]
+    },
+    {
+      "id": "compliance.n.1",
+      "w": "compliance",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəmˈplaɪəns/",
+      "accent": "BrE",
+      "vi": "sự tuân thủ",
+      "def": "the act of following rules or requirements",
+      "ex": "The audit checks compliance with safety standards.",
+      "ex_vi": "Cuộc kiểm toán kiểm tra việc tuân thủ tiêu chuẩn an toàn.",
+      "col": [
+        "regulatory compliance",
+        "ensure compliance"
+      ],
+      "fam": "comply (v); compliant (adj)",
+      "rel": [
+        {
+          "w": "regulation",
+          "type": "liên quan",
+          "vi": "quy định"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

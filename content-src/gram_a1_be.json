@@ -1,0 +1,372 @@
+{
+  "id": "a1-be",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Dùng am với I, is với he/she/it hoặc danh từ số ít, are với you/we/they hoặc danh từ số nhiều. To be nối chủ ngữ với tên, tính chất, nơi chốn, tuổi; không thêm do/does khi hỏi.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "I am; he/she/it is; you/we/they are + bổ ngữ"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "S + am/is/are + not + bổ ngữ"
+    },
+    {
+      "label": "Câu hỏi",
+      "pattern": "Am/Is/Are + S + bổ ngữ?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Giới thiệu",
+      "en": "I am a student.",
+      "ex_vi": "Tôi là sinh viên."
+    },
+    {
+      "vi": "Tính chất",
+      "en": "The room is quiet.",
+      "ex_vi": "Phòng yên tĩnh."
+    },
+    {
+      "vi": "Nơi chốn",
+      "en": "They are at home.",
+      "ex_vi": "Họ ở nhà."
+    }
+  ],
+  "notes_vi": [
+    "Dạng rút gọn: I'm, he's, we're, isn't, aren't; I am not → I'm not.",
+    "Tuổi dùng be: She is eighteen, không dùng have."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I is ready.",
+      "right": "I am ready.",
+      "why_vi": "I đi với am."
+    },
+    {
+      "wrong": "Do you are busy?",
+      "right": "Are you busy?",
+      "why_vi": "Đảo are, không dùng do."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I _____ from Vietnam.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 3,
+      "explain_vi": "I đi với am."
+    },
+    {
+      "type": "mcq",
+      "q": "My sister _____ a nurse.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "explain_vi": "My sister số ít."
+    },
+    {
+      "type": "mcq",
+      "q": "They _____ in the library.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "answer": 2,
+      "explain_vi": "They đi với are."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ your father at work?",
+      "options": [
+        "Am",
+        "Be",
+        "Are",
+        "Is"
+      ],
+      "answer": 3,
+      "explain_vi": "Your father số ít, đảo Is."
+    },
+    {
+      "type": "mcq",
+      "q": "We _____ not tired.",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "explain_vi": "We đi với are."
+    },
+    {
+      "type": "mcq",
+      "q": "The bags _____ heavy.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "answer": 2,
+      "explain_vi": "Bags số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ I late?",
+      "options": [
+        "Am",
+        "Are",
+        "Is",
+        "Be"
+      ],
+      "answer": 0,
+      "explain_vi": "I dùng am."
+    },
+    {
+      "type": "mcq",
+      "q": "This _____ my new phone.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explain_vi": "This số ít."
+    },
+    {
+      "type": "type",
+      "q": "Her name _____ (be) Mai.",
+      "answer": [
+        "is"
+      ],
+      "explain_vi": "Her name số ít."
+    },
+    {
+      "type": "type",
+      "q": "You _____ (be) my best friend.",
+      "answer": [
+        "are"
+      ],
+      "explain_vi": "You đi với are."
+    },
+    {
+      "type": "type",
+      "q": "I _____ (be) seventeen.",
+      "answer": [
+        "am"
+      ],
+      "explain_vi": "I đi với am."
+    },
+    {
+      "type": "type",
+      "q": "The children _____ (be) outside.",
+      "answer": [
+        "are"
+      ],
+      "explain_vi": "Children số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "My mother _____ (be) a teacher.",
+      "answer": [
+        "is"
+      ],
+      "explain_vi": "My mother số ít."
+    },
+    {
+      "type": "type",
+      "q": "_____ (be) these books yours?",
+      "answer": [
+        "Are"
+      ],
+      "explain_vi": "These books số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "The weather _____ (be) cold today.",
+      "answer": [
+        "is"
+      ],
+      "explain_vi": "Weather không đếm được."
+    },
+    {
+      "type": "error",
+      "q": "I is happy today.",
+      "options": [
+        "happy",
+        "today",
+        "I",
+        "is"
+      ],
+      "answer": 3,
+      "fix": "am",
+      "explain_vi": "I đi với am."
+    },
+    {
+      "type": "error",
+      "q": "They am in class now.",
+      "options": [
+        "now",
+        "They",
+        "am",
+        "in class"
+      ],
+      "answer": 2,
+      "fix": "are",
+      "explain_vi": "They đi với are."
+    },
+    {
+      "type": "error",
+      "q": "Our car are very old.",
+      "options": [
+        "old",
+        "are",
+        "Our car",
+        "very"
+      ],
+      "answer": 1,
+      "fix": "is",
+      "explain_vi": "Car số ít."
+    },
+    {
+      "type": "error",
+      "q": "Is you at home now?",
+      "options": [
+        "at home",
+        "Is",
+        "you",
+        "now"
+      ],
+      "answer": 1,
+      "fix": "Are",
+      "explain_vi": "You đi với are."
+    },
+    {
+      "type": "error",
+      "q": "The dogs is near the door.",
+      "options": [
+        "is",
+        "The dogs",
+        "the door",
+        "near"
+      ],
+      "answer": 0,
+      "fix": "are",
+      "explain_vi": "Dogs số nhiều."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "My brother is a student",
+      "vi": "Anh trai tôi là sinh viên.",
+      "explain_vi": "Is đi với my brother.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Are you ready now",
+      "vi": "Bạn sẵn sàng chưa?",
+      "explain_vi": "Are đứng trước you.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We are not at school",
+      "vi": "Chúng tôi không ở trường.",
+      "explain_vi": "Not đứng sau are.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The flowers are beautiful",
+      "vi": "Hoa rất đẹp.",
+      "explain_vi": "Flowers đi với are.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "My name is Mai.",
+      "hint": "Bắt đầu I am.",
+      "answer": [
+        "I am Mai.",
+        "I'm Mai."
+      ],
+      "explain_vi": "My name is Mai và I am Mai đều giới thiệu cùng một người.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "They aren't at home.",
+      "hint": "Viết dạng đầy đủ.",
+      "answer": [
+        "They are not at home."
+      ],
+      "explain_vi": "Aren't = are not.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I'm a student.",
+      "hint": "Viết dạng đầy đủ.",
+      "answer": [
+        "I am a student."
+      ],
+      "explain_vi": "I'm = I am.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi là sinh viên.",
+      "answer": [
+        "I am a student.",
+        "I'm a student."
+      ],
+      "explain_vi": "I + am.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Họ đang ở nhà.",
+      "answer": [
+        "They are at home.",
+        "They're at home."
+      ],
+      "explain_vi": "They + are.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn có khỏe không?",
+      "answer": [
+        "Are you well?",
+        "Are you okay?",
+        "Are you OK?"
+      ],
+      "explain_vi": "Đảo are lên đầu.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

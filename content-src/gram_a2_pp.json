@@ -1,0 +1,371 @@
+{
+  "id": "a2-pp",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Hiện tại hoàn thành dùng have/has + V3 để nói về trải nghiệm đến hiện tại, việc mới hoàn thành hoặc tình trạng kéo dài đến nay.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "S + have/has + V3"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "S + have/has not + V3"
+    },
+    {
+      "label": "Câu hỏi",
+      "pattern": "Have/Has + S + V3?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Trải nghiệm",
+      "en": "Have you ever visited Hue?",
+      "ex_vi": "Bạn đã từng đến Huế chưa?"
+    },
+    {
+      "vi": "Kết quả hiện tại",
+      "en": "I have lost my key.",
+      "ex_vi": "Tôi đã làm mất chìa khóa và giờ không có nó."
+    },
+    {
+      "vi": "Kéo dài đến nay",
+      "en": "She has lived here since May.",
+      "ex_vi": "Cô ấy sống ở đây từ tháng Năm đến nay."
+    }
+  ],
+  "notes_vi": [
+    "Since + mốc, for + khoảng. Không dùng hiện tại hoàn thành với mốc quá khứ đã kết thúc như yesterday hoặc in 2020 trong câu đơn chỉ sự kiện đó. Just/already/yet có thể đi với quá khứ đơn trong Anh-Mỹ."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She has went home.",
+      "right": "She has gone home.",
+      "why_vi": "Go – went – gone."
+    },
+    {
+      "wrong": "I have live here since May.",
+      "right": "I have lived here since May.",
+      "why_vi": "Have + V3."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Choose present perfect: We _____ our work.",
+      "options": [
+        "have finished",
+        "has finished",
+        "have finish",
+        "are finish"
+      ],
+      "answer": 0,
+      "explain_vi": "We + have + finished."
+    },
+    {
+      "type": "mcq",
+      "q": "She _____ never visited London.",
+      "options": [
+        "have",
+        "is",
+        "has",
+        "does"
+      ],
+      "answer": 2,
+      "explain_vi": "She + has."
+    },
+    {
+      "type": "mcq",
+      "q": "Have you ever _____ sushi?",
+      "options": [
+        "eat",
+        "eaten",
+        "ate",
+        "eating"
+      ],
+      "answer": 1,
+      "explain_vi": "Eat – ate – eaten."
+    },
+    {
+      "type": "mcq",
+      "q": "I have lived here _____ two years.",
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explain_vi": "For + khoảng thời gian."
+    },
+    {
+      "type": "mcq",
+      "q": "The shop has been closed _____ Monday.",
+      "options": [
+        "during of",
+        "for",
+        "at",
+        "since"
+      ],
+      "answer": 3,
+      "explain_vi": "Since + mốc."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose present perfect: He _____ his key yet.",
+      "options": [
+        "hasn't find",
+        "hasn't found",
+        "haven't found",
+        "doesn't found"
+      ],
+      "answer": 1,
+      "explain_vi": "Has not + found."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ they arrived yet? (present perfect)",
+      "options": [
+        "Are",
+        "Do",
+        "Has",
+        "Have"
+      ],
+      "answer": 3,
+      "explain_vi": "They + have."
+    },
+    {
+      "type": "mcq",
+      "q": "We have already _____ the bill.",
+      "options": [
+        "pay",
+        "pays",
+        "paid",
+        "paying"
+      ],
+      "answer": 2,
+      "explain_vi": "Pay – paid – paid."
+    },
+    {
+      "type": "type",
+      "q": "Use present perfect: I _____ (finish) my homework.",
+      "answer": [
+        "have finished"
+      ],
+      "explain_vi": "I + have."
+    },
+    {
+      "type": "type",
+      "q": "Use present perfect: She _____ (lose) her phone.",
+      "answer": [
+        "has lost"
+      ],
+      "explain_vi": "She + has."
+    },
+    {
+      "type": "type",
+      "q": "Use since or for: We have known him _____ 2022.",
+      "answer": [
+        "since"
+      ],
+      "explain_vi": "2022 là mốc."
+    },
+    {
+      "type": "type",
+      "q": "Use since or for: They have waited _____ ten minutes.",
+      "answer": [
+        "for"
+      ],
+      "explain_vi": "Ten minutes là khoảng."
+    },
+    {
+      "type": "type",
+      "q": "Use present perfect: He _____ (not / reply) yet.",
+      "answer": [
+        "has not replied",
+        "hasn't replied"
+      ],
+      "explain_vi": "Has not + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use present perfect: _____ (you / see) this film before?",
+      "answer": [
+        "Have you seen"
+      ],
+      "explain_vi": "See – saw – seen."
+    },
+    {
+      "type": "type",
+      "q": "Use present perfect: They have _____ (take) the bus.",
+      "answer": [
+        "taken"
+      ],
+      "explain_vi": "Take – took – taken."
+    },
+    {
+      "type": "error",
+      "q": "He have finished his lunch.",
+      "options": [
+        "He",
+        "have",
+        "finished",
+        "his lunch"
+      ],
+      "answer": 1,
+      "fix": "has",
+      "explain_vi": "He + has."
+    },
+    {
+      "type": "error",
+      "q": "We have saw that film before.",
+      "options": [
+        "that film before",
+        "saw",
+        "have",
+        "We"
+      ],
+      "answer": 1,
+      "fix": "seen",
+      "explain_vi": "See – saw – seen."
+    },
+    {
+      "type": "error",
+      "q": "She has lived here for 2021.",
+      "options": [
+        "She",
+        "here",
+        "for 2021",
+        "has lived"
+      ],
+      "answer": 2,
+      "fix": "since 2021",
+      "explain_vi": "Since + mốc."
+    },
+    {
+      "type": "error",
+      "q": "Have she called you yet?",
+      "options": [
+        "called",
+        "she",
+        "you yet",
+        "Have"
+      ],
+      "answer": 3,
+      "fix": "Has",
+      "explain_vi": "She + has."
+    },
+    {
+      "type": "error",
+      "q": "I haven't saw the film.",
+      "options": [
+        "saw",
+        "haven't",
+        "I",
+        "the film"
+      ],
+      "answer": 0,
+      "fix": "seen",
+      "explain_vi": "See – saw – seen."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I have finished my work",
+      "vi": "Tôi đã làm xong việc.",
+      "explain_vi": "Have + finished.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She has never visited London",
+      "vi": "Cô ấy chưa từng đến London.",
+      "explain_vi": "Has never + visited.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Have you seen my keys",
+      "vi": "Bạn có thấy chìa khóa của tôi không?",
+      "explain_vi": "Have + you + V3.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We have lived here for years",
+      "vi": "Chúng tôi sống ở đây nhiều năm rồi.",
+      "explain_vi": "For + khoảng.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "She started living here in May and still lives here.",
+      "hint": "Dùng present perfect với since.",
+      "answer": [
+        "She has lived here since May.",
+        "She has been living here since May."
+      ],
+      "explain_vi": "Since May đến nay.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I have not finished the work.",
+      "hint": "Viết dạng rút gọn.",
+      "answer": [
+        "I haven't finished the work."
+      ],
+      "explain_vi": "Have not = haven't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "He has visited Paris before.",
+      "hint": "Đổi thành câu hỏi Yes/No.",
+      "answer": [
+        "Has he visited Paris before?"
+      ],
+      "explain_vi": "Đảo has.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi chưa từng đến Nhật Bản.",
+      "answer": [
+        "I have never been to Japan.",
+        "I've never been to Japan."
+      ],
+      "explain_vi": "Never + been to.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy đã làm xong bài tập rồi.",
+      "answer": [
+        "She has finished her homework.",
+        "She's finished her homework."
+      ],
+      "explain_vi": "Has + V3.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn đã ăn sáng chưa?",
+      "answer": [
+        "Have you had breakfast yet?",
+        "Have you eaten breakfast yet?"
+      ],
+      "explain_vi": "Have + you + V3.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

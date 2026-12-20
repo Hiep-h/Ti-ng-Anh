@@ -1,0 +1,822 @@
+{
+  "id": "a2-health-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Health & fitness",
+  "cards": [
+    {
+      "id": "appointment.n.1",
+      "w": "appointment",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/əˈpɔɪntmənt/",
+      "accent": "BrE",
+      "vi": "cuộc hẹn",
+      "def": "an arranged time to meet someone professionally",
+      "ex": "I have a doctor's appointment tomorrow.",
+      "ex_vi": "Tôi có lịch hẹn bác sĩ ngày mai.",
+      "col": [
+        "make an appointment",
+        "cancel an appointment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "visit",
+          "type": "liên quan",
+          "vi": "lần thăm khám"
+        }
+      ],
+      "forms": [
+        "appointments"
+      ]
+    },
+    {
+      "id": "clinic.n.1",
+      "w": "clinic",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈklɪnɪk/",
+      "accent": "BrE",
+      "vi": "phòng khám",
+      "def": "a place where people receive medical care",
+      "ex": "The clinic opens at eight.",
+      "ex_vi": "Phòng khám mở cửa lúc tám giờ.",
+      "col": [
+        "local clinic",
+        "visit a clinic"
+      ],
+      "fam": "clinical (adj)",
+      "rel": [
+        {
+          "w": "hospital",
+          "type": "liên quan",
+          "vi": "bệnh viện"
+        }
+      ],
+      "forms": [
+        "clinics"
+      ]
+    },
+    {
+      "id": "doctor.n.1",
+      "w": "doctor",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdɒktə/",
+      "accent": "BrE",
+      "vi": "bác sĩ",
+      "def": "a person trained to treat illness",
+      "ex": "I spoke to a doctor about my cough.",
+      "ex_vi": "Tôi nói với bác sĩ về cơn ho.",
+      "col": [
+        "see a doctor",
+        "family doctor"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "nurse",
+          "type": "liên quan",
+          "vi": "điều dưỡng"
+        }
+      ],
+      "forms": [
+        "doctors"
+      ]
+    },
+    {
+      "id": "nurse.n.1",
+      "w": "nurse",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/nɜːs/",
+      "accent": "BrE",
+      "vi": "điều dưỡng",
+      "def": "a person trained to care for sick people",
+      "ex": "The nurse checked my temperature.",
+      "ex_vi": "Điều dưỡng đo nhiệt độ của tôi.",
+      "col": [
+        "hospital nurse",
+        "talk to a nurse"
+      ],
+      "fam": "nursing (n)",
+      "rel": [
+        {
+          "w": "doctor",
+          "type": "liên quan",
+          "vi": "bác sĩ"
+        }
+      ],
+      "forms": [
+        "nurses"
+      ]
+    },
+    {
+      "id": "patient.n.1",
+      "w": "patient",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpeɪʃənt/",
+      "accent": "BrE",
+      "vi": "bệnh nhân",
+      "def": "a person receiving medical care",
+      "ex": "The patient is waiting outside.",
+      "ex_vi": "Bệnh nhân đang đợi bên ngoài.",
+      "col": [
+        "new patient",
+        "care for a patient"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "doctor",
+          "type": "liên quan",
+          "vi": "bác sĩ"
+        }
+      ],
+      "forms": [
+        "patients"
+      ]
+    },
+    {
+      "id": "medicine.n.1",
+      "w": "medicine",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmedsən/",
+      "accent": "BrE",
+      "vi": "thuốc",
+      "def": "a substance used to treat illness",
+      "ex": "The doctor explained how to take the medicine.",
+      "ex_vi": "Bác sĩ giải thích cách dùng thuốc.",
+      "col": [
+        "take medicine",
+        "cough medicine"
+      ],
+      "fam": "medical (adj)",
+      "rel": [
+        {
+          "w": "treatment",
+          "type": "liên quan",
+          "vi": "điều trị"
+        }
+      ],
+      "forms": [
+        "medicines"
+      ]
+    },
+    {
+      "id": "temperature.n.1",
+      "w": "temperature",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtemprətʃə/",
+      "accent": "BrE",
+      "vi": "nhiệt độ",
+      "def": "a measure of how hot or cold something is",
+      "ex": "The nurse measured my temperature.",
+      "ex_vi": "Điều dưỡng đo nhiệt độ của tôi.",
+      "col": [
+        "body temperature",
+        "high temperature"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fever",
+          "type": "liên quan",
+          "vi": "sốt"
+        }
+      ],
+      "forms": [
+        "temperatures"
+      ]
+    },
+    {
+      "id": "fever.n.1",
+      "w": "fever",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfiːvə/",
+      "accent": "BrE",
+      "vi": "sốt",
+      "def": "a body temperature higher than normal",
+      "ex": "He stayed home because he had a fever.",
+      "ex_vi": "Anh ấy ở nhà vì bị sốt.",
+      "col": [
+        "have a fever",
+        "high fever"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "temperature",
+          "type": "liên quan",
+          "vi": "nhiệt độ"
+        }
+      ],
+      "forms": [
+        "fevers"
+      ]
+    },
+    {
+      "id": "cough.n.1",
+      "w": "cough",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kɒf/",
+      "accent": "BrE",
+      "vi": "cơn ho",
+      "def": "a sudden release of air from the throat",
+      "ex": "I have a dry cough.",
+      "ex_vi": "Tôi bị ho khan.",
+      "col": [
+        "dry cough",
+        "have a cough"
+      ],
+      "fam": "cough (v)",
+      "rel": [
+        {
+          "w": "throat",
+          "type": "liên quan",
+          "vi": "họng"
+        }
+      ],
+      "forms": [
+        "coughs"
+      ]
+    },
+    {
+      "id": "headache.n.1",
+      "w": "headache",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhedeɪk/",
+      "accent": "BrE",
+      "vi": "đau đầu",
+      "def": "pain in the head",
+      "ex": "She has a headache today.",
+      "ex_vi": "Hôm nay cô ấy đau đầu.",
+      "col": [
+        "bad headache",
+        "have a headache"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pain",
+          "type": "liên quan",
+          "vi": "cơn đau"
+        }
+      ],
+      "forms": [
+        "headaches"
+      ]
+    },
+    {
+      "id": "stomach-ache.n.1",
+      "w": "stomach ache",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈstʌmək eɪk/",
+      "accent": "BrE",
+      "vi": "đau bụng",
+      "def": "pain in the stomach area",
+      "ex": "The child complained of a stomach ache.",
+      "ex_vi": "Đứa trẻ than đau bụng.",
+      "col": [
+        "have a stomach ache",
+        "bad stomach ache"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stomach",
+          "type": "liên quan",
+          "vi": "dạ dày"
+        }
+      ],
+      "forms": [
+        "stomach aches",
+        "stomachache",
+        "stomachaches"
+      ]
+    },
+    {
+      "id": "pain.n.1",
+      "w": "pain",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/peɪn/",
+      "accent": "BrE",
+      "vi": "đau",
+      "def": "an unpleasant physical feeling",
+      "ex": "I have some pain in my knee.",
+      "ex_vi": "Tôi hơi đau đầu gối.",
+      "col": [
+        "feel pain",
+        "back pain"
+      ],
+      "fam": "painful (adj)",
+      "rel": [
+        {
+          "w": "ache",
+          "type": "liên quan",
+          "vi": "đau âm ỉ"
+        }
+      ],
+      "forms": [
+        "pains"
+      ]
+    },
+    {
+      "id": "sore.adj.1",
+      "w": "sore",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/sɔː/",
+      "accent": "BrE",
+      "vi": "đau nhức",
+      "def": "painful or uncomfortable, especially when touched or used",
+      "ex": "My throat is sore.",
+      "ex_vi": "Họng tôi bị đau.",
+      "col": [
+        "sore throat",
+        "sore muscles"
+      ],
+      "fam": "soreness (n)",
+      "rel": [
+        {
+          "w": "painful",
+          "type": "liên quan",
+          "vi": "đau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ill.adj.1",
+      "w": "ill",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ɪl/",
+      "accent": "BrE",
+      "vi": "ốm",
+      "def": "not in good health",
+      "ex": "My brother felt ill yesterday.",
+      "ex_vi": "Em trai tôi thấy ốm hôm qua.",
+      "col": [
+        "feel ill",
+        "seriously ill"
+      ],
+      "fam": "illness (n)",
+      "rel": [
+        {
+          "w": "well",
+          "type": "liên quan",
+          "vi": "khỏe"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "healthy.adj.1",
+      "w": "healthy",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈhelθi/",
+      "accent": "BrE",
+      "vi": "khỏe mạnh",
+      "def": "in good health or helping good health",
+      "ex": "Walking is part of my healthy routine.",
+      "ex_vi": "Đi bộ là một phần thói quen lành mạnh của tôi.",
+      "col": [
+        "healthy habits",
+        "healthy lifestyle"
+      ],
+      "fam": "health (n)",
+      "rel": [
+        {
+          "w": "unhealthy",
+          "type": "liên quan",
+          "vi": "không lành mạnh"
+        }
+      ],
+      "forms": [
+        "healthier",
+        "healthiest"
+      ]
+    },
+    {
+      "id": "exercise.n.1",
+      "w": "exercise",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈeksəsaɪz/",
+      "accent": "BrE",
+      "vi": "tập thể dục",
+      "def": "physical activity done to stay fit",
+      "ex": "I get exercise by walking to work.",
+      "ex_vi": "Tôi vận động bằng cách đi bộ tới nơi làm.",
+      "col": [
+        "regular exercise",
+        "do exercise"
+      ],
+      "fam": "exercise (v)",
+      "rel": [
+        {
+          "w": "fitness",
+          "type": "liên quan",
+          "vi": "thể lực"
+        }
+      ],
+      "forms": [
+        "exercises"
+      ]
+    },
+    {
+      "id": "fitness.n.1",
+      "w": "fitness",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfɪtnəs/",
+      "accent": "BrE",
+      "vi": "thể lực",
+      "def": "the state of being physically fit",
+      "ex": "Swimming helps improve my fitness.",
+      "ex_vi": "Bơi giúp cải thiện thể lực của tôi.",
+      "col": [
+        "physical fitness",
+        "fitness class"
+      ],
+      "fam": "fit (adj)",
+      "rel": [
+        {
+          "w": "exercise",
+          "type": "liên quan",
+          "vi": "vận động"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "gym.n.1",
+      "w": "gym",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dʒɪm/",
+      "accent": "BrE",
+      "vi": "phòng tập",
+      "def": "a place with equipment for physical exercise",
+      "ex": "He goes to the gym after work.",
+      "ex_vi": "Anh ấy đến phòng tập sau giờ làm.",
+      "col": [
+        "go to the gym",
+        "local gym"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "exercise",
+          "type": "liên quan",
+          "vi": "tập luyện"
+        }
+      ],
+      "forms": [
+        "gyms"
+      ]
+    },
+    {
+      "id": "stretch.v.1",
+      "w": "stretch",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/stretʃ/",
+      "accent": "BrE",
+      "vi": "duỗi, kéo giãn",
+      "def": "to extend a part of the body",
+      "ex": "I like to stretch after sitting for a long time.",
+      "ex_vi": "Tôi thích duỗi người sau khi ngồi lâu.",
+      "col": [
+        "stretch your legs",
+        "stretch your arms"
+      ],
+      "fam": "stretch (n)",
+      "rel": [
+        {
+          "w": "move",
+          "type": "liên quan",
+          "vi": "di chuyển"
+        }
+      ],
+      "forms": [
+        "stretches",
+        "stretched",
+        "stretching"
+      ]
+    },
+    {
+      "id": "breathe.v.1",
+      "w": "breathe",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/briːð/",
+      "accent": "BrE",
+      "vi": "thở",
+      "def": "to take air into and out of your lungs",
+      "ex": "She stopped for a moment to breathe deeply.",
+      "ex_vi": "Cô ấy dừng một lát để hít thở sâu.",
+      "col": [
+        "breathe deeply",
+        "breathe slowly"
+      ],
+      "fam": "breath (n) – breathing (n)",
+      "rel": [
+        {
+          "w": "air",
+          "type": "liên quan",
+          "vi": "không khí"
+        }
+      ],
+      "forms": [
+        "breathes",
+        "breathed",
+        "breathing"
+      ]
+    },
+    {
+      "id": "heart.n.1",
+      "w": "heart",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/hɑːt/",
+      "accent": "BrE",
+      "vi": "tim",
+      "def": "the organ that pumps blood around the body",
+      "ex": "The heart pumps blood around the body.",
+      "ex_vi": "Tim bơm máu đi khắp cơ thể.",
+      "col": [
+        "heart rate",
+        "human heart"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "blood",
+          "type": "liên quan",
+          "vi": "máu"
+        }
+      ],
+      "forms": [
+        "hearts"
+      ]
+    },
+    {
+      "id": "blood.n.1",
+      "w": "blood",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/blʌd/",
+      "accent": "BrE",
+      "vi": "máu",
+      "def": "the liquid that carries oxygen and other substances around the body",
+      "ex": "A nurse took a small blood sample.",
+      "ex_vi": "Điều dưỡng lấy một mẫu máu nhỏ.",
+      "col": [
+        "blood sample",
+        "blood pressure"
+      ],
+      "fam": "bleed (v)",
+      "rel": [
+        {
+          "w": "heart",
+          "type": "liên quan",
+          "vi": "tim"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bone.n.1",
+      "w": "bone",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bəʊn/",
+      "accent": "BrE",
+      "vi": "xương",
+      "def": "a hard part of the skeleton",
+      "ex": "The doctor showed us a picture of a broken bone.",
+      "ex_vi": "Bác sĩ cho chúng tôi xem hình xương gãy.",
+      "col": [
+        "broken bone",
+        "leg bone"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "skeleton",
+          "type": "liên quan",
+          "vi": "bộ xương"
+        }
+      ],
+      "forms": [
+        "bones"
+      ]
+    },
+    {
+      "id": "muscle.n.1",
+      "w": "muscle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmʌsəl/",
+      "accent": "BrE",
+      "vi": "cơ bắp",
+      "def": "body tissue that contracts to help movement",
+      "ex": "The muscle felt sore after the race.",
+      "ex_vi": "Cơ bắp đau nhức sau cuộc đua.",
+      "col": [
+        "leg muscle",
+        "sore muscles"
+      ],
+      "fam": "muscular (adj)",
+      "rel": [
+        {
+          "w": "bone",
+          "type": "liên quan",
+          "vi": "xương"
+        }
+      ],
+      "forms": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "knee.n.1",
+      "w": "knee",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/niː/",
+      "accent": "BrE",
+      "vi": "đầu gối",
+      "def": "the joint in the middle of the leg",
+      "ex": "I fell and hurt my knee.",
+      "ex_vi": "Tôi ngã và đau đầu gối.",
+      "col": [
+        "bend your knee",
+        "knee pain"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "leg",
+          "type": "liên quan",
+          "vi": "chân"
+        }
+      ],
+      "forms": [
+        "knees"
+      ]
+    },
+    {
+      "id": "throat.n.1",
+      "w": "throat",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/θrəʊt/",
+      "accent": "BrE",
+      "vi": "họng",
+      "def": "the passage at the back of the mouth",
+      "ex": "My throat hurts when I speak.",
+      "ex_vi": "Họng tôi đau khi nói.",
+      "col": [
+        "sore throat",
+        "dry throat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mouth",
+          "type": "liên quan",
+          "vi": "miệng"
+        }
+      ],
+      "forms": [
+        "throats"
+      ]
+    },
+    {
+      "id": "symptom.n.1",
+      "w": "symptom",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsɪmptəm/",
+      "accent": "BrE",
+      "vi": "triệu chứng",
+      "def": "a sign of an illness noticed by the person who has it",
+      "ex": "I described my symptoms to the doctor.",
+      "ex_vi": "Tôi mô tả các triệu chứng cho bác sĩ.",
+      "col": [
+        "common symptom",
+        "describe symptoms"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "illness",
+          "type": "liên quan",
+          "vi": "bệnh"
+        }
+      ],
+      "forms": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "recover.v.1",
+      "w": "recover",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rɪˈkʌvə/",
+      "accent": "BrE",
+      "vi": "hồi phục",
+      "def": "to become well again after illness or injury",
+      "ex": "She recovered after a week at home.",
+      "ex_vi": "Cô ấy hồi phục sau một tuần ở nhà.",
+      "col": [
+        "recover from illness",
+        "recover fully"
+      ],
+      "fam": "recovery (n)",
+      "rel": [
+        {
+          "w": "improve",
+          "type": "liên quan",
+          "vi": "cải thiện"
+        }
+      ],
+      "forms": [
+        "recovers",
+        "recovered",
+        "recovering"
+      ]
+    },
+    {
+      "id": "restful.adj.1",
+      "w": "restful",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈrestfəl/",
+      "accent": "BrE",
+      "vi": "giúp thư thái",
+      "def": "making you feel peaceful and relaxed",
+      "ex": "We had a restful weekend at home.",
+      "ex_vi": "Chúng tôi có cuối tuần thư thái tại nhà.",
+      "col": [
+        "restful sleep",
+        "restful holiday"
+      ],
+      "fam": "rest (v/n)",
+      "rel": [
+        {
+          "w": "relaxing",
+          "type": "liên quan",
+          "vi": "thư giãn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "energetic.adj.1",
+      "w": "energetic",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˌenəˈdʒetɪk/",
+      "accent": "BrE",
+      "vi": "đầy năng lượng",
+      "def": "having much energy and enthusiasm",
+      "ex": "She felt energetic after a good night's sleep.",
+      "ex_vi": "Cô ấy cảm thấy tràn đầy năng lượng sau một đêm ngủ ngon.",
+      "col": [
+        "feel energetic",
+        "energetic person"
+      ],
+      "fam": "energy (n)",
+      "rel": [
+        {
+          "w": "tired",
+          "type": "liên quan",
+          "vi": "mệt"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

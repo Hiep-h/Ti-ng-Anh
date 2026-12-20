@@ -1,0 +1,373 @@
+{
+  "id": "b2-cond3",
+  "version": 1,
+  "level": "B2",
+  "intro_vi": "Điều kiện loại 3 mô tả giả định trái với quá khứ. Điều kiện hỗn hợp nối điều kiện quá khứ với kết quả hiện tại hoặc điều kiện hiện tại với kết quả quá khứ.",
+  "form": [
+    {
+      "label": "Loại 3",
+      "pattern": "If + S + had + V3, S + would/could/might have + V3"
+    },
+    {
+      "label": "Hỗn hợp quá khứ → hiện tại",
+      "pattern": "If + S + had + V3, S + would + V (now)"
+    },
+    {
+      "label": "Hỗn hợp hiện tại → quá khứ",
+      "pattern": "If + S + past simple, S + would have + V3"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Kết quả trái quá khứ",
+      "en": "If we had left earlier, we would have caught the train.",
+      "ex_vi": "Nếu đi sớm hơn, chúng ta đã bắt được tàu."
+    },
+    {
+      "vi": "Kết quả trái hiện tại",
+      "en": "If I had accepted the offer, I would work in London now.",
+      "ex_vi": "Nếu đã nhận lời, giờ tôi sẽ làm ở London."
+    },
+    {
+      "vi": "Tính chất hiện tại ảnh hưởng quá khứ",
+      "en": "If I were more organised, I would not have missed yesterday's deadline.",
+      "ex_vi": "Nếu tôi có tổ chức hơn, tôi đã không lỡ hạn hôm qua."
+    }
+  ],
+  "notes_vi": [
+    "Trong cấu trúc giả định chuẩn không dùng would trong mệnh đề if. Could/might nhấn khả năng thay vì chắc chắn."
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I would have called.",
+      "right": "If I had known, I would have called.",
+      "why_vi": "If + past perfect."
+    },
+    {
+      "wrong": "If she had left earlier, she would have catch it.",
+      "right": "If she had left earlier, she would have caught it.",
+      "why_vi": "Would have + V3."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "We missed the train yesterday. If we _____ earlier, we would have caught it.",
+      "options": [
+        "leave",
+        "have left",
+        "would leave",
+        "had left"
+      ],
+      "answer": 3,
+      "explain_vi": "Giả định trái quá khứ: had + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "If he had checked the address, he _____ the right building yesterday.",
+      "options": [
+        "would have found",
+        "will find",
+        "finds",
+        "would find now"
+      ],
+      "answer": 0,
+      "explain_vi": "Kết quả quá khứ: would have found."
+    },
+    {
+      "type": "mcq",
+      "q": "I did not save any money. If I had saved more, I _____ enough now.",
+      "options": [
+        "would have",
+        "will have",
+        "have had",
+        "would had"
+      ],
+      "answer": 0,
+      "explain_vi": "Kết quả hiện tại: would + have."
+    },
+    {
+      "type": "mcq",
+      "q": "If she _____ the instructions yesterday, she would not be confused now.",
+      "options": [
+        "would read",
+        "reads",
+        "had read",
+        "has read"
+      ],
+      "answer": 2,
+      "explain_vi": "Điều kiện quá khứ."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose third conditional: If they had booked earlier, they _____ a room.",
+      "options": [
+        "could got",
+        "could have get",
+        "could to get",
+        "could have got"
+      ],
+      "answer": 3,
+      "explain_vi": "Could have + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "If I were fluent in French, I _____ yesterday's meeting without an interpreter.",
+      "options": [
+        "would handling",
+        "could have handled",
+        "had handle",
+        "will handle"
+      ],
+      "answer": 1,
+      "explain_vi": "Điều kiện hiện tại, kết quả quá khứ."
+    },
+    {
+      "type": "mcq",
+      "q": "If he had listened, he would not have _____ the error.",
+      "options": [
+        "make",
+        "makes",
+        "made",
+        "making"
+      ],
+      "answer": 2,
+      "explain_vi": "Make – made – made."
+    },
+    {
+      "type": "mcq",
+      "q": "If we _____ the wrong file, we would not have had to send another yesterday.",
+      "options": [
+        "don't attach",
+        "hadn't attached",
+        "haven't attached",
+        "wouldn't attach"
+      ],
+      "answer": 1,
+      "explain_vi": "If + had not + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use third conditional: If you _____ (call) yesterday, I would have helped.",
+      "answer": [
+        "had called"
+      ],
+      "explain_vi": "If + past perfect."
+    },
+    {
+      "type": "type",
+      "q": "Use third conditional: If I had seen the notice, I _____ (not / park) there.",
+      "answer": [
+        "would not have parked",
+        "wouldn't have parked"
+      ],
+      "explain_vi": "Would not have + V3."
+    },
+    {
+      "type": "type",
+      "q": "Use mixed conditional: If we had invested sooner, we _____ (be) more competitive now.",
+      "answer": [
+        "would be"
+      ],
+      "explain_vi": "Kết quả hiện tại."
+    },
+    {
+      "type": "type",
+      "q": "Use mixed conditional: If she _____ (be) more careful generally, she would not have sent the wrong invoice yesterday.",
+      "answer": [
+        "were",
+        "was"
+      ],
+      "explain_vi": "Were thường dùng trong giả định; was cũng gặp."
+    },
+    {
+      "type": "type",
+      "q": "Use third conditional: If they had known, they _____ (would / tell) us.",
+      "answer": [
+        "would have told"
+      ],
+      "explain_vi": "Would have + told."
+    },
+    {
+      "type": "type",
+      "q": "If you had _____ (take) the earlier flight, you would have arrived on time.",
+      "answer": [
+        "taken"
+      ],
+      "explain_vi": "Take – took – taken."
+    },
+    {
+      "type": "type",
+      "q": "Use mixed conditional: If I had studied medicine, I _____ (would / work) as a doctor now.",
+      "answer": [
+        "would work",
+        "would be working"
+      ],
+      "explain_vi": "Kết quả hiện tại."
+    },
+    {
+      "type": "error",
+      "q": "If I would have known, I would have called.",
+      "options": [
+        "called",
+        "If I",
+        "would have known",
+        "I would have"
+      ],
+      "answer": 2,
+      "fix": "had known",
+      "explain_vi": "If + past perfect."
+    },
+    {
+      "type": "error",
+      "q": "They would have arrive if the train had run.",
+      "options": [
+        "arrive",
+        "if the train had run",
+        "would have",
+        "They"
+      ],
+      "answer": 0,
+      "fix": "arrived",
+      "explain_vi": "Have + V3."
+    },
+    {
+      "type": "error",
+      "q": "If she had went earlier, she would have arrived on time.",
+      "options": [
+        "earlier",
+        "she would have arrived on time",
+        "If she",
+        "had went"
+      ],
+      "answer": 3,
+      "fix": "had gone",
+      "explain_vi": "Go – went – gone."
+    },
+    {
+      "type": "error",
+      "q": "If he had accepted the offer, he would works here now.",
+      "options": [
+        "If he",
+        "would works",
+        "had accepted",
+        "the offer"
+      ],
+      "answer": 1,
+      "fix": "would work",
+      "explain_vi": "Would + V nguyên mẫu."
+    },
+    {
+      "type": "error",
+      "q": "We might have finish if the system had worked.",
+      "options": [
+        "finish",
+        "We",
+        "might have",
+        "if the system had worked"
+      ],
+      "answer": 0,
+      "fix": "finished",
+      "explain_vi": "Might have + V3."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "If we had left earlier we would have caught the bus",
+      "vi": "Nếu đi sớm hơn, chúng ta đã bắt được xe buýt.",
+      "explain_vi": "Loại 3.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "If I had studied harder I would know more now",
+      "vi": "Nếu học chăm hơn, giờ tôi sẽ biết nhiều hơn.",
+      "explain_vi": "Hỗn hợp quá khứ → hiện tại.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She would have called if she had known",
+      "vi": "Cô ấy đã gọi nếu biết.",
+      "explain_vi": "Would have + V3.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "If he were more careful he would not have lost it",
+      "vi": "Nếu anh ấy cẩn thận hơn, anh ấy đã không làm mất nó.",
+      "explain_vi": "Hỗn hợp hiện tại → quá khứ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "We did not leave early, so we missed the train.",
+      "hint": "Dùng if và would have.",
+      "answer": [
+        "If we had left early, we would not have missed the train.",
+        "If we had left early, we wouldn't have missed the train."
+      ],
+      "explain_vi": "Phản thực quá khứ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I did not learn to drive, so I cannot drive now.",
+      "hint": "Dùng if và would be able to.",
+      "answer": [
+        "If I had learned to drive, I would be able to drive now.",
+        "If I had learnt to drive, I would be able to drive now."
+      ],
+      "explain_vi": "Điều kiện quá khứ, kết quả hiện tại.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "He did not read the email, so he did not attend.",
+      "hint": "Dùng if và would have.",
+      "answer": [
+        "If he had read the email, he would have attended."
+      ],
+      "explain_vi": "Loại 3.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Nếu biết sớm hơn, tôi đã thông báo cho bạn.",
+      "answer": [
+        "If I had known earlier, I would have told you.",
+        "If I had known earlier, I would have informed you."
+      ],
+      "explain_vi": "If + had known.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Nếu chúng tôi đã đặt sớm hơn, giờ chúng tôi sẽ có phòng.",
+      "answer": [
+        "If we had booked earlier, we would have a room now."
+      ],
+      "explain_vi": "Hỗn hợp.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Nếu cô ấy không bỏ lỡ xe buýt, cô ấy đã đến đúng giờ.",
+      "answer": [
+        "If she had not missed the bus, she would have arrived on time.",
+        "If she hadn't missed the bus, she would have arrived on time."
+      ],
+      "explain_vi": "Giả định trái quá khứ.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

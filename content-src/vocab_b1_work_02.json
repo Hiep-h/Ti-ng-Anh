@@ -1,0 +1,692 @@
+{
+  "id": "b1-work-02",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "skill.n.1",
+      "w": "skill",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/skɪl/",
+      "accent": "BrE",
+      "vi": "kỹ năng",
+      "def": "an ability developed through learning or practice",
+      "ex": "Communication is an important skill at work.",
+      "ex_vi": "Giao tiếp là kỹ năng quan trọng tại nơi làm.",
+      "col": [
+        "develop a skill",
+        "practical skill"
+      ],
+      "fam": "skill (n) – skilled (adj) – skilful (adj)",
+      "rel": [
+        {
+          "w": "ability",
+          "type": "liên quan",
+          "vi": "khả năng"
+        }
+      ],
+      "forms": [
+        "skills"
+      ]
+    },
+    {
+      "id": "ability.n.1",
+      "w": "ability",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈbɪləti/",
+      "accent": "BrE",
+      "vi": "khả năng",
+      "def": "the power or skill to do something",
+      "ex": "She has the ability to work independently.",
+      "ex_vi": "Cô ấy có khả năng làm việc độc lập.",
+      "col": [
+        "develop an ability",
+        "ability to learn"
+      ],
+      "fam": "able (adj) – ability (n) – unable (adj)",
+      "rel": [
+        {
+          "w": "skill",
+          "type": "liên quan",
+          "vi": "kỹ năng"
+        }
+      ],
+      "forms": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "duty.n.1",
+      "w": "duty",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈdjuːti/",
+      "accent": "BrE",
+      "vi": "nhiệm vụ",
+      "def": "something you are expected or required to do",
+      "ex": "My main duty is to check orders.",
+      "ex_vi": "Nhiệm vụ chính của tôi là kiểm tra đơn.",
+      "col": [
+        "daily duty",
+        "perform a duty"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "responsibility",
+          "type": "liên quan",
+          "vi": "trách nhiệm"
+        }
+      ],
+      "forms": [
+        "duties"
+      ]
+    },
+    {
+      "id": "requirement.n.1",
+      "w": "requirement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈkwaɪəmənt/",
+      "accent": "BrE",
+      "vi": "yêu cầu",
+      "def": "something that is necessary or officially expected",
+      "ex": "The job has several requirements.",
+      "ex_vi": "Công việc có một số yêu cầu.",
+      "col": [
+        "meet a requirement",
+        "job requirement"
+      ],
+      "fam": "require (v) – requirement (n)",
+      "rel": [
+        {
+          "w": "condition",
+          "type": "liên quan",
+          "vi": "điều kiện"
+        }
+      ],
+      "forms": [
+        "requirements"
+      ]
+    },
+    {
+      "id": "vacancy.n.1",
+      "w": "vacancy",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈveɪkənsi/",
+      "accent": "BrE",
+      "vi": "vị trí tuyển dụng",
+      "def": "a job or position that is available",
+      "ex": "There is a vacancy in the sales team.",
+      "ex_vi": "Có vị trí trống trong nhóm bán hàng.",
+      "col": [
+        "job vacancy",
+        "fill a vacancy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "position",
+          "type": "liên quan",
+          "vi": "vị trí"
+        }
+      ],
+      "forms": [
+        "vacancies"
+      ]
+    },
+    {
+      "id": "advertise.v.1",
+      "w": "advertise",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈædvətaɪz/",
+      "accent": "BrE",
+      "vi": "quảng cáo, đăng thông tin",
+      "def": "to make something known publicly to attract interest",
+      "ex": "The hotel advertised a job online.",
+      "ex_vi": "Khách sạn đăng tuyển trên mạng.",
+      "col": [
+        "advertise a job",
+        "advertise a product"
+      ],
+      "fam": "advertise (v) – advertisement (n) – advertising (n)",
+      "rel": [
+        {
+          "w": "advertisement",
+          "type": "liên quan",
+          "vi": "quảng cáo"
+        }
+      ],
+      "forms": [
+        "advertises",
+        "advertised",
+        "advertising"
+      ]
+    },
+    {
+      "id": "candidate.n.1",
+      "w": "candidate",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkændɪdət/",
+      "accent": "BrE",
+      "vi": "ứng viên",
+      "def": "someone being considered for a job or position",
+      "ex": "Each candidate gave a short presentation.",
+      "ex_vi": "Mỗi ứng viên thuyết trình ngắn.",
+      "col": [
+        "successful candidate",
+        "interview a candidate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "applicant",
+          "type": "liên quan",
+          "vi": "ứng viên"
+        }
+      ],
+      "forms": [
+        "candidates"
+      ]
+    },
+    {
+      "id": "reference.n.1",
+      "w": "reference",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈrefərəns/",
+      "accent": "BrE",
+      "vi": "thư, người giới thiệu",
+      "def": "a statement or person that provides information about someone's suitability",
+      "ex": "The employer asked for two references.",
+      "ex_vi": "Nhà tuyển dụng yêu cầu hai thông tin giới thiệu.",
+      "col": [
+        "provide a reference",
+        "professional reference"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "recommendation",
+          "type": "liên quan",
+          "vi": "lời giới thiệu"
+        }
+      ],
+      "forms": [
+        "references"
+      ]
+    },
+    {
+      "id": "cv.n.1",
+      "w": "CV",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌsiː ˈviː/",
+      "accent": "BrE",
+      "vi": "sơ yếu lý lịch nghề nghiệp",
+      "def": "a document summarising education and work experience",
+      "ex": "Send your CV with the application.",
+      "ex_vi": "Gửi CV cùng đơn ứng tuyển.",
+      "col": [
+        "write a CV",
+        "update your CV"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "résumé",
+          "type": "liên quan",
+          "vi": "hồ sơ nghề nghiệp"
+        }
+      ],
+      "forms": [
+        "CVs"
+      ]
+    },
+    {
+      "id": "supervisor.n.1",
+      "w": "supervisor",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsuːpəvaɪzə/",
+      "accent": "BrE",
+      "vi": "người giám sát",
+      "def": "a person who oversees the work of others",
+      "ex": "Ask your supervisor for guidance.",
+      "ex_vi": "Hỏi người giám sát để được hướng dẫn.",
+      "col": [
+        "team supervisor",
+        "report to a supervisor"
+      ],
+      "fam": "supervise (v) – supervisor (n) – supervision (n)",
+      "rel": [
+        {
+          "w": "manager",
+          "type": "liên quan",
+          "vi": "quản lý"
+        }
+      ],
+      "forms": [
+        "supervisors"
+      ]
+    },
+    {
+      "id": "assistant.n.1",
+      "w": "assistant",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈsɪstənt/",
+      "accent": "BrE",
+      "vi": "trợ lý",
+      "def": "someone who helps another person with their work",
+      "ex": "She works as a shop assistant.",
+      "ex_vi": "Cô ấy làm nhân viên bán hàng.",
+      "col": [
+        "personal assistant",
+        "shop assistant"
+      ],
+      "fam": "assist (v) – assistant (n) – assistance (n)",
+      "rel": [
+        {
+          "w": "helper",
+          "type": "liên quan",
+          "vi": "người giúp"
+        }
+      ],
+      "forms": [
+        "assistants"
+      ]
+    },
+    {
+      "id": "assign.v.1",
+      "w": "assign",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əˈsaɪn/",
+      "accent": "BrE",
+      "vi": "giao việc",
+      "def": "to give someone a task or responsibility",
+      "ex": "The manager assigned me a new task.",
+      "ex_vi": "Quản lý giao tôi việc mới.",
+      "col": [
+        "assign a task",
+        "assign responsibility"
+      ],
+      "fam": "assign (v) – assignment (n)",
+      "rel": [
+        {
+          "w": "allocate",
+          "type": "liên quan",
+          "vi": "phân bổ"
+        }
+      ],
+      "forms": [
+        "assigns",
+        "assigned",
+        "assigning"
+      ]
+    },
+    {
+      "id": "complete.v.1",
+      "w": "complete",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/kəmˈpliːt/",
+      "accent": "BrE",
+      "vi": "hoàn thành",
+      "def": "to finish something fully",
+      "ex": "Please complete the form before Friday.",
+      "ex_vi": "Hoàn thành mẫu trước thứ Sáu.",
+      "col": [
+        "complete a task",
+        "complete a form"
+      ],
+      "fam": "complete (v/adj) – completion (n) – completely (adv)",
+      "rel": [
+        {
+          "w": "finish",
+          "type": "liên quan",
+          "vi": "hoàn thành"
+        }
+      ],
+      "forms": [
+        "completes",
+        "completed",
+        "completing"
+      ]
+    },
+    {
+      "id": "delay.v.1",
+      "w": "delay",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/dɪˈleɪ/",
+      "accent": "BrE",
+      "vi": "trì hoãn",
+      "def": "to make something happen later than planned",
+      "ex": "The technical problem delayed our meeting.",
+      "ex_vi": "Sự cố kỹ thuật làm hoãn cuộc họp.",
+      "col": [
+        "delay a project",
+        "delay a decision"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "postpone",
+          "type": "liên quan",
+          "vi": "hoãn"
+        }
+      ],
+      "forms": [
+        "delays",
+        "delayed",
+        "delaying"
+      ]
+    },
+    {
+      "id": "organised.adj.1",
+      "w": "organised",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈɔːɡənaɪzd/",
+      "accent": "BrE",
+      "vi": "có tổ chức",
+      "def": "arranged in a clear and effective way",
+      "ex": "She keeps her work well organised.",
+      "ex_vi": "Cô ấy sắp xếp công việc gọn gàng.",
+      "col": [
+        "well organised",
+        "organised approach"
+      ],
+      "fam": "organise (v) – organised (adj) – organisation (n) – organiser (n)",
+      "rel": [
+        {
+          "w": "efficient",
+          "type": "liên quan",
+          "vi": "hiệu quả"
+        }
+      ],
+      "forms": [
+        "organized"
+      ]
+    },
+    {
+      "id": "independent.adj.1",
+      "w": "independent",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "accent": "BrE",
+      "vi": "độc lập",
+      "def": "able to act or work without relying on others",
+      "ex": "The team needs independent learners.",
+      "ex_vi": "Nhóm cần người học độc lập.",
+      "col": [
+        "independent worker",
+        "independent study"
+      ],
+      "fam": "independent (adj) – independence (n) – independently (adv)",
+      "rel": [
+        {
+          "w": "dependent",
+          "type": "liên quan",
+          "vi": "phụ thuộc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "punctual.adj.1",
+      "w": "punctual",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "accent": "BrE",
+      "vi": "đúng giờ",
+      "def": "arriving or happening at the agreed time",
+      "ex": "Our new colleague is always punctual.",
+      "ex_vi": "Đồng nghiệp mới luôn đúng giờ.",
+      "col": [
+        "be punctual",
+        "punctual arrival"
+      ],
+      "fam": "punctual (adj) – punctuality (n)",
+      "rel": [
+        {
+          "w": "on time",
+          "type": "liên quan",
+          "vi": "đúng giờ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "enthusiastic.adj.1",
+      "w": "enthusiastic",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ɪnˌθjuːziˈæstɪk/",
+      "accent": "BrE",
+      "vi": "nhiệt tình",
+      "def": "showing strong interest or excitement about something",
+      "ex": "The new assistant is enthusiastic about the project.",
+      "ex_vi": "Trợ lý mới nhiệt tình với dự án.",
+      "col": [
+        "enthusiastic about",
+        "enthusiastic learner"
+      ],
+      "fam": "enthusiasm (n) – enthusiastic (adj) – enthusiastically (adv)",
+      "rel": [
+        {
+          "w": "keen",
+          "type": "liên quan",
+          "vi": "hào hứng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "achievable.adj.1",
+      "w": "achievable",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/əˈtʃiːvəbəl/",
+      "accent": "BrE",
+      "vi": "có thể đạt được",
+      "def": "possible to accomplish",
+      "ex": "Set achievable goals for the week.",
+      "ex_vi": "Đặt mục tiêu có thể đạt được trong tuần.",
+      "col": [
+        "achievable goal",
+        "realistic and achievable"
+      ],
+      "fam": "achieve (v) – achievement (n) – achievable (adj)",
+      "rel": [
+        {
+          "w": "realistic",
+          "type": "liên quan",
+          "vi": "thực tế"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "target.n.1",
+      "w": "target",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtɑːɡɪt/",
+      "accent": "BrE",
+      "vi": "mục tiêu",
+      "def": "a result or level someone aims to reach",
+      "ex": "Our team reached its sales target.",
+      "ex_vi": "Nhóm đạt mục tiêu doanh số.",
+      "col": [
+        "set a target",
+        "reach a target"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "goal",
+          "type": "liên quan",
+          "vi": "mục tiêu"
+        }
+      ],
+      "forms": [
+        "targets"
+      ]
+    },
+    {
+      "id": "reward.n.1",
+      "w": "reward",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈwɔːd/",
+      "accent": "BrE",
+      "vi": "phần thưởng",
+      "def": "something given for effort or achievement",
+      "ex": "The team received a reward for good service.",
+      "ex_vi": "Nhóm nhận thưởng vì phục vụ tốt.",
+      "col": [
+        "receive a reward",
+        "offer a reward"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "prize",
+          "type": "liên quan",
+          "vi": "giải thưởng"
+        }
+      ],
+      "forms": [
+        "rewards"
+      ]
+    },
+    {
+      "id": "bonus.n.1",
+      "w": "bonus",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈbəʊnəs/",
+      "accent": "BrE",
+      "vi": "tiền thưởng",
+      "def": "extra money given in addition to usual payment",
+      "ex": "The workers received an annual bonus.",
+      "ex_vi": "Nhân viên nhận thưởng hằng năm.",
+      "col": [
+        "annual bonus",
+        "pay a bonus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "salary",
+          "type": "liên quan",
+          "vi": "lương"
+        }
+      ],
+      "forms": [
+        "bonuses"
+      ]
+    },
+    {
+      "id": "resign.v.1",
+      "w": "resign",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈzaɪn/",
+      "accent": "BrE",
+      "vi": "từ chức, nghỉ việc",
+      "def": "to formally leave a job or position",
+      "ex": "She decided to resign from her job.",
+      "ex_vi": "Cô quyết định nghỉ việc.",
+      "col": [
+        "resign from a job",
+        "resign as manager"
+      ],
+      "fam": "resign (v) – resignation (n)",
+      "rel": [
+        {
+          "w": "retire",
+          "type": "liên quan",
+          "vi": "nghỉ hưu"
+        }
+      ],
+      "forms": [
+        "resigns",
+        "resigned",
+        "resigning"
+      ]
+    },
+    {
+      "id": "working-conditions.n.1",
+      "w": "working conditions",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈwɜːkɪŋ kənˌdɪʃənz/",
+      "accent": "BrE",
+      "vi": "điều kiện làm việc",
+      "def": "the circumstances in which people do their jobs",
+      "ex": "The company improved working conditions.",
+      "ex_vi": "Công ty cải thiện điều kiện làm việc.",
+      "col": [
+        "improve working conditions",
+        "safe working conditions"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "workplace",
+          "type": "liên quan",
+          "vi": "nơi làm việc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "commute.v.1",
+      "w": "commute",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/kəˈmjuːt/",
+      "accent": "BrE",
+      "vi": "đi lại giữa nhà và nơi làm việc",
+      "def": "to travel regularly between home and work",
+      "ex": "She commutes to work by train.",
+      "ex_vi": "Cô ấy đi làm bằng tàu.",
+      "col": [
+        "commute to work",
+        "commute by train"
+      ],
+      "fam": "commute (v/n) – commuter (n)",
+      "rel": [
+        {
+          "w": "journey",
+          "type": "liên quan",
+          "vi": "chuyến đi"
+        }
+      ],
+      "forms": [
+        "commutes",
+        "commuted",
+        "commuting"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "B1 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

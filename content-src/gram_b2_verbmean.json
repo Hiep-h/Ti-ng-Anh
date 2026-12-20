@@ -1,0 +1,375 @@
+{
+  "id": "b2-verbmean",
+  "version": 1,
+  "level": "B2",
+  "intro_vi": "Một số động từ đổi nghĩa khi theo sau bởi to V hoặc V-ing. Phải đọc quan hệ thời gian và mục đích của hành động.",
+  "form": [
+    {
+      "label": "Remember / forget",
+      "pattern": "to V: nhớ hoặc quên việc cần làm; V-ing: nhớ hoặc quên trải nghiệm đã qua"
+    },
+    {
+      "label": "Stop",
+      "pattern": "V-ing: dừng hoạt động; to V: dừng hoạt động khác để làm việc mới"
+    },
+    {
+      "label": "Try",
+      "pattern": "to V: cố gắng; V-ing: thử một phương pháp"
+    },
+    {
+      "label": "Regret",
+      "pattern": "V-ing: tiếc việc đã làm; to inform/say/tell: tiếc khi thông báo"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Nhớ việc cần làm",
+      "en": "Remember to send the invoice before noon.",
+      "ex_vi": "Nhớ gửi hóa đơn trước trưa."
+    },
+    {
+      "vi": "Ký ức đã qua",
+      "en": "I remember sending the invoice yesterday.",
+      "ex_vi": "Tôi nhớ mình đã gửi hóa đơn hôm qua."
+    },
+    {
+      "vi": "Thử một phương pháp",
+      "en": "Try restarting the printer.",
+      "ex_vi": "Hãy thử khởi động lại máy in."
+    }
+  ],
+  "notes_vi": [
+    "Go on + V-ing là tiếp tục việc cũ; go on + to V là chuyển sang việc mới. Mean + V-ing là kéo theo; mean + to V là có ý định."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I stopped to smoke last year. (ý: bỏ thuốc)",
+      "right": "I stopped smoking last year.",
+      "why_vi": "Stop V-ing là dừng hoạt động."
+    },
+    {
+      "wrong": "Remember sending the report tomorrow. (ý: nhớ để mai gửi)",
+      "right": "Remember to send the report tomorrow.",
+      "why_vi": "Remember to V là nhớ việc cần làm."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Do not forget _____ the attachment before you send the email.",
+      "options": [
+        "added",
+        "add",
+        "to add",
+        "adding"
+      ],
+      "answer": 2,
+      "explain_vi": "Forget to V = quên việc phải làm."
+    },
+    {
+      "type": "mcq",
+      "q": "I clearly remember _____ her at the conference last year.",
+      "options": [
+        "met",
+        "meeting",
+        "to meeting",
+        "to meet"
+      ],
+      "answer": 1,
+      "explain_vi": "Remember V-ing = nhớ trải nghiệm."
+    },
+    {
+      "type": "mcq",
+      "q": "The driver stopped _____ a phone call before continuing the journey.",
+      "options": [
+        "make",
+        "making",
+        "to make",
+        "made"
+      ],
+      "answer": 2,
+      "explain_vi": "Stop to V = dừng việc cũ để làm việc mới."
+    },
+    {
+      "type": "mcq",
+      "q": "He stopped _____ sugary drinks last month; he no longer buys them.",
+      "options": [
+        "to buy",
+        "buy",
+        "to buying",
+        "buying"
+      ],
+      "answer": 3,
+      "explain_vi": "Stop V-ing = ngừng thói quen."
+    },
+    {
+      "type": "mcq",
+      "q": "The screen is frozen. Try _____ the device to see if that helps.",
+      "options": [
+        "restarted",
+        "restarting",
+        "restart",
+        "to restarting"
+      ],
+      "answer": 1,
+      "explain_vi": "Try V-ing = thử cách xử lý."
+    },
+    {
+      "type": "mcq",
+      "q": "We regret _____ you that the event has been cancelled.",
+      "options": [
+        "to inform",
+        "informed",
+        "to informing",
+        "inform"
+      ],
+      "answer": 0,
+      "explain_vi": "Regret to inform dùng khi báo tin không vui."
+    },
+    {
+      "type": "mcq",
+      "q": "She regrets _____ the confidential file to the wrong address.",
+      "options": [
+        "sending",
+        "send",
+        "to sending",
+        "to send"
+      ],
+      "answer": 0,
+      "explain_vi": "Regret V-ing = tiếc việc đã làm."
+    },
+    {
+      "type": "mcq",
+      "q": "After explaining the costs, he went on _____ the delivery schedule.",
+      "options": [
+        "discuss",
+        "discussed",
+        "discussing it",
+        "to discuss"
+      ],
+      "answer": 3,
+      "explain_vi": "Go on to V = chuyển sang một việc/chủ đề khác sau khi đã xong việc trước."
+    },
+    {
+      "type": "type",
+      "q": "Use the correct form of send: Remember _____ (send) the letter tomorrow.",
+      "answer": [
+        "to send"
+      ],
+      "explain_vi": "Việc chưa làm."
+    },
+    {
+      "type": "type",
+      "q": "Use the correct form of sign: I remember _____ (sign) the form yesterday.",
+      "answer": [
+        "signing",
+        "having signed"
+      ],
+      "explain_vi": "Ký ức đã qua."
+    },
+    {
+      "type": "type",
+      "q": "Use stop: She stopped _____ (work) at six and went home.",
+      "answer": [
+        "working"
+      ],
+      "explain_vi": "Dừng làm việc."
+    },
+    {
+      "type": "type",
+      "q": "Use stop: We were walking and stopped _____ (buy) some water.",
+      "answer": [
+        "to buy"
+      ],
+      "explain_vi": "Dừng đi bộ để mua nước."
+    },
+    {
+      "type": "type",
+      "q": "Use try: If the key is stuck, try _____ (turn) it gently as a possible solution.",
+      "answer": [
+        "turning"
+      ],
+      "explain_vi": "Thử phương pháp."
+    },
+    {
+      "type": "type",
+      "q": "Use regret: I regret _____ (ignore) your advice yesterday.",
+      "answer": [
+        "ignoring",
+        "having ignored"
+      ],
+      "explain_vi": "Tiếc việc quá khứ."
+    },
+    {
+      "type": "type",
+      "q": "Use mean: I meant _____ (call) you, but I forgot.",
+      "answer": [
+        "to call"
+      ],
+      "explain_vi": "Mean to V = có ý định."
+    },
+    {
+      "type": "error",
+      "q": "Remember send the document before noon.",
+      "options": [
+        "the document",
+        "before noon",
+        "Remember",
+        "send"
+      ],
+      "answer": 3,
+      "fix": "to send",
+      "explain_vi": "Remember to V."
+    },
+    {
+      "type": "error",
+      "q": "I remember to meeting her yesterday.",
+      "options": [
+        "to meeting",
+        "her yesterday",
+        "I",
+        "remember"
+      ],
+      "answer": 0,
+      "fix": "meeting",
+      "explain_vi": "Remember V-ing."
+    },
+    {
+      "type": "error",
+      "q": "He stopped to working at midnight.",
+      "options": [
+        "He",
+        "stopped",
+        "to working",
+        "at midnight"
+      ],
+      "answer": 2,
+      "fix": "working",
+      "explain_vi": "Stop V-ing."
+    },
+    {
+      "type": "error",
+      "q": "We regret inform you of the delay.",
+      "options": [
+        "We",
+        "inform",
+        "you of the delay",
+        "regret"
+      ],
+      "answer": 1,
+      "fix": "to inform",
+      "explain_vi": "Regret to inform."
+    },
+    {
+      "type": "error",
+      "q": "She meant to helping you earlier.",
+      "options": [
+        "you earlier",
+        "to helping",
+        "She",
+        "meant"
+      ],
+      "answer": 1,
+      "fix": "to help",
+      "explain_vi": "Mean to V."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Remember to check the delivery address",
+      "vi": "Nhớ kiểm tra địa chỉ giao hàng.",
+      "explain_vi": "Remember to V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I remember meeting him at the station",
+      "vi": "Tôi nhớ đã gặp anh ấy ở ga.",
+      "explain_vi": "Remember V-ing.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We stopped to buy some water",
+      "vi": "Chúng tôi dừng lại để mua nước.",
+      "explain_vi": "Stop to V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Try restarting the system once more",
+      "vi": "Hãy thử khởi động lại hệ thống một lần nữa.",
+      "explain_vi": "Try V-ing.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "Please do not forget to lock the door.",
+      "hint": "Dùng remember.",
+      "answer": [
+        "Please remember to lock the door."
+      ],
+      "explain_vi": "Remember to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I am sorry that I shared the wrong file.",
+      "hint": "Dùng regret + V-ing.",
+      "answer": [
+        "I regret sharing the wrong file.",
+        "I regret having shared the wrong file."
+      ],
+      "explain_vi": "Regret V-ing chỉ việc đã xảy ra.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "He no longer drinks coffee.",
+      "hint": "Dùng stopped.",
+      "answer": [
+        "He stopped drinking coffee.",
+        "He has stopped drinking coffee."
+      ],
+      "explain_vi": "Stop V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi nhớ đã gặp cô ấy tuần trước.",
+      "answer": [
+        "I remember meeting her last week.",
+        "I remember having met her last week."
+      ],
+      "explain_vi": "Remember V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi dừng lại để đọc thông báo.",
+      "answer": [
+        "We stopped to read the notice."
+      ],
+      "explain_vi": "Stop to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi định gọi cho bạn nhưng đã quên.",
+      "answer": [
+        "I meant to call you, but I forgot."
+      ],
+      "explain_vi": "Mean to V.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

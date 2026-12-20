@@ -1,0 +1,369 @@
+{
+  "id": "a1-pc",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Dùng cho hành động đang diễn ra ngay lúc nói hoặc hoạt động tạm thời quanh hiện tại. Cấu trúc luôn cần be + V-ing.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "S + am/is/are + V-ing"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "S + am/is/are + not + V-ing"
+    },
+    {
+      "label": "Câu hỏi",
+      "pattern": "Am/Is/Are + S + V-ing?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Đang diễn ra",
+      "en": "She is cooking now.",
+      "ex_vi": "Cô ấy đang nấu ăn."
+    },
+    {
+      "vi": "Tạm thời",
+      "en": "I'm staying with my aunt this week.",
+      "ex_vi": "Tuần này tôi đang ở nhà dì."
+    }
+  ],
+  "notes_vi": [
+    "Make → making; run → running; lie → lying.",
+    "Động từ trạng thái như know, want thường dùng hiện tại đơn, không dùng tiếp diễn."
+  ],
+  "mistakes": [
+    {
+      "wrong": "They playing.",
+      "right": "They are playing.",
+      "why_vi": "Thiếu be."
+    },
+    {
+      "wrong": "She is runing.",
+      "right": "She is running.",
+      "why_vi": "Run gấp đôi n."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Look! The cat _____ on the roof.",
+      "options": [
+        "sleep",
+        "sleeps",
+        "is sleep",
+        "is sleeping"
+      ],
+      "answer": 3,
+      "explain_vi": "Look! đang diễn ra."
+    },
+    {
+      "type": "mcq",
+      "q": "I _____ my homework right now.",
+      "options": [
+        "am doing",
+        "are doing",
+        "am do",
+        "do"
+      ],
+      "answer": 0,
+      "explain_vi": "I + am doing."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ they watching a film?",
+      "options": [
+        "Are",
+        "Am",
+        "Do",
+        "Is"
+      ],
+      "answer": 0,
+      "explain_vi": "They + are."
+    },
+    {
+      "type": "mcq",
+      "q": "He _____ not working today.",
+      "options": [
+        "am",
+        "is",
+        "do",
+        "are"
+      ],
+      "answer": 1,
+      "explain_vi": "He + is."
+    },
+    {
+      "type": "mcq",
+      "q": "Listen! Someone _____ at the door.",
+      "options": [
+        "knock",
+        "is knocking",
+        "are knocking",
+        "is knock"
+      ],
+      "answer": 1,
+      "explain_vi": "Someone số ít."
+    },
+    {
+      "type": "mcq",
+      "q": "We _____ dinner at the moment.",
+      "options": [
+        "are eat",
+        "is eating",
+        "eat",
+        "are eating"
+      ],
+      "answer": 3,
+      "explain_vi": "We + are eating."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ you waiting for me now?",
+      "options": [
+        "Is",
+        "Do",
+        "Are",
+        "Am"
+      ],
+      "answer": 2,
+      "explain_vi": "You + are."
+    },
+    {
+      "type": "mcq",
+      "q": "The children _____ in the garden right now.",
+      "options": [
+        "are play",
+        "is playing",
+        "are playing",
+        "play"
+      ],
+      "answer": 2,
+      "explain_vi": "Children số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "She _____ (read; present continuous) a novel now.",
+      "answer": [
+        "is reading"
+      ],
+      "explain_vi": "Is + reading."
+    },
+    {
+      "type": "type",
+      "q": "I _____ (write; present continuous) an email now.",
+      "answer": [
+        "am writing"
+      ],
+      "explain_vi": "Write bỏ e."
+    },
+    {
+      "type": "type",
+      "q": "They _____ (run; present continuous) in the park.",
+      "answer": [
+        "are running"
+      ],
+      "explain_vi": "Run gấp đôi n."
+    },
+    {
+      "type": "type",
+      "q": "The baby _____ (sleep; present continuous) now.",
+      "answer": [
+        "is sleeping"
+      ],
+      "explain_vi": "Baby số ít."
+    },
+    {
+      "type": "type",
+      "q": "We _____ (make; present continuous) lunch.",
+      "answer": [
+        "are making"
+      ],
+      "explain_vi": "Make bỏ e."
+    },
+    {
+      "type": "type",
+      "q": "He is _____ (sit) by the window.",
+      "answer": [
+        "sitting"
+      ],
+      "explain_vi": "Sit gấp đôi t."
+    },
+    {
+      "type": "type",
+      "q": "_____ (be) she studying now?",
+      "answer": [
+        "Is"
+      ],
+      "explain_vi": "She + is."
+    },
+    {
+      "type": "error",
+      "q": "I reading a book now.",
+      "options": [
+        "now",
+        "I",
+        "a book",
+        "reading"
+      ],
+      "answer": 3,
+      "fix": "am reading",
+      "explain_vi": "Thiếu am."
+    },
+    {
+      "type": "error",
+      "q": "They is playing outside now.",
+      "options": [
+        "They",
+        "is",
+        "playing",
+        "outside"
+      ],
+      "answer": 1,
+      "fix": "are",
+      "explain_vi": "They + are."
+    },
+    {
+      "type": "error",
+      "q": "She is makeing tea now.",
+      "options": [
+        "tea",
+        "makeing",
+        "is",
+        "She"
+      ],
+      "answer": 1,
+      "fix": "making",
+      "explain_vi": "Make bỏ e."
+    },
+    {
+      "type": "error",
+      "q": "Are he watching the game?",
+      "options": [
+        "Are",
+        "he",
+        "the game",
+        "watching"
+      ],
+      "answer": 0,
+      "fix": "Is",
+      "explain_vi": "He + is."
+    },
+    {
+      "type": "error",
+      "q": "We are runing to class now.",
+      "options": [
+        "to class",
+        "are",
+        "runing",
+        "We"
+      ],
+      "answer": 2,
+      "fix": "running",
+      "explain_vi": "Run gấp đôi n."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I am listening to music",
+      "vi": "Tôi đang nghe nhạc.",
+      "explain_vi": "Am + listening.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Is she cooking dinner now",
+      "vi": "Cô ấy đang nấu tối phải không?",
+      "explain_vi": "Is đầu câu hỏi.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They are not playing football",
+      "vi": "Họ không đang đá bóng.",
+      "explain_vi": "Not sau are.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The sun is shining brightly",
+      "vi": "Mặt trời đang chiếu sáng.",
+      "explain_vi": "Sun + is shining.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "He isn't working now.",
+      "hint": "Viết dạng đầy đủ.",
+      "answer": [
+        "He is not working now."
+      ],
+      "explain_vi": "Isn't = is not.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "They are studying English at the moment.",
+      "hint": "Dùng now thay cho at the moment.",
+      "answer": [
+        "They are studying English now.",
+        "They're studying English now."
+      ],
+      "explain_vi": "Now và at the moment đều chỉ lúc này.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I am waiting for a friend.",
+      "hint": "Viết dạng rút gọn.",
+      "answer": [
+        "I'm waiting for a friend."
+      ],
+      "explain_vi": "I am → I'm.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi đang ăn sáng.",
+      "answer": [
+        "I am having breakfast.",
+        "I'm having breakfast.",
+        "I am eating breakfast.",
+        "I'm eating breakfast."
+      ],
+      "explain_vi": "Am + V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Họ đang học tiếng Anh.",
+      "answer": [
+        "They are learning English.",
+        "They're learning English.",
+        "They are studying English.",
+        "They're studying English."
+      ],
+      "explain_vi": "Are + V-ing.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy đang đọc sách à?",
+      "answer": [
+        "Is she reading a book?"
+      ],
+      "explain_vi": "Is + she + V-ing.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

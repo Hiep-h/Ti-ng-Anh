@@ -1,0 +1,1454 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p5-b1-lo9-01",
+      "version": 1,
+      "part": 5,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Hoàn thành câu: thông báo và công sở",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b1-lo9-01-01",
+          "q": "The waiting area is closed, so passengers _____ use the seats near Gate 4.",
+          "options": [
+            "have",
+            "were",
+            "should",
+            "are"
+          ],
+          "answer": 2,
+          "explain_vi": "Should + động từ nguyên mẫu nêu lời khuyên hoặc hướng dẫn.",
+          "tag": "modal"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-02",
+          "q": "The new opening hours will take effect _____ 1 August.",
+          "options": [
+            "during",
+            "at",
+            "by means of",
+            "on"
+          ],
+          "answer": 3,
+          "explain_vi": "On dùng trước một ngày cụ thể.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-03",
+          "q": "Please keep a printed copy of the form for _____ records.",
+          "options": [
+            "yourself",
+            "you",
+            "your",
+            "yours"
+          ],
+          "answer": 2,
+          "explain_vi": "Your là tính từ sở hữu đứng trước danh từ records.",
+          "tag": "pronoun"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-04",
+          "q": "Neither of the two lifts _____ working at the moment.",
+          "options": [
+            "have",
+            "were",
+            "be",
+            "is"
+          ],
+          "answer": 3,
+          "explain_vi": "Neither of + danh từ số nhiều thường đi với động từ số ít trong văn phong trang trọng; thời điểm hiện tại chọn is.",
+          "tag": "agreement"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-05",
+          "q": "The courier has already _____ the documents to the office.",
+          "options": [
+            "deliver",
+            "delivered",
+            "delivery",
+            "delivering"
+          ],
+          "answer": 1,
+          "explain_vi": "Has already + quá khứ phân từ tạo hiện tại hoàn thành.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-06",
+          "q": "A staff member will _____ you to the meeting room.",
+          "options": [
+            "direct",
+            "direction",
+            "director",
+            "directly"
+          ],
+          "answer": 0,
+          "explain_vi": "Sau will cần động từ nguyên mẫu, direct someone to a place.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-07",
+          "q": "The shop offers free delivery on orders _____ £50.",
+          "options": [
+            "into",
+            "over",
+            "between",
+            "among"
+          ],
+          "answer": 1,
+          "explain_vi": "Over £50 nghĩa là trên 50 bảng.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-08",
+          "q": "The manager asked us _____ the kitchen before closing.",
+          "options": [
+            "to clean",
+            "cleaning",
+            "cleaned",
+            "to cleaning"
+          ],
+          "answer": 0,
+          "explain_vi": "Ask someone to do something là mẫu câu yêu cầu.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-09",
+          "q": "The room was not large _____ for the entire group.",
+          "options": [
+            "very",
+            "enough",
+            "so",
+            "too"
+          ],
+          "answer": 1,
+          "explain_vi": "Tính từ + enough + for diễn tả đủ mức.",
+          "tag": "modifier"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-10",
+          "q": "We will contact you as soon as your replacement item _____.",
+          "options": [
+            "arriving",
+            "arrive",
+            "will arrive",
+            "arrives"
+          ],
+          "answer": 3,
+          "explain_vi": "Mệnh đề thời gian với as soon as dùng hiện tại đơn để nói tương lai.",
+          "tag": "time_clause"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-11",
+          "q": "The restaurant is popular _____ its excellent service.",
+          "options": [
+            "for",
+            "of",
+            "from",
+            "to"
+          ],
+          "answer": 0,
+          "explain_vi": "Popular for something = nổi tiếng vì điều gì.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-12",
+          "q": "Customers can exchange items only _____ they present a receipt.",
+          "options": [
+            "whereas",
+            "although",
+            "if",
+            "unless"
+          ],
+          "answer": 2,
+          "explain_vi": "If biểu thị điều kiện cần đưa biên lai.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-13",
+          "q": "The training session was _____ by an experienced technician.",
+          "options": [
+            "leader",
+            "led",
+            "leading",
+            "lead"
+          ],
+          "answer": 1,
+          "explain_vi": "Was + past participle của lead tạo bị động.",
+          "tag": "passive"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-14",
+          "q": "Please return the visitor badges _____ you leave the building.",
+          "options": [
+            "despite",
+            "before",
+            "during which",
+            "during"
+          ],
+          "answer": 1,
+          "explain_vi": "Before + chủ ngữ và động từ chỉ thời điểm trước khi rời đi.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-15",
+          "q": "The office has two printers, but _____ is currently usable.",
+          "options": [
+            "only one",
+            "both of",
+            "each of",
+            "every"
+          ],
+          "answer": 0,
+          "explain_vi": "Only one thay cho một trong hai máy in và khớp động từ is.",
+          "tag": "pronoun"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-16",
+          "q": "The instructions were clear, so the installation went _____.",
+          "options": [
+            "smoothness",
+            "smooth",
+            "smoothing",
+            "smoothly"
+          ],
+          "answer": 3,
+          "explain_vi": "Smoothly là trạng từ bổ nghĩa cho went.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-17",
+          "q": "You can collect your luggage _____ the service desk.",
+          "options": [
+            "between",
+            "over",
+            "to",
+            "at"
+          ],
+          "answer": 3,
+          "explain_vi": "At the service desk chỉ địa điểm nhận hành lý.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-18",
+          "q": "The company _____ a larger meeting room last month.",
+          "options": [
+            "will rent",
+            "rents",
+            "rented",
+            "has renting"
+          ],
+          "answer": 2,
+          "explain_vi": "Last month chỉ thời điểm đã kết thúc, dùng quá khứ đơn.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-19",
+          "q": "A new timetable is _____ on the station's website.",
+          "options": [
+            "availability",
+            "avail",
+            "available",
+            "availably"
+          ],
+          "answer": 2,
+          "explain_vi": "Tính từ available đứng sau is.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-lo9-01-20",
+          "q": "Could you tell me _____ the reservation desk opens?",
+          "options": [
+            "when",
+            "whose",
+            "which",
+            "what"
+          ],
+          "answer": 0,
+          "explain_vi": "When hỏi thời gian trong câu hỏi gián tiếp.",
+          "tag": "embedded_question"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p5-b2-lo9-01",
+      "version": 1,
+      "part": 5,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Hoàn thành câu: hợp đồng và mua sắm",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b2-lo9-01-01",
+          "q": "The supplier will dispatch the parts _____ receipt of the deposit.",
+          "options": [
+            "among",
+            "upon",
+            "throughout",
+            "between"
+          ],
+          "answer": 1,
+          "explain_vi": "Upon receipt of = ngay khi nhận được.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-02",
+          "q": "The proposed schedule is contingent _____ the availability of the venue.",
+          "options": [
+            "on",
+            "with",
+            "through",
+            "in"
+          ],
+          "answer": 0,
+          "explain_vi": "Contingent on = phụ thuộc vào.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-03",
+          "q": "The project was completed ahead of schedule, _____ reduced overall labour costs.",
+          "options": [
+            "which",
+            "what",
+            "whom",
+            "whose"
+          ],
+          "answer": 0,
+          "explain_vi": "Which sau dấu phẩy có thể đại diện cho toàn bộ mệnh đề trước.",
+          "tag": "relative_clause"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-04",
+          "q": "Had the original shipment arrived on time, we _____ the extra fee.",
+          "options": [
+            "would not incur",
+            "will not incur",
+            "would not have incurred",
+            "did not incur"
+          ],
+          "answer": 2,
+          "explain_vi": "Đảo ngữ điều kiện loại 3 Had + S + V3, vế chính would have + V3.",
+          "tag": "conditional"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-05",
+          "q": "The accounting team is responsible for _____ the monthly statements.",
+          "options": [
+            "reconcile",
+            "reconciled",
+            "reconciling",
+            "to reconcile"
+          ],
+          "answer": 2,
+          "explain_vi": "Sau giới từ for dùng V-ing.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-06",
+          "q": "The contract stipulates that all payments _____ made within thirty days.",
+          "options": [
+            "being",
+            "be",
+            "to be",
+            "been"
+          ],
+          "answer": 1,
+          "explain_vi": "Sau stipulates that có thể dùng giả định thức be made.",
+          "tag": "subjunctive"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-07",
+          "q": "The old software will be phased _____ after the replacement system is tested.",
+          "options": [
+            "out",
+            "on",
+            "over",
+            "under"
+          ],
+          "answer": 0,
+          "explain_vi": "Phase out = loại bỏ dần.",
+          "tag": "phrasal_verb"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-08",
+          "q": "The report includes a detailed _____ of projected operating costs.",
+          "options": [
+            "breakdown",
+            "broken down",
+            "breaking",
+            "break down"
+          ],
+          "answer": 0,
+          "explain_vi": "A detailed breakdown là cụm danh từ chỉ bảng phân tích chi tiết.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-09",
+          "q": "The committee is expected to make its decision _____ the end of the week.",
+          "options": [
+            "by",
+            "since",
+            "during",
+            "among"
+          ],
+          "answer": 0,
+          "explain_vi": "By the end of = muộn nhất vào cuối thời hạn.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-10",
+          "q": "The contractor submitted the documents, _____ none contained the required signature.",
+          "options": [
+            "therefore",
+            "yet",
+            "because",
+            "so"
+          ],
+          "answer": 1,
+          "explain_vi": "Yet nối hai mệnh đề tương phản: đã nộp nhưng không có chữ ký.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-11",
+          "q": "Our quarterly figures are _____ higher than the estimates in the original forecast.",
+          "options": [
+            "considerable",
+            "consider",
+            "considerably",
+            "consideration"
+          ],
+          "answer": 2,
+          "explain_vi": "Trạng từ considerably bổ nghĩa cho so sánh hơn higher.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-12",
+          "q": "The policy applies to all employees, _____ of their length of service.",
+          "options": [
+            "apart",
+            "instead",
+            "because",
+            "regardless"
+          ],
+          "answer": 3,
+          "explain_vi": "Regardless of = bất kể.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-13",
+          "q": "By next Tuesday, the auditors _____ their review of the accounts.",
+          "options": [
+            "complete",
+            "have been completed",
+            "will have completed",
+            "had completed"
+          ],
+          "answer": 2,
+          "explain_vi": "By + mốc tương lai dùng tương lai hoàn thành khi nhấn mạnh hoàn tất.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-14",
+          "q": "The invoice must be amended _____ the agreed discount can be applied.",
+          "options": [
+            "as if",
+            "even though",
+            "unless",
+            "so that"
+          ],
+          "answer": 3,
+          "explain_vi": "So that diễn tả mục đích sửa hóa đơn.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-15",
+          "q": "The revised estimate takes _____ account the higher freight charges.",
+          "options": [
+            "on",
+            "up",
+            "into",
+            "by"
+          ],
+          "answer": 2,
+          "explain_vi": "Take into account = xem xét, tính đến.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-16",
+          "q": "The supplier's ability to meet the deadline remains _____.",
+          "options": [
+            "uncertainties",
+            "uncertainty",
+            "uncertainly",
+            "uncertain"
+          ],
+          "answer": 3,
+          "explain_vi": "Remain + tính từ diễn tả trạng thái tiếp tục.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-17",
+          "q": "The board approved the proposal _____ several members had expressed reservations.",
+          "options": [
+            "in addition to",
+            "although",
+            "in spite of",
+            "because of"
+          ],
+          "answer": 1,
+          "explain_vi": "Although nối mệnh đề nhượng bộ có chủ ngữ và động từ.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-18",
+          "q": "The terms of the agreement are _____ binding once both parties have signed.",
+          "options": [
+            "legality",
+            "legal",
+            "legalise",
+            "legally"
+          ],
+          "answer": 3,
+          "explain_vi": "Legally là trạng từ bổ nghĩa cho binding.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-19",
+          "q": "All applicants _____ qualifications meet the criteria will receive an invitation.",
+          "options": [
+            "whom",
+            "whose",
+            "which",
+            "what"
+          ],
+          "answer": 1,
+          "explain_vi": "Whose qualifications thể hiện sở hữu của applicants.",
+          "tag": "relative_clause"
+        },
+        {
+          "id": "toeic-p5-b2-lo9-01-20",
+          "q": "The team has decided to _____ the decision until further data becomes available.",
+          "options": [
+            "diversify",
+            "disclose",
+            "deduct",
+            "defer"
+          ],
+          "answer": 3,
+          "explain_vi": "Defer a decision = hoãn quyết định.",
+          "tag": "vocabulary"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b1-lo9-canteen",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Thông báo thay đổi nhà ăn",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "notice",
+          "title": "Staff cafeteria notice",
+          "text": "Starting Monday, the staff cafeteria will open at 7:30 a.m. instead of 8:00 a.m. The change is intended to [1] employees who begin work early. Breakfast will be available until 10:00 a.m. [2] The usual lunch menu will remain unchanged. Employees who want to order food for a group should [3] the cafeteria manager by noon the previous day. Thank you for your [4] during this trial period."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b1-lo9-canteen-01",
+          "q": "Choose the word for blank [1].",
+          "options": [
+            "assistance",
+            "assist",
+            "assistant",
+            "assisted"
+          ],
+          "answer": 1,
+          "explain_vi": "Intended to + V; assist employees = hỗ trợ nhân viên.",
+          "tag": "word_form",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "The change is intended to [1] employees who begin work early."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-canteen-02",
+          "q": "Choose the sentence for blank [2].",
+          "options": [
+            "The cafeteria has permanently closed.",
+            "The manager does not accept any meal orders.",
+            "All staff must book a hotel room.",
+            "After that, the kitchen will prepare for lunch."
+          ],
+          "answer": 3,
+          "explain_vi": "After that nối trực tiếp với mốc 10 giờ, chuyển sang chuẩn bị bữa trưa.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Breakfast will be available until 10:00 a.m."
+            },
+            {
+              "source_id": "notice",
+              "quote": "The usual lunch menu will remain unchanged."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-canteen-03",
+          "q": "Choose the word for blank [3].",
+          "options": [
+            "contact",
+            "arrive",
+            "attend",
+            "deliver"
+          ],
+          "answer": 0,
+          "explain_vi": "Contact the manager = liên hệ quản lý để đặt món.",
+          "tag": "vocabulary",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Employees who want to order food for a group should [3] the cafeteria manager by noon the previous day."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-canteen-04",
+          "q": "Choose the word for blank [4].",
+          "options": [
+            "cooperative",
+            "cooperatively",
+            "cooperation",
+            "cooperate"
+          ],
+          "answer": 2,
+          "explain_vi": "Your + danh từ; thank you for your cooperation.",
+          "tag": "word_form",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Thank you for your [4] during this trial period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b1-lo9-museum",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Email xác nhận tham quan",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "email",
+          "title": "Visit confirmation",
+          "text": "Dear Ms Evans, Thank you for reserving a group visit to the Northbank Museum on 18 September. Your group should arrive [1] least fifteen minutes before the tour begins at 10:00. Please meet your guide at the main entrance. [2] Bags larger than a small backpack must be left in lockers. If anyone in your group requires assistance, please let us know [3] advance so that we can make suitable arrangements. We look forward to [4] your group."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b1-lo9-museum-01",
+          "q": "Choose the word for blank [1].",
+          "options": [
+            "by",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer": 2,
+          "explain_vi": "At least = ít nhất.",
+          "tag": "preposition",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "Your group should arrive [1] least fifteen minutes before the tour begins at 10:00."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-museum-02",
+          "q": "Choose the sentence for blank [2].",
+          "options": [
+            "The tour ended yesterday.",
+            "The guide will check your booking reference there.",
+            "The museum is not expecting any visitors.",
+            "You should leave the city immediately."
+          ],
+          "answer": 1,
+          "explain_vi": "There thay cho main entrance, phù hợp quy trình gặp hướng dẫn viên.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "Please meet your guide at the main entrance."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-museum-03",
+          "q": "Choose the word for blank [3].",
+          "options": [
+            "in",
+            "with",
+            "at",
+            "over"
+          ],
+          "answer": 0,
+          "explain_vi": "In advance = trước.",
+          "tag": "collocation",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "please let us know [3] advance so that we can make suitable arrangements."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-lo9-museum-04",
+          "q": "Choose the word for blank [4].",
+          "options": [
+            "welcome",
+            "welcomes",
+            "welcomed",
+            "welcoming"
+          ],
+          "answer": 3,
+          "explain_vi": "Look forward to + V-ing.",
+          "tag": "verb_pattern",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "We look forward to [4] your group."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b2-lo9-invoice",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Email điều chỉnh hóa đơn",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "email",
+          "title": "Invoice review",
+          "text": "Dear Ms Carter, Our accounting team has reviewed invoice 3148 and identified a discrepancy in the delivery charge. According to the quotation accepted on 3 April, that charge should have been waived. [1] Please issue a revised invoice [2] the agreed terms. Payment will be processed within five working days of receiving the corrected document, [3] all other details remain unchanged. We appreciate your prompt [4] to this matter."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b2-lo9-invoice-01",
+          "q": "Choose the sentence for blank [1].",
+          "options": [
+            "The warehouse will be closed for renovation next year.",
+            "The invoice, however, lists a £45 delivery charge.",
+            "The original quotation has no relevance to this request.",
+            "We have already paid every invoice in full."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu bổ sung chi tiết khoản phí vẫn xuất hiện dù đã thỏa thuận miễn phí.",
+          "tag": "sentence_insertion",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "identified a discrepancy in the delivery charge."
+            },
+            {
+              "source_id": "email",
+              "quote": "that charge should have been waived."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-invoice-02",
+          "q": "Choose the expression for blank [2].",
+          "options": [
+            "regardless of",
+            "apart from",
+            "in spite of",
+            "in accordance with"
+          ],
+          "answer": 3,
+          "explain_vi": "In accordance with the agreed terms = đúng theo điều khoản đã thống nhất.",
+          "tag": "collocation",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "Please issue a revised invoice [2] the agreed terms."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-invoice-03",
+          "q": "Choose the word for blank [3].",
+          "options": [
+            "even though",
+            "whereas",
+            "provided that",
+            "as if"
+          ],
+          "answer": 2,
+          "explain_vi": "Provided that nêu điều kiện để xử lý thanh toán.",
+          "tag": "conjunction",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "Payment will be processed within five working days of receiving the corrected document, [3] all other details remain unchanged."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-invoice-04",
+          "q": "Choose the word for blank [4].",
+          "options": [
+            "attention",
+            "attentive",
+            "attend",
+            "attentively"
+          ],
+          "answer": 0,
+          "explain_vi": "Your prompt attention to this matter là cụm danh từ trang trọng.",
+          "tag": "word_form",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "We appreciate your prompt [4] to this matter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b2-lo9-pilot",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Thông báo thử nghiệm phần mềm",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "memo",
+          "title": "Internal memo",
+          "text": "The procurement department will introduce a new order-tracking system next month. Initially, the system will be used by only two teams. [1] Their feedback will help the technical team identify any adjustments that are [2] before the wider rollout. Employees will still have access to the previous system throughout the trial, so no records will be [3]. A revised training schedule will be distributed [4] the initial evaluation has been completed."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b2-lo9-pilot-01",
+          "q": "Choose the sentence for blank [1].",
+          "options": [
+            "These teams will test the main features over a four-week period.",
+            "A new cafeteria menu was approved last week.",
+            "The software has already been withdrawn permanently.",
+            "The procurement team has decided not to collect feedback."
+          ],
+          "answer": 0,
+          "explain_vi": "These teams nối với two teams và giải thích công việc thử nghiệm.",
+          "tag": "sentence_insertion",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "memo",
+              "quote": "Initially, the system will be used by only two teams."
+            },
+            {
+              "source_id": "memo",
+              "quote": "Their feedback will help the technical team"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-pilot-02",
+          "q": "Choose the word for blank [2].",
+          "options": [
+            "necessarily",
+            "necessitate",
+            "necessary",
+            "necessity"
+          ],
+          "answer": 2,
+          "explain_vi": "Are + tính từ necessary.",
+          "tag": "word_form",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "memo",
+              "quote": "any adjustments that are [2] before the wider rollout."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-pilot-03",
+          "q": "Choose the word for blank [3].",
+          "options": [
+            "losing",
+            "lost",
+            "lose",
+            "loss"
+          ],
+          "answer": 1,
+          "explain_vi": "Will be + past participle bị động: records will be lost.",
+          "tag": "passive",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "memo",
+              "quote": "no records will be [3]."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-lo9-pilot-04",
+          "q": "Choose the word for blank [4].",
+          "options": [
+            "during",
+            "despite the",
+            "despite",
+            "once"
+          ],
+          "answer": 3,
+          "explain_vi": "Once + mệnh đề diễn tả khi đánh giá xong.",
+          "tag": "conjunction",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "memo",
+              "quote": "A revised training schedule will be distributed [4] the initial evaluation has been completed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b1-lo9-furniture",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Thông báo cửa hàng và email đổi hàng",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "notice",
+          "title": "Oak Avenue Furniture – returns",
+          "text": "Unassembled furniture in its original packaging can be returned within 30 days of purchase. Opened packages can be exchanged for another colour within 14 days if all parts are present. Custom-made furniture cannot be returned unless it is defective. Bring your receipt to the service desk. Online purchases may be taken to any branch. Delivery charges are not refunded unless the wrong item was delivered."
+        },
+        {
+          "id": "email",
+          "title": "Email from a customer – 12 June",
+          "text": "Hello, I ordered a green desk chair online on 6 June. It arrived two days later. When I opened the package, I realised that a blue chair had been sent instead. All the parts are still in the box. I would prefer a green chair, but if none are available, I would like my money back. I can visit your Westfield branch this Saturday and bring the receipt. — Hannah Mills"
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b1-lo9-furniture-01",
+          "q": "According to the notice, what is required for an exchange of opened furniture?",
+          "options": [
+            "The purchase must have been made in store.",
+            "A manager must approve the exchange by email.",
+            "The furniture must be custom-made.",
+            "All parts must be present."
+          ],
+          "answer": 3,
+          "explain_vi": "Bài thông báo nói hàng đã mở chỉ đổi màu khi còn đủ các bộ phận, trong 14 ngày.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Opened packages can be exchanged for another colour within 14 days if all parts are present."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-furniture-02",
+          "q": "Why did Ms Mills write to the store?",
+          "options": [
+            "Her chair arrived after 30 days.",
+            "She ordered a custom-made desk.",
+            "She received a chair in the wrong colour.",
+            "She lost the receipt."
+          ],
+          "answer": 2,
+          "explain_vi": "Hannah đặt ghế xanh lá nhưng nhận ghế xanh dương.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "I realised that a blue chair had been sent instead."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-furniture-03",
+          "q": "Where can Ms Mills take the chair?",
+          "options": [
+            "To a repair centre.",
+            "Only to the warehouse.",
+            "Only to the branch that shipped it.",
+            "To the Westfield branch."
+          ],
+          "answer": 3,
+          "explain_vi": "Web cho phép mang hàng mua online đến mọi chi nhánh; Hannah định đến Westfield.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Online purchases may be taken to any branch."
+            },
+            {
+              "source_id": "email",
+              "quote": "I can visit your Westfield branch this Saturday and bring the receipt."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-furniture-04",
+          "q": "What is true about the delivery charge if a refund is authorised for this order?",
+          "options": [
+            "It always has to be deducted from every refund.",
+            "The wrong-item exception applies.",
+            "The customer never paid it because she bought in store.",
+            "It can only be refunded after 30 days."
+          ],
+          "answer": 1,
+          "explain_vi": "Chính sách ngoại lệ hoàn phí giao hàng khi giao sai sản phẩm; trường hợp này giao sai màu.",
+          "tag": "inference",
+          "evidence": [
+            {
+              "source_id": "notice",
+              "quote": "Delivery charges are not refunded unless the wrong item was delivered."
+            },
+            {
+              "source_id": "email",
+              "quote": "a blue chair had been sent instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b1-lo9-transport",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Lịch xe buýt và tin nhắn khách",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "schedule",
+          "title": "Hillview Shuttle – Saturday timetable",
+          "text": "Station departures: 08:10, 09:40, 11:10, 12:40, 14:10. Museum departures towards the station: 08:55, 10:25, 11:55, 13:25, 14:55. Each journey takes 25 minutes. Tickets cost £3 each way. Children under five travel free. On Saturdays, the shuttle stops at the market when passengers request it. Please tell the driver when boarding."
+        },
+        {
+          "id": "message",
+          "title": "Message from Leo to Priya",
+          "text": "Hi Priya, my train reaches Hillview Station at 09:15. The exhibition opens at 10:30, so we have time to catch the shuttle. After the exhibition I must be back at the station by 13:00 for my return train. Can we take a taxi back if necessary? I also want to get a postcard at the market if we have enough time."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b1-lo9-transport-01",
+          "q": "How much does an adult pay for a return shuttle journey?",
+          "options": [
+            "£5",
+            "£9",
+            "£3",
+            "£6"
+          ],
+          "answer": 3,
+          "explain_vi": "Mỗi chiều 3 bảng nên cả hai chiều là 6 bảng.",
+          "tag": "calculation",
+          "evidence": [
+            {
+              "source_id": "schedule",
+              "quote": "Tickets cost £3 each way."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-transport-02",
+          "q": "Which station departure should Leo take to arrive before the exhibition opens?",
+          "options": [
+            "12:40",
+            "11:10",
+            "09:40",
+            "08:10"
+          ],
+          "answer": 2,
+          "explain_vi": "Tàu đến 09:15, chuyến 09:40 đến 10:05, trước 10:30.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "schedule",
+              "quote": "Station departures: 08:10, 09:40, 11:10, 12:40, 14:10."
+            },
+            {
+              "source_id": "schedule",
+              "quote": "Each journey takes 25 minutes."
+            },
+            {
+              "source_id": "message",
+              "quote": "my train reaches Hillview Station at 09:15."
+            },
+            {
+              "source_id": "message",
+              "quote": "The exhibition opens at 10:30"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-transport-03",
+          "q": "What is the latest listed museum departure that gets Leo back to the station before 13:00?",
+          "options": [
+            "14:55",
+            "13:25",
+            "10:25",
+            "11:55"
+          ],
+          "answer": 3,
+          "explain_vi": "11:55 + 25 phút = 12:20. Chuyến 13:25 quá muộn, 10:25 sớm hơn.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "schedule",
+              "quote": "Museum departures towards the station: 08:55, 10:25, 11:55, 13:25, 14:55."
+            },
+            {
+              "source_id": "schedule",
+              "quote": "Each journey takes 25 minutes."
+            },
+            {
+              "source_id": "message",
+              "quote": "I must be back at the station by 13:00"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-lo9-transport-04",
+          "q": "What must Leo do if he wants the shuttle to stop at the market?",
+          "options": [
+            "Buy a separate market ticket.",
+            "Ask the driver when boarding.",
+            "Call the museum before taking the train.",
+            "Wait at the station until 14:10."
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo yêu cầu báo tài xế lúc lên xe nếu muốn dừng ở chợ.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "schedule",
+              "quote": "On Saturdays, the shuttle stops at the market when passengers request it. Please tell the driver when boarding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-lo9-training",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Thông báo đào tạo, email đăng ký và phản hồi",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "announcement",
+          "title": "Professional development workshops",
+          "text": "The company will run two workshops in July. Spreadsheet Automation will take place on 9 July from 9 a.m. to noon and requires basic spreadsheet skills. Presentation Design will take place on 16 July from 1 to 4 p.m. and is open to all staff. Each workshop has 12 places. Staff may register for one workshop only until 25 June. After that date, any unfilled places will be offered to employees who wish to attend both. Managers must approve attendance before employees register."
+        },
+        {
+          "id": "email1",
+          "title": "Email from Aaron – 24 June",
+          "text": "Dear Training Team, My manager has approved my attendance at Spreadsheet Automation. I regularly use spreadsheets to produce monthly sales figures and would like to improve that process. I have registered through the staff portal today. I would also be interested in Presentation Design if any places remain available after the priority booking period."
+        },
+        {
+          "id": "email2",
+          "title": "Reply from the Training Team – 26 June",
+          "text": "Dear Aaron, Your place on the first workshop is confirmed. Presentation Design still has three vacancies. Please obtain separate approval from your manager for the second workshop and submit another registration by 28 June. We will close the booking portal once those places have been filled."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-lo9-training-01",
+          "q": "What is a requirement for Spreadsheet Automation?",
+          "options": [
+            "Attendance at both workshops.",
+            "A prior Presentation Design certificate.",
+            "Employment in the procurement department.",
+            "Basic spreadsheet skills."
+          ],
+          "answer": 3,
+          "explain_vi": "Thông báo nêu yêu cầu kỹ năng bảng tính cơ bản.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "announcement",
+              "quote": "requires basic spreadsheet skills."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-training-02",
+          "q": "Why did Aaron wait to register for Presentation Design?",
+          "options": [
+            "His manager had refused all training.",
+            "The workshop had been postponed until August.",
+            "The portal was closed throughout June.",
+            "Employees could book only one workshop until 25 June."
+          ],
+          "answer": 3,
+          "explain_vi": "Trước hạn 25/6 chỉ đăng ký một khóa, sau đó mới có thể đăng ký chỗ trống khóa thứ hai.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "announcement",
+              "quote": "Staff may register for one workshop only until 25 June."
+            },
+            {
+              "source_id": "email1",
+              "quote": "I would also be interested in Presentation Design if any places remain available after the priority booking period."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-training-03",
+          "q": "What does Aaron need to do before booking the second workshop?",
+          "options": [
+            "Cancel his confirmed first workshop.",
+            "Obtain additional approval from his manager.",
+            "Wait until 29 June.",
+            "Send the training team his sales figures."
+          ],
+          "answer": 1,
+          "explain_vi": "Email phản hồi yêu cầu phê duyệt riêng trước khi đăng ký khóa thứ hai.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "email2",
+              "quote": "Please obtain separate approval from your manager for the second workshop"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-training-04",
+          "q": "What can be inferred about Presentation Design on 26 June?",
+          "options": [
+            "Only three places were still open.",
+            "It had been cancelled due to lack of interest.",
+            "All employees were guaranteed a place.",
+            "It was limited to spreadsheet users."
+          ],
+          "answer": 0,
+          "explain_vi": "Phản hồi ghi còn ba chỗ trống tại thời điểm viết.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "email2",
+              "quote": "Presentation Design still has three vacancies."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-training-05",
+          "q": "When does the booking portal close if all three remaining places are taken before 28 June?",
+          "options": [
+            "At the start of Spreadsheet Automation.",
+            "On 16 July at 4 p.m.",
+            "As soon as the places have been filled.",
+            "Only after 28 June, regardless of bookings."
+          ],
+          "answer": 2,
+          "explain_vi": "Câu cuối cho biết cổng sẽ đóng ngay khi các chỗ được lấp đầy.",
+          "tag": "inference",
+          "evidence": [
+            {
+              "source_id": "email2",
+              "quote": "We will close the booking portal once those places have been filled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-lo9-supplier",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Báo giá, yêu cầu điều chỉnh và phản hồi nhà cung cấp",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "quote",
+          "title": "Quotation Q-558 – Vale Office Systems",
+          "text": "Twenty document scanners at £185 each. Standard delivery is £60 per order. Orders of at least 25 scanners qualify for free standard delivery. Installation is available at £120 per site. Prices are valid until 31 October. Delivery normally takes ten working days from receipt of payment."
+        },
+        {
+          "id": "email1",
+          "title": "Email from purchasing – 12 October",
+          "text": "We have received quotation Q-558. Our new branch now requires five additional scanners, bringing the total to twenty-five. Please revise the quotation to include installation at both our central office and the new branch. We need all units by 10 November. Could you confirm whether the delivery deadline is feasible if we pay by 20 October?"
+        },
+        {
+          "id": "email2",
+          "title": "Supplier response – 13 October",
+          "text": "Thank you for the updated requirements. We can supply all twenty-five units at the quoted unit price and waive standard delivery. Installation at both sites will be invoiced separately after the technicians have completed their work. If payment for the scanners clears by 20 October, we expect delivery before your requested date. We will send an updated quotation by tomorrow morning."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-lo9-supplier-01",
+          "q": "What is the initial quoted price per scanner?",
+          "options": [
+            "£185",
+            "£60",
+            "£25",
+            "£120"
+          ],
+          "answer": 0,
+          "explain_vi": "Báo giá ghi £185 mỗi máy.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "quote",
+              "quote": "Twenty document scanners at £185 each."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-supplier-02",
+          "q": "Why is the purchasing team requesting a revised quotation?",
+          "options": [
+            "The quoted scanners are incompatible with their computers.",
+            "The required quantity has increased and installation is needed at two sites.",
+            "The company no longer needs any scanners.",
+            "The supplier has raised its quoted unit price."
+          ],
+          "answer": 1,
+          "explain_vi": "Email tăng từ 20 lên 25 máy và cần lắp đặt tại hai cơ sở.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "email1",
+              "quote": "five additional scanners, bringing the total to twenty-five."
+            },
+            {
+              "source_id": "email1",
+              "quote": "include installation at both our central office and the new branch."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-supplier-03",
+          "q": "How much will the scanners and standard delivery cost in the revised order, excluding installation?",
+          "options": [
+            "£4,625",
+            "£4,685",
+            "£4,865",
+            "£3,760"
+          ],
+          "answer": 0,
+          "explain_vi": "25 × £185 = £4.625 và đơn đủ 25 máy được miễn giao hàng.",
+          "tag": "calculation",
+          "evidence": [
+            {
+              "source_id": "quote",
+              "quote": "Twenty document scanners at £185 each."
+            },
+            {
+              "source_id": "quote",
+              "quote": "Orders of at least 25 scanners qualify for free standard delivery."
+            },
+            {
+              "source_id": "email2",
+              "quote": "We can supply all twenty-five units at the quoted unit price and waive standard delivery."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-supplier-04",
+          "q": "When will installation charges be billed?",
+          "options": [
+            "When the quotation is sent.",
+            "Before the scanners are dispatched.",
+            "After technicians have finished the installation.",
+            "On the original quotation's expiry date."
+          ],
+          "answer": 2,
+          "explain_vi": "Nhà cung cấp nói sẽ xuất hóa đơn lắp đặt riêng sau khi kỹ thuật viên hoàn tất.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "email2",
+              "quote": "Installation at both sites will be invoiced separately after the technicians have completed their work."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo9-supplier-05",
+          "q": "What is the supplier's condition for expecting delivery by the requested deadline?",
+          "options": [
+            "The order must be reduced to twenty scanners.",
+            "Payment must be made after 31 October.",
+            "The customer must pay for installation in advance.",
+            "Payment for the scanners must clear by 20 October."
+          ],
+          "answer": 3,
+          "explain_vi": "Phản hồi nêu rõ điều kiện thanh toán được ghi nhận trước hoặc vào 20/10.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "email1",
+              "quote": "We need all units by 10 November."
+            },
+            {
+              "source_id": "email2",
+              "quote": "If payment for the scanners clears by 20 October, we expect delivery before your requested date."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "b1-quant",
+  "version": 1,
+  "level": "B1",
+  "intro_vi": "Lượng từ phụ thuộc danh từ đếm được hay không đếm được. Too diễn tả mức quá mức cần thiết, enough diễn tả mức đủ yêu cầu.",
+  "form": [
+    {
+      "label": "Đếm được số nhiều",
+      "pattern": "many / (a) few + plural noun"
+    },
+    {
+      "label": "Không đếm được",
+      "pattern": "much / (a) little + uncountable noun"
+    },
+    {
+      "label": "Mức độ",
+      "pattern": "too + adj/adv; adj/adv + enough; enough + noun"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Một số ít nhưng vẫn có",
+      "en": "We have a few seats left.",
+      "ex_vi": "Chúng tôi còn một vài chỗ."
+    },
+    {
+      "vi": "Quá ít",
+      "en": "We have little time to prepare.",
+      "ex_vi": "Chúng tôi có rất ít thời gian chuẩn bị."
+    },
+    {
+      "vi": "Mức đủ",
+      "en": "The room is large enough for the team.",
+      "ex_vi": "Phòng đủ rộng cho cả nhóm."
+    }
+  ],
+  "notes_vi": [
+    "Few/little thường mang sắc thái thiếu; a few/a little mang sắc thái vẫn có. A lot of dùng với cả hai loại danh từ."
+  ],
+  "mistakes": [
+    {
+      "wrong": "There are much customers today.",
+      "right": "There are many customers today.",
+      "why_vi": "Customers đếm được số nhiều."
+    },
+    {
+      "wrong": "The desk is enough large.",
+      "right": "The desk is large enough.",
+      "why_vi": "Enough đứng sau tính từ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "How _____ people attended the workshop?",
+      "options": [
+        "many",
+        "little",
+        "a little",
+        "much"
+      ],
+      "answer": 0,
+      "explain_vi": "People đếm được số nhiều."
+    },
+    {
+      "type": "mcq",
+      "q": "We have very _____ information about the delay.",
+      "options": [
+        "several",
+        "many",
+        "little",
+        "few"
+      ],
+      "answer": 2,
+      "explain_vi": "Information không đếm được."
+    },
+    {
+      "type": "mcq",
+      "q": "The room is _____ small for sixty guests.",
+      "options": [
+        "enough",
+        "too",
+        "many",
+        "much of"
+      ],
+      "answer": 1,
+      "explain_vi": "Too + adj."
+    },
+    {
+      "type": "mcq",
+      "q": "We have _____ chairs for everyone, so nobody has to stand.",
+      "options": [
+        "much",
+        "enough",
+        "too",
+        "enough to"
+      ],
+      "answer": 1,
+      "explain_vi": "Enough + noun."
+    },
+    {
+      "type": "mcq",
+      "q": "There are only _____ tickets left, but we can still buy two.",
+      "options": [
+        "a few",
+        "little",
+        "a little",
+        "much"
+      ],
+      "answer": 0,
+      "explain_vi": "Tickets đếm được, a few = còn vài vé."
+    },
+    {
+      "type": "mcq",
+      "q": "We have _____ time for questions, so please keep them short.",
+      "options": [
+        "few",
+        "a few",
+        "many",
+        "little"
+      ],
+      "answer": 3,
+      "explain_vi": "Time không đếm được, little = rất ít."
+    },
+    {
+      "type": "mcq",
+      "q": "The instructions were clear _____ for a beginner.",
+      "options": [
+        "a few",
+        "too",
+        "enough",
+        "many"
+      ],
+      "answer": 2,
+      "explain_vi": "Adj + enough."
+    },
+    {
+      "type": "mcq",
+      "q": "How _____ luggage can I take?",
+      "options": [
+        "few",
+        "a few",
+        "many",
+        "much"
+      ],
+      "answer": 3,
+      "explain_vi": "Luggage không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "Choose much or many: How _____ invoices are unpaid?",
+      "answer": [
+        "many"
+      ],
+      "explain_vi": "Invoices đếm được số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "Choose few or little: There is very _____ space in this cabinet.",
+      "answer": [
+        "little"
+      ],
+      "explain_vi": "Space không đếm được trong nghĩa này."
+    },
+    {
+      "type": "type",
+      "q": "Use enough: The box is strong _____ to hold the books.",
+      "answer": [
+        "enough"
+      ],
+      "explain_vi": "Adj + enough."
+    },
+    {
+      "type": "type",
+      "q": "Use too or enough: The file is _____ large to send by email; the system rejects it.",
+      "answer": [
+        "too"
+      ],
+      "explain_vi": "Quá lớn nên không gửi được."
+    },
+    {
+      "type": "type",
+      "q": "Choose a few or a little: Add _____ water to the soup.",
+      "answer": [
+        "a little"
+      ],
+      "explain_vi": "Water không đếm được."
+    },
+    {
+      "type": "type",
+      "q": "Choose a few or a little: We need _____ volunteers for the event.",
+      "answer": [
+        "a few"
+      ],
+      "explain_vi": "Volunteers đếm được số nhiều."
+    },
+    {
+      "type": "type",
+      "q": "Choose too or enough: We cannot start because we do not have _____ materials.",
+      "answer": [
+        "enough"
+      ],
+      "explain_vi": "Enough + noun."
+    },
+    {
+      "type": "error",
+      "q": "We received much applications last week.",
+      "options": [
+        "applications last week",
+        "received",
+        "much",
+        "We"
+      ],
+      "answer": 2,
+      "fix": "many",
+      "explain_vi": "Applications đếm được."
+    },
+    {
+      "type": "error",
+      "q": "There is a few milk in the fridge.",
+      "options": [
+        "There is",
+        "in the fridge",
+        "milk",
+        "a few"
+      ],
+      "answer": 3,
+      "fix": "a little",
+      "explain_vi": "Milk không đếm được."
+    },
+    {
+      "type": "error",
+      "q": "The office is enough quiet for a call.",
+      "options": [
+        "enough quiet",
+        "for a call",
+        "is",
+        "The office"
+      ],
+      "answer": 0,
+      "fix": "quiet enough",
+      "explain_vi": "Adj + enough."
+    },
+    {
+      "type": "error",
+      "q": "We have too much boxes for this shelf.",
+      "options": [
+        "boxes for this shelf",
+        "too much",
+        "have",
+        "We"
+      ],
+      "answer": 1,
+      "fix": "too many",
+      "explain_vi": "Boxes số nhiều."
+    },
+    {
+      "type": "error",
+      "q": "How many money do we need?",
+      "options": [
+        "do we need",
+        "many",
+        "How",
+        "money"
+      ],
+      "answer": 1,
+      "fix": "much",
+      "explain_vi": "Money không đếm được."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We have a little time before lunch",
+      "vi": "Chúng ta có một chút thời gian trước bữa trưa.",
+      "explain_vi": "A little + time.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "The box is large enough for these books",
+      "vi": "Hộp đủ lớn cho các cuốn sách này.",
+      "explain_vi": "Large enough.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "There are too many people in the room",
+      "vi": "Có quá nhiều người trong phòng.",
+      "explain_vi": "Too many + plural.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "How much information do you need",
+      "vi": "Bạn cần bao nhiêu thông tin?",
+      "explain_vi": "How much + uncountable.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "The bag is so heavy that I cannot lift it.",
+      "hint": "Dùng too...to.",
+      "answer": [
+        "The bag is too heavy for me to lift."
+      ],
+      "explain_vi": "Too + adj + for object + to V.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The room is sufficiently large for fifty people.",
+      "hint": "Dùng enough.",
+      "answer": [
+        "The room is large enough for fifty people."
+      ],
+      "explain_vi": "Adj + enough.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Only a small number of seats remain.",
+      "hint": "Dùng a few.",
+      "answer": [
+        "Only a few seats remain.",
+        "There are only a few seats left."
+      ],
+      "explain_vi": "A few + danh từ đếm được.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chúng tôi có đủ thời gian để hoàn thành báo cáo.",
+      "answer": [
+        "We have enough time to finish the report."
+      ],
+      "explain_vi": "Enough + time.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Có quá nhiều xe trên đường.",
+      "answer": [
+        "There are too many cars on the road."
+      ],
+      "explain_vi": "Too many + cars.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Phòng này không đủ rộng.",
+      "answer": [
+        "This room is not large enough.",
+        "This room isn't big enough.",
+        "This room isn't large enough."
+      ],
+      "explain_vi": "Adj + enough.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

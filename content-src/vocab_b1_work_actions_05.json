@@ -1,0 +1,417 @@
+{
+  "id": "b1-work-actions-05",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "arrange.v.1",
+      "w": "arrange",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əˈreɪndʒ/",
+      "accent": "BrE",
+      "vi": "sắp xếp",
+      "def": "to plan or organise something",
+      "ex": "I will arrange a meeting with the new supplier.",
+      "ex_vi": "Tôi sẽ sắp xếp cuộc họp với nhà cung cấp mới.",
+      "col": [
+        "arrange a meeting",
+        "arrange transport"
+      ],
+      "fam": "arrangement (n)",
+      "rel": [
+        {
+          "w": "organise",
+          "type": "liên quan",
+          "vi": "tổ chức"
+        }
+      ],
+      "forms": [
+        "arranges",
+        "arranged",
+        "arranging"
+      ]
+    },
+    {
+      "id": "appoint.v.1",
+      "w": "appoint",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əˈpɔɪnt/",
+      "accent": "BrE",
+      "vi": "bổ nhiệm",
+      "def": "to choose someone for a job or duty",
+      "ex": "The company will appoint a new manager next month.",
+      "ex_vi": "Công ty sẽ bổ nhiệm quản lý mới tháng tới.",
+      "col": [
+        "appoint a manager",
+        "appoint a representative"
+      ],
+      "fam": "appointment (n)",
+      "rel": [
+        {
+          "w": "select",
+          "type": "liên quan",
+          "vi": "chọn"
+        }
+      ],
+      "forms": [
+        "appoints",
+        "appointed",
+        "appointing"
+      ]
+    },
+    {
+      "id": "authorise.v.1",
+      "w": "authorise",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈɔːθəraɪz/",
+      "accent": "BrE",
+      "vi": "cho phép chính thức",
+      "def": "to give official permission for something",
+      "ex": "Only a manager can authorise this purchase.",
+      "ex_vi": "Chỉ quản lý mới có thể phê duyệt giao dịch mua này.",
+      "col": [
+        "authorise payment",
+        "authorise a purchase"
+      ],
+      "fam": "authorisation (n)",
+      "rel": [
+        {
+          "w": "approve",
+          "type": "liên quan",
+          "vi": "phê duyệt"
+        }
+      ],
+      "forms": [
+        "authorises",
+        "authorised",
+        "authorising",
+        "authorize",
+        "authorizes",
+        "authorized",
+        "authorizing"
+      ]
+    },
+    {
+      "id": "approve.v.1",
+      "w": "approve",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əˈpruːv/",
+      "accent": "BrE",
+      "vi": "phê duyệt",
+      "def": "to officially accept a request or plan",
+      "ex": "Please approve the travel request by Friday.",
+      "ex_vi": "Vui lòng duyệt yêu cầu công tác trước thứ Sáu.",
+      "col": [
+        "approve a request",
+        "approve a budget"
+      ],
+      "fam": "approval (n)",
+      "rel": [
+        {
+          "w": "authorise",
+          "type": "liên quan",
+          "vi": "cho phép"
+        }
+      ],
+      "forms": [
+        "approves",
+        "approved",
+        "approving"
+      ]
+    },
+    {
+      "id": "review.v.1",
+      "w": "review",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈvjuː/",
+      "accent": "BrE",
+      "vi": "xem xét, rà soát",
+      "def": "to examine something again before making a decision",
+      "ex": "We will review the application next week.",
+      "ex_vi": "Chúng tôi sẽ xem xét đơn vào tuần tới.",
+      "col": [
+        "review an application",
+        "review a contract"
+      ],
+      "fam": "review (n)",
+      "rel": [
+        {
+          "w": "check",
+          "type": "liên quan",
+          "vi": "kiểm tra"
+        }
+      ],
+      "forms": [
+        "reviews",
+        "reviewed",
+        "reviewing"
+      ]
+    },
+    {
+      "id": "arrangement.n.1",
+      "w": "arrangement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈreɪndʒmənt/",
+      "accent": "BrE",
+      "vi": "sự sắp xếp",
+      "def": "a plan or preparation made for something",
+      "ex": "The travel arrangement includes a hotel booking.",
+      "ex_vi": "Việc sắp xếp chuyến đi gồm đặt phòng khách sạn.",
+      "col": [
+        "travel arrangements",
+        "make arrangements"
+      ],
+      "fam": "arrange (v)",
+      "rel": [
+        {
+          "w": "plan",
+          "type": "liên quan",
+          "vi": "kế hoạch"
+        }
+      ],
+      "forms": [
+        "arrangements"
+      ]
+    },
+    {
+      "id": "permission.n.1",
+      "w": "permission",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/pəˈmɪʃən/",
+      "accent": "BrE",
+      "vi": "sự cho phép",
+      "def": "the act of allowing someone to do something",
+      "ex": "You need permission to enter this area.",
+      "ex_vi": "Bạn cần được phép để vào khu vực này.",
+      "col": [
+        "request permission",
+        "grant permission"
+      ],
+      "fam": "permit (v)",
+      "rel": [
+        {
+          "w": "approval",
+          "type": "liên quan",
+          "vi": "sự phê duyệt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "permit.n.1",
+      "w": "permit",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpɜːmɪt/",
+      "accent": "BrE",
+      "vi": "giấy phép",
+      "def": "an official document allowing an activity",
+      "ex": "You need a permit to park behind the building.",
+      "ex_vi": "Bạn cần giấy phép đỗ xe sau tòa nhà.",
+      "col": [
+        "parking permit",
+        "work permit"
+      ],
+      "fam": "permit (v)",
+      "rel": [
+        {
+          "w": "licence",
+          "type": "liên quan",
+          "vi": "giấy phép"
+        }
+      ],
+      "forms": [
+        "permits"
+      ]
+    },
+    {
+      "id": "inspect.v.1",
+      "w": "inspect",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ɪnˈspekt/",
+      "accent": "BrE",
+      "vi": "kiểm tra kỹ",
+      "def": "to examine something carefully for problems",
+      "ex": "The engineer will inspect the lift tomorrow.",
+      "ex_vi": "Kỹ sư sẽ kiểm tra thang máy ngày mai.",
+      "col": [
+        "inspect equipment",
+        "inspect a building"
+      ],
+      "fam": "inspection (n)",
+      "rel": [
+        {
+          "w": "examine",
+          "type": "liên quan",
+          "vi": "kiểm tra"
+        }
+      ],
+      "forms": [
+        "inspects",
+        "inspected",
+        "inspecting"
+      ]
+    },
+    {
+      "id": "deliver.v.1",
+      "w": "deliver",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/dɪˈlɪvə/",
+      "accent": "BrE",
+      "vi": "giao hàng, chuyển đến",
+      "def": "to take goods or messages to a recipient",
+      "ex": "We deliver orders within three days.",
+      "ex_vi": "Chúng tôi giao đơn trong ba ngày.",
+      "col": [
+        "deliver a parcel",
+        "deliver goods"
+      ],
+      "fam": "delivery (n)",
+      "rel": [
+        {
+          "w": "dispatch",
+          "type": "liên quan",
+          "vi": "gửi đi"
+        }
+      ],
+      "forms": [
+        "delivers",
+        "delivered",
+        "delivering"
+      ]
+    },
+    {
+      "id": "process.v.1",
+      "w": "process",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈprəʊses/",
+      "accent": "BrE",
+      "vi": "xử lý",
+      "def": "to deal with something according to a set procedure",
+      "ex": "We process refund requests every afternoon.",
+      "ex_vi": "Chúng tôi xử lý yêu cầu hoàn tiền mỗi chiều.",
+      "col": [
+        "process an order",
+        "process a payment"
+      ],
+      "fam": "process (n)",
+      "rel": [
+        {
+          "w": "handle",
+          "type": "liên quan",
+          "vi": "xử lý"
+        }
+      ],
+      "forms": [
+        "processes",
+        "processed",
+        "processing"
+      ]
+    },
+    {
+      "id": "handle.v.1",
+      "w": "handle",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈhændəl/",
+      "accent": "BrE",
+      "vi": "xử lý, phụ trách",
+      "def": "to deal with a task or situation",
+      "ex": "Our team will handle the customer complaint.",
+      "ex_vi": "Nhóm chúng tôi sẽ xử lý khiếu nại của khách.",
+      "col": [
+        "handle a complaint",
+        "handle a request"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "manage",
+          "type": "liên quan",
+          "vi": "quản lý"
+        }
+      ],
+      "forms": [
+        "handles",
+        "handled",
+        "handling"
+      ]
+    },
+    {
+      "id": "notify.v.1",
+      "w": "notify",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈnəʊtɪfaɪ/",
+      "accent": "BrE",
+      "vi": "thông báo chính thức",
+      "def": "to formally tell someone about something",
+      "ex": "We will notify you when the order is ready.",
+      "ex_vi": "Chúng tôi sẽ thông báo khi đơn hàng sẵn sàng.",
+      "col": [
+        "notify a customer",
+        "notify staff"
+      ],
+      "fam": "notification (n)",
+      "rel": [
+        {
+          "w": "inform",
+          "type": "liên quan",
+          "vi": "thông báo"
+        }
+      ],
+      "forms": [
+        "notifies",
+        "notified",
+        "notifying"
+      ]
+    },
+    {
+      "id": "acknowledge.v.1",
+      "w": "acknowledge",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "accent": "BrE",
+      "vi": "xác nhận đã nhận",
+      "def": "to confirm that something has been received",
+      "ex": "Please acknowledge receipt of this email.",
+      "ex_vi": "Vui lòng xác nhận đã nhận email này.",
+      "col": [
+        "acknowledge receipt",
+        "acknowledge a message"
+      ],
+      "fam": "acknowledgement (n)",
+      "rel": [
+        {
+          "w": "confirm",
+          "type": "liên quan",
+          "vi": "xác nhận"
+        }
+      ],
+      "forms": [
+        "acknowledges",
+        "acknowledged",
+        "acknowledging"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

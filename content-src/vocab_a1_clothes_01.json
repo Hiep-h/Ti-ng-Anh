@@ -1,0 +1,684 @@
+{
+  "id": "a1-clothes-01",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Money & shopping",
+  "cards": [
+    {
+      "id": "shirt.n.1",
+      "w": "shirt",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ʃɜːt/",
+      "accent": "BrE",
+      "vi": "áo sơ mi",
+      "def": "a piece of clothing worn on the upper body",
+      "ex": "He wears a white shirt.",
+      "ex_vi": "Anh mặc áo sơ mi trắng.",
+      "col": [
+        "white shirt",
+        "school shirt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "T-shirt",
+          "type": "liên quan",
+          "vi": "áo phông"
+        }
+      ],
+      "forms": [
+        "shirts"
+      ]
+    },
+    {
+      "id": "t-shirt.n.1",
+      "w": "T-shirt",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈtiː ʃɜːt/",
+      "accent": "BrE",
+      "vi": "áo phông",
+      "def": "an informal top with short sleeves",
+      "ex": "I bought a blue T-shirt.",
+      "ex_vi": "Tôi mua áo phông xanh.",
+      "col": [
+        "wear a T-shirt",
+        "plain T-shirt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shirt",
+          "type": "liên quan",
+          "vi": "áo sơ mi"
+        }
+      ],
+      "forms": [
+        "T-shirts"
+      ]
+    },
+    {
+      "id": "trousers.n.1",
+      "w": "trousers",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈtraʊzəz/",
+      "accent": "BrE",
+      "vi": "quần dài",
+      "def": "clothing covering both legs separately",
+      "ex": "These trousers are too long.",
+      "ex_vi": "Chiếc quần này quá dài.",
+      "col": [
+        "pair of trousers",
+        "black trousers"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jeans",
+          "type": "liên quan",
+          "vi": "quần bò"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "jeans.n.1",
+      "w": "jeans",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dʒiːnz/",
+      "accent": "BrE",
+      "vi": "quần bò",
+      "def": "trousers made from denim",
+      "ex": "She usually wears jeans.",
+      "ex_vi": "Cô ấy thường mặc quần bò.",
+      "col": [
+        "pair of jeans",
+        "blue jeans"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trousers",
+          "type": "liên quan",
+          "vi": "quần dài"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "skirt.n.1",
+      "w": "skirt",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/skɜːt/",
+      "accent": "BrE",
+      "vi": "váy",
+      "def": "a piece of clothing hanging from the waist",
+      "ex": "My skirt is green.",
+      "ex_vi": "Váy của tôi màu xanh lá.",
+      "col": [
+        "long skirt",
+        "wear a skirt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "dress",
+          "type": "liên quan",
+          "vi": "váy liền"
+        }
+      ],
+      "forms": [
+        "skirts"
+      ]
+    },
+    {
+      "id": "jacket.n.1",
+      "w": "jacket",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈdʒækɪt/",
+      "accent": "BrE",
+      "vi": "áo khoác",
+      "def": "a short coat worn on the upper body",
+      "ex": "Take a jacket today.",
+      "ex_vi": "Hôm nay hãy mang áo khoác.",
+      "col": [
+        "warm jacket",
+        "wear a jacket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "coat",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": [
+        "jackets"
+      ]
+    },
+    {
+      "id": "coat.n.1",
+      "w": "coat",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/kəʊt/",
+      "accent": "BrE",
+      "vi": "áo khoác ngoài",
+      "def": "an outer piece of clothing worn for warmth",
+      "ex": "My coat is on the chair.",
+      "ex_vi": "Áo khoác của tôi trên ghế.",
+      "col": [
+        "winter coat",
+        "put on a coat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jacket",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": [
+        "coats"
+      ]
+    },
+    {
+      "id": "sweater.n.1",
+      "w": "sweater",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈswetə/",
+      "accent": "BrE",
+      "vi": "áo len",
+      "def": "a warm knitted top",
+      "ex": "She is wearing a red sweater.",
+      "ex_vi": "Cô ấy mặc áo len đỏ.",
+      "col": [
+        "wool sweater",
+        "warm sweater"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jumper",
+          "type": "liên quan",
+          "vi": "áo len"
+        }
+      ],
+      "forms": [
+        "sweaters"
+      ]
+    },
+    {
+      "id": "shoe.n.1",
+      "w": "shoe",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ʃuː/",
+      "accent": "BrE",
+      "vi": "giày",
+      "def": "a covering worn on the foot",
+      "ex": "This shoe is too small.",
+      "ex_vi": "Chiếc giày này quá nhỏ.",
+      "col": [
+        "pair of shoes",
+        "school shoes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sock",
+          "type": "liên quan",
+          "vi": "tất"
+        }
+      ],
+      "forms": [
+        "shoes"
+      ]
+    },
+    {
+      "id": "sock.n.1",
+      "w": "sock",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/sɒk/",
+      "accent": "BrE",
+      "vi": "tất",
+      "def": "a soft covering worn on the foot",
+      "ex": "I need two clean socks.",
+      "ex_vi": "Tôi cần hai chiếc tất sạch.",
+      "col": [
+        "pair of socks",
+        "white socks"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shoe",
+          "type": "liên quan",
+          "vi": "giày"
+        }
+      ],
+      "forms": [
+        "socks"
+      ]
+    },
+    {
+      "id": "hat.n.1",
+      "w": "hat",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/hæt/",
+      "accent": "BrE",
+      "vi": "mũ",
+      "def": "a covering worn on the head",
+      "ex": "He put on his hat.",
+      "ex_vi": "Anh ấy đội mũ.",
+      "col": [
+        "wear a hat",
+        "sun hat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cap",
+          "type": "liên quan",
+          "vi": "mũ lưỡi trai"
+        }
+      ],
+      "forms": [
+        "hats"
+      ]
+    },
+    {
+      "id": "cap.n.1",
+      "w": "cap",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/kæp/",
+      "accent": "BrE",
+      "vi": "mũ lưỡi trai",
+      "def": "a soft hat usually with a front peak",
+      "ex": "I wear a cap in the sun.",
+      "ex_vi": "Tôi đội mũ lưỡi trai dưới nắng.",
+      "col": [
+        "baseball cap",
+        "wear a cap"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hat",
+          "type": "liên quan",
+          "vi": "mũ"
+        }
+      ],
+      "forms": [
+        "caps"
+      ]
+    },
+    {
+      "id": "belt.n.1",
+      "w": "belt",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/belt/",
+      "accent": "BrE",
+      "vi": "thắt lưng",
+      "def": "a strip worn around the waist",
+      "ex": "The belt is too long.",
+      "ex_vi": "Thắt lưng quá dài.",
+      "col": [
+        "leather belt",
+        "wear a belt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trousers",
+          "type": "liên quan",
+          "vi": "quần dài"
+        }
+      ],
+      "forms": [
+        "belts"
+      ]
+    },
+    {
+      "id": "scarf.n.1",
+      "w": "scarf",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/skɑːf/",
+      "accent": "BrE",
+      "vi": "khăn quàng",
+      "def": "cloth worn around the neck or head",
+      "ex": "She wore a warm scarf.",
+      "ex_vi": "Cô ấy quàng khăn ấm.",
+      "col": [
+        "wool scarf",
+        "wear a scarf"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "coat",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": [
+        "scarves",
+        "scarfs"
+      ]
+    },
+    {
+      "id": "glove.n.1",
+      "w": "glove",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɡlʌv/",
+      "accent": "BrE",
+      "vi": "găng tay",
+      "def": "a covering for the hand",
+      "ex": "I lost one glove.",
+      "ex_vi": "Tôi làm mất một chiếc găng.",
+      "col": [
+        "pair of gloves",
+        "wear gloves"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hand",
+          "type": "liên quan",
+          "vi": "bàn tay"
+        }
+      ],
+      "forms": [
+        "gloves"
+      ]
+    },
+    {
+      "id": "wear.v.1",
+      "w": "wear",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/weə/",
+      "accent": "BrE",
+      "vi": "mặc, đeo",
+      "def": "to have clothing or an item on your body",
+      "ex": "I wear glasses at school.",
+      "ex_vi": "Tôi đeo kính ở trường.",
+      "col": [
+        "wear clothes",
+        "wear glasses"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "put on",
+          "type": "liên quan",
+          "vi": "mặc vào"
+        }
+      ],
+      "forms": [
+        "wears",
+        "wore",
+        "worn",
+        "wearing"
+      ]
+    },
+    {
+      "id": "put-on.v.1",
+      "w": "put on",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/pʊt ɒn/",
+      "accent": "BrE",
+      "vi": "mặc vào",
+      "def": "to place clothing on your body",
+      "ex": "Put on your coat.",
+      "ex_vi": "Mặc áo khoác vào.",
+      "col": [
+        "put on shoes",
+        "put on a coat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "take off",
+          "type": "liên quan",
+          "vi": "cởi ra"
+        }
+      ],
+      "forms": [
+        "puts on",
+        "putting on"
+      ]
+    },
+    {
+      "id": "take-off.v.1",
+      "w": "take off",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/teɪk ɒf/",
+      "accent": "BrE",
+      "vi": "cởi ra",
+      "def": "to remove something you are wearing",
+      "ex": "Please take off your shoes.",
+      "ex_vi": "Hãy cởi giày.",
+      "col": [
+        "take off a hat",
+        "take off shoes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "put on",
+          "type": "liên quan",
+          "vi": "mặc vào"
+        }
+      ],
+      "forms": [
+        "takes off",
+        "took off",
+        "taken off",
+        "taking off"
+      ]
+    },
+    {
+      "id": "colour.n.1",
+      "w": "colour",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈkʌlə/",
+      "accent": "BrE",
+      "vi": "màu sắc",
+      "def": "a quality such as red or blue seen by the eye",
+      "ex": "What colour is your bag?",
+      "ex_vi": "Túi bạn màu gì?",
+      "col": [
+        "bright colour",
+        "favourite colour"
+      ],
+      "fam": "colour (n/v) – colourful (adj) – colourless (adj)",
+      "rel": [
+        {
+          "w": "shade",
+          "type": "liên quan",
+          "vi": "sắc độ"
+        }
+      ],
+      "forms": [
+        "colours",
+        "color",
+        "colors"
+      ]
+    },
+    {
+      "id": "red.adj.1",
+      "w": "red",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/red/",
+      "accent": "BrE",
+      "vi": "đỏ",
+      "def": "having the colour of blood",
+      "ex": "Her bag is red.",
+      "ex_vi": "Túi cô ấy màu đỏ.",
+      "col": [
+        "red shirt",
+        "red apple"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "colour",
+          "type": "liên quan",
+          "vi": "màu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "blue.adj.1",
+      "w": "blue",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/bluː/",
+      "accent": "BrE",
+      "vi": "xanh dương",
+      "def": "having the colour of a clear daytime sky",
+      "ex": "My jacket is blue.",
+      "ex_vi": "Áo khoác tôi màu xanh dương.",
+      "col": [
+        "blue coat",
+        "dark blue"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "colour",
+          "type": "liên quan",
+          "vi": "màu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "green.adj.1",
+      "w": "green",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ɡriːn/",
+      "accent": "BrE",
+      "vi": "xanh lá",
+      "def": "having the colour of grass",
+      "ex": "The hat is green.",
+      "ex_vi": "Mũ màu xanh lá.",
+      "col": [
+        "green skirt",
+        "light green"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "colour",
+          "type": "liên quan",
+          "vi": "màu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "black.adj.1",
+      "w": "black",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/blæk/",
+      "accent": "BrE",
+      "vi": "đen",
+      "def": "having the darkest colour",
+      "ex": "He wears black shoes.",
+      "ex_vi": "Anh ấy đi giày đen.",
+      "col": [
+        "black shoes",
+        "black trousers"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "white",
+          "type": "liên quan",
+          "vi": "trắng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "white.adj.1",
+      "w": "white",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/waɪt/",
+      "accent": "BrE",
+      "vi": "trắng",
+      "def": "having the colour of snow",
+      "ex": "I need a white shirt.",
+      "ex_vi": "Tôi cần áo sơ mi trắng.",
+      "col": [
+        "white shirt",
+        "white socks"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "black",
+          "type": "liên quan",
+          "vi": "đen"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "yellow.adj.1",
+      "w": "yellow",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈjeləʊ/",
+      "accent": "BrE",
+      "vi": "vàng",
+      "def": "having the colour of a lemon",
+      "ex": "The scarf is yellow.",
+      "ex_vi": "Khăn có màu vàng.",
+      "col": [
+        "yellow scarf",
+        "bright yellow"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "colour",
+          "type": "liên quan",
+          "vi": "màu"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A1 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

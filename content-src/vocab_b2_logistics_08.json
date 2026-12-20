@@ -1,0 +1,358 @@
+{
+  "id": "b2-logistics-08",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "freight-charge.n.1",
+      "w": "freight charge",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/freɪt tʃɑːdʒ/",
+      "accent": "BrE",
+      "vi": "phí vận chuyển hàng hóa",
+      "def": "the amount paid to transport goods",
+      "ex": "The freight charge depends on the weight of the equipment.",
+      "ex_vi": "Phí vận chuyển phụ thuộc vào trọng lượng thiết bị.",
+      "col": [
+        "calculate the freight charge",
+        "cover the freight charge"
+      ],
+      "fam": "freight (n), charge (v/n)",
+      "rel": [
+        {
+          "w": "shipping cost",
+          "type": "liên quan",
+          "vi": "chi phí vận chuyển"
+        }
+      ],
+      "forms": [
+        "freight charges"
+      ]
+    },
+    {
+      "id": "customs-clearance.n.1",
+      "w": "customs clearance",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈkʌstəmz ˈklɪərəns/",
+      "accent": "BrE",
+      "vi": "thủ tục thông quan",
+      "def": "the official process of allowing goods to cross a border",
+      "ex": "Customs clearance may take two working days.",
+      "ex_vi": "Thủ tục thông quan có thể mất hai ngày làm việc.",
+      "col": [
+        "complete customs clearance",
+        "await customs clearance"
+      ],
+      "fam": "customs (n), clear (v)",
+      "rel": [
+        {
+          "w": "import",
+          "type": "liên quan",
+          "vi": "nhập khẩu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "dispatch-note.n.1",
+      "w": "dispatch note",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dɪˈspætʃ nəʊt/",
+      "accent": "BrE",
+      "vi": "phiếu xuất hàng",
+      "def": "a document recording goods sent to a customer",
+      "ex": "Please attach the dispatch note to the carton.",
+      "ex_vi": "Vui lòng đính kèm phiếu xuất hàng lên thùng.",
+      "col": [
+        "issue a dispatch note",
+        "check the dispatch note"
+      ],
+      "fam": "dispatch (n/v)",
+      "rel": [
+        {
+          "w": "delivery note",
+          "type": "liên quan",
+          "vi": "phiếu giao hàng"
+        }
+      ],
+      "forms": [
+        "dispatch notes"
+      ]
+    },
+    {
+      "id": "consignment.n.1",
+      "w": "consignment",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kənˈsaɪnmənt/",
+      "accent": "BrE",
+      "vi": "lô hàng",
+      "def": "a group of goods sent to a particular person or place",
+      "ex": "The consignment arrived without any damage.",
+      "ex_vi": "Lô hàng đến nơi mà không bị hư hại.",
+      "col": [
+        "receive a consignment",
+        "track a consignment"
+      ],
+      "fam": "consign (v)",
+      "rel": [
+        {
+          "w": "shipment",
+          "type": "liên quan",
+          "vi": "lô hàng"
+        }
+      ],
+      "forms": [
+        "consignments"
+      ]
+    },
+    {
+      "id": "handling-fee.n.1",
+      "w": "handling fee",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈhændlɪŋ fiː/",
+      "accent": "BrE",
+      "vi": "phí xử lý hàng",
+      "def": "a charge for preparing or moving an item",
+      "ex": "The handling fee appears separately on the invoice.",
+      "ex_vi": "Phí xử lý hàng được ghi riêng trên hóa đơn.",
+      "col": [
+        "charge a handling fee",
+        "waive the handling fee"
+      ],
+      "fam": "handle (v), fee (n)",
+      "rel": [
+        {
+          "w": "service charge",
+          "type": "liên quan",
+          "vi": "phí dịch vụ"
+        }
+      ],
+      "forms": [
+        "handling fees"
+      ]
+    },
+    {
+      "id": "carrier-liability.n.1",
+      "w": "carrier liability",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈkæriə ˌlaɪəˈbɪləti/",
+      "accent": "BrE",
+      "vi": "trách nhiệm pháp lý của bên vận chuyển",
+      "def": "the legal responsibility of a transport provider",
+      "ex": "The contract limits carrier liability for certain losses.",
+      "ex_vi": "Hợp đồng giới hạn trách nhiệm của bên vận chuyển đối với một số tổn thất.",
+      "col": [
+        "limit carrier liability",
+        "assess carrier liability"
+      ],
+      "fam": "carrier (n), liable (adj)",
+      "rel": [
+        {
+          "w": "insurance",
+          "type": "liên quan",
+          "vi": "bảo hiểm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "replenish.v.1",
+      "w": "replenish",
+      "pos": "v",
+      "lvl": "B2",
+      "ipa": "/rɪˈplenɪʃ/",
+      "accent": "BrE",
+      "vi": "bổ sung lại",
+      "def": "to fill up a supply that has been used",
+      "ex": "We replenish the stock every Friday.",
+      "ex_vi": "Chúng tôi bổ sung hàng tồn mỗi thứ Sáu.",
+      "col": [
+        "replenish inventory",
+        "replenish supplies"
+      ],
+      "fam": "replenishment (n)",
+      "rel": [
+        {
+          "w": "restock",
+          "type": "liên quan",
+          "vi": "nhập hàng bổ sung"
+        }
+      ],
+      "forms": [
+        "replenishes",
+        "replenished",
+        "replenishing"
+      ]
+    },
+    {
+      "id": "lead-time.n.1",
+      "w": "lead time",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/liːd taɪm/",
+      "accent": "BrE",
+      "vi": "thời gian chờ từ đặt đến nhận hàng",
+      "def": "the time between starting a process and its completion",
+      "ex": "The supplier quoted a lead time of three weeks.",
+      "ex_vi": "Nhà cung cấp báo thời gian chờ là ba tuần.",
+      "col": [
+        "reduce lead time",
+        "estimate lead time"
+      ],
+      "fam": "lead (v), time (n)",
+      "rel": [
+        {
+          "w": "delivery schedule",
+          "type": "liên quan",
+          "vi": "lịch giao hàng"
+        }
+      ],
+      "forms": [
+        "lead times"
+      ]
+    },
+    {
+      "id": "routing.n.1",
+      "w": "routing",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈruːtɪŋ/",
+      "accent": "BrE",
+      "vi": "việc xác định tuyến đường",
+      "def": "the process of deciding the route for goods or information",
+      "ex": "Better routing has reduced fuel consumption.",
+      "ex_vi": "Việc xác định tuyến đường tốt hơn đã giảm tiêu thụ nhiên liệu.",
+      "col": [
+        "delivery routing",
+        "efficient routing"
+      ],
+      "fam": "route (n/v)",
+      "rel": [
+        {
+          "w": "transport network",
+          "type": "liên quan",
+          "vi": "mạng lưới vận tải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "backorder.n.1",
+      "w": "backorder",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈbækˌɔːdə/",
+      "accent": "BrE",
+      "vi": "đơn đặt hàng chờ bổ sung kho",
+      "def": "an order for goods that are currently unavailable",
+      "ex": "The replacement filter is on backorder.",
+      "ex_vi": "Bộ lọc thay thế đang chờ hàng về.",
+      "col": [
+        "place a backorder",
+        "fulfil a backorder"
+      ],
+      "fam": "backorder (v)",
+      "rel": [
+        {
+          "w": "availability",
+          "type": "liên quan",
+          "vi": "tình trạng có hàng"
+        }
+      ],
+      "forms": [
+        "backorders"
+      ]
+    },
+    {
+      "id": "bulk-packaging.n.1",
+      "w": "bulk packaging",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/bʌlk ˈpækɪdʒɪŋ/",
+      "accent": "BrE",
+      "vi": "bao bì đóng gói số lượng lớn",
+      "def": "packaging used for large quantities of goods",
+      "ex": "Bulk packaging reduces the amount of plastic used per unit.",
+      "ex_vi": "Đóng gói số lượng lớn giúp giảm lượng nhựa dùng cho mỗi đơn vị.",
+      "col": [
+        "use bulk packaging",
+        "switch to bulk packaging"
+      ],
+      "fam": "bulk (n), package (v/n)",
+      "rel": [
+        {
+          "w": "container",
+          "type": "liên quan",
+          "vi": "vật chứa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "loading-bay.n.1",
+      "w": "loading bay",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈləʊdɪŋ beɪ/",
+      "accent": "BrE",
+      "vi": "khu bốc dỡ hàng",
+      "def": "an area where goods are loaded onto vehicles",
+      "ex": "Drivers must report to the loading bay before unloading.",
+      "ex_vi": "Tài xế phải có mặt tại khu bốc dỡ trước khi dỡ hàng.",
+      "col": [
+        "reserve a loading bay",
+        "enter the loading bay"
+      ],
+      "fam": "load (v/n)",
+      "rel": [
+        {
+          "w": "warehouse",
+          "type": "liên quan",
+          "vi": "nhà kho"
+        }
+      ],
+      "forms": [
+        "loading bays"
+      ]
+    },
+    {
+      "id": "transit-damage.n.1",
+      "w": "transit damage",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈtrænzɪt ˈdæmɪdʒ/",
+      "accent": "BrE",
+      "vi": "hư hại trong quá trình vận chuyển",
+      "def": "damage occurring while goods are being transported",
+      "ex": "The photographs provide evidence of transit damage.",
+      "ex_vi": "Những bức ảnh cung cấp bằng chứng về hư hại trong quá trình vận chuyển.",
+      "col": [
+        "claim for transit damage",
+        "prevent transit damage"
+      ],
+      "fam": "transit (n), damage (v/n)",
+      "rel": [
+        {
+          "w": "claim",
+          "type": "liên quan",
+          "vi": "yêu cầu bồi thường"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

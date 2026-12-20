@@ -1,0 +1,371 @@
+{
+  "id": "a2-conj",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "And nối ý thêm, but đối lập, because chỉ lý do, so chỉ kết quả, when chỉ thời gian.",
+  "form": [
+    {
+      "label": "Bổ sung / tương phản",
+      "pattern": "clause + and / but + clause"
+    },
+    {
+      "label": "Nguyên nhân / kết quả",
+      "pattern": "result + because + reason; reason + so + result"
+    },
+    {
+      "label": "Thời gian",
+      "pattern": "when + clause"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Tương phản",
+      "en": "The shop is small, but it is busy.",
+      "ex_vi": "Cửa hàng nhỏ nhưng đông khách."
+    },
+    {
+      "vi": "Lý do",
+      "en": "I stayed home because I was ill.",
+      "ex_vi": "Tôi ở nhà vì bị ốm."
+    },
+    {
+      "vi": "Kết quả",
+      "en": "It was late, so we took a taxi.",
+      "ex_vi": "Trời muộn nên chúng tôi đi taxi."
+    }
+  ],
+  "notes_vi": [
+    "Trong văn viết chuẩn, không dùng because và so để đánh dấu cùng một quan hệ nguyên nhân-kết quả trong một cặp mệnh đề. When chỉ thời gian, không nhất thiết là nguyên nhân."
+  ],
+  "mistakes": [
+    {
+      "wrong": "Because I was tired, so I went home.",
+      "right": "Because I was tired, I went home.",
+      "why_vi": "Không dùng thêm so trong mẫu này."
+    },
+    {
+      "wrong": "I was late because missed the bus.",
+      "right": "I was late because I missed the bus.",
+      "why_vi": "Because + mệnh đề đủ chủ ngữ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I wanted to go out, _____ it was raining. (contrast)",
+      "options": [
+        "because",
+        "but",
+        "when",
+        "so"
+      ],
+      "answer": 1,
+      "explain_vi": "But nối hai ý đối lập."
+    },
+    {
+      "type": "mcq",
+      "q": "I called the hotel _____ I needed a room. (reason)",
+      "options": [
+        "because",
+        "so",
+        "and",
+        "but"
+      ],
+      "answer": 0,
+      "explain_vi": "Because + lý do."
+    },
+    {
+      "type": "mcq",
+      "q": "The bus was full, _____ we waited for the next one. (result)",
+      "options": [
+        "so",
+        "but",
+        "because",
+        "when"
+      ],
+      "answer": 0,
+      "explain_vi": "So + kết quả."
+    },
+    {
+      "type": "mcq",
+      "q": "Please call me _____ you arrive. (time)",
+      "options": [
+        "so",
+        "because",
+        "when",
+        "but"
+      ],
+      "answer": 2,
+      "explain_vi": "When chỉ thời điểm."
+    },
+    {
+      "type": "mcq",
+      "q": "She bought a pen _____ a notebook. (addition)",
+      "options": [
+        "when",
+        "and",
+        "because",
+        "so"
+      ],
+      "answer": 1,
+      "explain_vi": "And nối hai vật."
+    },
+    {
+      "type": "mcq",
+      "q": "The office is quiet, _____ the street is busy. (contrast)",
+      "options": [
+        "because",
+        "so",
+        "and",
+        "but"
+      ],
+      "answer": 3,
+      "explain_vi": "But chỉ tương phản."
+    },
+    {
+      "type": "mcq",
+      "q": "We left early _____ we had a meeting. (reason)",
+      "options": [
+        "but",
+        "and",
+        "because",
+        "so"
+      ],
+      "answer": 2,
+      "explain_vi": "Because chỉ nguyên nhân."
+    },
+    {
+      "type": "mcq",
+      "q": "I was hungry, _____ I made a sandwich. (result)",
+      "options": [
+        "because",
+        "when",
+        "but",
+        "so"
+      ],
+      "answer": 3,
+      "explain_vi": "So + kết quả."
+    },
+    {
+      "type": "type",
+      "q": "Use and or but: She speaks English _____ French. (addition)",
+      "answer": [
+        "and"
+      ],
+      "explain_vi": "And nối thông tin."
+    },
+    {
+      "type": "type",
+      "q": "Use because or so: The train was late, _____ we missed our connection. (result)",
+      "answer": [
+        "so"
+      ],
+      "explain_vi": "So nối kết quả."
+    },
+    {
+      "type": "type",
+      "q": "Use because or so: He stayed home _____ he had a cold.",
+      "answer": [
+        "because"
+      ],
+      "explain_vi": "Because + lý do."
+    },
+    {
+      "type": "type",
+      "q": "Use when or but: Text me _____ you reach the station. (time)",
+      "answer": [
+        "when"
+      ],
+      "explain_vi": "When chỉ thời gian."
+    },
+    {
+      "type": "type",
+      "q": "Use and or but: The room is small _____ comfortable. (contrast)",
+      "answer": [
+        "but"
+      ],
+      "explain_vi": "But nối phẩm chất tương phản."
+    },
+    {
+      "type": "type",
+      "q": "Use because or so: I was thirsty, _____ I drank some water. (result)",
+      "answer": [
+        "so"
+      ],
+      "explain_vi": "So + kết quả."
+    },
+    {
+      "type": "type",
+      "q": "Use when or and: I listen to music _____ I cook dinner. (time)",
+      "answer": [
+        "when"
+      ],
+      "explain_vi": "When + mệnh đề thời gian."
+    },
+    {
+      "type": "error",
+      "q": "I left because was tired.",
+      "options": [
+        "was tired",
+        "left",
+        "because",
+        "I"
+      ],
+      "answer": 0,
+      "fix": "I was tired",
+      "explain_vi": "Because cần chủ ngữ."
+    },
+    {
+      "type": "error",
+      "q": "She bought a pen because a pencil as well.",
+      "options": [
+        "a pen",
+        "because",
+        "She",
+        "bought"
+      ],
+      "answer": 1,
+      "fix": "and",
+      "explain_vi": "Hai đồ vật cùng được mua."
+    },
+    {
+      "type": "error",
+      "q": "I stayed home because of I was ill.",
+      "options": [
+        "I stayed home",
+        "because of",
+        "I was",
+        "ill"
+      ],
+      "answer": 1,
+      "fix": "because",
+      "explain_vi": "Because + mệnh đề; because of + cụm danh từ."
+    },
+    {
+      "type": "error",
+      "q": "He was late becausing he missed the bus.",
+      "options": [
+        "he missed the bus",
+        "was late",
+        "He",
+        "becausing"
+      ],
+      "answer": 3,
+      "fix": "because",
+      "explain_vi": "Because là liên từ đúng."
+    },
+    {
+      "type": "error",
+      "q": "I will call you when arrive.",
+      "options": [
+        "I will",
+        "when",
+        "arrive",
+        "call you"
+      ],
+      "answer": 2,
+      "fix": "I arrive",
+      "explain_vi": "When + chủ ngữ + verb."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We stayed home because it was raining",
+      "vi": "Chúng tôi ở nhà vì trời mưa.",
+      "explain_vi": "Because + lý do.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "It was late so we took a taxi",
+      "vi": "Trời muộn nên chúng tôi đi taxi.",
+      "explain_vi": "So chỉ kết quả.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She is tired but she keeps working",
+      "vi": "Cô ấy mệt nhưng vẫn làm việc.",
+      "explain_vi": "But chỉ tương phản.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Call me when you get home",
+      "vi": "Gọi tôi khi bạn về đến nhà.",
+      "explain_vi": "When chỉ thời gian.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "It was raining. We stayed at home.",
+      "hint": "Dùng because.",
+      "answer": [
+        "We stayed at home because it was raining.",
+        "Because it was raining, we stayed at home."
+      ],
+      "explain_vi": "Nối kết quả với lý do.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The office was closed. We went home.",
+      "hint": "Dùng so.",
+      "answer": [
+        "The office was closed, so we went home.",
+        "The office was closed so we went home."
+      ],
+      "explain_vi": "So chỉ kết quả.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "The room is small. It is clean.",
+      "hint": "Dùng but.",
+      "answer": [
+        "The room is small but clean.",
+        "The room is small, but it is clean."
+      ],
+      "explain_vi": "But chỉ tương phản.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi học tiếng Anh và tiếng Pháp.",
+      "answer": [
+        "I study English and French."
+      ],
+      "explain_vi": "And nối hai đối tượng.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi nghỉ vì tôi mệt.",
+      "answer": [
+        "I rested because I was tired.",
+        "I took a break because I was tired."
+      ],
+      "explain_vi": "Because + lý do.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Hãy gọi cho tôi khi bạn tới.",
+      "answer": [
+        "Call me when you arrive.",
+        "Please call me when you arrive."
+      ],
+      "explain_vi": "When + mệnh đề.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

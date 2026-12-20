@@ -1,0 +1,694 @@
+{
+  "id": "a2-routine-01",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "alarm.n.1",
+      "w": "alarm",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/əˈlɑːm/",
+      "accent": "BrE",
+      "vi": "chuông báo",
+      "def": "a device or sound that warns or wakes someone",
+      "ex": "My alarm goes off at six.",
+      "ex_vi": "Chuông báo thức reo lúc sáu giờ.",
+      "col": [
+        "set an alarm",
+        "alarm clock"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clock",
+          "type": "liên quan",
+          "vi": "đồng hồ"
+        }
+      ],
+      "forms": [
+        "alarms"
+      ]
+    },
+    {
+      "id": "routine.n.1",
+      "w": "routine",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ruːˈtiːn/",
+      "accent": "BrE",
+      "vi": "thói quen hằng ngày",
+      "def": "a usual pattern of activities",
+      "ex": "Exercise is part of my routine.",
+      "ex_vi": "Tập thể dục là một phần thói quen của tôi.",
+      "col": [
+        "daily routine",
+        "morning routine"
+      ],
+      "fam": "routine (n/adj) – routinely (adv)",
+      "rel": [
+        {
+          "w": "habit",
+          "type": "liên quan",
+          "vi": "thói quen"
+        }
+      ],
+      "forms": [
+        "routines"
+      ]
+    },
+    {
+      "id": "habit.n.1",
+      "w": "habit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhæbɪt/",
+      "accent": "BrE",
+      "vi": "thói quen",
+      "def": "something a person does regularly",
+      "ex": "Reading before bed is a good habit.",
+      "ex_vi": "Đọc trước khi ngủ là thói quen tốt.",
+      "col": [
+        "form a habit",
+        "daily habit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "routine",
+          "type": "liên quan",
+          "vi": "nếp sinh hoạt"
+        }
+      ],
+      "forms": [
+        "habits"
+      ]
+    },
+    {
+      "id": "schedule.n.1",
+      "w": "schedule",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈʃedjuːl/",
+      "accent": "BrE",
+      "vi": "lịch trình",
+      "def": "a plan showing when activities happen",
+      "ex": "I checked my schedule for tomorrow.",
+      "ex_vi": "Tôi xem lịch ngày mai.",
+      "col": [
+        "daily schedule",
+        "busy schedule"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "timetable",
+          "type": "liên quan",
+          "vi": "thời khóa biểu"
+        }
+      ],
+      "forms": [
+        "schedules"
+      ]
+    },
+    {
+      "id": "appointment-time.n.1",
+      "w": "appointment time",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/əˈpɔɪntmənt taɪm/",
+      "accent": "BrE",
+      "vi": "giờ hẹn",
+      "def": "the time agreed for a meeting",
+      "ex": "Please check your appointment time.",
+      "ex_vi": "Hãy kiểm tra giờ hẹn.",
+      "col": [
+        "confirm an appointment time",
+        "change an appointment time"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "appointment",
+          "type": "liên quan",
+          "vi": "cuộc hẹn"
+        }
+      ],
+      "forms": [
+        "appointment times"
+      ]
+    },
+    {
+      "id": "tidy.v.1",
+      "w": "tidy",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈtaɪdi/",
+      "accent": "BrE",
+      "vi": "dọn gọn",
+      "def": "to put things in their correct places",
+      "ex": "I tidy my room every Sunday.",
+      "ex_vi": "Tôi dọn phòng mỗi Chủ nhật.",
+      "col": [
+        "tidy a room",
+        "tidy up"
+      ],
+      "fam": "tidy (v/adj) – tidiness (n)",
+      "rel": [
+        {
+          "w": "clean",
+          "type": "liên quan",
+          "vi": "dọn sạch"
+        }
+      ],
+      "forms": [
+        "tidies",
+        "tidied",
+        "tidying"
+      ]
+    },
+    {
+      "id": "housework.n.1",
+      "w": "housework",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhaʊswɜːk/",
+      "accent": "BrE",
+      "vi": "việc nhà",
+      "def": "work such as cleaning and washing at home",
+      "ex": "We share the housework.",
+      "ex_vi": "Chúng tôi chia sẻ việc nhà.",
+      "col": [
+        "do housework",
+        "share housework"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "chores",
+          "type": "liên quan",
+          "vi": "việc vặt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "laundry.n.1",
+      "w": "laundry",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈlɔːndri/",
+      "accent": "BrE",
+      "vi": "đồ giặt, việc giặt giũ",
+      "def": "clothes that need washing or the activity of washing them",
+      "ex": "I do the laundry on Saturday.",
+      "ex_vi": "Tôi giặt đồ thứ Bảy.",
+      "col": [
+        "do the laundry",
+        "fold laundry"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "washing",
+          "type": "liên quan",
+          "vi": "việc giặt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "prepare.v.1",
+      "w": "prepare",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/prɪˈpeə/",
+      "accent": "BrE",
+      "vi": "chuẩn bị",
+      "def": "to make something ready",
+      "ex": "I prepare my bag before bed.",
+      "ex_vi": "Tôi chuẩn bị túi trước khi ngủ.",
+      "col": [
+        "prepare a meal",
+        "prepare for class"
+      ],
+      "fam": "prepare (v) – preparation (n) – prepared (adj)",
+      "rel": [
+        {
+          "w": "ready",
+          "type": "liên quan",
+          "vi": "sẵn sàng"
+        }
+      ],
+      "forms": [
+        "prepares",
+        "prepared",
+        "preparing"
+      ]
+    },
+    {
+      "id": "relax.v.1",
+      "w": "relax",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/rɪˈlæks/",
+      "accent": "BrE",
+      "vi": "thư giãn",
+      "def": "to become less tense or busy",
+      "ex": "I relax by reading a book.",
+      "ex_vi": "Tôi thư giãn bằng cách đọc sách.",
+      "col": [
+        "relax at home",
+        "relax after work"
+      ],
+      "fam": "relax (v) – relaxation (n) – relaxed (adj) – relaxing (adj)",
+      "rel": [
+        {
+          "w": "rest",
+          "type": "liên quan",
+          "vi": "nghỉ ngơi"
+        }
+      ],
+      "forms": [
+        "relaxes",
+        "relaxed",
+        "relaxing"
+      ]
+    },
+    {
+      "id": "spend.v.1",
+      "w": "spend",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/spend/",
+      "accent": "BrE",
+      "vi": "dành (thời gian), tiêu",
+      "def": "to use time or money for something",
+      "ex": "I spend an hour on English daily.",
+      "ex_vi": "Tôi dành một giờ học Anh mỗi ngày.",
+      "col": [
+        "spend time",
+        "spend money"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "save",
+          "type": "liên quan",
+          "vi": "tiết kiệm"
+        }
+      ],
+      "forms": [
+        "spends",
+        "spent",
+        "spending"
+      ]
+    },
+    {
+      "id": "enjoy.v.1",
+      "w": "enjoy",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "accent": "BrE",
+      "vi": "thích, tận hưởng",
+      "def": "to get pleasure from something",
+      "ex": "I enjoy cooking with my sister.",
+      "ex_vi": "Tôi thích nấu cùng chị.",
+      "col": [
+        "enjoy reading",
+        "enjoy a meal"
+      ],
+      "fam": "enjoy (v) – enjoyment (n) – enjoyable (adj)",
+      "rel": [
+        {
+          "w": "like",
+          "type": "liên quan",
+          "vi": "thích"
+        }
+      ],
+      "forms": [
+        "enjoys",
+        "enjoyed",
+        "enjoying"
+      ]
+    },
+    {
+      "id": "prefer.v.1",
+      "w": "prefer",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/prɪˈfɜː/",
+      "accent": "BrE",
+      "vi": "thích hơn",
+      "def": "to like one thing more than another",
+      "ex": "I prefer tea to coffee.",
+      "ex_vi": "Tôi thích trà hơn cà phê.",
+      "col": [
+        "prefer tea",
+        "prefer to walk"
+      ],
+      "fam": "prefer (v) – preference (n)",
+      "rel": [
+        {
+          "w": "choose",
+          "type": "liên quan",
+          "vi": "chọn"
+        }
+      ],
+      "forms": [
+        "prefers",
+        "preferred",
+        "preferring"
+      ]
+    },
+    {
+      "id": "decide.v.1",
+      "w": "decide",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/dɪˈsaɪd/",
+      "accent": "BrE",
+      "vi": "quyết định",
+      "def": "to choose after thinking",
+      "ex": "We decided to stay home.",
+      "ex_vi": "Chúng tôi quyết định ở nhà.",
+      "col": [
+        "decide to leave",
+        "decide what to do"
+      ],
+      "fam": "decide (v) – decision (n) – decisive (adj)",
+      "rel": [
+        {
+          "w": "choose",
+          "type": "liên quan",
+          "vi": "chọn"
+        }
+      ],
+      "forms": [
+        "decides",
+        "decided",
+        "deciding"
+      ]
+    },
+    {
+      "id": "plan.v.1",
+      "w": "plan",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/plæn/",
+      "accent": "BrE",
+      "vi": "lên kế hoạch",
+      "def": "to decide what to do in advance",
+      "ex": "I plan my week every Sunday.",
+      "ex_vi": "Tôi lên kế hoạch tuần vào Chủ nhật.",
+      "col": [
+        "plan a trip",
+        "plan ahead"
+      ],
+      "fam": "plan (v/n) – planner (n) – planning (n)",
+      "rel": [
+        {
+          "w": "schedule",
+          "type": "liên quan",
+          "vi": "lịch"
+        }
+      ],
+      "forms": [
+        "plans",
+        "planned",
+        "planning"
+      ]
+    },
+    {
+      "id": "hope.v.1",
+      "w": "hope",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/həʊp/",
+      "accent": "BrE",
+      "vi": "hy vọng",
+      "def": "to want something to happen and think it is possible",
+      "ex": "I hope to see you soon.",
+      "ex_vi": "Tôi hy vọng sớm gặp bạn.",
+      "col": [
+        "hope to see",
+        "hope for the best"
+      ],
+      "fam": "hope (v/n) – hopeful (adj) – hopeless (adj)",
+      "rel": [
+        {
+          "w": "wish",
+          "type": "liên quan",
+          "vi": "ước"
+        }
+      ],
+      "forms": [
+        "hopes",
+        "hoped",
+        "hoping"
+      ]
+    },
+    {
+      "id": "need.v.1",
+      "w": "need",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/niːd/",
+      "accent": "BrE",
+      "vi": "cần",
+      "def": "to require something",
+      "ex": "I need more time to finish.",
+      "ex_vi": "Tôi cần thêm thời gian hoàn thành.",
+      "col": [
+        "need help",
+        "need to study"
+      ],
+      "fam": "need (v/n) – needy (adj)",
+      "rel": [
+        {
+          "w": "require",
+          "type": "liên quan",
+          "vi": "cần"
+        }
+      ],
+      "forms": [
+        "needs",
+        "needed",
+        "needing"
+      ]
+    },
+    {
+      "id": "manage.v.1",
+      "w": "manage",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈmænɪdʒ/",
+      "accent": "BrE",
+      "vi": "xoay xở, làm được",
+      "def": "to succeed in doing something difficult",
+      "ex": "I managed to finish on time.",
+      "ex_vi": "Tôi xoay xở hoàn thành đúng giờ.",
+      "col": [
+        "manage to finish",
+        "manage on your own"
+      ],
+      "fam": "manage (v) – manager (n) – management (n)",
+      "rel": [
+        {
+          "w": "succeed",
+          "type": "liên quan",
+          "vi": "thành công"
+        }
+      ],
+      "forms": [
+        "manages",
+        "managed",
+        "managing"
+      ]
+    },
+    {
+      "id": "usually.adv.1",
+      "w": "usually",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈjuːʒuəli/",
+      "accent": "BrE",
+      "vi": "thường",
+      "def": "in most situations or on most occasions",
+      "ex": "I usually walk to class.",
+      "ex_vi": "Tôi thường đi bộ đến lớp.",
+      "col": [
+        "usually arrive",
+        "usually eat"
+      ],
+      "fam": "usual (adj) – usually (adv) – unusual (adj)",
+      "rel": [
+        {
+          "w": "often",
+          "type": "liên quan",
+          "vi": "thường xuyên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "often.adv.1",
+      "w": "often",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈɒfən/",
+      "accent": "BrE",
+      "vi": "thường xuyên",
+      "def": "many times",
+      "ex": "We often visit our grandparents.",
+      "ex_vi": "Chúng tôi thường thăm ông bà.",
+      "col": [
+        "often visit",
+        "quite often"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sometimes",
+          "type": "liên quan",
+          "vi": "đôi khi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sometimes.adv.1",
+      "w": "sometimes",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "accent": "BrE",
+      "vi": "đôi khi",
+      "def": "on some occasions but not always",
+      "ex": "I sometimes work at the library.",
+      "ex_vi": "Đôi khi tôi làm việc ở thư viện.",
+      "col": [
+        "sometimes go",
+        "sometimes forget"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "often",
+          "type": "liên quan",
+          "vi": "thường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "rarely.adv.1",
+      "w": "rarely",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈreəli/",
+      "accent": "BrE",
+      "vi": "hiếm khi",
+      "def": "not often",
+      "ex": "He rarely misses a class.",
+      "ex_vi": "Anh ấy hiếm khi nghỉ học.",
+      "col": [
+        "rarely miss",
+        "very rarely"
+      ],
+      "fam": "rare (adj) – rarely (adv) – rarity (n)",
+      "rel": [
+        {
+          "w": "often",
+          "type": "liên quan",
+          "vi": "thường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "always.adv.1",
+      "w": "always",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈɔːlweɪz/",
+      "accent": "BrE",
+      "vi": "luôn luôn",
+      "def": "on every occasion",
+      "ex": "She always arrives early.",
+      "ex_vi": "Cô ấy luôn đến sớm.",
+      "col": [
+        "always arrive",
+        "always remember"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "never",
+          "type": "liên quan",
+          "vi": "không bao giờ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "never.adv.1",
+      "w": "never",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈnevə/",
+      "accent": "BrE",
+      "vi": "không bao giờ",
+      "def": "not on any occasion",
+      "ex": "I never drink coffee at night.",
+      "ex_vi": "Tôi không bao giờ uống cà phê tối.",
+      "col": [
+        "never forget",
+        "never late"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "always",
+          "type": "liên quan",
+          "vi": "luôn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "soon.adv.1",
+      "w": "soon",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/suːn/",
+      "accent": "BrE",
+      "vi": "sớm, chẳng bao lâu",
+      "def": "in a short time from now",
+      "ex": "The bus will arrive soon.",
+      "ex_vi": "Xe buýt sẽ đến sớm.",
+      "col": [
+        "see you soon",
+        "soon after"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "later",
+          "type": "liên quan",
+          "vi": "sau đó"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A2 mục tiêu, nhãn nghĩa ước tính; nội dung tự soạn."
+  }
+}

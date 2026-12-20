@@ -1,0 +1,380 @@
+{
+  "id": "b2-modalp",
+  "version": 2,
+  "level": "B2",
+  "intro_vi": "Dùng modal + have + V3 để suy đoán về quá khứ, nói về khả năng hoặc điều lẽ ra nên làm.",
+  "form": [
+    {
+      "label": "Suy đoán mạnh",
+      "pattern": "must have + V3; can't have + V3"
+    },
+    {
+      "label": "Khả năng",
+      "pattern": "may/might/could have + V3"
+    },
+    {
+      "label": "Nhận xét, tiếc nuối",
+      "pattern": "should/shouldn't have + V3"
+    },
+    {
+      "label": "Đã làm việc không cần thiết",
+      "pattern": "need not / needn't have + V3"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Suy đoán có căn cứ",
+      "en": "The door is locked. They must have left.",
+      "ex_vi": "Cửa đã khóa. Chắc họ đã rời đi."
+    },
+    {
+      "vi": "Khả năng chưa chắc",
+      "en": "The email might have gone to spam.",
+      "ex_vi": "Email có thể đã vào thư rác."
+    },
+    {
+      "vi": "Lời phê bình quá khứ",
+      "en": "You should have checked the address before sending it.",
+      "ex_vi": "Lẽ ra bạn nên kiểm tra địa chỉ trước khi gửi."
+    },
+    {
+      "vi": "Đã làm nhưng không cần",
+      "en": "You need not have printed the report; everyone had a digital copy.",
+      "ex_vi": "Bạn đã in báo cáo nhưng không cần thiết; mọi người đã có bản số."
+    }
+  ],
+  "notes_vi": [
+    "Must have diễn tả suy luận chứ không phải nghĩa vụ trong quá khứ; nghĩa vụ quá khứ dùng had to. Could have còn có thể diễn tả cơ hội đã không tận dụng.",
+    "Needn't have done thường ngụ ý việc đã được làm nhưng không cần; didn't need to do chỉ không cần, tự nó không khẳng định người đó có làm hay không."
+  ],
+  "mistakes": [
+    {
+      "wrong": "He must has left.",
+      "right": "He must have left.",
+      "why_vi": "Sau modal là have."
+    },
+    {
+      "wrong": "You should have check the date.",
+      "right": "You should have checked the date.",
+      "why_vi": "Have + V3."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "The log proves Maya was in a different city. She _____ attended the meeting in person.",
+      "options": [
+        "can't have",
+        "needs to have",
+        "should have",
+        "must have"
+      ],
+      "answer": 0,
+      "explain_vi": "Bằng chứng loại trừ khả năng."
+    },
+    {
+      "type": "mcq",
+      "q": "I'm not sure where the file is. It _____ been deleted accidentally.",
+      "options": [
+        "should to have",
+        "mustn't to have",
+        "had might",
+        "might have"
+      ],
+      "answer": 3,
+      "explain_vi": "Might have: khả năng chưa chắc."
+    },
+    {
+      "type": "mcq",
+      "q": "The deadline passed yesterday. You _____ submitted the form earlier.",
+      "options": [
+        "should to have",
+        "must had",
+        "should has",
+        "should have"
+      ],
+      "answer": 3,
+      "explain_vi": "Should have diễn tả điều lẽ ra nên làm."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the past obligation: Last week, we _____ work overtime because the policy required it.",
+      "options": [
+        "should have",
+        "had to",
+        "may have",
+        "must have"
+      ],
+      "answer": 1,
+      "explain_vi": "Had to là nghĩa vụ quá khứ."
+    },
+    {
+      "type": "mcq",
+      "q": "She is absent and her bag is gone. She _____ left already, I am almost certain.",
+      "options": [
+        "should has",
+        "had must",
+        "must have",
+        "can't have"
+      ],
+      "answer": 2,
+      "explain_vi": "Must have là suy đoán mạnh."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct form: They may have _____ the address incorrectly.",
+      "options": [
+        "entered",
+        "enter",
+        "entering",
+        "enters"
+      ],
+      "answer": 0,
+      "explain_vi": "May have + V3."
+    },
+    {
+      "type": "mcq",
+      "q": "We had enough time but did not call. We _____ called earlier.",
+      "options": [
+        "have could",
+        "could have",
+        "can't have",
+        "must have"
+      ],
+      "answer": 1,
+      "explain_vi": "Could have ở đây chỉ cơ hội đã bỏ lỡ."
+    },
+    {
+      "type": "mcq",
+      "q": "You sent the private file to the wrong person. You _____ done that.",
+      "options": [
+        "shouldn't to have",
+        "don't should have",
+        "shouldn't have",
+        "shouldn't has"
+      ],
+      "answer": 2,
+      "explain_vi": "Shouldn't have: lẽ ra không nên."
+    },
+    {
+      "type": "type",
+      "q": "Use must have: The lights are off and everyone has gone. The office _____ (close).",
+      "answer": [
+        "must have closed"
+      ],
+      "explain_vi": "Suy đoán mạnh về quá khứ."
+    },
+    {
+      "type": "type",
+      "q": "Use might have: I am not sure, but the courier _____ (miss) the turn.",
+      "answer": [
+        "might have missed"
+      ],
+      "explain_vi": "Khả năng chưa chắc."
+    },
+    {
+      "type": "type",
+      "q": "Use should have: You _____ (read) the instructions before starting.",
+      "answer": [
+        "should have read"
+      ],
+      "explain_vi": "Lẽ ra nên làm."
+    },
+    {
+      "type": "type",
+      "q": "Use can't have: CCTV shows no one entered. He _____ (enter) through that door.",
+      "answer": [
+        "can't have entered",
+        "cannot have entered"
+      ],
+      "explain_vi": "Suy đoán điều bất khả."
+    },
+    {
+      "type": "type",
+      "q": "Use shouldn't have: I _____ (share) the draft without asking.",
+      "answer": [
+        "shouldn't have shared",
+        "should not have shared"
+      ],
+      "explain_vi": "Lẽ ra không nên."
+    },
+    {
+      "type": "type",
+      "q": "Use could have: We had the opportunity but did nothing. We _____ (ask) for help.",
+      "answer": [
+        "could have asked"
+      ],
+      "explain_vi": "Cơ hội không thực hiện."
+    },
+    {
+      "type": "type",
+      "q": "Use past obligation: I _____ (have to) show my ID yesterday.",
+      "answer": [
+        "had to"
+      ],
+      "explain_vi": "Nghĩa vụ quá khứ."
+    },
+    {
+      "type": "error",
+      "q": "She might has forgotten the appointment.",
+      "options": [
+        "might",
+        "has",
+        "forgotten",
+        "She"
+      ],
+      "answer": 1,
+      "fix": "have",
+      "explain_vi": "Modal + have."
+    },
+    {
+      "type": "error",
+      "q": "You should have send the invoice earlier.",
+      "options": [
+        "send",
+        "the invoice earlier",
+        "You",
+        "should have"
+      ],
+      "answer": 0,
+      "fix": "sent",
+      "explain_vi": "Send – sent – sent."
+    },
+    {
+      "type": "error",
+      "q": "He must have went home.",
+      "options": [
+        "He",
+        "have",
+        "went",
+        "must"
+      ],
+      "answer": 2,
+      "fix": "gone",
+      "explain_vi": "Go – went – gone."
+    },
+    {
+      "type": "error",
+      "q": "They could to have booked a room.",
+      "options": [
+        "They",
+        "to have",
+        "booked",
+        "could"
+      ],
+      "answer": 1,
+      "fix": "have",
+      "explain_vi": "Không to sau could."
+    },
+    {
+      "type": "error",
+      "q": "We should not has shared the link.",
+      "options": [
+        "should not",
+        "We",
+        "shared",
+        "has"
+      ],
+      "answer": 3,
+      "fix": "have",
+      "explain_vi": "Modal + have."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "You should have checked the details",
+      "vi": "Lẽ ra bạn nên kiểm tra chi tiết.",
+      "explain_vi": "Should have checked.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She might have missed the train",
+      "vi": "Cô ấy có thể đã lỡ tàu.",
+      "explain_vi": "Might have missed.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "They must have received the message",
+      "vi": "Chắc họ đã nhận tin nhắn.",
+      "explain_vi": "Must have received.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "He cannot have signed the form",
+      "vi": "Không thể nào anh ấy đã ký mẫu đơn.",
+      "explain_vi": "Cannot have signed.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "Perhaps the assistant forgot the meeting.",
+      "hint": "Dùng might have.",
+      "answer": [
+        "The assistant might have forgotten the meeting."
+      ],
+      "explain_vi": "Might have + forgotten.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "It was a mistake to ignore the warning.",
+      "hint": "Dùng should not have, chủ ngữ you.",
+      "answer": [
+        "You should not have ignored the warning.",
+        "You shouldn't have ignored the warning."
+      ],
+      "explain_vi": "Nhận xét việc không nên làm.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I am almost certain that they left early.",
+      "hint": "Dùng must have.",
+      "answer": [
+        "They must have left early."
+      ],
+      "explain_vi": "Must have chỉ suy luận mạnh.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Cô ấy có thể đã gửi email rồi.",
+      "answer": [
+        "She might have sent the email already.",
+        "She may have sent the email already."
+      ],
+      "explain_vi": "May/might have + sent.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Lẽ ra chúng ta nên đặt phòng sớm hơn.",
+      "answer": [
+        "We should have booked a room earlier."
+      ],
+      "explain_vi": "Should have + booked.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chắc họ đã quên cuộc họp.",
+      "answer": [
+        "They must have forgotten the meeting."
+      ],
+      "explain_vi": "Must have + forgotten.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "id": "a1-sport-01",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Sport & leisure",
+  "cards": [
+    {
+      "id": "sport.n.1",
+      "w": "sport",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/spɔːt/",
+      "accent": "BrE",
+      "vi": "thể thao",
+      "def": "an activity involving physical skill, usually with rules",
+      "ex": "Football is my favourite sport.",
+      "ex_vi": "Bóng đá là môn thể thao yêu thích của tôi.",
+      "col": [
+        "play sport",
+        "team sport"
+      ],
+      "fam": "sporty (adj)",
+      "rel": [
+        {
+          "w": "game",
+          "type": "liên quan",
+          "vi": "trò chơi"
+        }
+      ],
+      "forms": [
+        "sports"
+      ]
+    },
+    {
+      "id": "football.n.1",
+      "w": "football",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfʊtbɔːl/",
+      "accent": "BrE",
+      "vi": "bóng đá",
+      "def": "a game in which two teams try to kick a ball into a goal",
+      "ex": "We play football on Sundays.",
+      "ex_vi": "Chúng tôi chơi bóng đá Chủ nhật.",
+      "col": [
+        "play football",
+        "football match"
+      ],
+      "fam": "footballer (n)",
+      "rel": [
+        {
+          "w": "goal",
+          "type": "liên quan",
+          "vi": "bàn thắng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "basketball.n.1",
+      "w": "basketball",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "accent": "BrE",
+      "vi": "bóng rổ",
+      "def": "a game in which teams score by throwing a ball through a raised basket",
+      "ex": "He plays basketball after class.",
+      "ex_vi": "Anh ấy chơi bóng rổ sau giờ học.",
+      "col": [
+        "play basketball",
+        "basketball court"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ball",
+          "type": "liên quan",
+          "vi": "quả bóng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tennis.n.1",
+      "w": "tennis",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈtenɪs/",
+      "accent": "BrE",
+      "vi": "quần vợt",
+      "def": "a game in which players hit a ball over a net with rackets",
+      "ex": "My sister likes tennis.",
+      "ex_vi": "Chị tôi thích quần vợt.",
+      "col": [
+        "play tennis",
+        "tennis court"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "racket",
+          "type": "liên quan",
+          "vi": "vợt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "badminton.n.1",
+      "w": "badminton",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbædmɪntən/",
+      "accent": "BrE",
+      "vi": "cầu lông",
+      "def": "a game in which players hit a shuttlecock over a net",
+      "ex": "We play badminton in the park.",
+      "ex_vi": "Chúng tôi chơi cầu lông trong công viên.",
+      "col": [
+        "play badminton",
+        "badminton racket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shuttlecock",
+          "type": "liên quan",
+          "vi": "quả cầu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ball.n.1",
+      "w": "ball",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/bɔːl/",
+      "accent": "BrE",
+      "vi": "quả bóng",
+      "def": "a round object used in games",
+      "ex": "Throw the ball to me.",
+      "ex_vi": "Ném bóng cho tôi.",
+      "col": [
+        "kick a ball",
+        "catch a ball"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "game",
+          "type": "liên quan",
+          "vi": "trò chơi"
+        }
+      ],
+      "forms": [
+        "balls"
+      ]
+    },
+    {
+      "id": "game.n.1",
+      "w": "game",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɡeɪm/",
+      "accent": "BrE",
+      "vi": "trò chơi, trận đấu",
+      "def": "an activity with rules played for fun or competition",
+      "ex": "We played a game after dinner.",
+      "ex_vi": "Chúng tôi chơi trò chơi sau bữa tối.",
+      "col": [
+        "play a game",
+        "board game"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "match",
+          "type": "liên quan",
+          "vi": "trận đấu"
+        }
+      ],
+      "forms": [
+        "games"
+      ]
+    },
+    {
+      "id": "team.n.1",
+      "w": "team",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/tiːm/",
+      "accent": "BrE",
+      "vi": "đội",
+      "def": "a group working or playing together",
+      "ex": "Our team won the match.",
+      "ex_vi": "Đội chúng tôi thắng trận.",
+      "col": [
+        "football team",
+        "join a team"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "player",
+          "type": "liên quan",
+          "vi": "cầu thủ"
+        }
+      ],
+      "forms": [
+        "teams"
+      ]
+    },
+    {
+      "id": "player.n.1",
+      "w": "player",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈpleɪə/",
+      "accent": "BrE",
+      "vi": "người chơi",
+      "def": "someone taking part in a game or sport",
+      "ex": "Each player has a blue shirt.",
+      "ex_vi": "Mỗi người chơi có một áo xanh.",
+      "col": [
+        "tennis player",
+        "team player"
+      ],
+      "fam": "play (v)",
+      "rel": [
+        {
+          "w": "team",
+          "type": "liên quan",
+          "vi": "đội"
+        }
+      ],
+      "forms": [
+        "players"
+      ]
+    },
+    {
+      "id": "swim.v.1",
+      "w": "swim",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/swɪm/",
+      "accent": "BrE",
+      "vi": "bơi",
+      "def": "to move through water using your body",
+      "ex": "I swim every Saturday.",
+      "ex_vi": "Tôi bơi mỗi thứ Bảy.",
+      "col": [
+        "swim in a pool",
+        "swim fast"
+      ],
+      "fam": "swimming (n) – swimmer (n)",
+      "rel": [
+        {
+          "w": "water",
+          "type": "liên quan",
+          "vi": "nước"
+        }
+      ],
+      "forms": [
+        "swims",
+        "swam",
+        "swum",
+        "swimming"
+      ]
+    },
+    {
+      "id": "run.v.1",
+      "w": "run",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/rʌn/",
+      "accent": "BrE",
+      "vi": "chạy",
+      "def": "to move quickly on foot",
+      "ex": "The children run around the park.",
+      "ex_vi": "Các em chạy quanh công viên.",
+      "col": [
+        "run fast",
+        "run in the park"
+      ],
+      "fam": "runner (n) – running (n)",
+      "rel": [
+        {
+          "w": "walk",
+          "type": "liên quan",
+          "vi": "đi bộ"
+        }
+      ],
+      "forms": [
+        "runs",
+        "ran",
+        "running"
+      ]
+    },
+    {
+      "id": "jump.v.1",
+      "w": "jump",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/dʒʌmp/",
+      "accent": "BrE",
+      "vi": "nhảy",
+      "def": "to push yourself off the ground with your legs",
+      "ex": "The dog can jump very high.",
+      "ex_vi": "Con chó có thể nhảy rất cao.",
+      "col": [
+        "jump high",
+        "jump up"
+      ],
+      "fam": "jump (n)",
+      "rel": [
+        {
+          "w": "run",
+          "type": "liên quan",
+          "vi": "chạy"
+        }
+      ],
+      "forms": [
+        "jumps",
+        "jumped",
+        "jumping"
+      ]
+    },
+    {
+      "id": "dance.v.1",
+      "w": "dance",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/dɑːns/",
+      "accent": "BrE",
+      "vi": "nhảy múa",
+      "def": "to move your body to music",
+      "ex": "They dance together at parties.",
+      "ex_vi": "Họ nhảy cùng nhau ở các bữa tiệc.",
+      "col": [
+        "dance to music",
+        "learn to dance"
+      ],
+      "fam": "dance (n) – dancer (n)",
+      "rel": [
+        {
+          "w": "music",
+          "type": "liên quan",
+          "vi": "âm nhạc"
+        }
+      ],
+      "forms": [
+        "dances",
+        "danced",
+        "dancing"
+      ]
+    },
+    {
+      "id": "sing.v.1",
+      "w": "sing",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/sɪŋ/",
+      "accent": "BrE",
+      "vi": "hát",
+      "def": "to make musical sounds with your voice",
+      "ex": "She sings in the school choir.",
+      "ex_vi": "Cô ấy hát trong dàn hợp xướng trường.",
+      "col": [
+        "sing a song",
+        "sing together"
+      ],
+      "fam": "singer (n) – singing (n)",
+      "rel": [
+        {
+          "w": "song",
+          "type": "liên quan",
+          "vi": "bài hát"
+        }
+      ],
+      "forms": [
+        "sings",
+        "sang",
+        "sung",
+        "singing"
+      ]
+    },
+    {
+      "id": "song.n.1",
+      "w": "song",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/sɒŋ/",
+      "accent": "BrE",
+      "vi": "bài hát",
+      "def": "a piece of music with words that can be sung",
+      "ex": "This song makes me happy.",
+      "ex_vi": "Bài hát này làm tôi vui.",
+      "col": [
+        "sing a song",
+        "favourite song"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "music",
+          "type": "liên quan",
+          "vi": "âm nhạc"
+        }
+      ],
+      "forms": [
+        "songs"
+      ]
+    },
+    {
+      "id": "music.n.1",
+      "w": "music",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈmjuːzɪk/",
+      "accent": "BrE",
+      "vi": "âm nhạc",
+      "def": "sounds arranged to express or create a musical experience",
+      "ex": "I listen to music at night.",
+      "ex_vi": "Tôi nghe nhạc vào buổi tối.",
+      "col": [
+        "listen to music",
+        "play music"
+      ],
+      "fam": "musical (adj) – musician (n)",
+      "rel": [
+        {
+          "w": "song",
+          "type": "liên quan",
+          "vi": "bài hát"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "guitar.n.1",
+      "w": "guitar",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɡɪˈtɑː/",
+      "accent": "BrE",
+      "vi": "đàn ghi-ta",
+      "def": "a musical instrument with strings that you play with your fingers or a pick",
+      "ex": "My uncle plays the guitar.",
+      "ex_vi": "Chú tôi chơi đàn ghi-ta.",
+      "col": [
+        "play the guitar",
+        "electric guitar"
+      ],
+      "fam": "guitarist (n)",
+      "rel": [
+        {
+          "w": "piano",
+          "type": "liên quan",
+          "vi": "đàn piano"
+        }
+      ],
+      "forms": [
+        "guitars"
+      ]
+    },
+    {
+      "id": "piano.n.1",
+      "w": "piano",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/piˈænəʊ/",
+      "accent": "BrE",
+      "vi": "đàn piano",
+      "def": "a musical instrument with keys that strike strings",
+      "ex": "She learns to play the piano.",
+      "ex_vi": "Cô ấy học chơi piano.",
+      "col": [
+        "play the piano",
+        "piano lesson"
+      ],
+      "fam": "pianist (n)",
+      "rel": [
+        {
+          "w": "guitar",
+          "type": "liên quan",
+          "vi": "ghi-ta"
+        }
+      ],
+      "forms": [
+        "pianos"
+      ]
+    },
+    {
+      "id": "draw.v.1",
+      "w": "draw",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/drɔː/",
+      "accent": "BrE",
+      "vi": "vẽ",
+      "def": "to make a picture with lines",
+      "ex": "I draw pictures in my free time.",
+      "ex_vi": "Tôi vẽ tranh khi rảnh.",
+      "col": [
+        "draw a picture",
+        "draw a line"
+      ],
+      "fam": "drawing (n)",
+      "rel": [
+        {
+          "w": "paint",
+          "type": "liên quan",
+          "vi": "vẽ bằng màu"
+        }
+      ],
+      "forms": [
+        "draws",
+        "drew",
+        "drawn",
+        "drawing"
+      ]
+    },
+    {
+      "id": "paint.v.1",
+      "w": "paint",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/peɪnt/",
+      "accent": "BrE",
+      "vi": "vẽ bằng màu, sơn",
+      "def": "to make a picture with colour or cover something with paint",
+      "ex": "She likes to paint flowers.",
+      "ex_vi": "Cô ấy thích vẽ hoa bằng màu.",
+      "col": [
+        "paint a picture",
+        "paint a wall"
+      ],
+      "fam": "painting (n) – painter (n)",
+      "rel": [
+        {
+          "w": "draw",
+          "type": "liên quan",
+          "vi": "vẽ nét"
+        }
+      ],
+      "forms": [
+        "paints",
+        "painted",
+        "painting"
+      ]
+    },
+    {
+      "id": "photo.n.1",
+      "w": "photo",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfəʊtəʊ/",
+      "accent": "BrE",
+      "vi": "ảnh chụp",
+      "def": "a picture made with a camera",
+      "ex": "Can I take a photo of you?",
+      "ex_vi": "Tôi có thể chụp ảnh bạn không?",
+      "col": [
+        "take a photo",
+        "family photo"
+      ],
+      "fam": "photograph (n)",
+      "rel": [
+        {
+          "w": "camera",
+          "type": "liên quan",
+          "vi": "máy ảnh"
+        }
+      ],
+      "forms": [
+        "photos"
+      ]
+    },
+    {
+      "id": "film.n.1",
+      "w": "film",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/fɪlm/",
+      "accent": "BrE",
+      "vi": "phim",
+      "def": "a moving picture made to be watched",
+      "ex": "We watched a funny film last night.",
+      "ex_vi": "Chúng tôi xem một bộ phim hài tối qua.",
+      "col": [
+        "watch a film",
+        "short film"
+      ],
+      "fam": "film (v)",
+      "rel": [
+        {
+          "w": "cinema",
+          "type": "liên quan",
+          "vi": "rạp phim"
+        }
+      ],
+      "forms": [
+        "films"
+      ]
+    },
+    {
+      "id": "cinema.n.1",
+      "w": "cinema",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsɪnəmə/",
+      "accent": "BrE",
+      "vi": "rạp chiếu phim",
+      "def": "a place where people watch films on a large screen",
+      "ex": "The cinema is near the station.",
+      "ex_vi": "Rạp chiếu phim gần nhà ga.",
+      "col": [
+        "go to the cinema",
+        "local cinema"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "film",
+          "type": "liên quan",
+          "vi": "phim"
+        }
+      ],
+      "forms": [
+        "cinemas"
+      ]
+    },
+    {
+      "id": "hobby.n.1",
+      "w": "hobby",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈhɒbi/",
+      "accent": "BrE",
+      "vi": "sở thích",
+      "def": "something you enjoy doing in your free time",
+      "ex": "Reading is my favourite hobby.",
+      "ex_vi": "Đọc sách là sở thích yêu thích của tôi.",
+      "col": [
+        "have a hobby",
+        "take up a hobby"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "interest",
+          "type": "liên quan",
+          "vi": "sở thích"
+        }
+      ],
+      "forms": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "fun.n.1",
+      "w": "fun",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/fʌn/",
+      "accent": "BrE",
+      "vi": "niềm vui",
+      "def": "enjoyment or pleasure",
+      "ex": "We had fun at the party.",
+      "ex_vi": "Chúng tôi vui ở bữa tiệc.",
+      "col": [
+        "have fun",
+        "for fun"
+      ],
+      "fam": "fun (adj)",
+      "rel": [
+        {
+          "w": "enjoyment",
+          "type": "liên quan",
+          "vi": "sự thích thú"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "A1 mục tiêu; nhãn nghĩa ước tính, chưa hiệu chuẩn EVP; nội dung tự soạn."
+  }
+}

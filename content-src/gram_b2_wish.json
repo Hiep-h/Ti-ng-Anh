@@ -1,0 +1,376 @@
+{
+  "id": "b2-wish",
+  "version": 1,
+  "level": "B2",
+  "intro_vi": "Wish diễn đạt mong muốn trái với hiện tại hoặc quá khứ, hoặc mong một hành vi/tình huống thay đổi. If only có cấu trúc tương tự nhưng thường nhấn mạnh cảm xúc hơn.",
+  "form": [
+    {
+      "label": "Hiện tại",
+      "pattern": "S + wish + S + past simple"
+    },
+    {
+      "label": "Quá khứ",
+      "pattern": "S + wish + S + past perfect"
+    },
+    {
+      "label": "Thay đổi",
+      "pattern": "S + wish + S + would + V"
+    },
+    {
+      "label": "Khả năng",
+      "pattern": "S + wish + S + could + V"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Hiện tại",
+      "en": "I wish I knew the answer.",
+      "ex_vi": "Ước gì tôi biết đáp án."
+    },
+    {
+      "vi": "Quá khứ",
+      "en": "I wish I had booked earlier.",
+      "ex_vi": "Ước gì tôi đã đặt sớm hơn."
+    },
+    {
+      "vi": "Thay đổi",
+      "en": "I wish the neighbours would turn down the music.",
+      "ex_vi": "Ước gì hàng xóm vặn nhỏ nhạc."
+    }
+  ],
+  "notes_vi": [
+    "Dùng wish + past perfect để hối tiếc việc đã xảy ra; hope dùng cho điều có khả năng xảy ra.",
+    "Were thường dùng trong giả định, was cũng được dùng trong văn nói; wish + would thường nói về hành vi muốn thay đổi, không dùng máy móc cho mọi ước muốn."
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I know the answer.",
+      "right": "I wish I knew the answer.",
+      "why_vi": "Hiện tại trái thực tế → past simple."
+    },
+    {
+      "wrong": "I wish I went to the meeting yesterday (regret).",
+      "right": "I wish I had gone to the meeting yesterday.",
+      "why_vi": "Hối tiếc quá khứ → past perfect."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "I don't know her address. I wish I _____ it.",
+      "options": [
+        "know",
+        "had know",
+        "knew",
+        "will know"
+      ],
+      "answer": 2,
+      "explain_vi": "Trái hiện tại → knew."
+    },
+    {
+      "type": "mcq",
+      "q": "I missed the flight yesterday. I wish I _____ earlier.",
+      "options": [
+        "have left",
+        "had left",
+        "leave",
+        "will leave"
+      ],
+      "answer": 1,
+      "explain_vi": "Hối tiếc quá khứ → had left."
+    },
+    {
+      "type": "mcq",
+      "q": "The neighbour keeps shouting. I wish he _____ shouting.",
+      "options": [
+        "stops",
+        "had stop",
+        "will stops",
+        "would stop"
+      ],
+      "answer": 3,
+      "explain_vi": "Mong hành vi thay đổi → would stop."
+    },
+    {
+      "type": "mcq",
+      "q": "I can't swim. If only I _____ swim.",
+      "options": [
+        "could have",
+        "could",
+        "will",
+        "can"
+      ],
+      "answer": 1,
+      "explain_vi": "Khả năng trái hiện tại → could."
+    },
+    {
+      "type": "mcq",
+      "q": "She is not here now. I wish she _____ here.",
+      "options": [
+        "has been",
+        "will be",
+        "were",
+        "is"
+      ],
+      "answer": 2,
+      "explain_vi": "Giả định hiện tại → were."
+    },
+    {
+      "type": "mcq",
+      "q": "We didn't check the map. If only we _____ it before leaving.",
+      "options": [
+        "have checked",
+        "check",
+        "will check",
+        "had checked"
+      ],
+      "answer": 3,
+      "explain_vi": "Hối tiếc quá khứ."
+    },
+    {
+      "type": "mcq",
+      "q": "I don't have much free time. I wish I _____ more.",
+      "options": [
+        "had",
+        "had have",
+        "will have",
+        "have"
+      ],
+      "answer": 0,
+      "explain_vi": "Trái hiện tại → had."
+    },
+    {
+      "type": "mcq",
+      "q": "The bus is late again. I wish it _____ on time more often.",
+      "options": [
+        "would arrive",
+        "arrive",
+        "arriving",
+        "will arrives"
+      ],
+      "answer": 0,
+      "explain_vi": "Mong thay đổi → would arrive."
+    },
+    {
+      "type": "type",
+      "q": "I wish I _____ (know) more about this topic now.",
+      "answer": [
+        "knew"
+      ],
+      "explain_vi": "Hiện tại → knew."
+    },
+    {
+      "type": "type",
+      "q": "I wish I _____ (not/forget) my wallet yesterday.",
+      "answer": [
+        "had not forgotten",
+        "hadn't forgotten"
+      ],
+      "explain_vi": "Quá khứ → past perfect."
+    },
+    {
+      "type": "type",
+      "q": "If only we _____ (have) a bigger house now.",
+      "answer": [
+        "had"
+      ],
+      "explain_vi": "Hiện tại → had."
+    },
+    {
+      "type": "type",
+      "q": "I wish I _____ (can) speak French.",
+      "answer": [
+        "could"
+      ],
+      "explain_vi": "Khả năng hiện tại."
+    },
+    {
+      "type": "type",
+      "q": "I wish the rain _____ (would/stop).",
+      "answer": [
+        "would stop"
+      ],
+      "explain_vi": "Thay đổi tình huống."
+    },
+    {
+      "type": "type",
+      "q": "If only she _____ (study) harder before last week's exam.",
+      "answer": [
+        "had studied"
+      ],
+      "explain_vi": "Hối tiếc quá khứ."
+    },
+    {
+      "type": "type",
+      "q": "I wish my phone _____ (be) faster now.",
+      "answer": [
+        "were",
+        "was"
+      ],
+      "explain_vi": "Were/was trong giả định."
+    },
+    {
+      "type": "error",
+      "q": "I wish I know the answer now.",
+      "options": [
+        "I know",
+        "I wish",
+        "the answer",
+        "now"
+      ],
+      "answer": 0,
+      "fix": "I knew",
+      "explain_vi": "Trái hiện tại."
+    },
+    {
+      "type": "error",
+      "q": "If only we had took the earlier train yesterday.",
+      "options": [
+        "If only",
+        "we",
+        "the earlier train",
+        "had took"
+      ],
+      "answer": 3,
+      "fix": "had taken",
+      "explain_vi": "Past perfect, V3 taken."
+    },
+    {
+      "type": "error",
+      "q": "I wish my neighbours would stopped making noise.",
+      "options": [
+        "my neighbours",
+        "would stopped",
+        "making noise",
+        "I wish"
+      ],
+      "answer": 1,
+      "fix": "would stop",
+      "explain_vi": "Would + V."
+    },
+    {
+      "type": "error",
+      "q": "I wish I can play the piano well now.",
+      "options": [
+        "play the piano",
+        "I wish",
+        "I can",
+        "well now"
+      ],
+      "answer": 2,
+      "fix": "I could",
+      "explain_vi": "Khả năng giả định."
+    },
+    {
+      "type": "error",
+      "q": "I wish I had bring my umbrella this morning.",
+      "options": [
+        "had bring",
+        "my umbrella",
+        "I wish",
+        "I"
+      ],
+      "answer": 0,
+      "fix": "had brought",
+      "explain_vi": "Bring → brought."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I wish I had more free time",
+      "vi": "Ước gì tôi có nhiều thời gian rảnh hơn.",
+      "explain_vi": "Trái hiện tại.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "If only we had left earlier",
+      "vi": "Giá mà chúng tôi đã đi sớm hơn.",
+      "explain_vi": "Hối tiếc quá khứ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I wish you would listen to me",
+      "vi": "Ước gì bạn chịu lắng nghe tôi.",
+      "explain_vi": "Mong thay đổi.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I wish I could speak French",
+      "vi": "Ước gì tôi nói được tiếng Pháp.",
+      "explain_vi": "Could + V.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "I cannot afford a new laptop.",
+      "hint": "Bắt đầu I wish, dùng could.",
+      "answer": [
+        "I wish I could afford a new laptop."
+      ],
+      "explain_vi": "Khả năng trái hiện tại.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "I forgot to send the email yesterday.",
+      "hint": "Viết câu hối tiếc với I wish.",
+      "answer": [
+        "I wish I had not forgotten to send the email yesterday.",
+        "I wish I hadn't forgotten to send the email yesterday."
+      ],
+      "explain_vi": "Hối tiếc quá khứ.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "My roommate never turns off the lights.",
+      "hint": "Dùng I wish + would để đề nghị thay đổi.",
+      "answer": [
+        "I wish my roommate would turn off the lights."
+      ],
+      "explain_vi": "Thói quen muốn thay đổi.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Ước gì tôi biết tên cô ấy (hiện tại).",
+      "answer": [
+        "I wish I knew her name."
+      ],
+      "explain_vi": "Wish + past simple.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Giá mà tôi đã học chăm hơn trước kỳ thi.",
+      "answer": [
+        "If only I had studied harder before the exam.",
+        "I wish I had studied harder before the exam."
+      ],
+      "explain_vi": "Wish + past perfect.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Ước gì trời ngừng mưa.",
+      "answer": [
+        "I wish it would stop raining.",
+        "If only it would stop raining."
+      ],
+      "explain_vi": "Mong tình huống thay đổi.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

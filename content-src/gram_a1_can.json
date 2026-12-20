@@ -1,0 +1,368 @@
+{
+  "id": "a1-can",
+  "version": 1,
+  "level": "A1",
+  "intro_vi": "Can + động từ nguyên mẫu diễn đạt khả năng hoặc xin phép. Can không đổi theo ngôi, phủ định cannot/can't, câu hỏi đảo can.",
+  "form": [
+    {
+      "label": "Khẳng định",
+      "pattern": "S + can + V"
+    },
+    {
+      "label": "Phủ định",
+      "pattern": "S + cannot/can't + V"
+    },
+    {
+      "label": "Nghi vấn",
+      "pattern": "Can + S + V?"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Khả năng",
+      "en": "I can swim.",
+      "ex_vi": "Tôi biết bơi."
+    },
+    {
+      "vi": "Xin phép",
+      "en": "Can I open the window?",
+      "ex_vi": "Tôi mở cửa sổ được không?"
+    },
+    {
+      "vi": "Yêu cầu",
+      "en": "Can you help me?",
+      "ex_vi": "Bạn giúp tôi được không?"
+    }
+  ],
+  "notes_vi": [
+    "Không thêm to hoặc s sau can.",
+    "Cannot thường viết liền; can't là dạng rút gọn. Can't không phải can not trong đa số ngữ cảnh."
+  ],
+  "mistakes": [
+    {
+      "wrong": "She can swims.",
+      "right": "She can swim.",
+      "why_vi": "Sau can dùng nguyên mẫu."
+    },
+    {
+      "wrong": "Do you can swim?",
+      "right": "Can you swim?",
+      "why_vi": "Đảo can, không dùng do."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "She can _____ English.",
+      "options": [
+        "speaking",
+        "speak",
+        "speaks",
+        "to speak"
+      ],
+      "answer": 1,
+      "explain_vi": "Can + nguyên mẫu."
+    },
+    {
+      "type": "mcq",
+      "q": "_____ you play the piano?",
+      "options": [
+        "Does can",
+        "Do can",
+        "Are can",
+        "Can"
+      ],
+      "answer": 3,
+      "explain_vi": "Đảo can."
+    },
+    {
+      "type": "mcq",
+      "q": "I can't _____ this box.",
+      "options": [
+        "to lift",
+        "lift",
+        "lifts",
+        "lifting"
+      ],
+      "answer": 1,
+      "explain_vi": "Can't + V."
+    },
+    {
+      "type": "mcq",
+      "q": "He _____ swim very well.",
+      "options": [
+        "cans",
+        "is can",
+        "can",
+        "can to"
+      ],
+      "answer": 2,
+      "explain_vi": "Can không đổi theo ngôi."
+    },
+    {
+      "type": "mcq",
+      "q": "Can I _____ here?",
+      "options": [
+        "to sit",
+        "sitting",
+        "sits",
+        "sit"
+      ],
+      "answer": 3,
+      "explain_vi": "Can dùng xin phép, theo sau V."
+    },
+    {
+      "type": "mcq",
+      "q": "They _____ play today because they are busy.",
+      "options": [
+        "can't",
+        "don't can",
+        "cans not",
+        "aren't can"
+      ],
+      "answer": 0,
+      "explain_vi": "Can't là phủ định."
+    },
+    {
+      "type": "mcq",
+      "q": "Can she _____ me with this question?",
+      "options": [
+        "help",
+        "helps",
+        "helping",
+        "to help"
+      ],
+      "answer": 0,
+      "explain_vi": "Can + V."
+    },
+    {
+      "type": "mcq",
+      "q": "We can _____ together.",
+      "options": [
+        "studied",
+        "studies",
+        "study",
+        "to study"
+      ],
+      "answer": 2,
+      "explain_vi": "Can + study."
+    },
+    {
+      "type": "type",
+      "q": "I can _____ (ride) a bike.",
+      "answer": [
+        "ride"
+      ],
+      "explain_vi": "Can + V."
+    },
+    {
+      "type": "type",
+      "q": "She can _____ (cook) well.",
+      "answer": [
+        "cook"
+      ],
+      "explain_vi": "Không thêm s."
+    },
+    {
+      "type": "type",
+      "q": "_____ (can) I use your phone?",
+      "answer": [
+        "Can"
+      ],
+      "explain_vi": "Can đầu câu hỏi."
+    },
+    {
+      "type": "type",
+      "q": "My brother can't _____ (swim).",
+      "answer": [
+        "swim"
+      ],
+      "explain_vi": "Can't + V."
+    },
+    {
+      "type": "type",
+      "q": "Can they _____ (come) tomorrow?",
+      "answer": [
+        "come"
+      ],
+      "explain_vi": "Can + V."
+    },
+    {
+      "type": "type",
+      "q": "He can _____ (read) this book.",
+      "answer": [
+        "read"
+      ],
+      "explain_vi": "Can + nguyên mẫu."
+    },
+    {
+      "type": "type",
+      "q": "We cannot _____ (stay) here.",
+      "answer": [
+        "stay"
+      ],
+      "explain_vi": "Cannot + V."
+    },
+    {
+      "type": "error",
+      "q": "She can speaks English.",
+      "options": [
+        "She",
+        "English",
+        "speaks",
+        "can"
+      ],
+      "answer": 2,
+      "fix": "speak",
+      "explain_vi": "Can + V."
+    },
+    {
+      "type": "error",
+      "q": "He cans play football well.",
+      "options": [
+        "He",
+        "cans",
+        "play football",
+        "well"
+      ],
+      "answer": 1,
+      "fix": "can",
+      "explain_vi": "Can không chia."
+    },
+    {
+      "type": "error",
+      "q": "Can you to open the door?",
+      "options": [
+        "you",
+        "the door",
+        "Can",
+        "to open"
+      ],
+      "answer": 3,
+      "fix": "open",
+      "explain_vi": "Không to sau can."
+    },
+    {
+      "type": "error",
+      "q": "I can't swimming today.",
+      "options": [
+        "swimming",
+        "I",
+        "can't",
+        "today"
+      ],
+      "answer": 0,
+      "fix": "swim",
+      "explain_vi": "Can't + V."
+    },
+    {
+      "type": "error",
+      "q": "Does she can cook for her family?",
+      "options": [
+        "family",
+        "Does she can",
+        "cook",
+        "for her"
+      ],
+      "answer": 1,
+      "fix": "Can she",
+      "explain_vi": "Đảo can lên trước chủ ngữ."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I can play the guitar",
+      "vi": "Tôi biết chơi ghi-ta.",
+      "explain_vi": "Can + play.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Can you open the window",
+      "vi": "Bạn mở cửa sổ được không?",
+      "explain_vi": "Can đầu câu.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "She cannot speak French",
+      "vi": "Cô ấy không nói được tiếng Pháp.",
+      "explain_vi": "Cannot + speak.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "We can meet after school",
+      "vi": "Chúng tôi có thể gặp sau giờ học.",
+      "explain_vi": "Can + meet.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "I am able to swim.",
+      "hint": "Dùng can.",
+      "answer": [
+        "I can swim."
+      ],
+      "explain_vi": "Can = be able to ở hiện tại.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "She cannot drive.",
+      "hint": "Viết dạng rút gọn.",
+      "answer": [
+        "She can't drive."
+      ],
+      "explain_vi": "Cannot = can't.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Can I use your computer?",
+      "hint": "Dùng May I để xin phép lịch sự.",
+      "answer": [
+        "May I use your computer?"
+      ],
+      "explain_vi": "May I và Can I đều xin phép.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Tôi có thể nói tiếng Anh.",
+      "answer": [
+        "I can speak English."
+      ],
+      "explain_vi": "Can + speak.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Anh ấy không biết bơi.",
+      "answer": [
+        "He cannot swim.",
+        "He can't swim."
+      ],
+      "explain_vi": "Cannot + swim.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Bạn giúp tôi được không?",
+      "answer": [
+        "Can you help me?"
+      ],
+      "explain_vi": "Can + you + help.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo ID GRAM; nội dung tự soạn."
+  }
+}

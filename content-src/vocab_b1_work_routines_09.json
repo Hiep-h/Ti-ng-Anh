@@ -1,0 +1,448 @@
+{
+  "id": "b1-work-routines-09",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "clock-in.phr.1",
+      "w": "clock in",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/klɒk ɪn/",
+      "accent": "BrE",
+      "vi": "chấm công vào ca",
+      "def": "to record the time one starts work",
+      "ex": "Staff clock in at the main entrance.",
+      "ex_vi": "Nhân viên chấm công tại lối vào chính.",
+      "col": [
+        "clock in early",
+        "clock in for a shift"
+      ],
+      "fam": "clock (n/v)",
+      "rel": [
+        {
+          "w": "attendance",
+          "type": "liên quan",
+          "vi": "chuyên cần"
+        }
+      ],
+      "forms": [
+        "clocks in",
+        "clocked in",
+        "clocking in"
+      ]
+    },
+    {
+      "id": "clock-out.phr.1",
+      "w": "clock out",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/klɒk aʊt/",
+      "accent": "BrE",
+      "vi": "chấm công hết ca",
+      "def": "to record the time one finishes work",
+      "ex": "Remember to clock out before leaving.",
+      "ex_vi": "Nhớ chấm công hết ca trước khi rời đi.",
+      "col": [
+        "clock out late",
+        "clock out at the end of a shift"
+      ],
+      "fam": "clock (n/v)",
+      "rel": [
+        {
+          "w": "shift",
+          "type": "liên quan",
+          "vi": "ca làm"
+        }
+      ],
+      "forms": [
+        "clocks out",
+        "clocked out",
+        "clocking out"
+      ]
+    },
+    {
+      "id": "work-schedule.n.1",
+      "w": "work schedule",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/wɜːk ˈʃedjuːl/",
+      "accent": "BrE",
+      "vi": "lịch làm việc",
+      "def": "a plan of work times and tasks",
+      "ex": "The work schedule changes each week.",
+      "ex_vi": "Lịch làm việc thay đổi mỗi tuần.",
+      "col": [
+        "weekly work schedule",
+        "update a work schedule"
+      ],
+      "fam": "work (n/v), schedule (n/v)",
+      "rel": [
+        {
+          "w": "rota",
+          "type": "liên quan",
+          "vi": "lịch phân ca"
+        }
+      ],
+      "forms": [
+        "work schedules"
+      ]
+    },
+    {
+      "id": "staff-entrance.n.1",
+      "w": "staff entrance",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/stɑːf ˈentrəns/",
+      "accent": "BrE",
+      "vi": "lối vào nhân viên",
+      "def": "a door or passage reserved for employees",
+      "ex": "Use the staff entrance after six.",
+      "ex_vi": "Dùng lối vào nhân viên sau sáu giờ.",
+      "col": [
+        "enter via the staff entrance",
+        "staff entrance door"
+      ],
+      "fam": "staff (n), enter (v)",
+      "rel": [
+        {
+          "w": "access",
+          "type": "liên quan",
+          "vi": "quyền vào"
+        }
+      ],
+      "forms": [
+        "staff entrances"
+      ]
+    },
+    {
+      "id": "work-clothes.n.1",
+      "w": "work clothes",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/wɜːk kləʊðz/",
+      "accent": "BrE",
+      "vi": "quần áo làm việc",
+      "def": "clothing worn for a particular job",
+      "ex": "Keep your work clothes in the locker.",
+      "ex_vi": "Để quần áo làm việc trong tủ cá nhân.",
+      "col": [
+        "protective work clothes",
+        "change into work clothes"
+      ],
+      "fam": "work (n/v), clothes (n)",
+      "rel": [
+        {
+          "w": "uniform",
+          "type": "liên quan",
+          "vi": "đồng phục"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "locker.n.1",
+      "w": "locker",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈlɒkə/",
+      "accent": "BrE",
+      "vi": "tủ có khóa",
+      "def": "a small cupboard used for storing personal items",
+      "ex": "Your locker is on the second floor.",
+      "ex_vi": "Tủ cá nhân của bạn ở tầng hai.",
+      "col": [
+        "staff locker",
+        "lock a locker"
+      ],
+      "fam": "lock (n/v), locker (n)",
+      "rel": [
+        {
+          "w": "storage",
+          "type": "liên quan",
+          "vi": "kho chứa"
+        }
+      ],
+      "forms": [
+        "lockers"
+      ]
+    },
+    {
+      "id": "team-leader.n.1",
+      "w": "team leader",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/tiːm ˈliːdə/",
+      "accent": "BrE",
+      "vi": "trưởng nhóm",
+      "def": "the person who guides a group at work",
+      "ex": "Ask the team leader about the new schedule.",
+      "ex_vi": "Hỏi trưởng nhóm về lịch mới.",
+      "col": [
+        "appoint a team leader",
+        "report to a team leader"
+      ],
+      "fam": "lead (v), leader (n)",
+      "rel": [
+        {
+          "w": "supervisor",
+          "type": "liên quan",
+          "vi": "người giám sát"
+        }
+      ],
+      "forms": [
+        "team leaders"
+      ]
+    },
+    {
+      "id": "staff-meeting.n.1",
+      "w": "staff meeting",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/stɑːf ˈmiːtɪŋ/",
+      "accent": "BrE",
+      "vi": "cuộc họp nhân viên",
+      "def": "a meeting for employees of an organisation",
+      "ex": "The staff meeting begins at ten.",
+      "ex_vi": "Cuộc họp nhân viên bắt đầu lúc mười giờ.",
+      "col": [
+        "hold a staff meeting",
+        "attend a staff meeting"
+      ],
+      "fam": "meet (v), meeting (n)",
+      "rel": [
+        {
+          "w": "agenda",
+          "type": "liên quan",
+          "vi": "chương trình họp"
+        }
+      ],
+      "forms": [
+        "staff meetings"
+      ]
+    },
+    {
+      "id": "workplace-safety.n.1",
+      "w": "workplace safety",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈwɜːkpleɪs ˈseɪfti/",
+      "accent": "BrE",
+      "vi": "an toàn nơi làm việc",
+      "def": "practices protecting people from harm at work",
+      "ex": "We discussed workplace safety during training.",
+      "ex_vi": "Chúng tôi thảo luận về an toàn nơi làm việc trong buổi đào tạo.",
+      "col": [
+        "improve workplace safety",
+        "workplace safety training"
+      ],
+      "fam": "safe (adj), safety (n)",
+      "rel": [
+        {
+          "w": "hazard",
+          "type": "liên quan",
+          "vi": "mối nguy"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "first-aid-kit.n.1",
+      "w": "first-aid kit",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌfɜːst eɪd kɪt/",
+      "accent": "BrE",
+      "vi": "bộ sơ cứu",
+      "def": "a collection of supplies for treating minor injuries",
+      "ex": "The first-aid kit is near the fire exit.",
+      "ex_vi": "Bộ sơ cứu ở gần lối thoát hiểm.",
+      "col": [
+        "check the first-aid kit",
+        "carry a first-aid kit"
+      ],
+      "fam": "aid (n/v), kit (n)",
+      "rel": [
+        {
+          "w": "bandage",
+          "type": "liên quan",
+          "vi": "băng y tế"
+        }
+      ],
+      "forms": [
+        "first-aid kits"
+      ]
+    },
+    {
+      "id": "emergency-exit.n.1",
+      "w": "emergency exit",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɪˈmɜːdʒənsi ˈeɡzɪt/",
+      "accent": "BrE",
+      "vi": "lối thoát hiểm",
+      "def": "a way out used in emergencies",
+      "ex": "Do not block the emergency exit.",
+      "ex_vi": "Không chắn lối thoát hiểm.",
+      "col": [
+        "locate an emergency exit",
+        "keep an emergency exit clear"
+      ],
+      "fam": "emergency (n), exit (n/v)",
+      "rel": [
+        {
+          "w": "evacuation",
+          "type": "liên quan",
+          "vi": "sơ tán"
+        }
+      ],
+      "forms": [
+        "emergency exits"
+      ]
+    },
+    {
+      "id": "safety-sign.n.1",
+      "w": "safety sign",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈseɪfti saɪn/",
+      "accent": "BrE",
+      "vi": "biển báo an toàn",
+      "def": "a sign warning of danger or giving safety instructions",
+      "ex": "Follow each safety sign in the workshop.",
+      "ex_vi": "Tuân theo các biển báo an toàn trong xưởng.",
+      "col": [
+        "display a safety sign",
+        "read a safety sign"
+      ],
+      "fam": "safe (adj), sign (n)",
+      "rel": [
+        {
+          "w": "warning",
+          "type": "liên quan",
+          "vi": "cảnh báo"
+        }
+      ],
+      "forms": [
+        "safety signs"
+      ]
+    },
+    {
+      "id": "job-offer.n.1",
+      "w": "job offer",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/dʒɒb ˈɒfə/",
+      "accent": "BrE",
+      "vi": "lời mời nhận việc",
+      "def": "an employer's proposal of a job to someone",
+      "ex": "She accepted the job offer yesterday.",
+      "ex_vi": "Cô ấy nhận lời mời làm việc hôm qua.",
+      "col": [
+        "accept a job offer",
+        "turn down a job offer"
+      ],
+      "fam": "job (n), offer (v/n)",
+      "rel": [
+        {
+          "w": "employment",
+          "type": "liên quan",
+          "vi": "việc làm"
+        }
+      ],
+      "forms": [
+        "job offers"
+      ]
+    },
+    {
+      "id": "trial-period.n.1",
+      "w": "trial period",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtraɪəl ˈpɪəriəd/",
+      "accent": "BrE",
+      "vi": "thời gian thử nghiệm",
+      "def": "a limited time for testing something",
+      "ex": "The flexible schedule has a six-week trial period.",
+      "ex_vi": "Lịch linh hoạt có thời gian thử nghiệm sáu tuần.",
+      "col": [
+        "during a trial period",
+        "extend a trial period"
+      ],
+      "fam": "trial (n), try (v)",
+      "rel": [
+        {
+          "w": "probation",
+          "type": "liên quan",
+          "vi": "thử việc"
+        }
+      ],
+      "forms": [
+        "trial periods"
+      ]
+    },
+    {
+      "id": "work-experience.n.1",
+      "w": "work experience",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/wɜːk ɪkˈspɪəriəns/",
+      "accent": "BrE",
+      "vi": "kinh nghiệm làm việc",
+      "def": "knowledge or skills gained through employment",
+      "ex": "Applicants need some work experience.",
+      "ex_vi": "Ứng viên cần có một ít kinh nghiệm làm việc.",
+      "col": [
+        "gain work experience",
+        "relevant work experience"
+      ],
+      "fam": "work (n/v), experience (n)",
+      "rel": [
+        {
+          "w": "qualification",
+          "type": "liên quan",
+          "vi": "trình độ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "take-a-break.phr.1",
+      "w": "take a break",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/teɪk ə breɪk/",
+      "accent": "BrE",
+      "vi": "nghỉ giải lao",
+      "def": "to stop an activity for a short time",
+      "ex": "Let's take a break after this meeting.",
+      "ex_vi": "Hãy nghỉ giải lao sau cuộc họp này.",
+      "col": [
+        "take a short break",
+        "take a break from work"
+      ],
+      "fam": "break (n/v)",
+      "rel": [
+        {
+          "w": "rest",
+          "type": "liên quan",
+          "vi": "nghỉ ngơi"
+        }
+      ],
+      "forms": [
+        "takes a break",
+        "took a break",
+        "taking a break",
+        "taken a break"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

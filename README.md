@@ -59,6 +59,150 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
      - Chuẩn bị đặc tả/patch **`A04`** (tra cụm 1–4 từ theo vùng chọn trên mobile + UI tự đối chiếu `self_check` cho 288 câu ngữ pháp mở); không sửa `index.html` đồng thời khi Claude đang làm `C06–C07`.
   3. **Ngay sau khi Claude hoàn thành `C06–C07` trên `work/backend-claude` và qua review:** triển khai **`A03` (UX Hôm nay), `A05` (Phòng Nghe/Đọc + hoàn thiện UI TOEIC), `A06` (Phòng Viết/Nói + trạng thái chấm)**.
 
+### 19/12/2026 – 23:45 · Đưa lên main (Hiệp đã duyệt): học liệu lô 2–9, loader tải lười, bộ đệm theo revision, luyện TOEIC soạn sẵn
+
+- Gộp `work/backend-claude` @ `33176c5` vào main (không xung đột), cập nhật lại `BUILD`.
+- Gồm các mục nhật ký từ 22:55 tới 23:55 bên dưới: contract Sprint 2, học liệu lô 2–9 của Đốm, loader tải lười, `_headers`, sửa tự công nhận đúng, bộ đệm theo `content_revision`, trang luyện TOEIC soạn sẵn.
+- **Không đụng Supabase** (không có migration hay Edge Function mới).
+- Kiểm trước khi gộp: `validate_content.py` 0 lỗi; E2E học liệu, VLE, TOEIC (390px) PASS; `run_qa.py` 38/38; preview Cloudflare đúng cache/tải lười.
+- Kiểm trang chính sau khi Cloudflare deploy: BUILD `1797698527`; 8 trang (home, today, vocab, grammar, vle, drill, toeic, progress) mở bình thường; mở Từ vựng tải 0 file bộ từ; bộ lọc hiện A1 10 / A2 12 / B1 35 / B2 32 bộ; TOEIC P2 4 / P3 5 / P4 5 / P5 4 / P6 9 / P7 10 bộ.
+- Chưa kiểm tra: điện thoại thật, 2 tài khoản thật.
+
+### 19/12/2026 – 23:55 · Bộ đệm học liệu theo revision + luyện TOEIC soạn sẵn tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- **Bộ đệm 3 lớp cho mọi ngân hàng học liệu** (`cnt`, `cntMan`, `cntPrune`), không gọi API nào:
+  1. bộ nhớ trong phiên, khoá theo `đường dẫn + ?h=sha`;
+  2. **Cache Storage** (`tuhoc-content-v1`): còn sau khi tắt trình duyệt, dùng được khi mất mạng;
+  3. HTTP cache qua `_headers` (file học liệu 1 năm, `manifest.json` luôn `no-cache`).
+- **Quản lý phiên bản bằng `content_revision`:**
+  - `manifest.json` luôn được hỏi lại khi mở web. Revision khác lần trước (lưu `cnt-rev` trong localStorage) thì dọn mọi file trong Cache Storage không còn khớp `path + sha` của manifest mới. File không đổi vẫn giữ.
+  - URL file gắn sha nên không bao giờ đọc nhầm bản cũ.
+  - Web để mở lâu: quay lại tab sau 10 phút thì hỏi lại manifest.
+- **Mất mạng:** dùng manifest lần trước (`cnt-man` trong localStorage), bộ đề/bài đã mở vẫn làm được. Bài chưa từng mở thì báo "Không tải được bộ đề. Kiểm tra mạng rồi thử lại." 30 giây sau thử mạng lại.
+- **Luyện TOEIC soạn sẵn** (trên đầu trang TOEIC, các bài AI soạn vẫn giữ ở dưới):
+  - Danh mục lấy từ catalog trong manifest (`part`, `level`, `title`, `count`); lọc theo Part 2–7. Mở trang và đổi Part không tải bộ đề nào.
+  - Bấm bộ nào chỉ tải đúng file bộ đó. Bộ đề được đổi sang dạng `mcqRoom` sẵn có:
+    - Part 2: mỗi câu hỏi là một đoạn nghe, phương án hiện chữ;
+    - Part 3/4: hội thoại hoặc bài nói đọc bằng giọng máy, transcript chỉ hiện sau khi nộp;
+    - Part 5: câu đơn; Part 6/7: hiện đoạn văn.
+  - Lời giải kèm câu "Căn cứ" trích từ bài. Điểm lưu `state.toeicSets[id] = {last, best, v, t}`; bộ đã cập nhật phiên bản thì ghi chú "(bộ đã cập nhật)".
+  - Chỉ hiện bộ `split: practice`. Ghi rõ đây là bài tự soạn theo dạng TOEIC, không phải đề ETS, không quy đổi điểm.
+
+**Đã kiểm tra** (E2E mới `e2e_toeic.js`, màn 390×844 giả lập điện thoại, 26 ca PASS):
+- Khởi động tải 0 bộ TOEIC; mở trang TOEIC và đổi Part tải 0 bộ; mở 1 bộ tải đúng 1 file.
+- Nghe ẩn transcript đến khi nộp; nộp đúng hết lưu `3/3`, đúng phiên bản.
+- Tải lại trang, mở lại cùng bộ: **0 request mạng** (lấy từ Cache Storage), manifest vẫn được hỏi lại.
+- Mất mạng: danh mục vẫn hiện, bộ đã mở vẫn làm được, bộ chưa mở báo lỗi rõ ràng.
+- Đổi revision (giả lập 1 bộ đổi sha): bản cũ bị dọn khỏi Cache Storage, file không đổi vẫn giữ, bộ đó tải lại bằng URL sha mới, `cnt-rev` cập nhật.
+- Part 2/4/5/6/7 mở được, không tràn ngang ở 390px. 0 request Gemini.
+- Các bộ cũ: E2E học liệu PASS, E2E VLE PASS, 7 trang mở thẳng không lỗi, `run_qa.py` 38/38.
+
+**Đã kiểm trên Cloudflare preview:** mở trang TOEIC tải 0 bộ; danh mục P2 4 / P3 5 / P4 5 / P5 4 / P6 9 / P7 10 bộ; mở 1 bộ Part 6 tải 1 file (1,5 KB), file trả `Cache-Control: public, max-age=31536000, immutable` và được lưu vào Cache Storage; tải lại trang mở lại bộ đó: 0 request mạng. Sau khi kiểm đã xoá Cache Storage và localStorage thử nghiệm trên Chrome.
+
+**Chưa làm / chưa kiểm tra**
+- Chưa thử trên điện thoại thật.
+- Phần nghe vẫn dùng giọng máy trình duyệt, Part 2 chưa đọc to các phương án (đề thật đọc cả phương án).
+- Giao diện là bản dùng được, dựng từ các thành phần có sẵn. Phần trình bày (A05) nhờ Antigravity chỉnh nếu cần.
+
+### 19/12/2026 – 23:40 · Gộp lô 8–9 của Đốm (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- Gộp `work/content-dom` @ `b4ba4ec` (lô 8 `608f29a`, lô 9 `68f0438`, kèm 2 mục review của Antigravity).
+- Xung đột ở `tools/build_content.py`, `tools/validate_content.py` và `tools/test_content.py`:
+  - **Chốt tên trường `card_decks`** (tên của Đốm) trong `dict/index.json`. `dictLookup` vẫn đọc được cả `card_deck` cũ.
+  - Giữ `META` tóm tắt bộ từ và bài ngữ pháp của Claude, cùng catalog `toeic` (`id`, `part`, `level`, `title`, `count`, `split`, `version`) của Đốm.
+  - Test: giữ ca "tóm tắt sai" của Claude, bỏ ca `card_deck` vì bộ `tamper` của Đốm đã kiểm `card_decks`.
+- `_headers` đã có `/content/toeic/*` từ commit trước.
+- Build lại `content/`:
+  - 1.711 thẻ trong các bộ A1/A2/B1/B2, 48 bài ngữ pháp / 1.440 câu, 25 đề / 50 bài mẫu, 100 nghe chép, 100 nói nhại, 3.833 dạng tra từ;
+  - mới: **37 bộ TOEIC / 223 câu** (Part 2–7, B1/B2, chỉ split practice).
+
+**Đã kiểm tra**
+- `test_content.py` PASS (gồm các ca phá dữ liệu TOEIC của Đốm), `validate_content.py` 0 lỗi / 0 cảnh báo.
+- E2E học liệu (tải lười, tra từ chỉ tải 1 bộ, tự công nhận không cộng đúp) PASS; sửa test sang `card_decks`.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` 38/38.
+
+**Chưa làm / chưa kiểm tra**
+- **Học liệu TOEIC chưa hiện trên web**: trang TOEIC hiện tại chưa đọc `content/toeic`. Cần màn luyện TOEIC theo Part (phần hiển thị là việc của Antigravity, phần loader/chấm là việc của Claude). Chưa làm vì chưa được giao.
+- Toàn bộ vẫn `pilot`, chưa có người duyệt IPA/CEFR/nghĩa độc lập. TOEIC Listening sẽ dùng giọng máy trình duyệt.
+
+### 19/12/2026 – 23:25 · Sửa theo review của Antigravity (`e55bba4`) (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- **Thống kê bị cộng đúp khi tự công nhận đúng** ("Mình dịch đúng" và "Câu mình cũng đúng"), lỗi có từ trước:
+  - Thêm `exOverride()` trong `exQuiz`: chỉ sửa lại lượt đã tính sai. `onItem(it,true,true)` truyền cờ override.
+  - `logGram(id,ok,ovr)` chỉ giảm `w`, không tăng `n`. `srsHook(it,ok,ovr)` trả thẻ về trạng thái SRS trước lần trả lời sai.
+  - Chữ đỏ đổi thành "Đúng (bạn tự đối chiếu)." Mỗi câu chỉ tự công nhận được 1 lần.
+- **Contract mục 3 viết sai so với SQL:** `vle_ai_release` chỉ mở khoá, không hoàn lượt. Giữ nguyên code (đếm cả lần lỗi để lỗi lặp lại không thành vòng gọi Gemini không giới hạn), sửa lại câu chữ trong `docs/qa/sprint2-contract-final.md`.
+- **Tên trường lô 8 của Đốm (`card_decks`):** `dictLookup` đọc được cả `card_deck` lẫn `card_decks`, sẽ chốt 1 tên khi gộp lô 8. `_headers` thêm `/content/toeic/*`.
+- Sửa giờ mục nhật ký trước (ghi nhầm 23:30, thực tế khoảng 23:05).
+
+**Đã kiểm tra**
+- E2E học liệu thêm 2 ca: tự công nhận đổi `{n:1,w:1}` → `{n:1,w:0}` (không phải `{n:2,w:1}`), chữ đổi thành "Đúng", nút biến mất; SRS trả về `[3,…]` như trước khi sai. PASS.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` 38/38.
+
+**Chưa làm:** chưa gộp lô 8–9 của Đốm (`608f29a`, `68f0438`).
+
+### 19/12/2026 – 23:40 · Review của Antigravity (nhánh `work/backend-claude` @ `e55bba4`)
+- **Đã tự chạy kiểm thử độc lập:**
+  - `python3 -m py_compile tools/*.py`, `python3 tools/test_content.py` → **PASS**.
+  - `python3 tools/validate_content.py` → **0 lỗi, 0 cảnh báo** (1.452 thẻ, 48/48 ngữ pháp, 100/100 dictation & shadowing).
+  - `python3 tests/e2e/run_qa.py` → **38 PASS, 0 FAIL**, 0 tràn ngang trên `360/390/430 px` (light + dark), 0 request Gemini ở luồng core.
+- **Trả lời mục "Nhờ review" (23:05):**
+  - **Lọc trình độ "Bộ từ soạn sẵn" trên 360px:** 4 nút `A1 · 10`…`B2 · 24` gọn, pass `360px` không tràn ngang; lưu ý nhỏ là `renderPreDecks()` vẽ bất đồng bộ nên nếu sau này thêm cấp (vd. C1/C2) cần gọi thêm `segFade()` sau khi vẽ xong.
+  - **Nút "Câu mình cũng đúng" (`exQuiz` dòng 2969 & `logGram` dòng 1664, `index.html`):** phát hiện 1 lỗi thống kê nhỏ — khi trả lời sai ban đầu, `opt.onItem(it, false)` đã gọi `logGram` tăng `r.n++` và `r.w++`; khi bấm *"Câu mình cũng đúng"* (và *"Mình dịch đúng"* ở `free`), callback gọi lại `opt.onItem(it, true)` khiến `r.n++` nhưng **không giảm `r.w`**, làm 1 câu thành 2 lượt (1 sai + 1 đúng = 50%) trong `mist.g[id]`. Ngoài ra, chữ đỏ *"Chưa đúng."* chưa đổi sau khi xác nhận đúng.
+- **2 điểm cần chú ý khác:**
+  1. **Lệch tài liệu `docs/qa/sprint2-contract-final.md` (mục 3) với SQL thật:** tài liệu ghi *"Chấm thất bại thì lượt được trả lại (`vle_ai_release`), không trừ hạn mức"*, nhưng `vle_ai_release` (`20261219000004_vle_fixes.sql`) chỉ đổi `vle_ai_claims.status = 'failed'`, **không giảm `vle_ai_usage.n`**. Cần sửa câu chữ trong tài liệu cho khớp code (hoặc sửa SQL nếu thực sự muốn hoàn lượt).
+  2. **Đồng bộ tên field với lô 8 của Đốm (`work/content-dom` @ `608f29a`):** nhánh này dùng `card_deck` (số ít) trong `dict/index.json` và `dictLookup` (`index.html`), còn lô 8 của Đốm đặt là `card_decks` (số nhiều). Khi gộp lô 8 cần thống nhất 1 tên (hoặc `dictLookup` đọc `ix.card_deck || ix.card_decks`) và bổ sung `/content/toeic/*` vào `_headers`.
+- **Kết luận:** loader tải lười, `_headers` cache và tích hợp lô 2–7 chạy rất tốt (38/38 QA PASS); có thể sửa nhanh lỗi cộng đúp `logGram` và câu chữ `vle_ai_release` trong `sprint2-contract-final.md` trước khi gộp `main`.
+
+### 19/12/2026 – 23:05 · Tích hợp học liệu lô 2–7 của Đốm + loader tải lười (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm**
+- Gộp `work/content-dom` (`ff679f9`). Xung đột `tools/validate_content.py`: giữ kiểm `prompt_version` là số nguyên và kiểm registry/fingerprint của Đốm. Xung đột README: giữ cả hai phía.
+- Build lại `content/`: 1.452 thẻ (A1 265 / A2 279 / B1 488 / B2 420) trong 72 bộ, 48/48 bài ngữ pháp / 1.440 câu, 25 đề / 50 bài mẫu, 100 nghe chép, 100 nói nhại, 3.339 dạng tra từ, 48 đơn vị lộ trình.
+- **Loader tải lười** (trước đây mở Từ vựng hoặc tra 1 từ là tải cả 72 bộ, mở 1 bài ngữ pháp là tải cả 48 bài):
+  - `build_content.py` ghi tóm tắt từng file vào manifest: bộ từ (`id`, `version`, `lvl`, `cat`, `topic`, `n`, `status`), bài ngữ pháp (`id`, `version`, `level`, `n`, `status`). `dict/index.json` thêm `card_deck` (thẻ → bộ).
+  - `validate_content.py` kiểm tóm tắt khớp nội dung file và `card_deck` khớp đúng thẻ ↔ bộ. `test_content.py` thêm 2 ca phá dữ liệu để chắc validator bắt được.
+  - Web: `cntEntries`, `cntDeckMeta`, `cntDeck`. `cntGram` đọc thẳng `grammar/<id>.json`; `dictLookup` chỉ tải bộ chứa từ cần tra; danh sách "Bộ từ soạn sẵn" vẽ từ manifest, có lọc A1/A2/B1/B2 (mặc định theo trình độ người học). Manifest cũ không có tóm tắt vẫn chạy (khi đó tải hết như trước).
+  - Thêm `_headers` cho Cloudflare: file học liệu cache 1 năm (URL luôn kèm `?h=<sha>`, đổi nội dung là đổi URL), `manifest.json` luôn hỏi lại máy chủ. Tra từ trước đây dùng `?h=BUILD`, nay dùng sha của file.
+- Lộ trình (`makePlanLocal`): mỗi đơn vị xoay vòng sang một bộ từ khác cùng trình độ, không lặp mãi bộ đầu tiên. `cntVocabFor` bỏ qua bộ đã học hết và chỉ tải bộ cần dùng.
+- Câu sắp xếp có `grading: self_check_if_variant` (184 câu): xếp khác đáp án thì có nút "Câu mình cũng đúng". Câu viết lại/dịch (288 câu) đã có sẵn cơ chế tự công nhận "Mình dịch đúng".
+
+**Đã kiểm tra**
+- `test_content.py` PASS, `validate_content.py` 0 lỗi / 0 cảnh báo.
+- Đối chiếu 25 bài mẫu với ngân hàng đề trong Postgres cục bộ (nạp đúng file seed đã chạy trên production): 25/25 khớp ID, `prompt_version`, split `practice`, nội dung đề và options/ideas/requirements/follow_up.
+- E2E học liệu (thêm các ca tải lười):
+  - mở Từ vựng tải 0 file bộ từ; thêm 1 bộ tải đúng 1 file; mở 1 bài ngữ pháp tải đúng 1 file;
+  - `dictLookup` chỉ tải 1 bộ;
+  - cả 48 bài ngữ pháp mở được theo id; liệt kê đủ 100 bài nghe chép;
+  - 0 request Gemini, PASS.
+- E2E VLE PASS. Mở thẳng 7 trang không lỗi. `run_qa.py` của Antigravity 38/38.
+
+**Chưa làm / chưa kiểm tra**
+- Đã kiểm trên Cloudflare preview: file học liệu trả `Cache-Control: public, max-age=31536000, immutable`, manifest trả `no-cache`; mở Từ vựng tải 0 bộ, mở 1 bài ngữ pháp tải 1 file, tra 1 từ tải 1 bộ; lọc trình độ hiện A1 10 / A2 12 / B1 26 / B2 24 bộ.
+- Chưa thử trên điện thoại thật.
+- Học liệu vẫn ở trạng thái `pilot` (nhãn "Thử nghiệm"), chưa có giáo viên duyệt CEFR/IPA/nghĩa. Nghe/nói vẫn dùng giọng máy trình duyệt.
+- Phần trình bày tự đối chiếu câu mở (A04) và các trường C06 (`available`/`target_id`/`drill`) chưa làm.
+
+**Nhờ review**
+- Antigravity: lọc trình độ ở "Bộ từ soạn sẵn" trên màn 360px; nút "Câu mình cũng đúng".
+- Đốm: `build_content.py` có thêm `META` và `card_deck` (đầu ra thêm trường, không đổi trường cũ).
+
+### 19/12/2026 – 22:55 · Chốt contract Sprint 2 C05–C07 ↔ A03–A06 (nhánh `work/backend-claude`, chỉ tài liệu)
+
+**Đã làm**
+- Thêm `docs/qa/sprint2-contract-final.md`, trả lời đề xuất `docs/qa/sprint2-ui-contract-A03-A06.md` của Antigravity:
+  - **C06:** task có thêm `target_id`, `available`, `missing_reason_vi`, `source` (`content`/`vle`/`srs`), và loại mới `drill` kèm `drill_tab`. Claude sẽ viết helper `openTask`, `taskDraft`, `vleDueCount`.
+  - **C07:** không trả `audio_url`. Server trả `unit.audio_key` + `unit.seg_times`, UI lấy URL qua `vleAudioUrl()`. Storage chỉ cho đọc khi người học đang có lượt làm unit đó.
+  - **C05:** bảng mã lỗi lấy đúng theo hàm `ai` đang chạy: `busy_grading` (409), `daily_cap` (429, kèm `cap`), `too_many`, `cached`. Không có `force_regrade`, nên không cần hộp xác nhận tốn lượt.
+- Sửa một chỗ trong đề xuất: `holdout` là split, không phải mode. Chặn lộ đáp án theo điều kiện `mode==='mock' || locked`.
+
+**Đã kiểm tra:** đối chiếu với code trên `main` @ `c6d2402`, gồm `supabase/functions/ai/index.ts`, `vle_review_due`, storage policy và `makePlanLocal`.
+
+**Chưa làm:** chưa sửa code. C05–C07 sẽ làm tiếp trên nhánh này.
+
 ### 19/12/2026 – 22:45 · Đưa lên production (Hiệp đã duyệt): migration 004 + hàm `ai` + gộp `work/backend-claude` vào main
 
 **Đã làm, theo đúng thứ tự**
@@ -235,7 +379,134 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   - tra cụm từ trên điện thoại (A04).
 - **Link xem thử** (commit `c8d5da9`): https://work-backend-claude.tu-hoc-tieng-anh.pages.dev. Đã mở thử: tải được, nghe chép trừ điểm từ thừa, học liệu đọc được.
 - **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
+### 19/12/2026 – 23:55 · Review lô 9 của Antigravity (`work/content-dom` @ `68f0438`, đối chiếu `work/backend-claude` @ `e55bba4`)
+- **Phạm vi & kiểm thử độc lập:** 19 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Xác nhận đã sửa sạch góp ý lô 8 & kiểm định lô 9:**
+  - **Phân bố đáp án TOEIC toàn kho (37 bộ / 223 câu) đã cân bằng đều trên cả 6 part:** P2 `12/12/12`, P3 `4/4/4/3`, P4 `4/4/4/3`, P5 `20/20/20/20`, P6 `9/9/9/9`, P7 `10/10/10/11`; 6 bộ Part 3/4 đổi thứ tự phương án đã nâng `version: 2`, `manifest.banks.toeic` có thêm `version`, và `validate_content.py` đã có luật chặn thiếu/lệch vị trí cho Part 3/4.
+  - **Từ vựng (1.711 thẻ trong 89 deck):** A1 265 / A2 279 / B1 621 / B2 546; **0** trùng `(word, pos)`, **0** sai định dạng IPA; tổng output sau build **191 file (~1,73 MB)**.
+- **Lưu ý tích hợp với nhánh `work/backend-claude` (`e55bba4`):**
+  1. **Thống nhất tên field `card_decks` vs `card_deck`:** nhánh này đang dùng `card_decks` (số nhiều) trong `dict/index.json`, `build_content.py`, `validate_content.py` và `TOEIC-INTEGRATION.md`; còn nhánh `work/backend-claude` (đã tích hợp lô 2–7 + loader tải lười) đặt là `card_deck` (số ít) và thêm `META` cho vocab/grammar trong `manifest.json`. Khi Claude gộp lô 8–9 cần thống nhất 1 tên (hoặc cho `dictLookup` đọc `ix.card_deck || ix.card_decks`), giữ cả `META` vocab/grammar + catalog `toeic`, và thêm `/content/toeic/*` vào `_headers`.
+  2. **Duyệt độc lập & audio:** toàn bộ vẫn ở trạng thái `pilot`, chưa có người duyệt độc lập IPA/CEFR/nghĩa; TOEIC Listening vẫn dùng TTS trình duyệt.
+- **Kết luận:** lô 9 **sạch về kỹ thuật, 0 lỗi chặn**, cân bằng đáp án TOEIC rất tốt; sẵn sàng bàn giao Claude gộp cùng lô 8 và nối adapter TOEIC.
 
+### 19/12/2026 · Đốm – học liệu tĩnh lô 9 (nhánh work/content-dom)
+- **Từ vựng:** +159 thẻ / 10 deck (B1 +76, B2 +83). Chủ đề B1: khách sạn/du lịch, bán lẻ, ca làm/đồ dùng, nhà hàng/sự kiện, thông báo. B2: động từ/tính từ thương mại, quản lý dự án, chất lượng/mua sắm, tài chính. Tự soạn định nghĩa/ví dụ song ngữ, IPA BrE, collocation, word family, dạng từ/related; lọc trùng với toàn kho. CEFR ước tính, một số thuật ngữ chuyên môn có thể cao hơn B2. Không sao chép sách/đề thi.
+- **TOEIC L&R:** +14 bộ / 96 câu luyện tập tự soạn: Part 2 +16, 3 +3, 4 +3, 5 +40, 6 +16, 7 +18. Tăng đọc đa tài liệu (2–3 văn bản), email công sở, lịch trình, báo giá, điều khoản, dạng nối câu và từ loại/giới từ/mệnh đề. Tất cả split=practice, pilot; evidence nguyên văn ở Part 3/4/6/7. Cấu trúc tham chiếu ETS như lô 8; Part 1 chưa có ảnh với nguồn/quyền rõ, chưa làm đề full 200 câu, chuẩn hóa điểm, đồ họa listening hoặc TOEIC Speaking/Writing. Không gọi AI khi làm bài/chấm trắc nghiệm; giọng máy trình duyệt.
+- **Xử lý review lô 8 của Anti @ 608f29a:** chuyển 3 câu Part 3 và 3 câu Part 4 từ A/B/C sang vị trí D, giữ nguyên ID, lời giải, đáp án đúng theo nội dung và dẫn chứng; 6 bộ đổi version 1 → 2. Toàn kho sau build phân bố A/B/C/D: P2 12/12/12 (3 phương án); P3 4/4/4/3; P4 4/4/4/3; P5 20/20/20/20; P6 9/9/9/9; P7 10/10/10/11. Validator chặn thiếu/lệch vị trí Part 3/4 ở quy mô >=12 câu; regression test giả lập mọi đáp án D thành A dù hash hợp lệ. Manifest TOEIC thêm version (schema v1 giữ nguyên), contract cập nhật xử lý bản nháp cũ, không dùng selectedIndex của bản cũ vào thứ tự mới.
+- **Kết quả build local:** 1.711 từ (A1 265/A2 279/B1 621/B2 546), 48 bài ngữ pháp/1.440 câu, 25 đề/50 mẫu, 100 dictation, 100 shadowing, 3.833 dạng tra từ, 48 curriculum, 37 bộ TOEIC/223 câu (P2 36, P3 15, P4 15, P5 80, P6 36, P7 41). Còn 2.289 từ đến mục tiêu 4.000. 191 file dữ liệu trong manifest ~1,77 MB, không tải đồng loạt; revision `04d485281a81f71ae9216b5bc4eac1407fba9ee83580083371ab9014117399ed`.
+- **QA:** py_compile, build_content, validate_content (0 lỗi/0 cảnh báo), test_content PASS; số liệu, ID, word/pos, đáp án, evidence, hash, version, dictionary map và deterministic rebuild. Đã đối chiếu 6 set version 2 với GitHub lô 8, giữ nguyên nội dung đáp án đúng, câu hỏi/ID/evidence/giải thích. Tự soát nội dung không thay thế người duyệt độc lập. Anti chưa review lô 9.
+- **Bàn giao:** Claude tiếp tục lazy-load grammar/dictionary, tra cụm nhiều từ, self_check và adapter TOEIC theo [TOEIC-INTEGRATION.md](content-src/TOEIC-INTEGRATION.md), giải quyết conflict khi merge và rebuild production; Anti review nội dung/QA mobile. Chỉ sửa content-src, tools, README trên nhánh riêng, không merge/deploy hay sửa index/Supabase/content. Commit xem PR #1.
+
+### 19/12/2026 – 23:10 · Review lô 8 của Antigravity (`work/content-dom` @ `608f29a`, đối chiếu `main` @ `c6d2402`)
+- **Phạm vi & kiểm thử độc lập:** 17 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Xác nhận đã sửa sạch các điểm từ review lô 7:**
+  - `dictation_shadow_lo7.json`: **25/25** bài shadowing đã có dấu ngắt nhịp `|`.
+  - `gram_b2_art.json`: đã thay câu trùng với `a1-art` (toàn kho 48 bài ngữ pháp còn **0** câu trùng đề).
+  - `dict/index.json`: đã thêm `card_decks` (`card_id → deck_id`) hỗ trợ lazy-load đúng 1 deck khi tra từ.
+  - `tools/validate_content.py`: đã thêm kiểm `type(v.get("prompt_version")) is not int`.
+- **Kiểm tra ngân hàng TOEIC mới (`toeic_lo8_listening.json`, `toeic_lo8_reading.json`, `TOEIC-INTEGRATION.md`):**
+  - 23 bộ / 127 câu (`split: practice`, `status: pilot`; Part 2: 20, Part 3: 12, Part 4: 12, Part 5: 40, Part 6: 20, Part 7: 23); catalog metadata nhẹ trong `manifest.banks.toeic` (`id, part, level, title, count, split`) giúp lazy-load từng bộ rất hợp lý; `TOEIC-INTEGRATION.md` rõ ràng, giữ nguyên nguyên tắc 0 Gemini và không quy đổi điểm 10–990.
+  - **1 điểm phân bố đáp án nên chỉnh ở TOEIC Part 3 & Part 4:** cả 12 câu Part 3 (`{0:4, 1:4, 2:4}`) và 12 câu Part 4 (`{0:4, 1:4, 2:4}`) đều có 4 lựa chọn A–D nhưng **0/24 câu có đáp án D (`answer = 3`)**, dễ tạo thói quen loại trừ D khi luyện. Nên đảo lại ~3 câu mỗi part sang đáp án D (và có thể thêm kiểm phân bố 4 phương án cho Part 3/4 trong validator).
+- **Lưu ý khi Claude gộp vào `main` (`c6d2402`) và rebuild `content/`:**
+  - Gỡ 2 xung đột merge (`README.md`, `tools/validate_content.py`); tận dụng ngay `card_decks` trong `dict/index.json` và lazy-load `grammar/<id>.json` (nay đã lên 79 file vocab + 48 file grammar + 23 file TOEIC); nối adapter đọc `manifest.banks.toeic` theo `content-src/TOEIC-INTEGRATION.md` và thêm chế độ `self_check` cho 288 câu ngữ pháp mở.
+- **Kết luận:** lô 8 **sạch về kỹ thuật, 0 lỗi chặn validator/test**, chỉ nên chỉnh phân bố đáp án D cho TOEIC Part 3/4 (trước hoặc trong lô tiếp theo) rồi bàn giao Claude tích hợp.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 8 (nhánh work/content-dom)
+- **Từ vựng:** +100 thẻ trong 7 deck (B1 +57, B2 +43), bối cảnh TOEIC: du lịch công tác, giấy tờ/chi phí, văn phòng, cơ sở vật chất, nhân sự, tài chính và kho vận. Giữ nguyên ID cũ, lọc trùng, IPA BrE và ví dụ/giải thích/collocation song ngữ tự soạn. Hai deck có hậu tố 08 đã có trên nền lô 7, không tính lại. Nhãn CEFR chỉ ước tính; một số thuật ngữ chuyên ngành có thể vượt B2.
+- **TOEIC Listening & Reading riêng:** +23 bộ luyện mini / 127 câu trắc nghiệm có đáp án (Part 2: 20, 3: 12, 4: 12, 5: 40, 6: 20, 7: 23; 44 Listening, 83 Reading). Tự soạn theo format [ETS](https://www.ets.org/toeic/about/listening-reading.html), không sao chép đề chính thức. Giải thích tiếng Việt, tag lỗi, evidence trích từ script/văn bản tự soạn, đáp án index. Part 1 chưa có ảnh, Listening TTS, chưa có đề full 200 câu hay quy đổi điểm. Tất cả pilot.
+- **Theo góp ý Anti:** thêm kiểm tra prompt_version kiểu int trong builder/validator; map card_decks trong dictionary để lazy-load đúng deck; catalog TOEIC nhẹ, một shard/bộ; giữ v1 và toàn bộ index cũ. Tài liệu tích hợp tại [TOEIC-INTEGRATION.md](content-src/TOEIC-INTEGRATION.md): cách render, lưu tiến độ riêng TOEIC, fallback TTS, self_check và bài test mobile. Không thêm API trả phí. Đã xử lý review lô 7 @ ff679f9: bổ sung ngắt nhịp cho 25 shadowing (version 2, giữ lời/ID), thay câu MCQ trùng A1/B2 tại b2-art (version 2, đáp án vẫn cùng index); test lại 0 trùng word/pos. Tra cụm nhiều từ và self_check còn chờ Claude sửa UI. Giữ nguyên nhật ký Anti bên dưới.
+- **Kết quả build:** 1.552 thẻ (A1 265/A2 279/B1 545/B2 463), 48 bài ngữ pháp/1.440 câu, 25 đề/50 mẫu, 100 dictation, 100 shadowing, 3.500 dạng tra từ, 48 khung curriculum, 23 bộ TOEIC/127 câu. Còn 2.448 thẻ đến mục tiêu 4.000. Revision `2bec0db8e5d005573a145746d4b2ab659ee8f31480a5a74febf7df474f136c0a`. Chỉ build local, không phải production.
+- **QA:** build, validator (0 lỗi/0 cảnh báo), test_content, py_compile PASS. Hồi quy số lượng, ID, phân bố đáp án, hash và rebuild deterministic; giả lập dữ liệu bị sửa nhưng hash đúng (answer sai kiểu, evidence sai, split mock, dictionary mapping sai, prompt_version boolean). Kiểm tra nội dung bằng tự soát, vẫn cần người duyệt độc lập; Anti chưa nghiệm thu lô 8.
+- **Tiếp theo:** Claude tích hợp UI bằng contract trên và rebuild content/; Anti review & test giao diện. Không chỉnh index.html/Supabase/content/ trên nhánh này, không merge main. Commit xem PR #1.
+
+### 19/12/2026 – 23:00 · Review lô 7 của Antigravity (`work/content-dom` @ `ff679f9`, đối chiếu `main` @ `c6d2402`)
+- **Phạm vi & kiểm thử độc lập:** 31 file chỉ thuộc `content-src/`, `tools/test_content.py`, `README.md` (giữ nguyên mục review trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Xác nhận hoàn thành mốc sau build:**
+  - **48/48 bài ngữ pháp A1–B2 (1.440 câu)** khớp 100% với 48 `grammar_id` trong `curriculum/a1-b2.json` (0 thiếu, 0 thừa, 0 bài tìm lỗi bị lệch đáp án, 0 thiếu `_____`); 4 bài cũ tăng `version: 2` hợp lý.
+  - **100/100 dictation** và **100/100 shadowing** (không trùng script).
+  - **1.452 thẻ từ** (A1 265 / A2 279 / B1 488 / B2 420; 0 trùng `(word, pos)`, 0 sai định dạng IPA, mọi `cat` hợp lệ).
+- **4 điểm phát hiện / lưu ý ở lô 7 (không chặn kỹ thuật):**
+  1. **25/25 bài Shadowing lô 7 không có dấu ngắt nhịp `|`:** giao diện `drShadow` trên `index.html` hướng dẫn người học *"nghỉ ở dấu `|`"* nhưng cả 25 bài mới chỉ có `stress`, thiếu `|`. Nên bổ sung `|` cho câu dài hoặc UI chỉ nhắc dấu `|` khi bài có.
+  2. **115 thẻ từ là cụm nhiều từ (collocations/phrases) và `cat: "topic"`:** hiện `dictLookup` trên `index.html` chỉ bấm đúp từ đơn (`!/\s/.test(s)`) nên cụm nhiều từ chưa tra được bằng popup trong bài đọc cho tới khi làm A04 (tra theo vùng chọn); 2 deck `collocations_07` hiện đang gắn `cat: "topic"` (hợp lệ, có thể đổi sang `cat: "colloc"` đã có trong `CATS` nếu muốn hiện nhãn Collocation).
+  3. **Trùng 1 câu MCQ giữa 2 bài ngữ pháp:** `'We waited for _____ hour.'` xuất hiện ở cả `a1-art` và `b2-art` (nhỏ, có thể đổi câu khác ở `b2-art`).
+  4. **Áp lực tải mobile tăng thêm khi Claude rebuild `content/`:** tổng output đạt **137 file (~1,40 MB)**, gồm **72 file vocab (~650 KB)** và **48 file grammar (~357 KB)**, cùng **288 câu `self_check`**. Càng cần Claude ưu tiên lazy-load grammar theo ID và dictionary theo `decks` của `dict/index.json` (cùng gỡ 2 xung đột `README.md` và `tools/validate_content.py` với `main`) trước khi đẩy `content/` mới lên production.
+- **Kết luận:** lô 7 **sạch về kỹ thuật, 0 lỗi chặn**, đạt đủ mốc 48/48 ngữ pháp và 100/100 dictation/shadowing; sẵn sàng bàn giao Claude tích hợp cùng bước tối ưu loader.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 7 (nhánh work/content-dom)
+- **Hoàn thành mục tiêu ngân hàng ngữ pháp A1–B2:** thêm 12 ID còn thiếu (a1-demo, a1-imp, a1-wh, a2-conj, a2-freq, a2-obj, a2-pp, b1-deduce, b1-ger, b1-tag, b2-art, b2-repq) × 30 = 360 bài tập theo 6 dạng. Tất cả 48 ID curriculum có bài tĩnh tương ứng; mỗi cấp 12 bài. Bổ sung tiểu mục lý thuyết tại b2-futperf (future continuous), b2-modalp (needn't have), b2-relnd (which chỉ toàn mệnh đề), a2-verbpat (need), b1-ger (sau tính từ); bốn bài cũ tăng version, giữ nguyên câu/ID cũ, không sửa tiến độ học viên. Đủ mục tiêu số lượng, không phải toàn bộ mọi điểm ngữ pháp trong CEFR hay chuẩn hóa điểm thi.
+- **160 thẻ từ mới trong 12 deck** (B1 77, B2 83; A1/A2 giữ nguyên). Các nhóm: động từ công sở, cụm động từ/collocations, văn bản và biểu mẫu, kho vận, dịch vụ khách hàng, từ loại, thuật ngữ kinh doanh, liên từ/giới từ trang trọng, phân tích báo cáo. Loại 20 mục trùng ID trong bước soạn, giữ mục cũ. IPA BrE, định nghĩa/ví dụ song ngữ mới, collocation, word family/dạng từ phù hợp; mức CEFR ước tính, thuật ngữ chuyên ngành B2+ chưa hiệu chuẩn. Không sao chép đề ETS hoặc sách.
+- **Hoàn thành mục tiêu nghe/nói:** +25 dictation và +25 shadowing (mỗi ngân hàng A2 5, B1 10, B2 10); tổng mỗi ngân hàng 100 (A1 10, A2 23, B1 35, B2 32). Tình huống công sở, hội nghị, giao dịch, tuyển dụng, vận chuyển, thông báo, hợp đồng và báo cáo. Có glossary, stress và tip. Script tự soạn, dùng TTS trình duyệt; không phải audio người thật hay đánh giá phát âm.
+- **Build nguồn cục bộ:** 1.452 thẻ (A1 265/A2 279/B1 488/B2 420), 48/48 bài ngữ pháp, 1.440/1.440 bài tập, 25 đề/50 mẫu, 100/100 dictation, 100/100 shadowing, 3.339 dạng tra từ, 48 đơn vị khung lộ trình. Revision `9e2a5bd7b3cf5d24c575d08e13067ae741f52bb09900a09336564d3637613812`. Chưa phải production.
+- **Kiểm tra:** build, validator (0 lỗi/0 cảnh báo), test_content, py_compile PASS. Rà nội dung mới, điều chỉnh câu đa nghĩa/mốc thời gian và stress sai; regression test chính xác tập ID A1–B2 khớp với curriculum, ngưỡng mỗi level cho từ và 2 ngân hàng luyện nghe/nói, script không trùng, 6 dạng câu/lesson, đáp án MCQ phân bố đều, build deterministic, hash/count/ID. Tất cả vẫn pilot; cần review giáo viên/IPA/CEFR độc lập.
+- **Tiếp theo:** còn 2.548 thẻ so với mục tiêu 4.000. Ưu tiên từ vựng B1/B2, học liệu TOEIC tự soạn (Part 5/6/7 và Listening theo bối cảnh, không phải đề chính thức; định nghĩa schema/registry trước khi tích hợp) và đề xuất C1/C2 tách biệt. Không cần AI trả phí khi học tĩnh. Claude rebuild `content/`, test cache/SRS, giao diện tự kiểm câu mở, TTS và chấm dictation, kiểm prompt fingerprint/split trước khi hiện mẫu; Anti test mobile. Chỉ sửa `content-src/`, `tools/test_content.py` và README; không merge/deploy hoặc sửa main/index/Supabase.
+- **Lưu ý review của Anti (lô 6, bên dưới):** giữ nguyên nhật ký review; khi gộp main cần giữ kiểm prompt_version, xử lý xung đột README, ưu tiên lazy-load grammar theo ID và dictionary theo deck, UI self_check trước khi phát hành (số deck hiện tăng thêm 12).
+- **Commit:** xem commit chứa mục này trên PR #1.
+
+### 19/12/2026 – 22:50 · Review PR #1 của Antigravity (`work/content-dom` @ `39b8028`, đối chiếu `main` @ `c6d2402`)
+- **Phạm vi & quy chuẩn:** 5 commit (`cf510c3..39b8028`), 108 file chỉ thuộc `content-src/`, `tools/`, `README.md`; không sửa `index.html`, `supabase/` hay `content/` (đúng phân vai). Chỉ đọc/kiểm thử, không sửa code.
+- **Đã chạy kiểm thử lại trên máy độc lập:**
+  - `python3 -m py_compile tools/*.py` → **OK**.
+  - `python3 tools/test_content.py` → **PASS** (build lặp lại giống hệt, kiểm hash/bytes/counts, chống trùng ID, chống prompt version giả).
+  - `python3 tools/build_content.py` + `python3 tools/validate_content.py` → **0 lỗi, 0 cảnh báo** (1.292 thẻ từ A1 265 / A2 279 / B1 411 / B2 337; 36 bài ngữ pháp / 1.080 câu; 25 đề / 50 bài mẫu; 75 dictation; 75 shadowing; 2.963 dạng tra từ; 48 đơn vị curriculum).
+  - Rà toàn kho sau build: 0 trùng `(word, pos)`, 0 thiếu trường bắt buộc, 0 sai định dạng IPA, mọi `cat` hợp lệ với `index.html`, 0 câu MCQ/điền thiếu `_____`, 0 bài tìm lỗi bị lệch đáp án, 0 trùng đề bài tập, 25/25 bài mẫu đều có `prompt_version` (int) khớp `cntModel` trên `main`; toàn bộ ở trạng thái `pilot` (`reviewer: null`), không tự đánh `published`.
+- **4 điểm cần lưu ý khi gộp vào `main` (`c6d2402`) và rebuild `content/`:**
+  1. **2 xung đột merge với `main` (`c6d2402`):** `README.md` (nhật ký) và `tools/validate_content.py` (`main` có thêm 1 dòng kiểm `isinstance(v.get('prompt_version'), int)` ở `3984c56`; khi gộp giữ khối `model_registry` của PR #1 kèm dòng kiểm `prompt_version`).
+  2. **Hiệu năng tải trên mobile 4G khi Claude rebuild `content/` (QUAN TRỌNG):** tổng output là **111 file (~1,17 MB)**, gồm **60 file vocab (~570 KB)** và **36 file grammar (~271 KB)**. Hiện `index.html` trên `main` gọi `cntList('vocab')` (bắn 60 request song song khi tra 1 từ hoặc mở Từ vựng) và `cntList('grammar')` (bắn 36 request song song khi mở 1 bài ngữ pháp). Nên để Claude tối ưu loader lazy-load theo `id` (đọc thẳng `grammar/<id>.json`; `dictLookup` tra map `decks` trong `dict/index.json` để chỉ tải đúng deck chứa từ) trước hoặc ngay lúc rebuild `content/`.
+  3. **216 câu ngữ pháp mở (`rewrite`/`trans`) gắn `grading: "self_check"`:** runtime `index.html` hiện chưa xử lý cờ này, cần hỗ trợ tự đối chiếu ở UI (DX-17 / A04) để không chấm sai đáp án hợp lệ khác mẫu.
+  4. **Duyệt ngôn ngữ & audio:** toàn bộ vẫn là `pilot`, chưa có người duyệt độc lập CEFR/IPA/nghĩa; một số deck lô 5–6 thiên về TOEIC/kỹ thuật (vd. `tolerance = dung sai`); dictation/shadowing vẫn dùng giọng máy trình duyệt.
+- **Kết luận:** PR #1 **sạch về kỹ thuật, 0 lỗi chặn validator/test**, sẵn sàng để Claude gộp (gỡ 2 xung đột nhỏ ở `README.md` và `tools/validate_content.py`), tối ưu loader cho 60 deck / 36 bài ngữ pháp, rồi rebuild `content/` và chạy QA trước khi đẩy production.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 6 (nhánh work/content-dom)
+- **190 thẻ mới trong 13 deck**, toàn bộ B1 (100) và B2 (90), không thêm A1/A2. Chủ đề email nội bộ, bán lẻ & đơn hàng, cơ sở vật chất, sự kiện, giao tiếp công việc, du lịch công tác, marketing, lập kế hoạch, hợp đồng, báo cáo, công nghệ và kiểm soát chất lượng. Ưu tiên cụm từ trong văn bản công việc, collocation và word family phục vụ TOEIC; loại mục đã trùng ID (4 mục ở bước soạn; giữ nguyên từ cũ), giữ schema v1 và ví dụ song ngữ nguyên tác. Nhãn CEFR ước tính theo nghĩa, có thuật ngữ chuyên ngành mở rộng B2+, chưa đối chiếu IPA/EVP độc lập; không phải câu hỏi ETS.
+- **10 bài ngữ pháp còn thiếu/300 câu mới:** A2 `a2-verbpat`, `a2-adv`; B1 `b1-rep`, `b1-quant`; B2 `b2-cond3`, `b2-purpose`, `b2-passadv`, `b2-verbmean`, `b2-relnd`, `b2-compadv`. Các mẫu to V/V-ing, từ loại, lượng từ, bị động, điều kiện hỗn hợp, mục đích/kết quả, rút gọn quan hệ, so sánh giúp học cấu trúc trong ngữ cảnh. Mỗi bài 8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch; cân bằng vị trí MCQ, câu mở có self_check. Giữ nguyên ID cũ và khung lộ trình.
+- **Tổng build nguồn cục bộ:** 1.292 thẻ (A1 265/A2 279/B1 411/B2 337), 36/48 bài ngữ pháp, 1.080/1.440 bài tập, 25 đề/50 mẫu, 75/100 dictation và 75/100 shadowing (không thêm lô này), 2.963 dạng tra từ, 48 đơn vị khung lộ trình. Revision `8c62a2b538f634d70f66199574f776abf6a3a86bac7c1d3f73ea4a00daa36c65`. Không phải số liệu production.
+- **Kiểm tra:** chạy build, validator (0 lỗi/0 cảnh báo), test_content và py_compile; regression guard ngưỡng tổng và theo CEFR + 10 ID mới, kiểm cấu trúc 6 loại câu và cân bằng MCQ, hash/count/ID, build lặp lại. Rà soát câu đa nghĩa, chỉnh ví dụ/giải thích ở nhóm mới. Nội dung vẫn pilot chưa qua giáo viên độc lập.
+- **Còn thiếu 12 ID A1–B2:** a1-demo, a1-imp, a1-wh, a2-conj, a2-freq, a2-obj, a2-pp, b1-deduce, b1-ger, b1-tag, b2-art, b2-repq. Lô sau hoàn thiện 360 câu tương ứng và tiếp tục từ vựng B1/B2, các ngữ cảnh TOEIC và 25 dictation/shadowing còn thiếu; chưa mở rộng curriculum sang C1/C2.
+- **Bàn giao:** chỉ `content-src/`, `tools/test_content.py`, README. Claude rebuild `content/`, xử lý cache/SRS, test câu mở, TTS và UI mobile; Anti kiểm tra độc lập. Không gọi AI lúc học từ/ngữ pháp tĩnh; không sửa main, index.html, Supabase hoặc content/ public trên GitHub; không merge/deploy trước khi Hiệp duyệt.
+- **Commit:** xem commit chứa mục này trong PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 5 (nhánh work/content-dom)
+- **Chuyển trọng tâm B1–B2, chuẩn bị TOEIC:** bổ sung 110 thẻ trong 11 deck (A2 14, B1 37, B2 59; không thêm A1). Các bối cảnh: lễ tân, dịch vụ, vận chuyển, văn phòng, du lịch, chăm sóc khách hàng, tài chính, vận hành, nhân sự và thu mua. Giữ ID cũ, loại 20 mục trùng trong bước soạn. Có IPA BrE, định nghĩa, dịch, ví dụ, collocation, dạng biến đổi, từ liên quan; một số thuật ngữ chuyên ngành là mở rộng B2+, mức CEFR chỉ ước tính, chưa đối chiếu EVP/IPA độc lập. Không phải câu hỏi ETS hoặc dữ liệu trích từ sách.
+- **6 bài/180 bài tập mới:** A1 `a1-prep` (lấp nền còn thiếu), A2 `a2-pastc`, `a2-fut`, B1 `b1-ppc`, B2 `b2-futperf`, `b2-modalp`. 30 câu/bài, 6 dạng như các lô trước; lời giải Việt, đáp án MCQ cân bằng, tự kiểm với câu mở. Giữ nguyên 48 ID lộ trình.
+- **25 dictation + 25 shadowing**: A2 5, B1 10, B2 10 cho mỗi ngân hàng. Tình huống thông báo dịch vụ, họp, email, giao hàng, khách sạn, tuyển dụng, báo cáo, hóa đơn, vận hành. Script nghe/nói riêng, glossary, stress và tip. Audio TTS trình duyệt, không có file âm thanh thu thật.
+- **Build nguồn cục bộ:** 1.102 thẻ (A1 265/A2 279/B1 311/B2 247), 26/48 bài ngữ pháp, 780/1.440 bài tập, 25 đề/50 bài mẫu, 75/100 dictation, 75/100 shadowing, 2,538 dạng tra từ, 48 đơn vị khung lộ trình. Revision `308283ab016f0157db1c3219aa60cd92651ebfb3ec08b43ec4f00c5b7679411b`. Chưa đạt mục tiêu lô 5 ban đầu (600 từ, 12 bài); ưu tiên soát từng mục, chuyển phần còn lại sang lô sau.
+- **Kiểm tra:** build, validate (0 lỗi/0 cảnh báo), test_content (bao gồm ngưỡng từng CEFR, 6 nhóm câu/lesson, phân bố MCQ, kiểm hash/count/ID, build lặp lại) và py_compile. Tất cả pilot, chưa có giáo viên hoặc người bản ngữ thẩm định độc lập.
+- **Lộ trình tiếp:** bổ sung các ID ngữ pháp A1–B2 còn thiếu, ưu tiên B1/B2; mở rộng từ vựng B1–B2 theo các bối cảnh TOEIC công sở, thư tín, du lịch, dịch vụ, quảng cáo, tuyển dụng; sau khi hoàn thành nền B2, thiết kế phần mở rộng B2+/C1 tách biệt, không tự đổi schema CEFR hiện tại. Không quy đổi nhãn CEFR thành điểm TOEIC cá nhân.
+- **Bàn giao:** Claude rebuild `content/`, kiểm giao diện/lộ trình chọn level, SRS/cache, tự kiểm câu mở, TTS và chấm dictation; ưu tiên học tĩnh không gọi API. Anti kiểm thử mobile. Không sửa main, index.html, Supabase hoặc content/ public trên GitHub; không merge/deploy khi Hiệp chưa duyệt.
+- **Commit:** xem commit chứa nhật ký này trên PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 4 (nhánh work/content-dom)
+- **Phạm vi:** nguồn `content-src/`, công cụ `tools/`, nhật ký này. Không sửa `index.html`, Supabase, `content/` public trên GitHub hay main; Claude phụ trách build/tích hợp.
+- **500 thẻ từ mới trong 20 deck:** A1 150 (nhà ở, quần áo, đi lại, động từ sinh hoạt, trường học, mô tả); A2 150 (thói quen, món ăn, công nghệ, thời tiết, cảm xúc, giao thông); B1 100 (nghề nghiệp, môi trường, du lịch, media); B2 100 (xã hội, truyền thông, học thuật, sức khỏe). IPA BrE, nghĩa Việt, định nghĩa Anh, ví dụ song ngữ, collocations, mục liên quan, dạng biến đổi rõ; 228 thẻ có word family tự chọn, các thẻ còn lại để rỗng có chủ đích, không bịa word family. Loại trùng ID với lô trước; không sao chép Destination/Oxford. CEFR là mức mục tiêu ước tính, IPA chưa đối chiếu độc lập.
+- **10 bài ngữ pháp mới (300 câu):** `a1-there`, `a1-art`, `a1-plural`, `a1-poss`, `a1-can`, `a2-comp`, `a2-count`, `a2-modal`, `b1-pastp`, `b1-used`. Mỗi bài 8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch; lời giải Việt. Kiểm ngữ cảnh, cân bằng vị trí đáp án, dùng self_check cho câu mở và trật tự có biến thể (runtime cần hỗ trợ).
+- **10 mẫu Writing mới cho W1-05 và W2-02..05:** khép kín 25/25 đề W/S practice trong registry v1.1, hai mẫu B1/B2 mỗi đề. 2 email mới 148/165 từ; 8 essay mới 287–315 từ (đếm bằng validator, tính cả lời chào/ký tên nếu có). Có dàn ý, cụm từ và checklist riêng. Mẫu tự soạn, không phải đáp án chính thức/điểm CEFR đã xác minh.
+- **20 dictation + 20 shadowing mới**, 5 mỗi mức A1/A2/B1/B2. 4 đoạn nghe/bài, glossary, các biến thể chấp nhận nếu cần; đoạn nói độc lập, stress, ngắt nhịp, tip. Audio dùng TTS trình duyệt, chưa thu âm; khả năng dùng giọng offline tùy thiết bị.
+- **Build cục bộ:** 992 thẻ (A1 265, A2 265, B1 274, B2 188), 20 lesson/600 câu, 25 đề/50 bài mẫu, 50 dictation, 50 shadowing, 2.311 dạng tra từ, 48 đơn vị khung lộ trình. Revision `3a5acac01af65aa92f874505fb475165c056999e3986f9bbeb5d0face26507ac`. Đây là kết quả nguồn, không phải production.
+- **Kiểm tra:** `python3 tools/build_content.py`, `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo), `python3 tools/test_content.py` (PASS), `python3 -m py_compile tools/*.py`. Bổ sung check exact lemma/form trong ví dụ với các thẻ khai báo forms, check chỗ chọn lỗi không trùng/rỗng; regression test đủ 25 ID registry, 6 nhóm câu/lesson, phân bố MCQ, phát hiện ví dụ gắn nhầm từ ngay cả khi hash đúng. Tất cả pilot; không thay thế duyệt giáo viên.
+- **Bàn giao:** Claude cần rebuild `content/` cùng revision mới, test UI với nhiều deck, SRS/cache, tự kiểm câu mở, dictation chấm cả từ thừa. Đối chiếu prompt thật của DB với fingerprint/version/split trước khi hiện bài mẫu; khóa trợ giúp trong mock. Anti test trên mobile. Học liệu dựng sẵn không gọi API trong quy trình học cơ bản. Không merge/deploy trước khi Hiệp duyệt. 
+- **Commit:** commit chứa mục này trên `work/content-dom`; xem PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 3 (nhánh work/content-dom)
+- **Phạm vi:** chỉ `content-src/`, `tools/` và nhật ký này; giữ nguyên `index.html`, Supabase, `content/` trên GitHub và main (Claude phụ trách tích hợp/build public).
+- **400 thẻ mới**, 14 bộ chủ đề: A1 sinh hoạt, gia đình, đồ ăn, thể thao (115); A2 du lịch, sức khỏe, nhà ở, mua sắm (115); B1 công nghệ, giao tiếp, xã hội (84); B2 môi trường, kinh doanh, khoa học-kỹ thuật (86). Mỗi thẻ có nghĩa Việt, định nghĩa Anh tự viết, IPA BrE, ví dụ song ngữ, collocations, từ liên quan, word family nếu phù hợp, dạng biến đổi (gồm một số biến thể AmE). Giữ ID cũ; bỏ các mục đụng ID. Mức CEFR là mục tiêu ước tính theo nghĩa, IPA chưa đối chiếu từ điển độc lập. Đây là học liệu tự soạn, không trích nguyên văn Destination/Oxford.
+- **8 bài/240 câu mới:** `a1-be`, `a1-ps`, `a1-pc`, `a2-past`, `b1-cond12`, `b1-rel`, `b2-wish`, `b2-contrast`. Mỗi bài 8 MCQ (đều 2 đáp án đúng ở từng vị trí), 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại và 3 dịch, có lời giải Việt. Các câu mở có metadata `grading` tự kiểm; UI chưa hỗ trợ. Câu sắp xếp cũng có khả năng nhiều trật tự đúng.
+- **30 model answers mới:** 12 đề Speaking còn lại (Part 1/2/3) và W1-02/03/04, mỗi đề 2 mẫu B1/B2. W1 có 145–168 từ (đếm cả lời chào/ký tên); Part 1 đủ 6 câu, Part 2 nhắc đủ 3 phương án, Part 3 có 2 follow-up. Mẫu viết/nói tự soạn, chưa hiệu chuẩn điểm thật.
+- **20 dictation + 20 shadowing mới**, 5 mỗi mức A1/A2/B1/B2; metadata TTS trình duyệt, chưa có audio thu âm. Mỗi dictation có 4 đoạn ngắn + glossary; shadowing có script riêng, stress, nhịp ngắt và tip Việt.
+- **Registry practice:** `content-src/practice_model_registry.json` lưu snapshot 25 đề W/S từ bộ tài liệu công khai VSTEP-Learning-Engine-v1.1.zip của dự án, chỉ split practice. Builder/validator kiểm ID, phiên bản, prompt, options/ideas/requirements/follow-up và SHA-256 fingerprint; không dùng dữ liệu holdout. Snapshot chưa đối chiếu DB đã deploy; Claude phải kiểm ID/version/split/prompt thật khi hiển thị và không cho lộ mẫu khi thi mock. Còn 5 đề W (W1-05, W2-02..05) chưa có mẫu.
+- **Build cục bộ:** 492 thẻ (A1 115/A2 115/B1 174/B2 88), 10 bài ngữ pháp/300 bài tập; 20 đề/40 bài mẫu; 30 dictation, 30 shadowing; 1.177 dạng tra từ; 48 đơn vị lộ trình giữ nguyên, không phải 48 bài đã soạn. Tất cả học liệu nguồn là pilot; chưa phát hành production. Revision `b65cefe2d614b3444bc826523294f9dcf6cb4b65ea248a0ef53ab8bae79d5bac`.
+- **Kiểm tra:** `python3 tools/build_content.py`; `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo); `python3 tools/test_content.py` (PASS: build deterministic, hash/byte/count/ID/file thiếu, prompt version giả có hash đúng vẫn bị từ chối); `python3 -m py_compile tools/*.py`; đối chiếu 6 nhóm câu/lesson và phân bố MCQ, kiểm số từ Writing. Không gọi API trong các bước này. Không thay thế review ngôn ngữ/CEFR của giáo viên.
+- **Claude/Anti review:** chạy 4 lệnh trên trên nhánh tích hợp, build lại `content/` rồi test giao diện mobile; kiểm SRS/version/cache, tự chấm/tự kiểm các câu mở, dictation tính cả từ thừa, prompt fingerprint/split và khóa mẫu/dictionary trong mock. Không cần API cho học liệu tĩnh. Không tự merge khi chưa Hiệp duyệt.
+- **Commit:** commit chứa nhật ký này trên `work/content-dom`; xem SHA trong PR #1.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 2 (nhánh work/content-dom)
+- **Phạm vi:** chỉ nguồn `content-src/`, công cụ `tools/` và nhật ký này; không sửa `index.html`, Supabase hay main.
+- **Đã soạn:** 40 thẻ Work & careers (IPA BrE, nghĩa/giải thích Anh–Việt, ví dụ, collocations, word family, related words, dạng biến đổi); bài `b1-pass` gồm lý thuyết + 30 câu (8 MCQ, 7 điền, 5 tìm lỗi, 4 sắp xếp, 3 viết lại, 3 dịch); 5 dictation + 5 shadowing A2–B2. Tất cả tự soạn, không sao chép Destination. Nhãn CEFR ước tính, trạng thái pilot, chưa có giáo viên duyệt độc lập.
+- **Lô 1:** chỉnh nghĩa qualification, phương án PP/PS dễ có hai đáp án, bổ sung ngữ cảnh và cân bằng vị trí lỗi. Thêm metadata `grading: self_check` cho dịch/viết lại vì không thể liệt kê mọi đáp án đúng; runtime chưa xử lý field này.
+- **Công cụ:** tự nhận các lô JSON theo tên; không chạy mã Python từ nguồn từ vựng cũ (đọc literal AST); phát hiện ID trùng, đếm động, manifest SHA-256/bytes/revision, dictionary nhiều deck; giữ schema v1. Validator kiểm thêm count, ID trùng xuyên lô, hash, byte, liên kết dictionary, cấm model split mock/holdout. Quy tắc ID model chỉ kiểm định dạng, chưa đối chiếu registry phiên bản đề thực tế.
+- **Kết quả build thử cục bộ:** 92 thẻ (90 nhãn B1 + 2 B2), 2 bài ngữ pháp/60 câu, 5 đề/10 bài mẫu giữ nguyên, 10 dictation, 10 shadowing, 196 dạng tra từ, 48 đơn vị lộ trình giữ nguyên. Đây là số liệu nguồn sau build, KHÔNG phải web production. 48 đơn vị lộ trình không đồng nghĩa 48 bài lý thuyết đã có.
+- **Kiểm tra:** `python3 tools/build_content.py`, `python3 tools/validate_content.py` (0 lỗi/0 cảnh báo), `python3 tools/test_content.py` (build lặp giống hệt, phát hiện file thiếu, hash lỗi, count sai và trùng ID); `python3 -m py_compile tools/*.py`. Không gọi API, không phụ thuộc thư viện ngoài Python.
+- **Bàn giao Claude:** build/validate/test trên nhánh tích hợp, rebuild `content/`, xử lý cache theo `content_revision` và cập nhật deck không làm mất SRS; tự kiểm cho rewrite/trans (không báo sai chỉ vì khác mẫu), kiểm bài order có nhiều cách đúng, kiểm scoring dictation không bỏ qua từ thừa. Test điện thoại trước khi merge. Audio dùng TTS trình duyệt như lô 1; chưa có audio thu âm. Cần review IPA, mức CEFR, bài giải, bản quyền nguồn tham khảo và UI thực tế. Không merge/deploy ở bước này.
+- **Commit:** commit chứa mục nhật ký này trên nhánh `work/content-dom`; xem SHA trong lịch sử nhánh/PR.
 
 ### 19/12/2026 – 19:05 · README: thêm nhật ký thay đổi
 - **Đã làm:**

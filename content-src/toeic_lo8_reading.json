@@ -1,0 +1,1632 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p5-b1-core-01",
+      "version": 1,
+      "part": 5,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Office grammar and word forms",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b1-core-01-01",
+          "q": "Please send your completed application to the human resources _____ by Friday.",
+          "options": [
+            "department",
+            "departmental",
+            "departing",
+            "depart"
+          ],
+          "answer": 0,
+          "explain_vi": "Human resources department là phòng nhân sự; sau the cần danh từ.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-02",
+          "q": "The new receptionist answered all our questions _____.",
+          "options": [
+            "polite",
+            "politely",
+            "politer",
+            "politeness"
+          ],
+          "answer": 1,
+          "explain_vi": "Trạng từ politely bổ nghĩa answered.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-03",
+          "q": "The meeting has been _____ until next Wednesday.",
+          "options": [
+            "postponing",
+            "postpones",
+            "postponed",
+            "postpone"
+          ],
+          "answer": 2,
+          "explain_vi": "Has been + V3 là bị động hiện tại hoàn thành.",
+          "tag": "passive"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-04",
+          "q": "All visitors must _____ a valid identification card at reception.",
+          "options": [
+            "showing",
+            "shows",
+            "shown",
+            "show"
+          ],
+          "answer": 3,
+          "explain_vi": "Must + động từ nguyên mẫu.",
+          "tag": "modal"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-05",
+          "q": "The staff are responsible _____ keeping the work area clean.",
+          "options": [
+            "for",
+            "on",
+            "with",
+            "at"
+          ],
+          "answer": 0,
+          "explain_vi": "Responsible for + V-ing.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-06",
+          "q": "The manager will review the proposal _____ making a final decision.",
+          "options": [
+            "since of",
+            "during of",
+            "before",
+            "until to"
+          ],
+          "answer": 2,
+          "explain_vi": "Before + V-ing chỉ hành động trước một quyết định.",
+          "tag": "connector"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-07",
+          "q": "Our office is open every day _____ Sunday, when it is closed.",
+          "options": [
+            "except",
+            "beside",
+            "among",
+            "throughout"
+          ],
+          "answer": 0,
+          "explain_vi": "Except = ngoại trừ; Sunday đóng cửa.",
+          "tag": "vocabulary"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-08",
+          "q": "The manufacturer offers a two-year _____ on its printers.",
+          "options": [
+            "warranting",
+            "warranted",
+            "warranty",
+            "warrant"
+          ],
+          "answer": 2,
+          "explain_vi": "Warranty là bảo hành; sau a two-year cần danh từ số ít.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-09",
+          "q": "Visitors who arrive early may wait _____ the reception area.",
+          "options": [
+            "to",
+            "from",
+            "into",
+            "in"
+          ],
+          "answer": 3,
+          "explain_vi": "Wait in the reception area chỉ vị trí.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-10",
+          "q": "The technician _____ the problem yesterday and ordered a replacement part.",
+          "options": [
+            "identifies",
+            "will identify",
+            "has identify",
+            "identified"
+          ],
+          "answer": 3,
+          "explain_vi": "Yesterday và ordered dùng quá khứ đơn.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-11",
+          "q": "We received _____ inquiries this morning than we did yesterday.",
+          "options": [
+            "many of",
+            "more",
+            "most",
+            "much"
+          ],
+          "answer": 1,
+          "explain_vi": "More + danh từ số nhiều + than.",
+          "tag": "comparison"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-12",
+          "q": "The conference room is not large _____ to accommodate eighty people.",
+          "options": [
+            "very",
+            "many",
+            "enough",
+            "too"
+          ],
+          "answer": 2,
+          "explain_vi": "Adj + enough + to V.",
+          "tag": "quantifier"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-13",
+          "q": "Please check _____ email address before you submit the form.",
+          "options": [
+            "your",
+            "you",
+            "yours",
+            "yourself"
+          ],
+          "answer": 0,
+          "explain_vi": "Your bổ nghĩa danh từ email address.",
+          "tag": "pronoun"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-14",
+          "q": "Ms Park, _____ manages the sales team, will lead the workshop.",
+          "options": [
+            "where",
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": 2,
+          "explain_vi": "Who làm chủ ngữ chỉ người trong mệnh đề quan hệ.",
+          "tag": "relative"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-15",
+          "q": "The hotel will provide _____ breakfast to all conference participants at no extra charge.",
+          "options": [
+            "complimentary",
+            "complimented",
+            "complain",
+            "complement"
+          ],
+          "answer": 0,
+          "explain_vi": "Complimentary = miễn phí đi kèm; không phải complementary.",
+          "tag": "vocabulary"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-16",
+          "q": "The package must arrive _____ noon at the latest.",
+          "options": [
+            "during",
+            "by",
+            "among",
+            "across"
+          ],
+          "answer": 1,
+          "explain_vi": "By noon = chậm nhất vào buổi trưa.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-17",
+          "q": "The two departments agreed _____ their training resources.",
+          "options": [
+            "sharing",
+            "shared",
+            "share",
+            "to share"
+          ],
+          "answer": 3,
+          "explain_vi": "Agree + to V.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-18",
+          "q": "The printer works _____ now that its damaged parts have been replaced.",
+          "options": [
+            "proper",
+            "properly",
+            "properness",
+            "propriety"
+          ],
+          "answer": 1,
+          "explain_vi": "Properly bổ nghĩa works.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-19",
+          "q": "An updated timetable is _____ on the company website.",
+          "options": [
+            "avail",
+            "availably",
+            "availability",
+            "available"
+          ],
+          "answer": 3,
+          "explain_vi": "Be + tính từ available.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-core-01-20",
+          "q": "If you have any further questions, please _____ our support team.",
+          "options": [
+            "contribute",
+            "contact",
+            "contract",
+            "contain"
+          ],
+          "answer": 1,
+          "explain_vi": "Contact our support team = liên hệ nhóm hỗ trợ.",
+          "tag": "vocabulary"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p5-b2-core-01",
+      "version": 1,
+      "part": 5,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Reports, policies and business operations",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b2-core-01-01",
+          "q": "The proposal will be considered only if it meets the _____ technical specifications.",
+          "options": [
+            "requirement",
+            "require",
+            "required",
+            "requiring"
+          ],
+          "answer": 2,
+          "explain_vi": "Required là tính từ/quá khứ phân từ bổ nghĩa specifications.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-02",
+          "q": "By the end of this month, the company _____ the installation of all its new servers.",
+          "options": [
+            "will have completed",
+            "will have complete",
+            "will completing",
+            "will be complete"
+          ],
+          "answer": 0,
+          "explain_vi": "Will have + V3 diễn tả việc hoàn tất vào mốc tương lai.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-03",
+          "q": "_____ the initial cost was high, the new system reduced maintenance expenses substantially.",
+          "options": [
+            "In spite of",
+            "Because of",
+            "Despite",
+            "Although"
+          ],
+          "answer": 3,
+          "explain_vi": "Although + mệnh đề đầy đủ; despite/in spite of cần danh từ/V-ing.",
+          "tag": "connector"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-04",
+          "q": "The invoice _____ yesterday contains an incorrect delivery address.",
+          "options": [
+            "issuing",
+            "issue",
+            "was issued",
+            "issued"
+          ],
+          "answer": 3,
+          "explain_vi": "Issued yesterday là mệnh đề quan hệ bị động rút gọn.",
+          "tag": "relative"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-05",
+          "q": "We will review all requests on an individual basis, _____ of the employee's department.",
+          "options": [
+            "regarding",
+            "regardless",
+            "related",
+            "respective"
+          ],
+          "answer": 1,
+          "explain_vi": "Regardless of = bất kể.",
+          "tag": "connector"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-06",
+          "q": "The consulting firm is expected _____ its findings at next week's meeting.",
+          "options": [
+            "presenting",
+            "being presented",
+            "to present",
+            "presented"
+          ],
+          "answer": 2,
+          "explain_vi": "Is expected + to V.",
+          "tag": "passive"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-07",
+          "q": "The report distinguishes between costs that are fixed and those _____ with production volume.",
+          "options": [
+            "varies",
+            "varying",
+            "varied them",
+            "to varied"
+          ],
+          "answer": 1,
+          "explain_vi": "Those varying = những khoản chi phí thay đổi; V-ing chủ động.",
+          "tag": "relative"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-08",
+          "q": "This upgrade was introduced primarily to improve the _____ of our booking service.",
+          "options": [
+            "reliably",
+            "reliable",
+            "reliability",
+            "rely"
+          ],
+          "answer": 2,
+          "explain_vi": "The + danh từ reliability + of.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-09",
+          "q": "All reimbursement claims are subject _____ approval by the relevant manager.",
+          "options": [
+            "for",
+            "to",
+            "from",
+            "with"
+          ],
+          "answer": 1,
+          "explain_vi": "Subject to approval = cần phê duyệt.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-10",
+          "q": "The figures for April and May were 120 and 145 units, _____.",
+          "options": [
+            "respectful",
+            "respective",
+            "respect",
+            "respectively"
+          ],
+          "answer": 3,
+          "explain_vi": "Respectively = lần lượt tương ứng.",
+          "tag": "vocabulary"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-11",
+          "q": "If the courier had notified us earlier, we could _____ an alternative delivery time.",
+          "options": [
+            "having arranged",
+            "arrange now",
+            "have arranged",
+            "have arrange"
+          ],
+          "answer": 2,
+          "explain_vi": "Could have + V3 trong giả định quá khứ.",
+          "tag": "conditional"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-12",
+          "q": "The contract requires the supplier to _____ all equipment in accordance with the safety guidelines.",
+          "options": [
+            "maintained",
+            "maintaining",
+            "maintenance",
+            "maintain"
+          ],
+          "answer": 3,
+          "explain_vi": "Require someone to + nguyên mẫu.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-13",
+          "q": "The company has made significant progress in _____ unnecessary paperwork.",
+          "options": [
+            "reduction",
+            "reduce",
+            "reducing",
+            "reduced"
+          ],
+          "answer": 2,
+          "explain_vi": "In + V-ing.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-14",
+          "q": "The price increase is _____ attributable to rising transport costs, which account for most of the additional expense.",
+          "options": [
+            "primarily",
+            "primary",
+            "primacy",
+            "prime"
+          ],
+          "answer": 0,
+          "explain_vi": "Trạng từ primarily bổ nghĩa attributable.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-15",
+          "q": "The revised guidelines will take effect _____ the board has approved them. (not before approval)",
+          "options": [
+            "even though",
+            "whereas",
+            "unless",
+            "once"
+          ],
+          "answer": 3,
+          "explain_vi": "Once = một khi đã phê duyệt.",
+          "tag": "connector"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-16",
+          "q": "The director requested a detailed _____ of all operating expenses, with each expense listed separately.",
+          "options": [
+            "break away",
+            "breakdown",
+            "break through",
+            "break out"
+          ],
+          "answer": 1,
+          "explain_vi": "Breakdown là phân tích từng khoản.",
+          "tag": "vocabulary"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-17",
+          "q": "Neither of the proposed venues _____ accessible by public transport; both are outside the town.",
+          "options": [
+            "is",
+            "are being to",
+            "were to be to",
+            "has be"
+          ],
+          "answer": 0,
+          "explain_vi": "Neither of + danh từ số nhiều, is trong mẫu trang trọng; các lựa chọn khác không đúng dạng.",
+          "tag": "agreement"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-18",
+          "q": "The team will have the damaged equipment _____ before the scheduled inspection.",
+          "options": [
+            "repaired",
+            "repairing",
+            "to repair",
+            "repair"
+          ],
+          "answer": 0,
+          "explain_vi": "Have + object + V3: sắp xếp việc sửa.",
+          "tag": "passive"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-19",
+          "q": "The new policy is intended to reduce processing times without _____ the accuracy of the checks.",
+          "options": [
+            "compromising",
+            "compromised",
+            "compromise",
+            "to compromise"
+          ],
+          "answer": 0,
+          "explain_vi": "Without + V-ing.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b2-core-01-20",
+          "q": "Applicants should be prepared to supply additional references _____ requested by the interview panel.",
+          "options": [
+            "despite",
+            "when",
+            "although of",
+            "whereas"
+          ],
+          "answer": 1,
+          "explain_vi": "When requested = when they are requested to do so.",
+          "tag": "connector"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b1-email-01",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Training session email",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Email to new employees",
+          "text": "To: All new employees\nSubject: Friday's training\n\nOur first training session will take place in Room 12 on Friday morning. Please [1] a laptop and a notebook. The session is scheduled to begin at 9 a.m., but the room will be open from 8:30. [2] This will allow our technician to help you log in before the session starts. Lunch will be [3] in the cafeteria at noon. If you have any dietary requirements, please let us know [4] Thursday afternoon at the latest."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b1-email-01-01",
+          "q": "Choose the best answer for [1].",
+          "options": [
+            "brings",
+            "brought",
+            "bringing",
+            "bring"
+          ],
+          "answer": 3,
+          "explain_vi": "Please + V nguyên mẫu.",
+          "tag": "verb_form",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Please [1] a laptop and a notebook."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-email-01-02",
+          "q": "Choose the sentence for [2].",
+          "options": [
+            "We recommend arriving a little early.",
+            "Our previous office was near the station.",
+            "The cafeteria is being painted next month.",
+            "The workshop has already finished."
+          ],
+          "answer": 0,
+          "explain_vi": "Câu sau nói việc kỹ thuật viên hỗ trợ trước giờ bắt đầu, vì vậy nên đến sớm.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "This will allow our technician to help you log in before the session starts."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-email-01-03",
+          "q": "Choose the best answer for [3].",
+          "options": [
+            "provides",
+            "provide",
+            "provided",
+            "providing"
+          ],
+          "answer": 2,
+          "explain_vi": "Will be + V3 bị động.",
+          "tag": "passive",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Lunch will be [3] in the cafeteria at noon."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-email-01-04",
+          "q": "Choose the best answer for [4].",
+          "options": [
+            "since",
+            "by",
+            "among",
+            "across"
+          ],
+          "answer": 1,
+          "explain_vi": "By = chậm nhất vào hạn.",
+          "tag": "preposition",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Thursday afternoon at the latest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b1-notice-02",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Office furniture delivery",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Staff notice",
+          "text": "The furniture supplier has confirmed that twenty new desks will arrive on Monday. The delivery vehicle will park [1] the rear entrance, so this area must be kept clear from 8 a.m. to 10 a.m. Staff can continue to use the main entrance as [2]. [3] Once the furniture has been moved upstairs, we will notify each department that its desks are ready. Please contact Facilities if you need [4] with rearranging your office."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b1-notice-02-01",
+          "q": "Choose the best answer for [1].",
+          "options": [
+            "despite",
+            "since",
+            "at",
+            "on to"
+          ],
+          "answer": 2,
+          "explain_vi": "At the rear entrance chỉ vị trí cụ thể.",
+          "tag": "preposition",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "The delivery vehicle will park [1] the rear entrance"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-notice-02-02",
+          "q": "Choose the best answer for [2].",
+          "options": [
+            "usual",
+            "usage",
+            "usually",
+            "use"
+          ],
+          "answer": 0,
+          "explain_vi": "As usual = như thường lệ.",
+          "tag": "collocation",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Staff can continue to use the main entrance as [2]."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-notice-02-03",
+          "q": "Choose the sentence for [3].",
+          "options": [
+            "The supplier has opened a furniture showroom.",
+            "The main entrance was built ten years ago.",
+            "All staff received their salaries last week.",
+            "Please do not attempt to move the new desks yourself."
+          ],
+          "answer": 3,
+          "explain_vi": "Câu tiếp theo cho biết chờ bàn được chuyển lên và thông báo; phù hợp yêu cầu không tự chuyển.",
+          "tag": "sentence_insertion",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Once the furniture has been moved upstairs"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b1-notice-02-04",
+          "q": "Choose the best answer for [4].",
+          "options": [
+            "assisting",
+            "assistance",
+            "assistant",
+            "assist"
+          ],
+          "answer": 1,
+          "explain_vi": "Need + danh từ assistance = sự hỗ trợ.",
+          "tag": "word_form",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Please contact Facilities if you need [4] with rearranging your office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b2-policy-01",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Reimbursement procedure",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Finance memo",
+          "text": "The finance department is introducing a revised reimbursement procedure next month. Employees will be required to upload itemised receipts for all eligible expenses. Claims that do not contain adequate [1] will be returned for correction. [2] The department will continue to accept a photographed paper receipt, provided that the date and amount are clearly visible. To ensure [3] processing, employees should submit their claims by the last working day of each month. Any claims received after that date will be processed in the [4] payment cycle."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b2-policy-01-01",
+          "q": "Choose the best answer for [1].",
+          "options": [
+            "documentation",
+            "documenting",
+            "documentary",
+            "documented"
+          ],
+          "answer": 0,
+          "explain_vi": "Adequate documentation = chứng từ đầy đủ.",
+          "tag": "word_form",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Claims that do not contain adequate [1] will be returned for correction."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-policy-01-02",
+          "q": "Choose the sentence for [2].",
+          "options": [
+            "All reimbursement claims have been paid today.",
+            "A printed original is not necessarily required.",
+            "The finance department will be relocating to another city.",
+            "The policy only concerns visitors."
+          ],
+          "answer": 1,
+          "explain_vi": "Câu sau nói ảnh biên lai được chấp nhận, tức bản gốc in không bắt buộc.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "The department will continue to accept a photographed paper receipt"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-policy-01-03",
+          "q": "Choose the best answer for [3].",
+          "options": [
+            "prompted",
+            "promptly",
+            "promptness",
+            "prompt"
+          ],
+          "answer": 3,
+          "explain_vi": "Prompt processing = xử lý kịp thời, tính từ bổ nghĩa danh từ.",
+          "tag": "word_form",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "To ensure [3] processing"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-policy-01-04",
+          "q": "Choose the best answer for [4].",
+          "options": [
+            "previously",
+            "formerly",
+            "subsequent",
+            "precede"
+          ],
+          "answer": 2,
+          "explain_vi": "Subsequent = tiếp theo; nộp sau hạn thì xử lý chu kỳ sau.",
+          "tag": "vocabulary",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Any claims received after that date will be processed in the [4] payment cycle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b2-marketing-02",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Product launch revision",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Marketing update",
+          "text": "Following last week's product testing, the launch date has been moved from 3 May to 17 May. Although the packaging itself is satisfactory, the instructions need to be [1] before production begins. [2] The marketing team will use the additional time to update the product illustrations and prepare a short demonstration video. Any promotional materials [3] the original launch date should be withdrawn. We will circulate a final timetable [4] the production manager has confirmed the updated schedule."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b2-marketing-02-01",
+          "q": "Choose the best answer for [1].",
+          "options": [
+            "revision",
+            "revise",
+            "revising",
+            "revised"
+          ],
+          "answer": 3,
+          "explain_vi": "Need to be + V3, hướng dẫn cần được sửa.",
+          "tag": "passive",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "the instructions need to be [1] before production begins"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-marketing-02-02",
+          "q": "Choose the sentence for [2].",
+          "options": [
+            "The production manager is on holiday every May.",
+            "Packaging is available in three colours.",
+            "The revised date gives us two additional weeks to complete this work.",
+            "The launch event was attended by journalists last year."
+          ],
+          "answer": 2,
+          "explain_vi": "Từ 3 tới 17 tháng 5 là hai tuần thêm, liên kết additional time.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "the launch date has been moved from 3 May to 17 May"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-marketing-02-03",
+          "q": "Choose the best answer for [3].",
+          "options": [
+            "referring to",
+            "were referring",
+            "referred them",
+            "refer to"
+          ],
+          "answer": 0,
+          "explain_vi": "Referring to rút gọn chủ động bổ nghĩa materials.",
+          "tag": "relative",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Any promotional materials [3] the original launch date should be withdrawn."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-marketing-02-04",
+          "q": "Choose the best answer for [4].",
+          "options": [
+            "despite",
+            "once",
+            "even though",
+            "whereas"
+          ],
+          "answer": 1,
+          "explain_vi": "Once + mệnh đề, sau khi xác nhận.",
+          "tag": "connector",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "We will circulate a final timetable [4] the production manager has confirmed the updated schedule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p6-b2-supplier-03",
+      "version": 1,
+      "part": 6,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Supplier proposal",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Procurement message",
+          "text": "Thank you for your proposal to supply our branches with office equipment. The price quotation is competitive, but we require further [1] regarding the warranty conditions. In particular, please confirm whether repairs can be completed on site and whether replacement equipment is available during repairs. [2] These details will help us assess the potential disruption to our operations. We would appreciate [3] your written response by the end of the week. Our final decision will be made [4] the information received from all shortlisted suppliers."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p6-b2-supplier-03-01",
+          "q": "Choose the best answer for [1].",
+          "options": [
+            "clarifying",
+            "clarified",
+            "clarification",
+            "clarify"
+          ],
+          "answer": 2,
+          "explain_vi": "Further clarification = thông tin làm rõ thêm.",
+          "tag": "word_form",
+          "blank": 1,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "we require further [1] regarding the warranty conditions"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-supplier-03-02",
+          "q": "Choose the sentence for [2].",
+          "options": [
+            "Our products will be displayed at a trade fair.",
+            "The branches have recently changed their opening hours.",
+            "The previous invoice has been paid in full.",
+            "Please also specify the typical response time for a service call."
+          ],
+          "answer": 3,
+          "explain_vi": "Response time liên quan gián đoạn vận hành cùng hai điều kiện sửa chữa.",
+          "tag": "sentence_insertion",
+          "blank": 2,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "These details will help us assess the potential disruption to our operations."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-supplier-03-03",
+          "q": "Choose the best answer for [3].",
+          "options": [
+            "receiving",
+            "receive",
+            "to receive",
+            "received"
+          ],
+          "answer": 0,
+          "explain_vi": "Appreciate + V-ing.",
+          "tag": "verb_pattern",
+          "blank": 3,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "We would appreciate [3] your written response"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p6-b2-supplier-03-04",
+          "q": "Choose the best answer for [4].",
+          "options": [
+            "except to",
+            "on the basis of",
+            "instead of",
+            "prior for"
+          ],
+          "answer": 1,
+          "explain_vi": "On the basis of = dựa trên thông tin.",
+          "tag": "connector",
+          "blank": 4,
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Our final decision will be made [4] the information received from all shortlisted suppliers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b1-notice-01",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Gallery opening hours",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Notice",
+          "text": "The Alder Gallery will close at 3:00 p.m. on Thursday, 14 March, to prepare for a private event. Visitors who purchased tickets for a later time may visit earlier that day or exchange their tickets for any date during the following week. The gallery café will remain open until 5:00 p.m. and can be accessed through the side entrance on Oak Street. For ticket exchanges, please contact the admissions desk by Wednesday evening."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b1-notice-01-01",
+          "q": "Why will the gallery close early on Thursday?",
+          "options": [
+            "Because tickets are sold out.",
+            "To repair the side entrance.",
+            "To prepare for a private event.",
+            "Because the café is closed."
+          ],
+          "answer": 2,
+          "explain_vi": "Thông báo nêu mục đích chuẩn bị sự kiện riêng.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "to prepare for a private event"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-notice-01-02",
+          "q": "What can visitors with later tickets do?",
+          "options": [
+            "Attend the private event.",
+            "Visit earlier that day.",
+            "Receive free café meals.",
+            "Enter without tickets next month."
+          ],
+          "answer": 1,
+          "explain_vi": "Có thể đến sớm hơn trong ngày hoặc đổi vé tuần sau.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "may visit earlier that day or exchange their tickets for any date during the following week"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-notice-01-03",
+          "q": "What is indicated about the café?",
+          "options": [
+            "It can be reached through the side entrance.",
+            "It closes at 3:00 p.m.",
+            "It only serves event guests.",
+            "It is on a different street from the gallery entirely."
+          ],
+          "answer": 0,
+          "explain_vi": "Side entrance trên Oak Street cho phép vào café.",
+          "tag": "inference",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "can be accessed through the side entrance on Oak Street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b1-email-02",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Equipment reservation",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Email",
+          "text": "To: Staff at North Office\nSubject: Projector bookings\n\nStarting Monday, all projector reservations must be made through the shared staff calendar. The calendar shows only equipment that is available for borrowing. Please collect the projector from Room 4 at the start of your reservation and return it to the same room immediately afterwards. If you decide not to use your booking, cancel it in the calendar so another team can reserve the equipment. For technical problems, call Leon at extension 214."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b1-email-02-01",
+          "q": "What is the main purpose of the email?",
+          "options": [
+            "To invite staff to a meeting.",
+            "To announce a new reservation procedure.",
+            "To request feedback on a repair.",
+            "To advertise new projectors."
+          ],
+          "answer": 1,
+          "explain_vi": "Thông báo quy trình đặt máy chiếu mới.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Starting Monday, all projector reservations must be made through the shared staff calendar."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-email-02-02",
+          "q": "Where should borrowed projectors be returned?",
+          "options": [
+            "To Room 4.",
+            "To the storage room upstairs.",
+            "To the staff entrance.",
+            "To Leon's desk."
+          ],
+          "answer": 0,
+          "explain_vi": "Collect from Room 4 và return to same room.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "collect the projector from Room 4 at the start of your reservation and return it to the same room"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-email-02-03",
+          "q": "What should staff do if they no longer need a projector?",
+          "options": [
+            "Contact Leon for a replacement.",
+            "Keep the projector until the next day.",
+            "Cancel their calendar booking.",
+            "Ask another team to collect it."
+          ],
+          "answer": 2,
+          "explain_vi": "Hủy lịch để nhóm khác có thể đặt.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "cancel it in the calendar so another team can reserve the equipment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-double-01",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Hotel and conference changes",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Booking confirmation",
+          "text": "Harbour View Hotel — Booking HV-081\nGuest: Mira Patel\nRoom: Single, 12–14 June (two nights)\nRate: £92 per night, breakfast included. Reservations may be cancelled without a fee until 6 p.m. on 10 June. A free shuttle runs from the railway station to the hotel every hour from 7 a.m. to 9 p.m."
+        },
+        {
+          "id": "d2",
+          "title": "Email",
+          "text": "To: Mira Patel\nSubject: Revised conference schedule\n\nThe opening session on 12 June has been moved from 10 a.m. to 8:30 a.m. The organising committee has reserved a meeting room at the conference centre from 8 a.m. We recommend that delegates staying outside the city centre arrive at the venue by 8:15. Your registration remains valid and no further payment is required. Please contact the hotel directly if you need to modify your arrival date."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-double-01-01",
+          "q": "What is included in the room rate?",
+          "options": [
+            "A railway ticket.",
+            "Conference registration.",
+            "Dinner.",
+            "Breakfast."
+          ],
+          "answer": 3,
+          "explain_vi": "Thông tin rate ghi breakfast included.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Rate: £92 per night, breakfast included."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-01-02",
+          "q": "What changed in the conference schedule?",
+          "options": [
+            "The conference was cancelled.",
+            "The opening session will begin earlier.",
+            "The registration fee increased.",
+            "The venue moved to the hotel."
+          ],
+          "answer": 1,
+          "explain_vi": "Giờ mở đầu đổi từ 10 xuống 8:30.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d2",
+              "quote": "has been moved from 10 a.m. to 8:30 a.m."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-01-03",
+          "q": "Why might Mira contact the hotel?",
+          "options": [
+            "To ask about arriving a day earlier.",
+            "To pay the conference registration.",
+            "To reserve a conference room.",
+            "To purchase a railway ticket."
+          ],
+          "answer": 0,
+          "explain_vi": "Đặt phòng từ 12/6, nhưng hội nghị bắt đầu sớm ngày đó; email chỉ dẫn liên hệ khách sạn để đổi ngày đến.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Room: Single, 12–14 June (two nights)"
+            },
+            {
+              "source_id": "d2",
+              "quote": "Please contact the hotel directly if you need to modify your arrival date."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-01-04",
+          "q": "By when can Mira cancel her existing hotel booking without a fee?",
+          "options": [
+            "8:15 a.m. on 12 June.",
+            "6 p.m. on 12 June.",
+            "6 p.m. on 10 June.",
+            "9 p.m. on 12 June."
+          ],
+          "answer": 2,
+          "explain_vi": "Điều kiện hủy miễn phí trong xác nhận.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "until 6 p.m. on 10 June"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-triple-02",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Purchase and delivery discrepancy",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Purchase order",
+          "text": "PO-439 — Glenfield Office Supplies\nItem: Desk lamp, model L8\nQuantity: 24\nUnit price: £18\nDelivery requested: 9 September\nDelivery location: 18 West Lane, Warehouse B\nSpecial instruction: All lamps must be packed individually."
+        },
+        {
+          "id": "d2",
+          "title": "Delivery note",
+          "text": "Delivery DN-894, 9 September, 10:45 a.m.\nPO-439: Desk lamp L8\nDelivered quantity: 20\nPacking: individually boxed\nReceived by: T. Flores\nRemaining items: scheduled for 11 September"
+        },
+        {
+          "id": "d3",
+          "title": "Email",
+          "text": "To: Purchasing team\nSubject: PO-439 invoice\n\nThe supplier's invoice lists 24 lamps. We have received the first delivery, but I suggest holding payment until the remaining items arrive and are checked against the original order. Please update the goods-received record without changing the original purchase order. I have also asked the supplier for written confirmation of the second delivery date."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-triple-02-01",
+          "q": "How many lamps were ordered?",
+          "options": [
+            "24",
+            "4",
+            "18",
+            "20"
+          ],
+          "answer": 0,
+          "explain_vi": "Purchase order ghi quantity 24.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Quantity: 24"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-triple-02-02",
+          "q": "How many lamps are still due to arrive?",
+          "options": [
+            "44",
+            "20",
+            "4",
+            "24"
+          ],
+          "answer": 2,
+          "explain_vi": "24 đặt, 20 nhận, còn 4.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Quantity: 24"
+            },
+            {
+              "source_id": "d2",
+              "quote": "Delivered quantity: 20"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-triple-02-03",
+          "q": "What action is recommended regarding the invoice?",
+          "options": [
+            "Pay it immediately.",
+            "Ask for a higher unit price.",
+            "Cancel the purchase order.",
+            "Wait until the remaining items are received and checked."
+          ],
+          "answer": 3,
+          "explain_vi": "Email đề nghị giữ thanh toán đến khi kiểm hàng còn lại.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d3",
+              "quote": "holding payment until the remaining items arrive and are checked against the original order"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-triple-02-04",
+          "q": "What should the purchasing team update?",
+          "options": [
+            "The goods-received record.",
+            "The original quantity on PO-439.",
+            "The unit price.",
+            "The delivery address."
+          ],
+          "answer": 0,
+          "explain_vi": "Email nói update goods-received record, không đổi PO.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d3",
+              "quote": "Please update the goods-received record without changing the original purchase order."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-triple-02-05",
+          "q": "What did the supplier meet in the first delivery despite the shortage?",
+          "options": [
+            "The full quantity requirement.",
+            "The packaging requirement.",
+            "An earlier delivery date than requested.",
+            "A reduced price per unit."
+          ],
+          "answer": 1,
+          "explain_vi": "Đơn yêu cầu đóng riêng từng đèn; phiếu ghi individually boxed.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "All lamps must be packed individually."
+            },
+            {
+              "source_id": "d2",
+              "quote": "Packing: individually boxed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-double-03",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Service advertisement and enquiry",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Service advertisement",
+          "text": "Brightline Repairs offers an annual maintenance plan for small businesses. The standard plan (£180 per year) includes two scheduled inspections and telephone support during normal business hours. On-site repairs are charged separately at a reduced hourly rate. The premium plan (£320 per year) includes four inspections, priority weekday call-outs and up to two hours of on-site repairs per year. Replacement parts are excluded from both plans. Customers who sign up before 30 September receive a free initial assessment."
+        },
+        {
+          "id": "d2",
+          "title": "Customer email",
+          "text": "Dear Brightline Repairs,\n\nWe operate a small printing business and are considering your premium plan. We have experienced several equipment breakdowns recently, so priority call-outs are particularly important to us. Could you confirm whether the two hours of repairs can be used across more than one visit? We would also like to arrange the initial assessment before deciding which plan to purchase. Our office is open Monday to Friday.\n\nKind regards,\nJordan Bell"
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-double-03-01",
+          "q": "What do both plans exclude?",
+          "options": [
+            "Inspections.",
+            "Telephone support.",
+            "Replacement parts.",
+            "All on-site repairs."
+          ],
+          "answer": 2,
+          "explain_vi": "Quảng cáo nêu rõ replacement parts excluded cả hai.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Replacement parts are excluded from both plans."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-03-02",
+          "q": "Why is Jordan interested in the premium plan?",
+          "options": [
+            "It includes unlimited repairs.",
+            "Priority call-outs are important to the business.",
+            "It offers a lower annual fee.",
+            "It operates on weekends."
+          ],
+          "answer": 1,
+          "explain_vi": "Jordan nói priority call-outs đặc biệt quan trọng.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d2",
+              "quote": "priority call-outs are particularly important to us"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-03-03",
+          "q": "What question does Jordan ask?",
+          "options": [
+            "Whether all parts are free.",
+            "Whether the standard plan is cheaper.",
+            "Whether the company sells printers.",
+            "Whether repair hours may be split across visits."
+          ],
+          "answer": 3,
+          "explain_vi": "Email hỏi hai giờ repair có dùng qua nhiều lần không.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d2",
+              "quote": "whether the two hours of repairs can be used across more than one visit"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-double-03-04",
+          "q": "What condition must Jordan meet to receive a free initial assessment as advertised?",
+          "options": [
+            "Sign up before 30 September.",
+            "Purchase replacement parts.",
+            "Book four inspections.",
+            "Call on a weekend."
+          ],
+          "answer": 0,
+          "explain_vi": "Quảng cáo chỉ nêu ưu đãi khi sign up trước hạn; Jordan muốn đánh giá trước quyết định nên cần xác nhận riêng.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "Customers who sign up before 30 September receive a free initial assessment."
+            },
+            {
+              "source_id": "d2",
+              "quote": "arrange the initial assessment before deciding which plan to purchase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-single-04",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Project completion report",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "d1",
+          "title": "Project report excerpt",
+          "text": "The customer portal project was initially scheduled for completion on 1 February. However, testing revealed that the existing booking database could not exchange information reliably with the new portal. Rather than postpone the entire launch, the project team implemented a temporary solution that allowed customers to view existing reservations but not modify them online. The full editing feature was introduced on 15 February after the database issue had been resolved. During the first two weeks, customers who needed to change a reservation were directed to the telephone support team. Customer feedback collected in March indicated that the temporary arrangement was generally acceptable, although several respondents reported longer waiting times on the telephone."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-single-04-01",
+          "q": "Why was the full portal functionality delayed?",
+          "options": [
+            "Customers requested a different portal.",
+            "The project team lacked a telephone.",
+            "A database compatibility issue was found.",
+            "The launch venue was unavailable."
+          ],
+          "answer": 2,
+          "explain_vi": "Database không trao đổi thông tin tin cậy với portal.",
+          "tag": "reason",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "the existing booking database could not exchange information reliably with the new portal"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-single-04-02",
+          "q": "What could users do during the temporary arrangement?",
+          "options": [
+            "Edit all existing reservations online.",
+            "Book a new conference venue.",
+            "Contact the database developer directly.",
+            "View existing reservations."
+          ],
+          "answer": 3,
+          "explain_vi": "Có thể xem nhưng không sửa trực tuyến.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "allowed customers to view existing reservations but not modify them online"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-single-04-03",
+          "q": "What feedback was reported in March?",
+          "options": [
+            "Some customers waited longer on the telephone.",
+            "All customers preferred telephone support.",
+            "The editing feature had been removed permanently.",
+            "The database was still unusable."
+          ],
+          "answer": 0,
+          "explain_vi": "Một số người phản ánh chờ điện thoại lâu hơn.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "several respondents reported longer waiting times on the telephone"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-single-04-04",
+          "q": "When was full editing functionality introduced?",
+          "options": [
+            "1 February.",
+            "15 February.",
+            "At the end of March.",
+            "Two weeks before the launch."
+          ],
+          "answer": 1,
+          "explain_vi": "Báo cáo nêu ngày 15 February.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "d1",
+              "quote": "The full editing feature was introduced on 15 February"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

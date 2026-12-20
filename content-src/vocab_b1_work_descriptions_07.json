@@ -1,0 +1,315 @@
+{
+  "id": "b1-work-descriptions-07",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "accurate.adj.1",
+      "w": "accurate",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈækjərət/",
+      "accent": "BrE",
+      "vi": "chính xác",
+      "def": "correct and free from mistakes",
+      "ex": "Please provide an accurate delivery address.",
+      "ex_vi": "Vui lòng cung cấp địa chỉ giao hàng chính xác.",
+      "col": [
+        "accurate information",
+        "accurate figures"
+      ],
+      "fam": "accuracy (n); accurately (adv)",
+      "rel": [
+        {
+          "w": "correct",
+          "type": "liên quan",
+          "vi": "đúng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "appropriate.adj.1",
+      "w": "appropriate",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/əˈprəʊpriət/",
+      "accent": "BrE",
+      "vi": "phù hợp",
+      "def": "suitable for a particular situation",
+      "ex": "Choose the appropriate form for your request.",
+      "ex_vi": "Chọn mẫu đơn phù hợp với yêu cầu.",
+      "col": [
+        "appropriate action",
+        "appropriate equipment"
+      ],
+      "fam": "appropriately (adv)",
+      "rel": [
+        {
+          "w": "suitable",
+          "type": "liên quan",
+          "vi": "phù hợp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "brief.adj.1",
+      "w": "brief",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/briːf/",
+      "accent": "BrE",
+      "vi": "ngắn gọn",
+      "def": "lasting a short time or using few words",
+      "ex": "We had a brief discussion before lunch.",
+      "ex_vi": "Chúng tôi thảo luận ngắn trước bữa trưa.",
+      "col": [
+        "brief discussion",
+        "brief description"
+      ],
+      "fam": "briefly (adv)",
+      "rel": [
+        {
+          "w": "short",
+          "type": "liên quan",
+          "vi": "ngắn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "capable.adj.1",
+      "w": "capable",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈkeɪpəbəl/",
+      "accent": "BrE",
+      "vi": "có khả năng",
+      "def": "having the ability to do something",
+      "ex": "The new printer is capable of printing in colour.",
+      "ex_vi": "Máy in mới có khả năng in màu.",
+      "col": [
+        "capable of doing",
+        "highly capable"
+      ],
+      "fam": "capability (n)",
+      "rel": [
+        {
+          "w": "able",
+          "type": "liên quan",
+          "vi": "có khả năng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "detailed.adj.1",
+      "w": "detailed",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈdiːteɪld/",
+      "accent": "BrE",
+      "vi": "chi tiết",
+      "def": "containing a lot of information",
+      "ex": "We need a detailed report of the incident.",
+      "ex_vi": "Chúng tôi cần báo cáo chi tiết về sự việc.",
+      "col": [
+        "detailed description",
+        "detailed instructions"
+      ],
+      "fam": "detail (n)",
+      "rel": [
+        {
+          "w": "specific",
+          "type": "liên quan",
+          "vi": "cụ thể"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "effective.adj.1",
+      "w": "effective",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ɪˈfektɪv/",
+      "accent": "BrE",
+      "vi": "có hiệu quả",
+      "def": "producing the intended result",
+      "ex": "We need an effective way to handle complaints.",
+      "ex_vi": "Chúng ta cần cách hiệu quả để xử lý khiếu nại.",
+      "col": [
+        "effective solution",
+        "highly effective"
+      ],
+      "fam": "effect (n); effectively (adv)",
+      "rel": [
+        {
+          "w": "successful",
+          "type": "liên quan",
+          "vi": "thành công"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "essential.adj.1",
+      "w": "essential",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ɪˈsenʃəl/",
+      "accent": "BrE",
+      "vi": "thiết yếu",
+      "def": "completely necessary",
+      "ex": "A valid ID is essential for registration.",
+      "ex_vi": "Giấy tờ hợp lệ rất cần thiết khi đăng ký.",
+      "col": [
+        "essential information",
+        "essential equipment"
+      ],
+      "fam": "essentially (adv)",
+      "rel": [
+        {
+          "w": "necessary",
+          "type": "liên quan",
+          "vi": "cần thiết"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "familiar.adj.1",
+      "w": "familiar",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/fəˈmɪliə/",
+      "accent": "BrE",
+      "vi": "quen thuộc",
+      "def": "known from experience or previous contact",
+      "ex": "Are you familiar with the booking system?",
+      "ex_vi": "Bạn có quen với hệ thống đặt chỗ không?",
+      "col": [
+        "familiar with",
+        "familiar procedure"
+      ],
+      "fam": "familiarity (n)",
+      "rel": [
+        {
+          "w": "known",
+          "type": "liên quan",
+          "vi": "đã biết"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "optional.adj.1",
+      "w": "optional",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈɒpʃənəl/",
+      "accent": "BrE",
+      "vi": "tùy chọn, không bắt buộc",
+      "def": "available as a choice rather than a requirement",
+      "ex": "The extra training session is optional.",
+      "ex_vi": "Buổi đào tạo thêm không bắt buộc.",
+      "col": [
+        "optional course",
+        "optional extra"
+      ],
+      "fam": "option (n)",
+      "rel": [
+        {
+          "w": "voluntary",
+          "type": "liên quan",
+          "vi": "tự nguyện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "relevant.adj.1",
+      "w": "relevant",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈreləvənt/",
+      "accent": "BrE",
+      "vi": "có liên quan",
+      "def": "directly connected to the subject being considered",
+      "ex": "Please attach all relevant documents.",
+      "ex_vi": "Vui lòng đính kèm mọi tài liệu liên quan.",
+      "col": [
+        "relevant experience",
+        "relevant documents"
+      ],
+      "fam": "relevance (n)",
+      "rel": [
+        {
+          "w": "related",
+          "type": "liên quan",
+          "vi": "liên quan"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "suitable.adj.1",
+      "w": "suitable",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈsuːtəbəl/",
+      "accent": "BrE",
+      "vi": "phù hợp",
+      "def": "right for a particular purpose or person",
+      "ex": "We are looking for a suitable venue.",
+      "ex_vi": "Chúng tôi đang tìm địa điểm phù hợp.",
+      "col": [
+        "suitable candidate",
+        "suitable venue"
+      ],
+      "fam": "suit (v)",
+      "rel": [
+        {
+          "w": "appropriate",
+          "type": "liên quan",
+          "vi": "phù hợp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "unavailable.adj.1",
+      "w": "unavailable",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˌʌnəˈveɪləbəl/",
+      "accent": "BrE",
+      "vi": "không có sẵn, không dùng được",
+      "def": "not present or able to be used",
+      "ex": "The online service is unavailable this morning.",
+      "ex_vi": "Dịch vụ trực tuyến không dùng được sáng nay.",
+      "col": [
+        "temporarily unavailable",
+        "currently unavailable"
+      ],
+      "fam": "availability (n)",
+      "rel": [
+        {
+          "w": "available",
+          "type": "liên quan",
+          "vi": "có sẵn"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

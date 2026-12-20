@@ -1,0 +1,20 @@
+# Học liệu tĩnh: web luôn gọi kèm ?h=<sha256 của file>, đổi nội dung là đổi URL nên cho trình duyệt/CDN giữ lâu.
+# manifest.json KHÔNG nằm trong danh sách này: luôn hỏi lại máy chủ để biết bản học liệu mới.
+/content/vocab/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/grammar/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/model/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/dictation/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/shadowing/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/dict/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/curriculum/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/toeic/*
+  Cache-Control: public, max-age=31536000, immutable
+/content/manifest.json
+  Cache-Control: no-cache

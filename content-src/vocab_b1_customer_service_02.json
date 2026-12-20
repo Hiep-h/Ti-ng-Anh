@@ -1,0 +1,308 @@
+{
+  "id": "b1-customer-service-02",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "enquiry.n.1",
+      "w": "enquiry",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "accent": "BrE",
+      "vi": "yêu cầu hỏi thông tin",
+      "def": "a request for information",
+      "ex": "We received an enquiry about delivery costs.",
+      "ex_vi": "Chúng tôi nhận yêu cầu hỏi về phí giao hàng.",
+      "col": [
+        "customer enquiry",
+        "answer an enquiry"
+      ],
+      "fam": "enquire (v)",
+      "rel": [
+        {
+          "w": "question",
+          "type": "liên quan",
+          "vi": "câu hỏi"
+        }
+      ],
+      "forms": [
+        "enquiries",
+        "inquiry",
+        "inquiries"
+      ]
+    },
+    {
+      "id": "complaint.n.1",
+      "w": "complaint",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəmˈpleɪnt/",
+      "accent": "BrE",
+      "vi": "lời khiếu nại",
+      "def": "a statement that something is unsatisfactory",
+      "ex": "We resolved the complaint this morning.",
+      "ex_vi": "Chúng tôi giải quyết khiếu nại sáng nay.",
+      "col": [
+        "handle a complaint",
+        "make a complaint"
+      ],
+      "fam": "complain (v)",
+      "rel": [
+        {
+          "w": "feedback",
+          "type": "liên quan",
+          "vi": "phản hồi"
+        }
+      ],
+      "forms": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "respondent.n.1",
+      "w": "respondent",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈspɒndənt/",
+      "accent": "BrE",
+      "vi": "người trả lời khảo sát",
+      "def": "a person who answers a survey or question",
+      "ex": "Each respondent answered five questions.",
+      "ex_vi": "Mỗi người trả lời khảo sát trả lời năm câu hỏi.",
+      "col": [
+        "survey respondent",
+        "individual respondent"
+      ],
+      "fam": "respond (v)",
+      "rel": [
+        {
+          "w": "participant",
+          "type": "liên quan",
+          "vi": "người tham gia"
+        }
+      ],
+      "forms": [
+        "respondents"
+      ]
+    },
+    {
+      "id": "resolve.v.1",
+      "w": "resolve",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈzɒlv/",
+      "accent": "BrE",
+      "vi": "giải quyết",
+      "def": "to find a solution to a problem",
+      "ex": "Our team will resolve the issue today.",
+      "ex_vi": "Nhóm chúng tôi sẽ giải quyết vấn đề hôm nay.",
+      "col": [
+        "resolve an issue",
+        "resolve a dispute"
+      ],
+      "fam": "resolution (n)",
+      "rel": [
+        {
+          "w": "solve",
+          "type": "liên quan",
+          "vi": "giải quyết"
+        }
+      ],
+      "forms": [
+        "resolves",
+        "resolved",
+        "resolving"
+      ]
+    },
+    {
+      "id": "assist.v.1",
+      "w": "assist",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/əˈsɪst/",
+      "accent": "BrE",
+      "vi": "hỗ trợ",
+      "def": "to help someone do something",
+      "ex": "A member of staff can assist you with registration.",
+      "ex_vi": "Một nhân viên có thể hỗ trợ bạn đăng ký.",
+      "col": [
+        "assist a customer",
+        "assist with registration"
+      ],
+      "fam": "assistance (n)",
+      "rel": [
+        {
+          "w": "help",
+          "type": "liên quan",
+          "vi": "giúp đỡ"
+        }
+      ],
+      "forms": [
+        "assists",
+        "assisted",
+        "assisting"
+      ]
+    },
+    {
+      "id": "convenience.n.1",
+      "w": "convenience",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kənˈviːniəns/",
+      "accent": "BrE",
+      "vi": "sự tiện lợi",
+      "def": "the quality of being easy or suitable to use",
+      "ex": "The new service was designed for customer convenience.",
+      "ex_vi": "Dịch vụ mới được thiết kế vì sự tiện lợi của khách hàng.",
+      "col": [
+        "for your convenience",
+        "customer convenience"
+      ],
+      "fam": "convenient (adj)",
+      "rel": [
+        {
+          "w": "comfort",
+          "type": "liên quan",
+          "vi": "sự thoải mái"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "alternative.n.1",
+      "w": "alternative",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "accent": "BrE",
+      "vi": "phương án thay thế",
+      "def": "another possible choice",
+      "ex": "We can offer an alternative at the same price.",
+      "ex_vi": "Chúng tôi có thể đưa ra lựa chọn thay thế cùng giá.",
+      "col": [
+        "offer an alternative",
+        "practical alternative"
+      ],
+      "fam": "alternative (adj)",
+      "rel": [
+        {
+          "w": "option",
+          "type": "liên quan",
+          "vi": "lựa chọn"
+        }
+      ],
+      "forms": [
+        "alternatives"
+      ]
+    },
+    {
+      "id": "satisfaction.n.1",
+      "w": "satisfaction",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌsætɪsˈfækʃən/",
+      "accent": "BrE",
+      "vi": "sự hài lòng",
+      "def": "a feeling that something meets your expectations",
+      "ex": "We measure customer satisfaction every month.",
+      "ex_vi": "Chúng tôi đo mức độ hài lòng của khách hàng mỗi tháng.",
+      "col": [
+        "customer satisfaction",
+        "job satisfaction"
+      ],
+      "fam": "satisfy (v); satisfied (adj)",
+      "rel": [
+        {
+          "w": "approval",
+          "type": "liên quan",
+          "vi": "sự tán thành"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "inconvenience.n.1",
+      "w": "inconvenience",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌɪnkənˈviːniəns/",
+      "accent": "BrE",
+      "vi": "sự bất tiện",
+      "def": "trouble or difficulty caused to someone",
+      "ex": "We apologise for the inconvenience.",
+      "ex_vi": "Chúng tôi xin lỗi vì sự bất tiện.",
+      "col": [
+        "cause inconvenience",
+        "apologise for the inconvenience"
+      ],
+      "fam": "inconvenient (adj)",
+      "rel": [
+        {
+          "w": "disruption",
+          "type": "liên quan",
+          "vi": "sự gián đoạn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "faulty.adj.1",
+      "w": "faulty",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈfɔːlti/",
+      "accent": "BrE",
+      "vi": "bị lỗi",
+      "def": "not working correctly",
+      "ex": "Return any faulty item within thirty days.",
+      "ex_vi": "Trả lại mọi sản phẩm bị lỗi trong vòng ba mươi ngày.",
+      "col": [
+        "faulty equipment",
+        "faulty wiring"
+      ],
+      "fam": "fault (n)",
+      "rel": [
+        {
+          "w": "defective",
+          "type": "liên quan",
+          "vi": "bị lỗi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "eligible.adj.1",
+      "w": "eligible",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈelɪdʒəbəl/",
+      "accent": "BrE",
+      "vi": "đủ điều kiện",
+      "def": "meeting the conditions required to receive something",
+      "ex": "You are eligible for a full refund.",
+      "ex_vi": "Bạn đủ điều kiện hoàn tiền toàn bộ.",
+      "col": [
+        "eligible for a refund",
+        "eligible applicants"
+      ],
+      "fam": "eligibility (n)",
+      "rel": [
+        {
+          "w": "qualify",
+          "type": "liên quan",
+          "vi": "đủ điều kiện"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

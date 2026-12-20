@@ -1,0 +1,368 @@
+{
+  "id": "a2-obj",
+  "version": 1,
+  "level": "A2",
+  "intro_vi": "Đại từ tân ngữ đứng sau động từ hoặc giới từ. Đại từ sở hữu thay cho cả cụm danh từ, không cần danh từ theo sau.",
+  "form": [
+    {
+      "label": "Tân ngữ",
+      "pattern": "me / you / him / her / it / us / them"
+    },
+    {
+      "label": "Tính từ sở hữu",
+      "pattern": "my / your / his / her / its / our / their + noun"
+    },
+    {
+      "label": "Đại từ sở hữu",
+      "pattern": "mine / yours / his / hers / ours / theirs"
+    }
+  ],
+  "usage": [
+    {
+      "vi": "Sau động từ",
+      "en": "Please call me tomorrow.",
+      "ex_vi": "Vui lòng gọi tôi ngày mai."
+    },
+    {
+      "vi": "Sau giới từ",
+      "en": "This letter is for her.",
+      "ex_vi": "Thư này dành cho cô ấy."
+    },
+    {
+      "vi": "Thay cả cụm sở hữu",
+      "en": "This bag is mine, not yours.",
+      "ex_vi": "Túi này là của tôi, không phải của bạn."
+    }
+  ],
+  "notes_vi": [
+    "Its là tính từ sở hữu, it's = it is/it has. Không dùng its như đại từ sở hữu độc lập trong bài cơ bản."
+  ],
+  "mistakes": [
+    {
+      "wrong": "This book is my.",
+      "right": "This book is mine.",
+      "why_vi": "Mine thay my book."
+    },
+    {
+      "wrong": "Please help I.",
+      "right": "Please help me.",
+      "why_vi": "Sau help dùng tân ngữ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Please send _____ a copy. (I)",
+      "options": [
+        "me",
+        "mine",
+        "I",
+        "my"
+      ],
+      "answer": 0,
+      "explain_vi": "Me là tân ngữ."
+    },
+    {
+      "type": "mcq",
+      "q": "This is _____ desk. (we)",
+      "options": [
+        "we",
+        "our",
+        "ours",
+        "us"
+      ],
+      "answer": 1,
+      "explain_vi": "Our + desk."
+    },
+    {
+      "type": "mcq",
+      "q": "That phone is _____. (she)",
+      "options": [
+        "her",
+        "hers phone",
+        "she",
+        "hers"
+      ],
+      "answer": 3,
+      "explain_vi": "Hers đứng độc lập."
+    },
+    {
+      "type": "mcq",
+      "q": "I saw _____ yesterday. (they)",
+      "options": [
+        "theirs",
+        "their",
+        "them",
+        "they"
+      ],
+      "answer": 2,
+      "explain_vi": "Them là tân ngữ."
+    },
+    {
+      "type": "mcq",
+      "q": "The tickets are _____. (we)",
+      "options": [
+        "ours",
+        "our",
+        "us",
+        "we"
+      ],
+      "answer": 0,
+      "explain_vi": "Ours thay our tickets."
+    },
+    {
+      "type": "mcq",
+      "q": "This message is for _____. (he)",
+      "options": [
+        "himself only",
+        "him",
+        "he",
+        "his message"
+      ],
+      "answer": 1,
+      "explain_vi": "For + him."
+    },
+    {
+      "type": "mcq",
+      "q": "Is this _____ pen? (you)",
+      "options": [
+        "yours",
+        "yours pen",
+        "your",
+        "you"
+      ],
+      "answer": 2,
+      "explain_vi": "Your + pen."
+    },
+    {
+      "type": "mcq",
+      "q": "Their office is bigger than _____. (we)",
+      "options": [
+        "we",
+        "our",
+        "us",
+        "ours"
+      ],
+      "answer": 3,
+      "explain_vi": "Ours thay our office."
+    },
+    {
+      "type": "type",
+      "q": "Use the object pronoun: I will call _____ (she) tomorrow.",
+      "answer": [
+        "her"
+      ],
+      "explain_vi": "Her là tân ngữ."
+    },
+    {
+      "type": "type",
+      "q": "Use a possessive pronoun: This seat is _____ (I).",
+      "answer": [
+        "mine"
+      ],
+      "explain_vi": "Mine thay my seat."
+    },
+    {
+      "type": "type",
+      "q": "Use a possessive adjective: They forgot _____ (they) keys.",
+      "answer": [
+        "their"
+      ],
+      "explain_vi": "Their + keys."
+    },
+    {
+      "type": "type",
+      "q": "Use the object pronoun: The manager spoke to _____ (we).",
+      "answer": [
+        "us"
+      ],
+      "explain_vi": "To + us."
+    },
+    {
+      "type": "type",
+      "q": "Use a possessive pronoun: Is this bag _____ (you)?",
+      "answer": [
+        "yours"
+      ],
+      "explain_vi": "Yours đứng độc lập."
+    },
+    {
+      "type": "type",
+      "q": "Use the object pronoun: Please help _____ (he).",
+      "answer": [
+        "him"
+      ],
+      "explain_vi": "Him là tân ngữ."
+    },
+    {
+      "type": "type",
+      "q": "Use a possessive pronoun: The red car is _____ (they).",
+      "answer": [
+        "theirs"
+      ],
+      "explain_vi": "Theirs thay their car."
+    },
+    {
+      "type": "error",
+      "q": "Please send I the file.",
+      "options": [
+        "Please",
+        "the file",
+        "send",
+        "I"
+      ],
+      "answer": 3,
+      "fix": "me",
+      "explain_vi": "I → me sau động từ."
+    },
+    {
+      "type": "error",
+      "q": "This is mine pen.",
+      "options": [
+        "is",
+        "This",
+        "mine",
+        "pen"
+      ],
+      "answer": 2,
+      "fix": "my",
+      "explain_vi": "My + pen."
+    },
+    {
+      "type": "error",
+      "q": "I gave the ticket to she.",
+      "options": [
+        "I",
+        "the ticket",
+        "gave",
+        "to she"
+      ],
+      "answer": 3,
+      "fix": "to her",
+      "explain_vi": "Sau giới từ dùng her."
+    },
+    {
+      "type": "error",
+      "q": "The blue bags are our.",
+      "options": [
+        "our",
+        "are",
+        "bags",
+        "The blue"
+      ],
+      "answer": 0,
+      "fix": "ours",
+      "explain_vi": "Ours đứng độc lập."
+    },
+    {
+      "type": "error",
+      "q": "They forgot theirs keys.",
+      "options": [
+        "forgot",
+        "theirs",
+        "They",
+        "keys"
+      ],
+      "answer": 1,
+      "fix": "their",
+      "explain_vi": "Their + keys."
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Please send me the document",
+      "vi": "Vui lòng gửi tôi tài liệu.",
+      "explain_vi": "Me là tân ngữ.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "This blue pen is mine",
+      "vi": "Bút xanh này của tôi.",
+      "explain_vi": "Mine đứng độc lập.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "Their office is next to ours",
+      "vi": "Văn phòng họ cạnh văn phòng chúng tôi.",
+      "explain_vi": "Ours thay our office.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "order",
+      "q": "",
+      "answer": "I spoke to her yesterday",
+      "vi": "Tôi nói chuyện với cô ấy hôm qua.",
+      "explain_vi": "To + her.",
+      "grading": "self_check_if_variant"
+    },
+    {
+      "type": "rewrite",
+      "q": "This is my ticket.",
+      "hint": "Dùng mine.",
+      "answer": [
+        "This ticket is mine."
+      ],
+      "explain_vi": "Mine thay my ticket.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "Those are their bags.",
+      "hint": "Dùng theirs.",
+      "answer": [
+        "Those bags are theirs."
+      ],
+      "explain_vi": "Theirs thay their bags.",
+      "grading": "self_check"
+    },
+    {
+      "type": "rewrite",
+      "q": "This is our room.",
+      "hint": "Dùng ours.",
+      "answer": [
+        "This room is ours."
+      ],
+      "explain_vi": "Ours thay our room.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Hãy giúp tôi với.",
+      "answer": [
+        "Please help me.",
+        "Help me, please."
+      ],
+      "explain_vi": "Help + me.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Chiếc túi này của cô ấy.",
+      "answer": [
+        "This bag is hers."
+      ],
+      "explain_vi": "Hers đứng độc lập.",
+      "grading": "self_check"
+    },
+    {
+      "type": "trans",
+      "q": "Đó là văn phòng của họ.",
+      "answer": [
+        "That is their office.",
+        "That's their office."
+      ],
+      "explain_vi": "Their + office.",
+      "grading": "self_check"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Mức mục tiêu theo GRAM; ví dụ tự soạn gắn bối cảnh học tập, công sở, dịch vụ."
+  }
+}

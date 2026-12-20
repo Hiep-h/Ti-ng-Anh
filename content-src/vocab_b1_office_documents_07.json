@@ -1,0 +1,420 @@
+{
+  "id": "b1-office-documents-07",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "agenda-item.phr.1",
+      "w": "agenda item",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/əˈdʒendə ˌaɪtəm/",
+      "accent": "BrE",
+      "vi": "mục trong chương trình nghị sự",
+      "def": "a particular topic listed for a meeting",
+      "ex": "The final agenda item is the budget review.",
+      "ex_vi": "Mục cuối chương trình nghị sự là rà soát ngân sách.",
+      "col": [
+        "add an agenda item",
+        "discuss an agenda item"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "agenda",
+          "type": "liên quan",
+          "vi": "chương trình họp"
+        }
+      ],
+      "forms": [
+        "agenda items"
+      ]
+    },
+    {
+      "id": "record.n.1",
+      "w": "record",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈrekɔːd/",
+      "accent": "BrE",
+      "vi": "bản ghi, hồ sơ",
+      "def": "stored information about something that has happened",
+      "ex": "Keep a record of every payment.",
+      "ex_vi": "Lưu hồ sơ mỗi khoản thanh toán.",
+      "col": [
+        "financial record",
+        "keep a record"
+      ],
+      "fam": "record (v)",
+      "rel": [
+        {
+          "w": "document",
+          "type": "liên quan",
+          "vi": "tài liệu"
+        }
+      ],
+      "forms": [
+        "records"
+      ]
+    },
+    {
+      "id": "form.n.1",
+      "w": "form",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/fɔːm/",
+      "accent": "BrE",
+      "vi": "mẫu đơn",
+      "def": "a document with spaces for specific information",
+      "ex": "Complete the form before you visit the office.",
+      "ex_vi": "Điền mẫu đơn trước khi đến văn phòng.",
+      "col": [
+        "application form",
+        "complete a form"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "application",
+          "type": "liên quan",
+          "vi": "đơn"
+        }
+      ],
+      "forms": [
+        "forms"
+      ]
+    },
+    {
+      "id": "report.n.1",
+      "w": "report",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/rɪˈpɔːt/",
+      "accent": "BrE",
+      "vi": "báo cáo",
+      "def": "a written or spoken account giving information",
+      "ex": "The report includes figures for the whole year.",
+      "ex_vi": "Báo cáo gồm số liệu cả năm.",
+      "col": [
+        "annual report",
+        "write a report"
+      ],
+      "fam": "report (v)",
+      "rel": [
+        {
+          "w": "summary",
+          "type": "liên quan",
+          "vi": "tóm tắt"
+        }
+      ],
+      "forms": [
+        "reports"
+      ]
+    },
+    {
+      "id": "summary.n.1",
+      "w": "summary",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsʌməri/",
+      "accent": "BrE",
+      "vi": "bản tóm tắt",
+      "def": "a short statement of the main points",
+      "ex": "Please send me a summary of the discussion.",
+      "ex_vi": "Vui lòng gửi tôi bản tóm tắt cuộc thảo luận.",
+      "col": [
+        "brief summary",
+        "executive summary"
+      ],
+      "fam": "summarise (v)",
+      "rel": [
+        {
+          "w": "overview",
+          "type": "liên quan",
+          "vi": "tổng quan"
+        }
+      ],
+      "forms": [
+        "summaries"
+      ]
+    },
+    {
+      "id": "spreadsheet.n.1",
+      "w": "spreadsheet",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈspredʃiːt/",
+      "accent": "BrE",
+      "vi": "bảng tính",
+      "def": "a computer document arranged in rows and columns",
+      "ex": "The spreadsheet shows weekly sales figures.",
+      "ex_vi": "Bảng tính hiển thị doanh số hàng tuần.",
+      "col": [
+        "update a spreadsheet",
+        "shared spreadsheet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "table",
+          "type": "liên quan",
+          "vi": "bảng"
+        }
+      ],
+      "forms": [
+        "spreadsheets"
+      ]
+    },
+    {
+      "id": "figure.n.1",
+      "w": "figure",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈfɪɡə/",
+      "accent": "BrE",
+      "vi": "con số, số liệu",
+      "def": "a number representing an amount",
+      "ex": "Check the final figure before submitting the report.",
+      "ex_vi": "Kiểm tra số liệu cuối trước khi nộp báo cáo.",
+      "col": [
+        "sales figures",
+        "accurate figures"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "number",
+          "type": "liên quan",
+          "vi": "con số"
+        }
+      ],
+      "forms": [
+        "figures"
+      ]
+    },
+    {
+      "id": "chart.n.1",
+      "w": "chart",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/tʃɑːt/",
+      "accent": "BrE",
+      "vi": "biểu đồ",
+      "def": "a visual way of showing information or data",
+      "ex": "The chart shows changes in customer demand.",
+      "ex_vi": "Biểu đồ thể hiện thay đổi nhu cầu khách hàng.",
+      "col": [
+        "bar chart",
+        "line chart"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "graph",
+          "type": "liên quan",
+          "vi": "đồ thị"
+        }
+      ],
+      "forms": [
+        "charts"
+      ]
+    },
+    {
+      "id": "outline.n.1",
+      "w": "outline",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈaʊtlaɪn/",
+      "accent": "BrE",
+      "vi": "dàn ý, phác thảo",
+      "def": "a description of the main parts of a plan or document",
+      "ex": "Prepare a short outline before writing the proposal.",
+      "ex_vi": "Chuẩn bị dàn ý ngắn trước khi viết đề xuất.",
+      "col": [
+        "project outline",
+        "brief outline"
+      ],
+      "fam": "outline (v)",
+      "rel": [
+        {
+          "w": "plan",
+          "type": "liên quan",
+          "vi": "kế hoạch"
+        }
+      ],
+      "forms": [
+        "outlines"
+      ]
+    },
+    {
+      "id": "statement.n.1",
+      "w": "statement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsteɪtmənt/",
+      "accent": "BrE",
+      "vi": "bản sao kê, bản kê",
+      "def": "a document showing activity or amounts in an account",
+      "ex": "We received the bank statement yesterday.",
+      "ex_vi": "Chúng tôi nhận sao kê ngân hàng hôm qua.",
+      "col": [
+        "bank statement",
+        "monthly statement"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "account",
+          "type": "liên quan",
+          "vi": "tài khoản"
+        }
+      ],
+      "forms": [
+        "statements"
+      ]
+    },
+    {
+      "id": "questionnaire.n.1",
+      "w": "questionnaire",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌkwestʃəˈneə/",
+      "accent": "BrE",
+      "vi": "bảng câu hỏi",
+      "def": "a set of written questions used to collect information",
+      "ex": "Please complete the questionnaire after the event.",
+      "ex_vi": "Vui lòng hoàn thành bảng câu hỏi sau sự kiện.",
+      "col": [
+        "customer questionnaire",
+        "complete a questionnaire"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "survey",
+          "type": "liên quan",
+          "vi": "khảo sát"
+        }
+      ],
+      "forms": [
+        "questionnaires"
+      ]
+    },
+    {
+      "id": "checklist.n.1",
+      "w": "checklist",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtʃeklɪst/",
+      "accent": "BrE",
+      "vi": "danh sách kiểm tra",
+      "def": "a list of items to check or actions to complete",
+      "ex": "Use the checklist before closing the office.",
+      "ex_vi": "Dùng danh sách kiểm tra trước khi đóng văn phòng.",
+      "col": [
+        "safety checklist",
+        "complete a checklist"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "list",
+          "type": "liên quan",
+          "vi": "danh sách"
+        }
+      ],
+      "forms": [
+        "checklists"
+      ]
+    },
+    {
+      "id": "manual.n.1",
+      "w": "manual",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈmænjuəl/",
+      "accent": "BrE",
+      "vi": "sổ tay hướng dẫn",
+      "def": "a book or document explaining how to use something",
+      "ex": "The manual explains how to change the filter.",
+      "ex_vi": "Sổ tay giải thích cách thay bộ lọc.",
+      "col": [
+        "user manual",
+        "instruction manual"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "handbook",
+          "type": "liên quan",
+          "vi": "sổ tay"
+        }
+      ],
+      "forms": [
+        "manuals"
+      ]
+    },
+    {
+      "id": "guideline.n.1",
+      "w": "guideline",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɡaɪdlaɪn/",
+      "accent": "BrE",
+      "vi": "hướng dẫn, nguyên tắc",
+      "def": "a recommendation about how something should be done",
+      "ex": "The guideline explains how to store customer files.",
+      "ex_vi": "Hướng dẫn giải thích cách lưu tệp khách hàng.",
+      "col": [
+        "safety guidelines",
+        "follow guidelines"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "policy",
+          "type": "liên quan",
+          "vi": "chính sách"
+        }
+      ],
+      "forms": [
+        "guidelines"
+      ]
+    },
+    {
+      "id": "template.n.1",
+      "w": "template",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈtempleɪt/",
+      "accent": "BrE",
+      "vi": "mẫu có sẵn",
+      "def": "a prepared format that can be reused",
+      "ex": "Use this template for all monthly reports.",
+      "ex_vi": "Dùng mẫu này cho mọi báo cáo tháng.",
+      "col": [
+        "report template",
+        "email template"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "format",
+          "type": "liên quan",
+          "vi": "định dạng"
+        }
+      ],
+      "forms": [
+        "templates"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

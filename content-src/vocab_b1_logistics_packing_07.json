@@ -1,0 +1,395 @@
+{
+  "id": "b1-logistics-packing-07",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Business & economy",
+  "cards": [
+    {
+      "id": "carton.n.1",
+      "w": "carton",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkɑːtən/",
+      "accent": "BrE",
+      "vi": "thùng bìa",
+      "def": "a container made of cardboard",
+      "ex": "Each carton contains twelve bottles.",
+      "ex_vi": "Mỗi thùng chứa mười hai chai.",
+      "col": [
+        "cardboard carton",
+        "label a carton"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "box",
+          "type": "liên quan",
+          "vi": "hộp"
+        }
+      ],
+      "forms": [
+        "cartons"
+      ]
+    },
+    {
+      "id": "crate.n.1",
+      "w": "crate",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kreɪt/",
+      "accent": "BrE",
+      "vi": "thùng vận chuyển cứng",
+      "def": "a strong container used to store or transport goods",
+      "ex": "The glass panels are packed in a wooden crate.",
+      "ex_vi": "Các tấm kính được đóng trong thùng gỗ.",
+      "col": [
+        "wooden crate",
+        "shipping crate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "container",
+          "type": "liên quan",
+          "vi": "thùng chứa"
+        }
+      ],
+      "forms": [
+        "crates"
+      ]
+    },
+    {
+      "id": "pallet.n.1",
+      "w": "pallet",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpælət/",
+      "accent": "BrE",
+      "vi": "tấm kê hàng",
+      "def": "a flat platform used to move or store goods",
+      "ex": "Place the boxes on a pallet near the loading area.",
+      "ex_vi": "Đặt các hộp lên tấm kê cạnh khu xếp hàng.",
+      "col": [
+        "wooden pallet",
+        "load a pallet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "forklift",
+          "type": "liên quan",
+          "vi": "xe nâng"
+        }
+      ],
+      "forms": [
+        "pallets"
+      ]
+    },
+    {
+      "id": "label.n.1",
+      "w": "label",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈleɪbəl/",
+      "accent": "BrE",
+      "vi": "nhãn",
+      "def": "a small piece of information attached to an item",
+      "ex": "The label shows the product code.",
+      "ex_vi": "Nhãn ghi mã sản phẩm.",
+      "col": [
+        "shipping label",
+        "address label"
+      ],
+      "fam": "label (v)",
+      "rel": [
+        {
+          "w": "sticker",
+          "type": "liên quan",
+          "vi": "nhãn dán"
+        }
+      ],
+      "forms": [
+        "labels"
+      ]
+    },
+    {
+      "id": "seal.v.1",
+      "w": "seal",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/siːl/",
+      "accent": "BrE",
+      "vi": "niêm phong, dán kín",
+      "def": "to close something so it cannot easily be opened",
+      "ex": "Seal the envelope before handing it to the courier.",
+      "ex_vi": "Dán kín phong bì trước khi giao cho người chuyển phát.",
+      "col": [
+        "seal a package",
+        "seal an envelope"
+      ],
+      "fam": "seal (n)",
+      "rel": [
+        {
+          "w": "close",
+          "type": "liên quan",
+          "vi": "đóng"
+        }
+      ],
+      "forms": [
+        "seals",
+        "sealed",
+        "sealing"
+      ]
+    },
+    {
+      "id": "fragile.adj.1",
+      "w": "fragile",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈfrædʒaɪl/",
+      "accent": "BrE",
+      "vi": "dễ vỡ",
+      "def": "easily broken or damaged",
+      "ex": "Mark the box as fragile before shipping it.",
+      "ex_vi": "Đánh dấu hộp dễ vỡ trước khi gửi.",
+      "col": [
+        "fragile goods",
+        "fragile item"
+      ],
+      "fam": "fragility (n)",
+      "rel": [
+        {
+          "w": "delicate",
+          "type": "liên quan",
+          "vi": "mỏng manh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "perishable.adj.1",
+      "w": "perishable",
+      "pos": "adj",
+      "lvl": "B1",
+      "ipa": "/ˈperɪʃəbəl/",
+      "accent": "BrE",
+      "vi": "dễ hỏng",
+      "def": "likely to decay quickly if not kept properly",
+      "ex": "Store perishable food in the refrigerator.",
+      "ex_vi": "Bảo quản thực phẩm dễ hỏng trong tủ lạnh.",
+      "col": [
+        "perishable goods",
+        "perishable food"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fresh",
+          "type": "liên quan",
+          "vi": "tươi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "loading-bay.phr.1",
+      "w": "loading bay",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈləʊdɪŋ beɪ/",
+      "accent": "BrE",
+      "vi": "khu xếp dỡ hàng",
+      "def": "an area where goods are loaded onto or unloaded from vehicles",
+      "ex": "The driver is waiting at the loading bay.",
+      "ex_vi": "Tài xế đang đợi ở khu xếp dỡ hàng.",
+      "col": [
+        "warehouse loading bay",
+        "use a loading bay"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "warehouse",
+          "type": "liên quan",
+          "vi": "nhà kho"
+        }
+      ],
+      "forms": [
+        "loading bays"
+      ]
+    },
+    {
+      "id": "dispatch-note.phr.1",
+      "w": "dispatch note",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/dɪˈspætʃ nəʊt/",
+      "accent": "BrE",
+      "vi": "phiếu xuất hàng",
+      "def": "a document recording goods sent to a recipient",
+      "ex": "The dispatch note lists the items sent yesterday.",
+      "ex_vi": "Phiếu xuất hàng liệt kê các mặt hàng gửi hôm qua.",
+      "col": [
+        "check a dispatch note",
+        "issue a dispatch note"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "delivery note",
+          "type": "liên quan",
+          "vi": "phiếu giao hàng"
+        }
+      ],
+      "forms": [
+        "dispatch notes"
+      ]
+    },
+    {
+      "id": "delivery-note.phr.1",
+      "w": "delivery note",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/dɪˈlɪvəri nəʊt/",
+      "accent": "BrE",
+      "vi": "phiếu giao hàng",
+      "def": "a document listing goods included in a delivery",
+      "ex": "Please sign the delivery note when the goods arrive.",
+      "ex_vi": "Vui lòng ký phiếu giao hàng khi hàng đến.",
+      "col": [
+        "signed delivery note",
+        "check a delivery note"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "receipt",
+          "type": "liên quan",
+          "vi": "biên lai"
+        }
+      ],
+      "forms": [
+        "delivery notes"
+      ]
+    },
+    {
+      "id": "shortage.n.1",
+      "w": "shortage",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈʃɔːtɪdʒ/",
+      "accent": "BrE",
+      "vi": "sự thiếu hụt",
+      "def": "a situation in which there is not enough of something",
+      "ex": "A shortage of packaging caused a delay.",
+      "ex_vi": "Thiếu bao bì gây chậm trễ.",
+      "col": [
+        "staff shortage",
+        "stock shortage"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lack",
+          "type": "liên quan",
+          "vi": "thiếu"
+        }
+      ],
+      "forms": [
+        "shortages"
+      ]
+    },
+    {
+      "id": "surplus.n.1",
+      "w": "surplus",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈsɜːpləs/",
+      "accent": "BrE",
+      "vi": "phần dư",
+      "def": "an amount that is more than needed",
+      "ex": "We transferred the surplus stock to another branch.",
+      "ex_vi": "Chúng tôi chuyển hàng dư sang chi nhánh khác.",
+      "col": [
+        "stock surplus",
+        "budget surplus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "excess",
+          "type": "liên quan",
+          "vi": "phần dư"
+        }
+      ],
+      "forms": [
+        "surpluses"
+      ]
+    },
+    {
+      "id": "unpack.v.1",
+      "w": "unpack",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ʌnˈpæk/",
+      "accent": "BrE",
+      "vi": "mở kiện hàng",
+      "def": "to take things out of a container or bag",
+      "ex": "Please unpack the equipment and check for damage.",
+      "ex_vi": "Vui lòng mở kiện thiết bị và kiểm tra hư hỏng.",
+      "col": [
+        "unpack a box",
+        "unpack equipment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pack",
+          "type": "liên quan",
+          "vi": "đóng gói"
+        }
+      ],
+      "forms": [
+        "unpacks",
+        "unpacked",
+        "unpacking"
+      ]
+    },
+    {
+      "id": "load.v.1",
+      "w": "load",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ləʊd/",
+      "accent": "BrE",
+      "vi": "xếp hàng lên",
+      "def": "to put goods into or onto a vehicle or container",
+      "ex": "The workers will load the truck at noon.",
+      "ex_vi": "Công nhân sẽ xếp hàng lên xe tải lúc trưa.",
+      "col": [
+        "load a truck",
+        "load goods"
+      ],
+      "fam": "loading (n)",
+      "rel": [
+        {
+          "w": "unload",
+          "type": "liên quan",
+          "vi": "dỡ hàng"
+        }
+      ],
+      "forms": [
+        "loads",
+        "loaded",
+        "loading"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

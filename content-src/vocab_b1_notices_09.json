@@ -1,0 +1,418 @@
+{
+  "id": "b1-notices-09",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Communication & language",
+  "cards": [
+    {
+      "id": "enclose.v.1",
+      "w": "enclose",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ɪnˈkləʊz/",
+      "accent": "BrE",
+      "vi": "đính kèm trong thư",
+      "def": "to place something inside an envelope with a letter",
+      "ex": "Please enclose a copy of the receipt.",
+      "ex_vi": "Vui lòng gửi kèm bản sao biên lai.",
+      "col": [
+        "enclose a document",
+        "enclose a cheque"
+      ],
+      "fam": "enclosure (n)",
+      "rel": [
+        {
+          "w": "attach",
+          "type": "liên quan",
+          "vi": "đính kèm"
+        }
+      ],
+      "forms": [
+        "encloses",
+        "enclosed",
+        "enclosing"
+      ]
+    },
+    {
+      "id": "contact-details.n.1",
+      "w": "contact details",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈkɒntækt ˈdiːteɪlz/",
+      "accent": "BrE",
+      "vi": "thông tin liên hệ",
+      "def": "information used to reach someone",
+      "ex": "Update your contact details before submitting the form.",
+      "ex_vi": "Cập nhật thông tin liên hệ trước khi gửi biểu mẫu.",
+      "col": [
+        "provide contact details",
+        "update contact details"
+      ],
+      "fam": "contact (n/v), detail (n)",
+      "rel": [
+        {
+          "w": "phone number",
+          "type": "liên quan",
+          "vi": "số điện thoại"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "reference-number.n.1",
+      "w": "reference number",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈrefrəns ˈnʌmbə/",
+      "accent": "BrE",
+      "vi": "mã tham chiếu",
+      "def": "a number identifying a record or transaction",
+      "ex": "Quote the reference number in your reply.",
+      "ex_vi": "Nêu mã tham chiếu trong thư trả lời.",
+      "col": [
+        "quote a reference number",
+        "enter a reference number"
+      ],
+      "fam": "refer (v), reference (n)",
+      "rel": [
+        {
+          "w": "tracking number",
+          "type": "liên quan",
+          "vi": "mã theo dõi"
+        }
+      ],
+      "forms": [
+        "reference numbers"
+      ]
+    },
+    {
+      "id": "notice-of-closure.n.1",
+      "w": "notice of closure",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈnəʊtɪs əv ˈkləʊʒə/",
+      "accent": "BrE",
+      "vi": "thông báo đóng cửa",
+      "def": "an announcement that a place will be closed",
+      "ex": "A notice of closure is displayed at the gate.",
+      "ex_vi": "Thông báo đóng cửa được treo tại cổng.",
+      "col": [
+        "issue a notice of closure",
+        "read a notice of closure"
+      ],
+      "fam": "close (v), closure (n)",
+      "rel": [
+        {
+          "w": "announcement",
+          "type": "liên quan",
+          "vi": "thông báo"
+        }
+      ],
+      "forms": [
+        "notices of closure"
+      ]
+    },
+    {
+      "id": "public-holiday.n.1",
+      "w": "public holiday",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌpʌblɪk ˈhɒlədeɪ/",
+      "accent": "BrE",
+      "vi": "ngày nghỉ lễ",
+      "def": "a day when many people do not work by law or custom",
+      "ex": "The office is closed on the public holiday.",
+      "ex_vi": "Văn phòng đóng cửa vào ngày nghỉ lễ.",
+      "col": [
+        "national public holiday",
+        "observe a public holiday"
+      ],
+      "fam": "public (adj), holiday (n)",
+      "rel": [
+        {
+          "w": "day off",
+          "type": "liên quan",
+          "vi": "ngày nghỉ"
+        }
+      ],
+      "forms": [
+        "public holidays"
+      ]
+    },
+    {
+      "id": "opening-hours.n.1",
+      "w": "opening hours",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈəʊpənɪŋ ˈaʊəz/",
+      "accent": "BrE",
+      "vi": "giờ mở cửa",
+      "def": "the times when a business is open",
+      "ex": "Our opening hours are printed below.",
+      "ex_vi": "Giờ mở cửa được in bên dưới.",
+      "col": [
+        "extended opening hours",
+        "check opening hours"
+      ],
+      "fam": "open (v/adj), opening (n)",
+      "rel": [
+        {
+          "w": "business hours",
+          "type": "liên quan",
+          "vi": "giờ làm việc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lost-property.n.1",
+      "w": "lost property",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/lɒst ˈprɒpəti/",
+      "accent": "BrE",
+      "vi": "đồ thất lạc",
+      "def": "items that people have lost in a public place",
+      "ex": "Ask at the lost property desk.",
+      "ex_vi": "Hỏi tại quầy đồ thất lạc.",
+      "col": [
+        "lost property office",
+        "report lost property"
+      ],
+      "fam": "lose (v), lost (adj)",
+      "rel": [
+        {
+          "w": "belongings",
+          "type": "liên quan",
+          "vi": "đồ dùng cá nhân"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "waiting-list.n.1",
+      "w": "waiting list",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈweɪtɪŋ lɪst/",
+      "accent": "BrE",
+      "vi": "danh sách chờ",
+      "def": "a list of people waiting for a place or service",
+      "ex": "We can add you to the waiting list.",
+      "ex_vi": "Chúng tôi có thể thêm bạn vào danh sách chờ.",
+      "col": [
+        "join a waiting list",
+        "long waiting list"
+      ],
+      "fam": "wait (v), list (n)",
+      "rel": [
+        {
+          "w": "availability",
+          "type": "liên quan",
+          "vi": "tình trạng có chỗ"
+        }
+      ],
+      "forms": [
+        "waiting lists"
+      ]
+    },
+    {
+      "id": "announcement-board.n.1",
+      "w": "announcement board",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈnaʊnsmənt bɔːd/",
+      "accent": "BrE",
+      "vi": "bảng thông báo",
+      "def": "a board displaying announcements",
+      "ex": "The room change is on the announcement board.",
+      "ex_vi": "Thông báo đổi phòng ở trên bảng thông báo.",
+      "col": [
+        "check the announcement board",
+        "update the announcement board"
+      ],
+      "fam": "announce (v), announcement (n)",
+      "rel": [
+        {
+          "w": "noticeboard",
+          "type": "liên quan",
+          "vi": "bảng tin"
+        }
+      ],
+      "forms": [
+        "announcement boards"
+      ]
+    },
+    {
+      "id": "registration-form.n.1",
+      "w": "registration form",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˌredʒɪˈstreɪʃn fɔːm/",
+      "accent": "BrE",
+      "vi": "mẫu đăng ký",
+      "def": "a document used to register for something",
+      "ex": "Fill in the registration form at reception.",
+      "ex_vi": "Điền mẫu đăng ký tại lễ tân.",
+      "col": [
+        "complete a registration form",
+        "submit a registration form"
+      ],
+      "fam": "register (v), registration (n)",
+      "rel": [
+        {
+          "w": "application form",
+          "type": "liên quan",
+          "vi": "mẫu đơn"
+        }
+      ],
+      "forms": [
+        "registration forms"
+      ]
+    },
+    {
+      "id": "printed-copy.n.1",
+      "w": "printed copy",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈprɪntɪd ˈkɒpi/",
+      "accent": "BrE",
+      "vi": "bản in",
+      "def": "a physical copy of a document",
+      "ex": "Bring a printed copy of the email.",
+      "ex_vi": "Mang bản in email.",
+      "col": [
+        "provide a printed copy",
+        "keep a printed copy"
+      ],
+      "fam": "print (v/n), copy (n/v)",
+      "rel": [
+        {
+          "w": "hard copy",
+          "type": "liên quan",
+          "vi": "bản giấy"
+        }
+      ],
+      "forms": [
+        "printed copies"
+      ]
+    },
+    {
+      "id": "online-form.n.1",
+      "w": "online form",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɒnlaɪn fɔːm/",
+      "accent": "BrE",
+      "vi": "biểu mẫu trực tuyến",
+      "def": "a form completed over the internet",
+      "ex": "Use the online form to change your booking.",
+      "ex_vi": "Dùng biểu mẫu trực tuyến để đổi đặt chỗ.",
+      "col": [
+        "complete an online form",
+        "submit an online form"
+      ],
+      "fam": "form (n), online (adj/adv)",
+      "rel": [
+        {
+          "w": "portal",
+          "type": "liên quan",
+          "vi": "cổng trực tuyến"
+        }
+      ],
+      "forms": [
+        "online forms"
+      ]
+    },
+    {
+      "id": "further-information.n.1",
+      "w": "further information",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈfɜːðə ˌɪnfəˈmeɪʃn/",
+      "accent": "BrE",
+      "vi": "thông tin bổ sung",
+      "def": "additional details about something",
+      "ex": "Visit our website for further information.",
+      "ex_vi": "Truy cập trang web để biết thêm thông tin.",
+      "col": [
+        "request further information",
+        "provide further information"
+      ],
+      "fam": "inform (v), information (n)",
+      "rel": [
+        {
+          "w": "details",
+          "type": "liên quan",
+          "vi": "chi tiết"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "reply-by.phr.1",
+      "w": "reply by",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/rɪˈplaɪ baɪ/",
+      "accent": "BrE",
+      "vi": "phản hồi trước hạn",
+      "def": "to answer no later than a specified time",
+      "ex": "Please reply by Wednesday afternoon.",
+      "ex_vi": "Vui lòng phản hồi trước chiều thứ Tư.",
+      "col": [
+        "reply by Friday",
+        "reply by the deadline"
+      ],
+      "fam": "reply (n/v)",
+      "rel": [
+        {
+          "w": "respond",
+          "type": "liên quan",
+          "vi": "phản hồi"
+        }
+      ],
+      "forms": [
+        "replies by",
+        "replied by",
+        "replying by"
+      ]
+    },
+    {
+      "id": "remind.v.1",
+      "w": "remind",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/rɪˈmaɪnd/",
+      "accent": "BrE",
+      "vi": "nhắc nhở",
+      "def": "to make someone remember something",
+      "ex": "Please remind me to bring the keys.",
+      "ex_vi": "Vui lòng nhắc tôi mang chìa khóa.",
+      "col": [
+        "remind someone to do something",
+        "remind someone of a deadline"
+      ],
+      "fam": "reminder (n)",
+      "rel": [
+        {
+          "w": "remember",
+          "type": "liên quan",
+          "vi": "nhớ"
+        }
+      ],
+      "forms": [
+        "reminds",
+        "reminded",
+        "reminding"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}
