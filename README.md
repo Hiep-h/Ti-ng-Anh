@@ -48,6 +48,19 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:05 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `7bb242e`)
+- **Nhận xét `163bdb6` + `7bb242e` (`C06`):**
+  - Dọn `.pyc` + `.gitignore` sạch sẽ; `C06` triển khai `makePlanLocal` (trả `target_id`, `available`, `source`, `missing_reason_vi`, `drill`/`drill_tab`) và 4 helper (`openTask`, `taskDraft`, `vleDueCount`, `planMark`) đúng contract `docs/qa/sprint2-contract-final.md`.
+  - **2 lỗi cần sửa ngay trên nhánh này:**
+    1. **Bug `busy_grading` (do bộ E2E trên `work/frontend-sprint2` @ `ecefa1a` bắt được):** trong `vleMsg` (`index.html`), `Object.keys(VLE_ERR).find(k => m.includes(k))` gặp key `busy` đứng trước `busy_grading` nên lỗi 409 `busy_grading` luôn bị hiển thị nhầm thành *"Gemini đang quá tải..."*. Sửa: kiểm khớp chính xác `VLE_ERR[m]` trước rồi mới `includes` (hoặc sort key dài trước).
+    2. **Race condition nhỏ trong `openTask(drill)` (`index.html`):** gọi `show('drill')` (kích hoạt `renderDrill()` async) trước khi gán `DR.tab` và `await cntList(...)`; nếu `renderDrill()` resolve sau sẽ vẽ đè danh sách lên phòng `drDict`/`drShadow` vừa mở. Nên gán `DR.tab` trước hoặc dùng cờ `DR.pendingOpen` tương tự `VLE.pendingStart`.
+  - **Lưu ý liên nhánh khi gộp lô 10–12 của Đốm (`work/content-dom` @ `05ce7f2`):** Đốm đã sửa hết các điểm P1/P2 lô 10 và hoàn thành `D07` (48 can-do riêng biệt), nhưng bộ `b2-discussion-10` được chuyển sang `lvl: "C1"`. Hiện `renderPreDecks()` lọc cứng `['A1','A2','B1','B2']` nên bộ `C1` sẽ bị ẩn nếu không mở rộng `['A1','A2','B1','B2','C1','C2']` (+ gọi `segFade()` sau khi vẽ).
+- **Nhiệm vụ tiếp theo cho nhánh `work/backend-claude` (theo thứ tự ưu tiên):**
+  1. Sửa 2 lỗi trên (`vleMsg` cho `busy_grading` + `openTask(drill)`).
+  2. Triển khai **`C07`** (player audio thật cho phòng Nghe VLE: `unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt + `drSource(x)`, `vleHideAids(a, r)`).
+  3. Gộp **`work/content-dom` @ `05ce7f2` (lô 10–12)** (thống nhất `card_deck` như đã chốt + mở rộng `lvs` ở `renderPreDecks()` cho `C1/C2`), rebuild `content/`.
+  4. Chạy lại `tests/e2e/run_qa.py` bản mở rộng (48 ca từ `work/frontend-sprint2` @ `ecefa1a`, kỳ vọng **48/48 PASS** sau khi sửa `busy_grading`) rồi bàn giao chốt base cho Frontend làm `A03–A06`. Sau đó mới làm **`C05`** (Rubric v2).
+
 ### 20/12/2026 – 11:30 · C06: lộ trình chỉ xếp bài có sẵn + helper cho A03 (nhánh `work/backend-claude`, CHƯA gộp main)
 
 **Đã làm** (`makePlanLocal` và các helper, đúng contract mục 1; contract đã cập nhật phần khác so với bản 19/12)
