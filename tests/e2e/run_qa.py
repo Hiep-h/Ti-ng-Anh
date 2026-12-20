@@ -38,7 +38,7 @@ from playwright.sync_api import sync_playwright
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 ALL_VIEWS = [
-    "home", "today", "practice", "vocab", "grammar",
+    "home", "review", "today", "practice", "vocab", "grammar",
     "tips", "vle", "drill", "bank", "progress", "toeic", "coach", "gpt",
 ]
 
@@ -645,7 +645,7 @@ class QARunner:
                     self.record(
                         "A02-mobile", f"Không tràn ngang {w}px ({scheme})",
                         len(overflows) == 0 and not perrs,
-                        ", ".join(overflows) if overflows else "0 tràn ngang trên 13 trang",
+                        ", ".join(overflows) if overflows else "0 tràn ngang trên 14 trang",
                     )
                     if overflows and scheme == "light":
                         self.finding(
@@ -680,12 +680,12 @@ class QARunner:
 
             # 2. Mọi nút trong menu chính và menu Thêm đều chuyển đúng view (không nút chết)
             dead_btns: list[str] = []
-            for v in ["today", "practice", "vocab", "home"]:
+            for v in ["today", "review", "practice", "home"]:
                 page.locator(f'#menu button[data-v="{v}"]').click()
                 page.wait_for_timeout(60)
                 if page.locator(f"#v-{v}.view.on").count() != 1:
                     dead_btns.append(v)
-            for v in ["progress", "toeic", "coach", "grammar", "tips", "vle", "drill", "bank", "gpt"]:
+            for v in ["vocab", "progress", "toeic", "coach", "grammar", "tips", "vle", "drill", "bank", "gpt"]:
                 more_btn.click()
                 page.wait_for_timeout(80)
                 item = page.locator(f'#more-m button[data-v="{v}"]')
@@ -699,7 +699,7 @@ class QARunner:
             self.record(
                 "A02-nav", "Không có nút chết trên thanh điều hướng mobile 390px",
                 len(dead_btns) == 0,
-                f"dead={dead_btns}" if dead_btns else "13/13 nút hoạt động",
+                f"dead={dead_btns}" if dead_btns else "14/14 nút hoạt động",
             )
             if dead_btns:
                 self.finding(

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tự học Tiếng Anh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#fbfbf8;--sheet:#ffffff;--ink:#24467a;--ink-2:#e8eef7;--text:#22252b;--mute:#666b74;--rule:#e4e2dc;--grid:#dde7f1;
@@ -363,68 +363,261 @@ details.tpl>summary small{font-weight:500;color:var(--mute)}
 .dr-pause{color:var(--mute);padding:0 2px}
 .dr-in{font:inherit;font-size:16px;padding:8px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--text);margin:6px 0;box-sizing:border-box}
 select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
+/* ===================== FRONTEND V4 (Hybrid): Home xanh lá + phong cảnh · Shell navy/trắng/xám · Phòng học editorial ===================== */
+:root{
+  --navy:#172b3a;--navy-2:#22394b;--forest:#285b46;--forest-2:#1f4a39;--sage:#e5eee6;--dash:#f5f7f8;--paper-ed:#faf8f3;--brick:#a54836;
+  --paper:var(--dash);--sheet:#ffffff;--ink:#172b3a;--ink-2:#e8edf1;--text:#242b29;--mute:#5a6863;--rule:#dfe5e0;--grid:transparent;
+  --red:#a54836;--red-2:#f8ebe7;--ok:#2b6a4c;--okbg:#e5eee6;--hl:#fbedb5;--warnbg:#fbf3dc;--warn:#7a5a00;
+  --accent:var(--ink);--accent-hover:var(--navy-2);--accent-soft:var(--ink-2);--mark:var(--brick);
+  --c-read:#2c5470;--c-listen:#1f6370;--c-write:#8a5a12;--c-speak:#3c5aa0;--c-vocab:#7a3c80;--c-mix:#3b3f47;
+  --pen:"Be Vietnam Pro",system-ui,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif;
+  --side-w:232px;--nav-h:64px;--r:12px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --navy:#0f1d27;--navy-2:#1a2c39;--forest:#6fb08f;--forest-2:#8cc4a7;--sage:#18261f;--dash:#111715;--paper-ed:#17191a;--brick:#e08c78;
+  --paper:var(--dash);--sheet:#192120;--ink:#9cc3da;--ink-2:#1d2b33;--text:#e5ebe8;--mute:#9eaba6;--rule:#2b3633;
+  --red:#e8907c;--red-2:#3a211c;--ok:#7cc9a0;--okbg:#17281f;--hl:#4a4320;--warnbg:#2c2714;--warn:#e9c86a;
+  --c-read:#8fb0e6;--c-listen:#6cc3d3;--c-write:#e2a85a;--c-speak:#8fb0ff;--c-vocab:#e09ae6;--c-mix:#b5b8c0;}}
+body{font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper)}
+h1,h2,h3{font-weight:600}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--sheet);color:var(--ink);padding:8px 12px;border-radius:8px}
+.skip:focus{left:8px}
+/* ---- shell: sidebar (desktop) / bottom navigation (mobile) ---- */
+.side{position:fixed;z-index:30;display:flex}
+.side .menu{display:flex;overflow:visible;flex:none;gap:2px}
+.side .menu button,.side .more-t{display:flex;align-items:center;gap:12px;border:0;background:none;font:inherit;font-weight:600;cursor:pointer;border-radius:10px}
+.side .ic{width:20px;height:20px;stroke-width:1.7}
+.logo i{font-family:inherit;font-size:13px;font-weight:700;color:var(--mark);transform:none;border:1.5px solid currentColor;border-radius:5px;padding:0 4px;line-height:1.35}
+.top{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:saturate(1.2) blur(6px);-webkit-backdrop-filter:saturate(1.2) blur(6px)}
+.top .in{max-width:none;padding:10px 24px;min-height:56px}
+.top-title{flex:1;font-weight:600;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gptbtn{border-radius:10px;min-height:40px}
+.mm-h{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);padding:12px 12px 4px}
+@media (min-width:1024px){
+  body{padding-left:var(--side-w)}
+  .side{left:0;top:0;bottom:0;width:var(--side-w);flex-direction:column;background:var(--navy);color:#e9eff3;padding:18px 12px;overflow-y:auto;scrollbar-width:thin}
+  .side-logo{color:#fff;font-size:16px;padding:4px 12px 18px;align-items:center}
+  .side-logo i{color:#f1b7a8}
+  .side .menu{flex-direction:column}
+  .side .menu button{color:#c9d5dd;padding:10px 12px;width:100%;text-align:left;min-height:44px;border-bottom:0}
+  .side .menu button:hover{background:rgba(255,255,255,.07);color:#fff}
+  .side .menu button.on{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 3px 0 0 #9fd0b5}
+  .side .more{display:none}
+  .side .more-m,.side .more-m[hidden]{position:static!important;display:flex;background:none;border:0;box-shadow:none;padding:6px 0 0;min-width:0;margin-top:8px;border-top:1px solid rgba(255,255,255,.12)}
+  .side .more-m button{color:#c9d5dd;font-weight:500;padding:8px 12px 8px 44px;min-height:38px}
+  .side .more-m button:hover,.side .more-m button:focus-visible{background:rgba(255,255,255,.07);color:#fff}
+  .side .more-m button.on{color:#fff;background:rgba(255,255,255,.12)}
+  .side .mm-h{color:#8fa3b1;padding-left:12px}
+  .side :focus-visible{outline-color:#9fd0b5}
+  .top-logo{display:none}
+}
+@media (max-width:1023.98px){
+  body{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom))}
+  .side{left:0;right:0;bottom:0;height:calc(var(--nav-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--sheet);border-top:1px solid var(--rule)}
+  .side-logo{display:none}
+  .side .menu{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .side .more{display:flex}
+  .side .menu button,.side .more-t{flex-direction:column;justify-content:center;gap:3px;width:100%;height:var(--nav-h);padding:6px 2px;font-size:12px;color:var(--mute);border-radius:0;border-bottom:0}
+  .side .menu button.on,.side .more-t.on,.side .more-t[aria-expanded="true"]{color:var(--ink)}
+  .side .menu button.on .ic,.side .more-t.on .ic{stroke-width:2.1}
+  .side .menu button.on span{font-weight:700}
+  .side .more-m{left:8px!important;right:8px;top:auto!important;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 8px);max-height:70vh;overflow:auto;border-radius:16px;padding:8px}
+  .side .more-m button{min-height:44px;font-size:16px;font-weight:500}
+  .top .in{padding:8px 12px;gap:6px}
+  .top-title{display:none}
+  .top-logo{flex:1}
+  .top .gptbtn .lbl{display:none}.top .gptbtn{padding:0;width:40px;height:40px;justify-content:center;position:relative}
+  .top .gptbtn .dot{position:absolute;top:6px;right:6px}
+  .toast-bar{bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 10px)}
+}
+/* chấm trạng thái đồng bộ: không ăn style .err của danh sách lỗi */
+.gptbtn .dot{flex:none;width:8px;height:8px;padding:0!important;margin:0!important;border:0!important;font-size:0}
+/* ---- shell pages (navy / trắng / xám ấm) ---- */
+.wrap{max-width:1120px;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+.hero{background:var(--paper);background-image:none;border-bottom:0}
+.hero .wrap{padding:28px 24px 8px}
+@media (max-width:600px){.hero .wrap{padding:20px 16px 4px}}
+.hero h1{font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 8px;font-weight:650;max-width:none}
+.hero p.lead{font-size:16px;max-width:44em}
+.panel,.tcard,details.tpl{border-radius:var(--r);border-color:var(--rule)}
+.panel{padding:20px}
+.tcard{border-left-width:1px;border-left-color:var(--rule)}
+.tcard .thumb{color:var(--sk,var(--ink))}
+.tcard:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--rule));border-left-color:color-mix(in srgb,var(--ink) 40%,var(--rule))}
+.btn{border-radius:10px;min-height:44px;padding:10px 18px;font-weight:600;justify-content:center}
+.btn.sm{min-height:36px;padding:6px 12px;border-radius:8px}
+.btn.ghost{background:var(--sheet);border-color:var(--rule)}
+.seg{border-radius:10px}.seg button{min-height:36px}
+.seg button.on{background:var(--ink);color:#fff}
+@media (prefers-color-scheme:dark){.seg button.on{color:#0f1a20}}
+select,input,textarea{border-radius:8px}
+.anchors a{border-radius:999px}
+.note{border-radius:10px}
+.sec{padding-top:28px}
+.sec>h2,.sec-h h2{font-size:20px;font-weight:650}
+.big{font-family:inherit;font-weight:700;color:var(--ink)}
+.vle-big{font-family:inherit;font-weight:700}
+.crit .s,.pen{font-family:inherit}
+.foot{border-top-color:var(--rule)}
+/* ---- Trang chủ "Hôm nay" (xanh lá tự nhiên + phong cảnh) ---- */
+.h4{position:relative;isolation:isolate;min-height:clamp(300px,46vh,440px);display:flex;align-items:flex-end;background:var(--sage);overflow:hidden}
+.h4-scene{position:absolute;inset:0;z-index:-1}
+.h4-scene svg,.h4-scene img{width:100%;height:100%;display:block;object-fit:cover}
+.h4-in{width:100%;max-width:1120px;margin:0 auto;padding:24px}
+.h4-card{background:color-mix(in srgb,var(--sheet) 94%,transparent);border-radius:16px;padding:22px 24px;max-width:560px;box-shadow:0 10px 30px -18px rgba(23,43,58,.45)}
+.h4-lab{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--forest)}
+.h4 h1{margin:0 0 6px;font-size:clamp(26px,3.4vw,36px);line-height:1.15;font-weight:650;text-wrap:balance}
+.h4-meta{margin:0 0 12px;color:var(--mute);font-size:15px}
+.h4-prog{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.h4-prog[hidden]{display:none}
+.h4-bar{flex:1;max-width:220px;height:6px;border-radius:3px;background:var(--rule);overflow:hidden;display:inline-block}
+.h4-bar i{display:block;height:100%;background:var(--forest);border-radius:3px}
+.btn.h4-cta{background:var(--forest);border-color:var(--forest);color:#fff;font-size:16px;padding:12px 22px}
+.btn.h4-cta:hover{background:var(--forest-2);border-color:var(--forest-2)}
+@media (prefers-color-scheme:dark){.btn.h4-cta{color:#0e1a14}}
+@media (max-width:600px){.h4{min-height:0;padding-top:clamp(150px,24vh,210px)}.h4-in{padding:0}.h4-card{border-radius:16px 16px 0 0;max-width:none;padding:18px 16px 16px;box-shadow:none}.h4 .btns{flex-direction:column}.h4 .btns .btn{width:100%}}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.sec-h h2{margin:0 0 4px}
+.h4-sec>.mute{margin:0 0 12px}
+.plan{list-style:none;margin:0;padding:0;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.plan-r+.plan-r{border-top:1px solid var(--rule)}
+.plan-r button{display:grid;grid-template-columns:36px 1fr auto;gap:14px;align-items:center;width:100%;border:0;background:none;font:inherit;color:var(--text);text-align:left;padding:14px 18px;min-height:64px;cursor:pointer}
+.plan-r button:hover{background:color-mix(in srgb,var(--sage) 55%,transparent)}
+.plan-n{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--rule);display:grid;place-items:center;font-weight:600;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.plan-r.done .plan-n{background:var(--forest);border-color:var(--forest);color:#fff}
+.plan-r.done .plan-n .ic{width:16px;height:16px;stroke-width:2.4}
+.plan-b b{display:block;font-weight:600;font-size:16px}
+.plan-b small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.plan-s{font-size:13px;color:var(--mute);white-space:nowrap}
+.plan-r.done .plan-s{color:var(--ok);font-weight:600}
+@media (max-width:600px){.plan-r button{grid-template-columns:32px 1fr;padding:12px 14px}.plan-s{grid-column:2}}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r)}
+.sk{padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.sk+.sk{border-left:1px solid var(--rule)}
+.sk-n{font-size:14px;color:var(--mute);font-weight:600}
+.sk-v{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}
+.sk-none{font-size:14px;color:var(--mute);padding:8px 0}
+.sk .h4-bar{max-width:none}
+@media (max-width:600px){.skills{grid-template-columns:1fr 1fr}.sk:nth-child(3){border-left:0}.sk:nth-child(n+3){border-top:1px solid var(--rule)}}
+.toc{border-top:0;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.toc-row{padding:14px 18px;min-height:0}
+.toc-n b{font-size:22px;color:var(--ink)}
+.toc-row:hover{background:var(--paper)}
+/* ---- Ôn tập ---- */
+.rv{list-style:none;margin:14px 0 0;padding:0;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r)}
+.rv-r{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:16px 18px}
+.rv-r+.rv-r{border-top:1px solid var(--rule)}
+.rv-v{font-size:24px;font-weight:650;color:var(--mute);text-align:center;font-variant-numeric:tabular-nums}
+.rv-v.on{color:var(--ink)}
+.rv-b b{display:block}.rv-b small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+@media (max-width:600px){.rv-r{grid-template-columns:44px 1fr}.rv-r .btn{grid-column:2;justify-self:start}}
+/* ---- Phòng học / phòng thi: editorial, giấy ngà, giảm chrome ---- */
+.room{background:var(--paper-ed)}
+.rbar{background:var(--paper-ed);border-bottom:1px solid var(--rule);padding:10px 18px;min-height:56px}
+.rbar .t{font-weight:600;font-size:15px}
+.clock{border-radius:8px;border-width:1px;font-weight:700}
+.clock.low{color:var(--brick);border-color:var(--brick)}
+@media (min-width:821px){.rmain:not(.one){grid-template-columns:55fr 45fr}}
+.pane{padding:24px 28px 32px}
+.pane.l{background:var(--paper-ed);border-right:1px solid var(--rule)}
+.pane:not(.l){background:var(--sheet)}
+.rmain.one .pane{max-width:860px;width:100%;margin:0 auto;background:var(--paper-ed)}
+.ptext{font-family:var(--serif);font-size:18px;line-height:1.75;max-width:38em;color:var(--text)}
+.ptext h4{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16px}
+@media (max-width:600px){.ptext{font-size:17px;line-height:1.7}.pane{padding:18px 16px 28px}}
+.rtabs{background:var(--paper-ed)}
+.rtabs button{min-height:44px}
+.q .qn{border-color:var(--text);color:var(--text)}
+.opt{border-radius:10px;padding:10px 12px;min-height:44px;align-items:center}
+.opt.sel{border-color:var(--ink);background:var(--ink-2)}
+.exp{border-left-color:var(--brick)}
+.nav{background:var(--paper-ed)}
+.result{border-top:3px solid var(--brick);border-radius:var(--r)}
+.lvlpill{border-color:var(--brick);color:var(--brick);border-radius:6px}
+.player{border-radius:var(--r);background:var(--sheet)}
+.vle-room .ptext,.vle-pass{font-family:var(--serif);font-size:18px;line-height:1.75}
+.vle-txt{font-size:17px;line-height:1.7}
+.ptabs button{border-radius:8px}
+.ptabs button.on{background:var(--ink);border-color:var(--ink)}
+.confirm{background:rgba(15,25,32,.5)}
+.confirm>div{border-radius:16px;padding:20px}
+@media (max-width:600px){.essay-body{-webkit-line-clamp:unset}}
 </style>
 </head>
 <body>
-<div class="top"><div class="in">
-  <button type="button" class="logo" data-go="home">Tự học Tiếng Anh <i>B2</i></button>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+<nav class="side" id="side" aria-label="Điều hướng chính">
+  <button type="button" class="logo side-logo" data-go="home">Tự học Tiếng Anh <i>B2</i></button>
   <div class="menu" id="menu">
-    <button data-v="home" class="on">Trang chủ</button>
-    <button data-v="today">Hôm nay</button>
-    <button data-v="practice">Luyện đề</button>
-    <button data-v="vocab">Từ vựng</button>
-    <button data-v="progress" class="m2">Tiến độ</button>
-    <button data-v="toeic" class="m2">TOEIC</button>
-    <div class="more"><button class="more-t" id="more-t" aria-haspopup="true" aria-expanded="false" aria-controls="more-m">Thêm<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    <button data-v="home" class="on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Hôm nay</span></button>
+    <button data-v="today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg><span>Lộ trình</span></button>
+    <button data-v="review"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg><span>Ôn tập</span></button>
+    <button data-v="practice"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l1 3H8z"/><rect x="5" y="6" width="14" height="15" rx="2"/><path d="M9 12h6M9 16h4"/></svg><span>Luyện thi</span></button>
+    <div class="more"><button class="more-t" id="more-t" aria-haspopup="true" aria-expanded="false" aria-controls="more-m"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span>Thêm</span></button></div>
   </div>
-  <div class="more-m" id="more-m" role="menu" hidden>
-    <button data-v="progress" role="menuitem" class="m-only">Tiến độ</button>
-    <button data-v="toeic" role="menuitem" class="m-only">TOEIC</button>
-    <button data-v="coach" role="menuitem">Cố vấn AI</button>
+  <div class="more-m" id="more-m" role="menu" aria-label="Các mục khác" hidden>
+    <div class="mm-h" role="presentation">Học</div>
+    <button data-v="vocab" role="menuitem">Từ vựng</button>
     <button data-v="grammar" role="menuitem">Ngữ pháp</button>
-    <button data-v="tips" role="menuitem">Bí kíp</button>
-    <button data-v="vle" role="menuitem">Ngân hàng đề</button>
     <button data-v="drill" role="menuitem">Nghe chép & nhại</button>
+    <button data-v="tips" role="menuitem">Bí kíp</button>
+    <div class="mm-h" role="presentation">Luyện thi</div>
+    <button data-v="vle" role="menuitem">Ngân hàng đề</button>
     <button data-v="bank" role="menuitem">Kho đề</button>
+    <button data-v="toeic" role="menuitem">TOEIC</button>
+    <div class="mm-h" role="presentation">Theo dõi & AI</div>
+    <button data-v="progress" role="menuitem">Thống kê & bài làm</button>
+    <button data-v="coach" role="menuitem">Cố vấn AI</button>
     <button data-v="gpt" role="menuitem">Câu lệnh mẫu cho ChatGPT</button>
   </div>
+</nav>
+<div class="top"><div class="in">
+  <button type="button" class="logo top-logo" data-go="home">Tự học Tiếng Anh <i>B2</i></button>
+  <span class="top-title" id="top-title" aria-live="polite">Hôm nay</span>
   <button class="gptbtn hidden" id="ai-btn" aria-label="AI tự động" title="AI tự động (key Gemini)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span class="lbl">AI</span></button>
   <button class="gptbtn hidden" id="acct-btn" aria-label="Tài khoản" title="Tài khoản"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg><span class="lbl">Đăng nhập</span><span class="dot" id="acct-dot"></span></button>
   <button class="gptbtn" id="prof-btn" aria-label="Chọn người học" title="Chọn người học"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="lbl">Bạn</span></button>
   <button class="gptbtn" id="gpt-btn" aria-label="Hỏi AI" title="ChatGPT"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span class="lbl">ChatGPT</span><span class="dot" id="gpt-dot"></span></button>
 </div></div>
-
+<main id="main">
 <!-- ================= HOME ================= -->
 <div class="view on" id="v-home">
-  <div class="hero"><div class="wrap hero-grid">
-    <div>
-      <h1>Tự ôn VSTEP <span style="white-space:nowrap">B1–B2</span> <span class="mark-underline">đủ 4 kỹ năng</span>, rồi lên TOEIC</h1>
-      <p class="lead">Mỗi lần bấm là một đề mới, làm trong phòng thi có bấm giờ như thi trên máy. Bài Viết và Nói được chấm theo tiêu chí VSTEP, chỉ ra từng lỗi và có bài mẫu.</p>
-      <div class="btns">
-        <button class="btn" data-go="today">Học bài hôm nay</button>
-        <button class="btn ghost" id="h-quick">Thi thử nhanh 15 phút</button>
+  <section class="h4" id="h4" aria-labelledby="h4-title">
+    <div class="h4-scene" id="h4-scene" aria-hidden="true"></div>
+    <div class="h4-in">
+      <div class="h4-card">
+        <p class="h4-lab">Bài học hôm nay · <span id="h4-date"></span></p>
+        <h1 id="h4-title">Bài học hôm nay</h1>
+        <p class="h4-meta" id="h4-meta">Đang tải kế hoạch…</p>
+        <div class="h4-prog" id="h4-prog" hidden><span class="h4-bar"><i id="h4-bar"></i></span><span id="h4-pt"></span></div>
+        <div class="btns">
+          <button class="btn h4-cta" id="h4-go" data-go="today">Bắt đầu học hôm nay</button>
+          <button class="btn ghost" id="h-quick">Thi thử nhanh 15 phút</button>
+        </div>
       </div>
     </div>
-    <div class="hero-side">
-      <figure class="essay" id="es">
-        <div class="essay-top"><span id="es-k">Writing · Task 1 · Thư cho bạn</span><span class="essay-score" aria-label="Điểm"><span class="pen" id="st-avg">6,5</span></span></div>
-        <p class="essay-body" id="es-body"></p>
-        <p class="essay-remark" id="st-remark">Ý rõ, đủ phần. Chú ý thì quá khứ.</p>
-        <figcaption class="essay-cap" id="es-cap">Ví dụ bài đã chấm</figcaption>
-      </figure>
-      <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b> · Lộ trình <b id="st-road">0%</b></p>
-    </div>
-  </div></div>
+  </section>
   <div class="wrap">
-    <div class="sec">
-      <h2>Bắt đầu <span class="mark-underline">từ đâu</span>?</h2>
-      <p>Gợi ý cho người đã chắc từ vựng B1 và nhắm bậc 4 (B2).</p>
+    <div class="sec h4-sec">
+      <div class="sec-h"><h2>Kế hoạch hôm nay</h2><button class="go-link" data-go="today">Mở lộ trình →</button></div>
+      <p class="mute" id="h4-src"></p>
+      <ol class="plan" id="home-plan"></ol>
+    </div>
+    <div class="sec h4-sec">
+      <h2>Năng lực 4 kỹ năng</h2>
+      <p class="mute">Điểm luyện tập gần nhất của bạn trên thang 10. Chưa làm bài thì ghi “chưa đánh giá”, web không tự đoán điểm.</p>
+      <div class="skills" id="home-skills"></div>
+      <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b> · Lộ trình 4 tháng <b id="st-road">0%</b></p>
+    </div>
+    <div class="sec h4-sec">
+      <h2>Lối tắt</h2>
       <div id="home-steps"></div>
     </div>
-    <div class="sec">
+    <div class="sec h4-sec">
       <h2>Cách tính điểm VSTEP</h2>
       <div class="panel">
-        <p style="margin-top:0">Mỗi kỹ năng chấm thang 10 → lấy trung bình 4 kỹ năng → <span class="mark-underline">làm tròn đến 0,5</span>.</p>
+        <p style="margin-top:0">Mỗi kỹ năng chấm thang 10 → lấy trung bình 4 kỹ năng → làm tròn đến 0,5.</p>
         <div class="ruler" aria-hidden="true">
           <div class="ruler-row"><div class="ruler-lab dim">Không cấp</div><div class="ruler-lab">Bậc 3 · B1</div><div class="ruler-lab">Bậc 4 · B2</div><div class="ruler-lab">Bậc 5 · C1</div></div>
           <div class="ruler-row ruler-bar"><span></span><span></span><span></span><span></span></div>
@@ -441,6 +634,15 @@ select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
       </div>
     </div>
   </div>
+</div>
+
+<!-- ================= ÔN TẬP ================= -->
+<div class="view" id="v-review">
+  <div class="hero"><div class="wrap">
+    <h1>Ôn tập</h1>
+    <p class="lead">Những gì đến hạn ôn và chỗ bạn hay sai, gom về một chỗ. Ôn theo lịch lặp lại ngắt quãng: đúng thì giãn lịch, sai thì ôn lại sớm.</p>
+  </div></div>
+  <div class="wrap"><ul class="rv" id="rv-list"></ul></div>
 </div>
 
 <!-- ================= PRACTICE ================= -->
@@ -748,6 +950,7 @@ select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
 <div class="wrap"><div class="foot">Đăng nhập để lưu tiến độ vào tài khoản. AI dùng ChatGPT của bạn qua copy–dán. Phần nói thành chữ chạy tốt nhất trên Chrome. Điểm do AI chấm chỉ là ước lượng theo tiêu chí công khai của VSTEP/ETS, không thay thế điểm thi thật. Đề do AI soạn mới, không phải đề thi chính thức.
   <div class="note" id="ai-off" style="display:none">Chưa kết nối được AI của Claude ở đây. Bấm nút ChatGPT trên thanh menu để tạo đề và chấm bài bằng ChatGPT.</div></div></div>
 
+</main>
 <!-- room container -->
 <div id="room" class="room hidden"></div>
 
@@ -796,7 +999,7 @@ function tcard(o){
 }
 
 /* ---------- views ---------- */
-const VIEWS=['home','today','coach','gpt','practice','grammar','tips','vocab','bank','progress','toeic','vle','drill'];
+const VIEWS=['home','review','today','coach','gpt','practice','grammar','tips','vocab','bank','progress','toeic','vle','drill'];
 /* Dừng mọi âm thanh / giọng đọc / ghi âm và giải phóng URL ghi âm khi rời một màn hình (DX-23) */
 const MEDIA_CLEANUPS=new Set();
 function registerMediaCleanup(fn){MEDIA_CLEANUPS.add(fn);return ()=>MEDIA_CLEANUPS.delete(fn);}
@@ -811,6 +1014,7 @@ function show(v){
   if(!VIEWS.includes(v)) v='home';
   stopMedia();
   VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));
+  {const tt=$('#top-title');if(tt)tt.textContent=viewTitle(v);document.title=(v==='home'?'':viewTitle(v)+' · ')+'Tự học Tiếng Anh';}
   document.querySelectorAll('#menu button[data-v],#more-m button[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   {const mt=$('#more-t');if(mt)mt.classList.toggle('on',!!document.querySelector('#more-m button.on'));moreClose();}
   {const cur=document.querySelector('#menu button.on,#more-t.on');if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest',inline:'nearest'});}
@@ -821,6 +1025,7 @@ function show(v){
   if(v==='toeic') renderToeicBank();
   if(v==='drill') renderDrill();
   if(v==='home') renderHome();
+  if(v==='review') renderReview();
   if(v==='tips') renderAnchors();
   if(v==='grammar') renderGrammar();
   if(v==='coach') renderCoach();
@@ -2040,13 +2245,86 @@ function renderHome(){
     {title:'Writing & Speaking',desc:'Hai kỹ năng tăng điểm nhanh nhất. 2 bài Viết/tuần, 1 đề Nói/ngày.',meta:'AI chấm',act:'step:practice',go:'Luyện ngay'},
     {title:'Template & dàn ý',desc:'Khung thư, luận, 3 phần Nói, mẹo Nghe–Đọc và ý tưởng cho 10 chủ đề hay ra.',meta:'template',act:'step:tips',go:'Xem bí kíp'},
     {title:'Kho đề chính thức',desc:'Tải đề mẫu VSTEP, ETS rồi nạp vào web để làm như phòng thi.',meta:'PDF',act:'step:bank',go:'Mở Kho đề'}];
-  $('#home-steps').innerHTML=`<div class="today-block" data-act="step:today"><div class="lab">Mỗi ngày</div><h3>Bài học hôm nay</h3>
-      <p>Kiểm tra bài cũ, từ mới, 1 bài ngữ pháp, 1 bài kỹ năng và ôn thẻ, theo đúng trình độ của bạn.</p><p class="meta">30–45 phút · theo trình độ của bạn</p>
-      <button class="go-link" data-act="step:today">Học ngay →</button></div>
-    <ol class="toc">${steps.map((o,i)=>`<li class="toc-row" data-act="${o.act}"><span class="toc-n"><small>Câu</small><b>${i+1}</b></span>
+  $('#home-steps').innerHTML=`<ol class="toc">${steps.map((o,i)=>`<li class="toc-row" data-act="${o.act}"><span class="toc-n"><small>Câu</small><b>${i+1}</b></span>
       <div class="toc-b"><h3>${esc(o.title)}</h3><p>${esc(o.desc)}</p></div>
       <div class="toc-r"><span class="toc-m">${esc(o.meta)}</span><button class="go-link" data-act="${o.act}">${esc(o.go)} →</button></div></li>`).join('')}</ol>`;
+  try{renderHomeV4();}catch(e){}
 }
+
+/* =================== FRONTEND V4: tiêu đề trang, Trang chủ “Hôm nay”, phong cảnh theo chủ đề, Ôn tập =================== */
+function viewTitle(v){return({home:'Hôm nay',review:'Ôn tập',today:'Lộ trình',practice:'Luyện thi',vocab:'Từ vựng',grammar:'Ngữ pháp',drill:'Nghe chép & nhại',tips:'Bí kíp',
+  vle:'Ngân hàng đề',bank:'Kho đề',toeic:'TOEIC',progress:'Thống kê & bài làm',coach:'Cố vấn AI',gpt:'ChatGPT'})[v]||'';}
+/* Thư viện phong cảnh: mỗi nhóm chủ đề một cảnh, dùng chung cho nhiều bài. Chưa có ảnh đã duyệt nên vẽ cảnh nền bằng SVG nội bộ;
+   khi có ảnh (WebP/AVIF local, có giấy phép) thì điền img/alt/focal, không tải ảnh ngoài, không gọi dịch vụ tạo ảnh. */
+function landscapeGroups(){return[
+  {id:'nature',re:/environment|nature|wildlife|animal|forest|môi trường|thiên nhiên|động vật/i,alt:'Rừng và hồ',c:['#dfe9e1','#a9c3b0','#6e9a7d','#3f6f55'],k:'lake'},
+  {id:'climate',re:/climate|energy|weather|pollution|khí hậu|năng lượng|thời tiết|ô nhiễm/i,alt:'Đồi gió',c:['#e2ebee','#b7cbc8','#7fa293','#4b7461'],k:'hills'},
+  {id:'education',re:/educat|school|study|universit|learn|giáo dục|trường|học/i,alt:'Khuôn viên trường',c:['#e6ece6','#bccdbf','#8aa892','#55785f'],k:'hills'},
+  {id:'work',re:/work|job|career|business|office|employ|công việc|nghề|kinh doanh/i,alt:'Phố và văn phòng',c:['#e4e9ec','#bac6cc','#8899a3','#4e5f69'],k:'city'},
+  {id:'tech',re:/tech|internet|computer|digital|media|công nghệ|mạng|truyền thông/i,alt:'Đô thị hiện đại',c:['#e3e8ee','#b4c0cb','#7e8fa0','#435668'],k:'city'},
+  {id:'travel',re:/travel|tour|transport|holiday|trip|du lịch|giao thông|kỳ nghỉ/i,alt:'Bờ biển',c:['#e1ecef','#aecbd2','#6f9ea6','#3e6c6f'],k:'sea'},
+  {id:'health',re:/health|sport|fitness|food|diet|sức khỏe|thể thao|ăn uống|thực phẩm/i,alt:'Công viên và đường chạy',c:['#e5ede3','#b9cfb3','#85aa7d','#527a4b'],k:'hills'},
+  {id:'culture',re:/culture|art|music|tradition|festival|history|văn hóa|nghệ thuật|lễ hội|lịch sử/i,alt:'Phố cổ',c:['#efe9e1','#d3c4b0','#a99379','#6e5a45'],k:'city'},
+  {id:'community',re:/family|friend|community|home|hous|society|gia đình|bạn bè|cộng đồng|nhà ở|xã hội/i,alt:'Khu dân cư',c:['#ebe9e2','#cbc7b6','#9b9b83','#636a52'],k:'hills'},
+];}
+const LS_DEFAULT={id:'default',alt:'Đồi xanh',c:['#e5eee6','#b5ccb9','#7fa58a','#285b46'],k:'hills'};
+function landscapeFor(topic){const t=String(topic||'');return landscapeGroups().find(g=>g.re.test(t))||LS_DEFAULT;}
+function sceneSVG(g){const [sky,far,mid,near]=g.c;
+  const ground={lake:`<path d="M0 250 C200 228 380 236 560 244 S900 232 1200 246 V400 H0Z" fill="${near}"/><path d="M0 300 C300 290 600 296 1200 288 V400 H0Z" fill="${sky}" opacity=".55"/>`,
+    sea:`<path d="M0 268 H1200 V400 H0Z" fill="${mid}" opacity=".7"/><path d="M0 300 C240 292 520 306 760 298 S1080 290 1200 298 V400 H0Z" fill="${near}"/>`,
+    city:`<g fill="${mid}">${[60,150,215,300,420,470,560,690,760,860,950,1050,1120].map((x,i)=>`<rect x="${x}" y="${170+((i*37)%70)}" width="${48+((i*13)%30)}" height="240"/>`).join('')}</g><path d="M0 286 C300 276 700 292 1200 280 V400 H0Z" fill="${near}"/>`,
+    hills:`<path d="M0 262 C220 214 420 250 640 226 S1000 214 1200 240 V400 H0Z" fill="${near}"/>`}[g.k]||'';
+  return `<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="presentation"><rect width="1200" height="400" fill="${sky}"/>
+    <path d="M0 190 C180 130 330 170 470 140 S780 110 940 150 S1120 160 1200 130 V400 H0Z" fill="${far}"/>
+    <path d="M0 230 C160 196 320 222 520 196 S880 186 1040 206 S1160 214 1200 204 V400 H0Z" fill="${mid}"/>${ground}</svg>`;}
+const HOME_SK=[['VSTEP Nghe','Nghe'],['VSTEP Đọc','Đọc'],['VSTEP Viết','Viết'],['VSTEP Nói','Nói']];
+/* Kế hoạch hôm nay ở trang chủ: chỉ ĐỌC dữ liệu lộ trình hằng ngày hiện có (không tạo ngày mới, không gọi AI/API). */
+function homeToday(){
+  const D=dl(),d=D.days[todayKey()]||null,pl=P().plan,due=dueList().length,prev=prevDay(),rows=[];
+  const dn=k=>!!(d&&d.done&&d.done[k]===true);
+  if(prev)rows.push({t:'Kiểm tra bài cũ',m:'Từ và ngữ pháp buổi trước',done:dn('review')});
+  rows.push({t:'Ôn thẻ từ đến hạn',m:due?`${due} thẻ`:'Hôm nay không có thẻ đến hạn',done:dn('srs')||(!due&&!!d),go:'review'});
+  let topic='',min=0;
+  if(pl&&pl.days&&d&&d.tasks){d.tasks.forEach((x,i)=>{rows.push({t:taskLabel(x),m:x.min?`~${x.min} phút`:'',done:dn('t'+i)});min+=+x.min||0;if(!topic&&x.type==='vocab'&&x.topic)topic=x.topic;});if(!topic)topic=d.title||'';}
+  else if(pl&&pl.days)rows.push({t:'Bài theo lộ trình cá nhân của bạn',m:'Mở Lộ trình để xếp bài hôm nay'});
+  else{const lv=D.level,g=d&&d.gram?gramFind(d.gram):null;
+    rows.push({t:`Từ mới ${lv}`,m:`${wpd(lv)} từ`,done:dn('words')});
+    rows.push({t:g?`Ngữ pháp: ${g[2]}`:`Ngữ pháp ${lv}`,m:g?g[0]:'Bài tiếp theo ở trình độ của bạn',done:dn('gram')});
+    rows.push({t:actLabel((d&&d.skill)||skillFor(lv,new Date())),m:'Kỹ năng của hôm nay',done:dn('skill')});
+    const w=d&&d.words&&d.words[0];if(w){const dk=(state.decks||[]).find(x=>x.id===w[0]);if(dk&&dk.topic)topic=dk.topic;}}
+  return{d,rows,topic,min,plan:!!(pl&&pl.days)};
+}
+function renderHomeV4(){
+  if(!$('#h4')||!state.profiles)return;
+  const {d,rows,topic,min,plan}=homeToday(),done=rows.filter(r=>r.done).length,dt=new Date();
+  $('#h4-date').textContent=`${['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][dt.getDay()]}, ${dt.getDate()}/${dt.getMonth()+1}`;
+  const g=landscapeFor(topic);const sc=$('#h4-scene');if(sc.dataset.g!==g.id){sc.dataset.g=g.id;sc.innerHTML=g.img?`<img src="${esc(g.img)}" alt="" width="1600" height="900" fetchpriority="high" style="object-position:${esc(g.focal||'50% 60%')}">`:sceneSVG(g);}
+  $('#h4').dataset.scene=g.id;
+  $('#h4-title').textContent=topic?topic.charAt(0).toUpperCase()+topic.slice(1):`Học ${dl().level} mỗi ngày`;
+  $('#h4-meta').textContent=[plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:`Trình độ ${dl().level}`,min?`khoảng ${min} phút`:'khoảng 30–45 phút',`${rows.length} phần`].join(' · ');
+  const pr=$('#h4-prog');pr.hidden=!d;if(d){$('#h4-bar').style.width=Math.round(done/rows.length*100)+'%';$('#h4-pt').textContent=`Đã xong ${done}/${rows.length}`;}
+  $('#h4-go').textContent=d&&d.complete?'Xem lại bài hôm nay':done?'Tiếp tục học':'Bắt đầu học hôm nay';
+  $('#h4-src').textContent=plan?'Theo lộ trình cá nhân bạn đã tạo. Bấm một mục để mở đúng chỗ trong Lộ trình.':'Theo luồng học hằng ngày hiện có (từ mới, ngữ pháp, kỹ năng, ôn thẻ). Lộ trình tự động theo năng lực đang được xây.';
+  $('#home-plan').innerHTML=rows.map((r,i)=>`<li class="plan-r${r.done?' done':''}"><button type="button" data-go="${r.go||'today'}"><span class="plan-n" aria-hidden="true">${r.done?'<svg class="ic" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>':i+1}</span><span class="plan-b"><b>${esc(r.t)}</b><small>${esc(r.m||'')}</small></span><span class="plan-s">${r.done?'Đã xong':'Chưa làm'}</span></button></li>`).join('');
+  $('#home-skills').innerHTML=HOME_SK.map(([k,n])=>{const v=state.last&&state.last[k];const ok=v!=null&&isFinite(+v);
+    return `<div class="sk"><span class="sk-n">${n}</span>${ok?`<b class="sk-v">${viNum(v)}</b><span class="h4-bar"><i style="width:${Math.max(0,Math.min(100,v*10))}%"></i></span>`:'<span class="sk-none">Chưa đánh giá</span>'}</div>`;}).join('');
+}
+function renderReview(){
+  const box=$('#rv-list');if(!box||!state.profiles)return;const due=dueList().length,{q,e,g}=focusData();
+  const weak=q.filter(x=>x.acc<.8).length;
+  const rows=[
+    {t:'Thẻ từ đến hạn',v:due,m:due?'Ôn bằng thẻ nhớ: Sai, Khó, Đúng, Dễ. Kết quả lưu vào lịch ôn.':'Không có thẻ đến hạn. Học từ mới ở Lộ trình hoặc Từ vựng.',b:due?'Ôn ngay':'Mở Từ vựng',a:'vocab-due'},
+    {t:'Sổ lỗi sai',v:weak+e.length,m:(weak||e.length)?`${weak} dạng câu Đọc/Nghe dưới 80% · ${e.length} loại lỗi Viết/Nói`:'Chưa đủ dữ liệu. Làm vài bài Đọc, Nghe hoặc chấm bài Viết, Nói.',b:'Xem lỗi',a:'focus'},
+    {t:'Ngữ pháp còn yếu',v:g.length,m:g.length?g.slice(0,3).map(x=>gramTitle(x.id)[1]).join(' · '):'Chưa có điểm ngữ pháp nào dưới 80%.',b:'Mở Ngữ pháp',a:'grammar'},
+    {t:'Lỗi trong Ngân hàng đề',v:null,m:'Câu sai đến hạn ôn của các đề đã duyệt (cần đăng nhập).',b:'Mở Ngân hàng đề',a:'vle'},
+    {t:'Nghe chép & nhại',v:null,m:'Luyện tai và phát âm theo từng câu.',b:'Luyện',a:'drill'}];
+  box.innerHTML=rows.map(r=>`<li class="rv-r"><div class="rv-v${r.v?' on':''}">${r.v==null?'–':r.v}</div><div class="rv-b"><b>${esc(r.t)}</b><small>${esc(r.m)}</small></div><button class="btn ${r.a==='vocab-due'&&due?'':'ghost'} sm" data-rv="${r.a}">${esc(r.b)}</button></li>`).join('');
+  box.querySelectorAll('[data-rv]').forEach(b=>b.onclick=()=>{const a=b.dataset.rv;
+    if(a==='vocab-due'){show('vocab');if(dueList().length)setTimeout(()=>{const x=$('#v-review');if(x&&!x.disabled)x.click();},0);}
+    else if(a==='focus'){show('progress');setTimeout(()=>{const f=$('#focus-sec');if(f)f.scrollIntoView();},50);}
+    else show(a);});
+}
+
 const viNum=x=>{const n=+x;return isFinite(n)?n.toFixed(1).replace('.',','):String(x);};
 /* tờ bài Viết ở hero: bài Viết đã chấm gần nhất, chưa có thì bài mẫu (có nhãn "Ví dụ bài đã chấm") */
 const ES_SAMPLE={k:'Writing · Task 1 · Thư cho bạn',text:'Dear Lan, I am writing to tell you about my trip. Last week I go to Da Lat with my family. The weather was very cold and beautiful, and we visit many famous places…',
