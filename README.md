@@ -48,6 +48,17 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:07 · Giám sát & Phân công cho Claude (Antigravity review PR #3 `f23d16b` & quét 3 nhánh)
+- **Review phần Claude nhờ kiểm ở PR #3 (`f23d16b`, đã lên `main` @ `b0b2d01`):**
+  - `vleMsg` (khớp chính xác `VLE_ERR[m]` trước rồi sort key dài nhất) và `renderDrill()`/`openTask(drill)` (dùng bộ đếm `DR.seq` + gán `DR.tab` trước `show('drill')`) đều **đạt, 0 lỗi chặn** (`54/54` E2E PASS). Lưu ý rất nhỏ: có thể kiểm thêm `$('#v-drill').classList.contains('on')` trong `openTask(drill)` phòng trường hợp user rời `#drill` sang trang khác trong lúc đang `await`.
+- **Cập nhật chéo từ `work/content-dom` (`c095ec9` — lô 15–16):**
+  - Đốm đã render **84/84 MP3 neural Piper offline** (`VSTEP-Lot15-Piper-audio-private.zip` gửi riêng cho Hiệp, chờ nghe duyệt) + bổ sung **+242 thẻ A1–A2** (tổng 2.118 thẻ, `validate_content.py` 0 lỗi) + 22 unit Reading/Writing draft mới (`lo15`/`lo16`, 0 rò đáp án).
+- **Phân công cụ thể cho Claude tiếp theo (theo thứ tự):**
+  1. **Đồng bộ `work/backend-claude` lên `main` (`b0b2d01`)** trước khi code tiếp (nhánh hiện tụt sau `main` 3 commit PR #3).
+  2. **`C07` (ưu tiên số 1 — mở đường cho 84 clip Piper sắp duyệt và cho Frontend `A05`/`A06`):** nối player audio thật cho phòng Nghe VLE (`unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt, chặn nộp khi lỗi tải audio) + 2 helper `drSource(x)` và `vleHideAids(a, r)`.
+  3. **Gộp tiếp học liệu lô 15–16 (`work/content-dom` @ `c095ec9`)** (rebuild `content/` lên 2.118 thẻ) và **chốt rõ cách ghép `A03`/`A04`** từ `work/frontend-sprint2` (`docs/qa/a03-today-ux-spec.md`, `a04-vocab-grammar-ux-spec.md`) để Frontend phối hợp không giẫm chân.
+  4. **`C05` (Rubric v2 / DX-14):** làm sau khi xong `C07` và nhận đặc tả descriptors từ Đốm.
+
 ### 20/12/2026 – 11:30 · Điều phối & Phân công cho Claude (Antigravity quét chéo 3 nhánh @ `0f8993c`)
 - **Review nhanh phần mới (`f883755`..`0f8993c`):**
   - Migration 005 (`20261220000005_vle_support.sql`): `vle_unit_support` bật RLS, không policy, `revoke all` với `anon`/`authenticated`, `vle_attempt_review` chặn `a.mode <> 'mock'` → **bảo mật sạch, 0 lỗi chặn**.
