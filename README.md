@@ -48,6 +48,18 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:10 · Giám sát & Nhiệm vụ tiếp theo cho Đốm (Antigravity review lô 11–13 @ `202e1cd`, `05ce7f2`, `1e73365`)
+- **Kiểm thử độc lập trên `05ce7f2` + `1e73365`:**
+  - `py_compile` OK, `tools/test_content.py` **PASS**, `tools/test_vstep_draft.py` **PASS** (6 tests OK, 1 skipped), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo** (1.876 từ, 48/48 grammar, **48/48 `can_do` curriculum riêng biệt — hoàn thành `D07`**, 48 bộ TOEIC / 265 câu).
+  - Quét bảo mật 3 file projection VSTEP: `lo11.public.json` (40 unit), `lo12.public.json` (33 unit), `lo13.public.json` (33 unit) → **0 trường nhạy cảm bị lọt** (`answer`, `script`, `evidence`, `explain_vi`… = 0).
+  - **Đã xử lý tốt các góp ý trước:** sửa lỗi lô 10 (`b2-discussion-10` → C1, `counterargument` IPA, biến thể US, `has repair` → `has repaired`), dừng mở rộng TOEIC, bắt đầu bù A1 (+53) / A2 (+23), và dựng pipeline Piper offline (`render_vstep_piper.py` + `PIPER-OFFLINE.md`).
+- **2 lưu ý nhỏ (không chặn gộp):**
+  1. `tools/test_render_vstep_piper.py` (`test_mp3_plumbing`) báo `FileNotFoundError: 'ffmpeg'` trên máy/CI không cài sẵn `ffmpeg` → nên thêm `@unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg not installed')`.
+  2. Do `b2-discussion-10` đổi sang `lvl: "C1"`, đã báo Claude mở rộng `renderPreDecks()` hỗ trợ tab `C1/C2` khi gộp lô 10–13 để không bị ẩn deck này; đồng thời giữ nguyên `card_deck` như Claude đã chốt (không đổi tên nữa).
+- **Nhiệm vụ tiếp theo cho nhánh `work/content-dom`:**
+  1. Thêm `skipUnless(shutil.which('ffmpeg'))` vào `tools/test_render_vstep_piper.py` và rà `content-src/vstep/README.md` thống nhất `unit.audio_key` (thay cho `audio_path` cũ nếu còn).
+  2. **Tạm dừng soạn thêm unit VSTEP mới (đã có 177 unit dự kiến gồm 43 gốc + lô 10–13, vượt nhu cầu luyện tập hiện tại)** và giữ tạm dừng TOEIC cho tới khi Hiệp/Claude duyệt xong lô đầu và render/nghe duyệt audio Piper.
+  3. **`D03` (ưu tiên chính):** tập trung bù từ vựng nền **A1** (hiện 318/700, còn 382) và **A2** (hiện 302/900, còn 598) theo lô 100–150 từ/lượt.
 
 ### 20/12/2026 · Đốm – học liệu lô 13 (nhánh work/content-dom)
 - **VSTEP:** +33 unit draft/75 MCQ: 4 Reading/40 câu (2 B1, 2 B2, 464–496 từ, tổng 1.931), 14 Listening/35 câu (8+12+15), 9 Speaking (3/part), 6 Writing (3/task), 15 dàn ý tự kiểm. Một blueprint luyện đúng cấu trúc và 10 unit mở thêm; không phải mock chuẩn hóa.
