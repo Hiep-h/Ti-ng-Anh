@@ -1,0 +1,1262 @@
+{
+  "release": "VSTEP-v1.0",
+  "status": "reviewed_source_handoff_not_deployed",
+  "anti_approved_commit": "94545a2c434706a73ed87dbc211669dcb5754ee8",
+  "source_files": [
+    {
+      "local": "content-src/TOEIC-INTEGRATION.md",
+      "sha256": "4dd41534388aed0e00a31a78f7addb3ec6b6a93ec9381af3494fdd5d5daa5c76",
+      "bytes": 5448
+    },
+    {
+      "local": "content-src/curriculum_can_do.json",
+      "sha256": "2e97faaa824bc22fc8c77a59a2700cc2607c694c8aa644131b4d764a3750d4c4",
+      "bytes": 7154
+    },
+    {
+      "local": "content-src/dictation_shadow_lo1.json",
+      "sha256": "81a8be6ae7ed077c0587cbb50ae9e7e2b5ed3591d3dd6f6ad049c02bee10d03d",
+      "bytes": 7875
+    },
+    {
+      "local": "content-src/dictation_shadow_lo2.json",
+      "sha256": "10b5a1db3f5de75ee259de992dad4250ecece36945abb3955cb8e20b2ff772c0",
+      "bytes": 9639
+    },
+    {
+      "local": "content-src/dictation_shadow_lo3.json",
+      "sha256": "727635c81ceecc7192e27ea5463231eb28605919c0d4db6a5524eedaa5d27dc8",
+      "bytes": 35207
+    },
+    {
+      "local": "content-src/dictation_shadow_lo4.json",
+      "sha256": "0736ac52927736e00147016fc60a5e29fed0b03edecfa665ce542f60d7d3c1d9",
+      "bytes": 34708
+    },
+    {
+      "local": "content-src/dictation_shadow_lo5.json",
+      "sha256": "5eac191f1f0a04284d6e9410d29c867e003513690f0695059ddd2068030e09f8",
+      "bytes": 45737
+    },
+    {
+      "local": "content-src/dictation_shadow_lo7.json",
+      "sha256": "005eef08e92832c8adf05abeadf106d2fc7c04df34718b044abefd7d0917bae1",
+      "bytes": 48349
+    },
+    {
+      "local": "content-src/gram_a1_art.json",
+      "sha256": "2be0f6f1dc3f59ff944c7ebd949ac4a4d1ae0df509f624bf297a703924645598",
+      "bytes": 8716
+    },
+    {
+      "local": "content-src/gram_a1_be.json",
+      "sha256": "56b7e19d092e7b517c4606c47d3446d16d2f05074d9b6a636ffd7adfdd12b4b3",
+      "bytes": 7981
+    },
+    {
+      "local": "content-src/gram_a1_can.json",
+      "sha256": "446e6a41accb929d7335de2ed75257c87b55ee6f4f39e0374356d8c6157dc2cb",
+      "bytes": 8071
+    },
+    {
+      "local": "content-src/gram_a1_demo.json",
+      "sha256": "25c357f0eb667af10eedf2b5f27b3445df0df487596ea93187e885b36b444121",
+      "bytes": 8339
+    },
+    {
+      "local": "content-src/gram_a1_imp.json",
+      "sha256": "6a839a2492adef9342f51b51d6eca0309d9bcc3b9ad3e02731ce08ebba40f825",
+      "bytes": 8403
+    },
+    {
+      "local": "content-src/gram_a1_pc.json",
+      "sha256": "77fd2eff170d225ab073c12a14031d8a120b44c33d91f3af21e194d00fb23e43",
+      "bytes": 8343
+    },
+    {
+      "local": "content-src/gram_a1_plural.json",
+      "sha256": "e825ec8df6897267290068f95b1ef6d213cde166663a02cd2a1bda7418d7cbd5",
+      "bytes": 8394
+    },
+    {
+      "local": "content-src/gram_a1_poss.json",
+      "sha256": "324187c03c656ab46bb0fbc39c5dc7b99b0891e56837c46c24256c91932acd00",
+      "bytes": 8381
+    },
+    {
+      "local": "content-src/gram_a1_prep.json",
+      "sha256": "f7786b0c54d51924c99659253ab54554cfc46e872bb9f177819d1d71b677655c",
+      "bytes": 8368
+    },
+    {
+      "local": "content-src/gram_a1_ps.json",
+      "sha256": "f02ef2cbb45ae7ab4bf9a0073205677d23607cd928286e8044f5e0342c65e0cb",
+      "bytes": 8363
+    },
+    {
+      "local": "content-src/gram_a1_there.json",
+      "sha256": "b106017789eedec32e8f03a518db48dd83b10a6ebc437147a65fa147184c3eba",
+      "bytes": 9048
+    },
+    {
+      "local": "content-src/gram_a1_wh.json",
+      "sha256": "f7329b9c17257899cc93dd41454551dab80753ef74280f093eafa2a2e89cec9a",
+      "bytes": 8278
+    },
+    {
+      "local": "content-src/gram_a2_adv.json",
+      "sha256": "2b2820aad1aa54156a2ce9065ca0052726ca9442c2fddef0eb07af76b00a9377",
+      "bytes": 8665
+    },
+    {
+      "local": "content-src/gram_a2_comp.json",
+      "sha256": "705336f61d6776e256fade96c40c377ac1060f80e9ee6ad45ac6f92174e3647c",
+      "bytes": 9144
+    },
+    {
+      "local": "content-src/gram_a2_conj.json",
+      "sha256": "2ebcc9e4ae238b7d810bb67487c3dd824f84b76ad7e742f686ef8af4bbb074cb",
+      "bytes": 9400
+    },
+    {
+      "local": "content-src/gram_a2_count.json",
+      "sha256": "64087a3e6385797218da1e3fea7474d48d14f648e1852a26f0a109a475a68586",
+      "bytes": 9122
+    },
+    {
+      "local": "content-src/gram_a2_freq.json",
+      "sha256": "c83ef0827b133ab0372ff7dbc8ea310f4c5681abd17972ae21d3241997771f99",
+      "bytes": 8994
+    },
+    {
+      "local": "content-src/gram_a2_fut.json",
+      "sha256": "1d47c7cb0ae52d0c6b3876bf3fcf8d3cab309465ed92be2c646c7290a5708883",
+      "bytes": 8672
+    },
+    {
+      "local": "content-src/gram_a2_modal.json",
+      "sha256": "08c3d49038bbe8b8ffc888910ae974aab958aaec351b5270c782818f70cbd970",
+      "bytes": 9167
+    },
+    {
+      "local": "content-src/gram_a2_obj.json",
+      "sha256": "daf04f3f4d2d338ee8845b96fceb607d0bb7df8ddebcb0f6b62ddb0b9919c6d3",
+      "bytes": 8391
+    },
+    {
+      "local": "content-src/gram_a2_past.json",
+      "sha256": "891117e90e1e7e11c6c9faf6623810283013946e83c323110d2d57ef237f3da8",
+      "bytes": 8597
+    },
+    {
+      "local": "content-src/gram_a2_pastc.json",
+      "sha256": "d79de69764efbd216366bd2ed7b20d199c291e50789ec181b9270c3e8e9db4ba",
+      "bytes": 9029
+    },
+    {
+      "local": "content-src/gram_a2_pp.json",
+      "sha256": "54c1d5499311e69ccb2d8841bddce38cd798ba706f39833de54771143fcc9f1a",
+      "bytes": 8932
+    },
+    {
+      "local": "content-src/gram_a2_verbpat.json",
+      "sha256": "975d5c741a0c1fbfb3a56fad7bbf950468c7675c159dcd7c4b333032b8cc3e07",
+      "bytes": 8648
+    },
+    {
+      "local": "content-src/gram_b1_cond12.json",
+      "sha256": "19621f6317e4eefdaa95437b0ee4714f77d7742220a3dcb16c6f312458fe1f2b",
+      "bytes": 9955
+    },
+    {
+      "local": "content-src/gram_b1_deduce.json",
+      "sha256": "69c02152937247dfbcb07239f44acbcdcc3996538c4d5c725899f2fe3e97ae4e",
+      "bytes": 9414
+    },
+    {
+      "local": "content-src/gram_b1_ger.json",
+      "sha256": "034911241d4dd11b75ff2e6e8d4daf816f945a73262e6f5ddd8186034362b293",
+      "bytes": 9492
+    },
+    {
+      "local": "content-src/gram_b1_pass.json",
+      "sha256": "2b52d1cceee5fe5ab98a04ca0f4302fd84c0eacd74a524209d6787e7935f769e",
+      "bytes": 12178
+    },
+    {
+      "local": "content-src/gram_b1_pastp.json",
+      "sha256": "96240d4373582238b232178a7870f1c0d0871219bf4b662bc689e740a6a1c494",
+      "bytes": 9864
+    },
+    {
+      "local": "content-src/gram_b1_ppc.json",
+      "sha256": "fed74c3d46f4d1ef7ef9c892103ee8274237fc5b8b462e65d52735cc6e3b7420",
+      "bytes": 9948
+    },
+    {
+      "local": "content-src/gram_b1_ppps.json",
+      "sha256": "21e65d4bb43b798d0979f77c50e462f28534c423bffd55e2a2954753b6c4bed1",
+      "bytes": 14996
+    },
+    {
+      "local": "content-src/gram_b1_quant.json",
+      "sha256": "fcdf0409d24846648521c96d5e610634d4787c9a53f1cfb9a564a6305acb9ab3",
+      "bytes": 9477
+    },
+    {
+      "local": "content-src/gram_b1_rel.json",
+      "sha256": "a41fbba81550f2b5a82f9f39b3ba0101cefc4347c9402ae56f2b269e1799f1bd",
+      "bytes": 9580
+    },
+    {
+      "local": "content-src/gram_b1_rep.json",
+      "sha256": "8d5b4146d9ef2d4c0582ab40af1a8bf4ac37a50ce37cb2b0e9df1be86694fc97",
+      "bytes": 9789
+    },
+    {
+      "local": "content-src/gram_b1_tag.json",
+      "sha256": "61180db73be401109e118fe799f9a0b78a1fa7691c5c0c677166911f807afb3a",
+      "bytes": 8963
+    },
+    {
+      "local": "content-src/gram_b1_used.json",
+      "sha256": "d757a88262e047540f921336edf2edf9b9c6f6f02addcb1e9bb75d40389b4288",
+      "bytes": 9154
+    },
+    {
+      "local": "content-src/gram_b2_art.json",
+      "sha256": "6eaf8a663735bc49d7746d0ebb48aae02378d2d858ac57fda094700b80e0f6ba",
+      "bytes": 10568
+    },
+    {
+      "local": "content-src/gram_b2_compadv.json",
+      "sha256": "31ec85430a8ff0a40a828cb5e3e1fe4328f429f68dd2a82ac0c948916f620809",
+      "bytes": 10272
+    },
+    {
+      "local": "content-src/gram_b2_cond3.json",
+      "sha256": "3f9b76c76b8c4bd3adb38182fe029f07ef79a9a48badfd32166ab0d0e2b7edde",
+      "bytes": 11033
+    },
+    {
+      "local": "content-src/gram_b2_contrast.json",
+      "sha256": "509653a370e7dd85334614c025680c3192e8e2332b728e2eec31953408f02f4d",
+      "bytes": 10090
+    },
+    {
+      "local": "content-src/gram_b2_futperf.json",
+      "sha256": "893e613d284c3787d571c600016c0d8200226fedd3ac108d8417a48813c07af0",
+      "bytes": 10853
+    },
+    {
+      "local": "content-src/gram_b2_modalp.json",
+      "sha256": "a089bffcbd937d61e790720ac438420f5e486b2db9a82a838f94a77017fd919c",
+      "bytes": 10553
+    },
+    {
+      "local": "content-src/gram_b2_passadv.json",
+      "sha256": "9a05a4f7ffa05d69ac181309c1f3a1951b4db7aed4415cf9bd65c26b0af1118e",
+      "bytes": 10118
+    },
+    {
+      "local": "content-src/gram_b2_purpose.json",
+      "sha256": "7ed66f29536b8f69615158218d998bb8a0b142cfa7253d3ad281a42eb10cfce8",
+      "bytes": 10000
+    },
+    {
+      "local": "content-src/gram_b2_relnd.json",
+      "sha256": "2999bc8bbd013d703a9ef0e0259e6d25f95f162017a3b3b0db2702c04d6baca6",
+      "bytes": 11179
+    },
+    {
+      "local": "content-src/gram_b2_repq.json",
+      "sha256": "e9bd8e092e4ee8d74c2a008a87dc948db579c7ed9cf232a117614a6e6a97a4d7",
+      "bytes": 9769
+    },
+    {
+      "local": "content-src/gram_b2_verbmean.json",
+      "sha256": "3ccd6451394cbd184eb388d50b5e08b161ab41c733d8cc8b3373dda86d218e8e",
+      "bytes": 10046
+    },
+    {
+      "local": "content-src/gram_b2_wish.json",
+      "sha256": "377c574c5a41eb9563e4167371a8ed4337be148d77f4d22e03a50bd473c86f20",
+      "bytes": 9852
+    },
+    {
+      "local": "content-src/model_lo1.json",
+      "sha256": "d56e925c1d50d7ac4edfc5171a7cac59f99674e6fa45099657dde177d0aeaa26",
+      "bytes": 19794
+    },
+    {
+      "local": "content-src/model_lo3.json",
+      "sha256": "e82e36eecb0a02199a39afed7abc3a2a5875a66ffb6196ab6d6a9bb509f614c3",
+      "bytes": 47106
+    },
+    {
+      "local": "content-src/model_lo4.json",
+      "sha256": "d34278e8dabf8e1739d68f9a6dc76d494210539e0b20bbb548d831fc2b67135e",
+      "bytes": 25030
+    },
+    {
+      "local": "content-src/practice_model_registry.json",
+      "sha256": "3ce867a13cb482eb1d7ec9ef273b2b0a5daa1d1dd93f2655addba24927e2ef0a",
+      "bytes": 12992
+    },
+    {
+      "local": "content-src/toeic_lo10.json",
+      "sha256": "75b049c0e8550c0c9d02e9f32a0f052f90742eef282af3d2bd6fd9ffcb3ad465",
+      "bytes": 19748
+    },
+    {
+      "local": "content-src/toeic_lo11.json",
+      "sha256": "7e8da506b9aa3d242451ba1b34a23017446fdba80b923cb2ec436e194a79880e",
+      "bytes": 14222
+    },
+    {
+      "local": "content-src/toeic_lo8_listening.json",
+      "sha256": "effa34e9d2b57a1dba3cfca6ab1504b0da0710290352c3dd091c9a1aa32e9ade",
+      "bytes": 33430
+    },
+    {
+      "local": "content-src/toeic_lo8_reading.json",
+      "sha256": "567e9f886331aaf715bc676ddb7dd542acd9eae1395c9642e3cc36d99be0d90c",
+      "bytes": 56731
+    },
+    {
+      "local": "content-src/toeic_lo9_listening.json",
+      "sha256": "232e27bacf863b8e147a246f77c3e00c1e5face63d96ce0c6bd686f3204b3a2c",
+      "bytes": 13768
+    },
+    {
+      "local": "content-src/toeic_lo9_reading.json",
+      "sha256": "e27913cef01f161db148b25623ed5aec1ffa5123223abbe3014ec0c16c8255ac",
+      "bytes": 51730
+    },
+    {
+      "local": "content-src/vocab_a1_actions_01.json",
+      "sha256": "86f012dc26172a02aa97da1f6f270cee7a3b2087b42355604df32cf1bda08074",
+      "bytes": 15594
+    },
+    {
+      "local": "content-src/vocab_a1_animals_nature_12.json",
+      "sha256": "adfcc66a4bddab4e1e47a25326c74e11e1fa1422d8a57ee10c00db5f9d22ec41",
+      "bytes": 8713
+    },
+    {
+      "local": "content-src/vocab_a1_body_15.json",
+      "sha256": "68878d70639dee03715f19d7b35d2e0861932f030ecd1819db56447e5bca57b9",
+      "bytes": 8187
+    },
+    {
+      "local": "content-src/vocab_a1_classroom_basics_12.json",
+      "sha256": "1f70046346d9f1d35b999a931c2f70ed9f6786c7e46172d5c18bfef10e70911e",
+      "bytes": 7498
+    },
+    {
+      "local": "content-src/vocab_a1_clothes_01.json",
+      "sha256": "6d55df7858a92c84972dc07703925620e846cbe9f7c3184d374c9b2a29536540",
+      "bytes": 14384
+    },
+    {
+      "local": "content-src/vocab_a1_daily_01.json",
+      "sha256": "40b575b434ef7f112033284a1140e689e1955cd8cd2d20f10caca8f2d240ca34",
+      "bytes": 18473
+    },
+    {
+      "local": "content-src/vocab_a1_daily_actions_15.json",
+      "sha256": "14c8f6abc5e6834fe10bca20b0b89e0f88e98d4f6b0c2aef84cd484f2a25be08",
+      "bytes": 18631
+    },
+    {
+      "local": "content-src/vocab_a1_daily_items_15.json",
+      "sha256": "208ccb62506fe0dbee175a2a75e640f024076c829c24eba1ebf3aacb9f879e7b",
+      "bytes": 13233
+    },
+    {
+      "local": "content-src/vocab_a1_describe_01.json",
+      "sha256": "c96cb59f51a089731f86f132b223d42ae73fbb7b0132857cdd24a28838876ad8",
+      "bytes": 14595
+    },
+    {
+      "local": "content-src/vocab_a1_family_01.json",
+      "sha256": "e26589e162535f0c32892be5fa3bc5fe54d0821223071cfe68615cd6822a2b4a",
+      "bytes": 18129
+    },
+    {
+      "local": "content-src/vocab_a1_food_01.json",
+      "sha256": "63a190cf227b5fb9f6e4e37ec540beda4d43968151dd663e61161c6dd0abd200",
+      "bytes": 17667
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_01_16.json",
+      "sha256": "8cb9d0cd4bbdc2f4c4bd918aeb4f5edcceef5712e6147d6adede805b233dd6af",
+      "bytes": 10357
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_01_17.json",
+      "sha256": "fe46bebf6e6825ce8f2ad162fbca3572b3b46268ad4bae68709a49a013429283",
+      "bytes": 8713
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_02_16.json",
+      "sha256": "acb7ccdc3f1538a2cd71d54294ff2f6e8338acace903c1200d8126e203238181",
+      "bytes": 10496
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_02_17.json",
+      "sha256": "3460fb9a20b284e1b26255b4f00c0a84a57468bf73a28b8c5a605b5e50e8569f",
+      "bytes": 9220
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_03_16.json",
+      "sha256": "275d6b36cb6ab9e09ca5227b3aeba2a340b366eb6d4309967daba66b2fb02676",
+      "bytes": 9789
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_03_17.json",
+      "sha256": "d89fa0aa3fb3a68450d89ec8f57697c25184426718ff7bc2dfc536ab0bc691ac",
+      "bytes": 9417
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_04_17.json",
+      "sha256": "e845863fbf580e35fd1310c2a20a2fe6b50b77fc04c2ad2fa72babe1143b04c3",
+      "bytes": 8972
+    },
+    {
+      "local": "content-src/vocab_a1_foundation_05_17.json",
+      "sha256": "665446d130ec09cf45e1b15373efa8a626d7379848594e8981f0ea4922c40af3",
+      "bytes": 8939
+    },
+    {
+      "local": "content-src/vocab_a1_home_01.json",
+      "sha256": "66081b55317c3056b433351baafe7a8bb72baa86bca5debe7c3d72a7d832e8d1",
+      "bytes": 14432
+    },
+    {
+      "local": "content-src/vocab_a1_housing_places_15.json",
+      "sha256": "9f1db03bcfed91a32b2fb9291506139932843caa2440f1cdea492610a5a80fb4",
+      "bytes": 6413
+    },
+    {
+      "local": "content-src/vocab_a1_people_work_15.json",
+      "sha256": "29dd430f5dc58e6e7535036ac1ae8534a77aa688bb4bcb90412e26596a7d4fbd",
+      "bytes": 8498
+    },
+    {
+      "local": "content-src/vocab_a1_school_01.json",
+      "sha256": "e7778a5cb8bb242ebbb31b3a02f8997c1b3b1ecc00ee5cd0fbc2e89888c5c002",
+      "bytes": 15400
+    },
+    {
+      "local": "content-src/vocab_a1_sport_01.json",
+      "sha256": "95725b0acff532aaa9592fe5dc3a76068f1edbc177d17c1184c56140c31091a9",
+      "bytes": 15582
+    },
+    {
+      "local": "content-src/vocab_a1_time_calendar_12.json",
+      "sha256": "28fc07ad80bc31b565828b3328cb2d9eeb969414f35c78cdddb5d935c941ebf5",
+      "bytes": 14891
+    },
+    {
+      "local": "content-src/vocab_a1_travel_01.json",
+      "sha256": "22d7843c57a9f5a668cfdc95c94a888b597187486a1426b580fb98a47f074dc3",
+      "bytes": 14488
+    },
+    {
+      "local": "content-src/vocab_a2_body_15.json",
+      "sha256": "ebb912cee4c7cdd9931dd6046f9b4393a4518017533994e5d7ca5a307a99e8ab",
+      "bytes": 3877
+    },
+    {
+      "local": "content-src/vocab_a2_daily_actions_15.json",
+      "sha256": "a81f2e7ca57cada94a0fba39fa990072b9ae761a0debf34cb6029efd3541f105",
+      "bytes": 14676
+    },
+    {
+      "local": "content-src/vocab_a2_daily_communication_12.json",
+      "sha256": "66f074ffe85d48abed6c84f918bf9f4efe3056efe469bbebb1c195a102c5e471",
+      "bytes": 7256
+    },
+    {
+      "local": "content-src/vocab_a2_education_12.json",
+      "sha256": "9ac2d7e83338e89845482e86c9913b678707a015a8d2ee3e57c0b631941fb4d1",
+      "bytes": 7763
+    },
+    {
+      "local": "content-src/vocab_a2_feelings_01.json",
+      "sha256": "45728f5ec9a72fe14da8ce5a1d1436507c3133877c95c72299c6e1efe580d664",
+      "bytes": 15977
+    },
+    {
+      "local": "content-src/vocab_a2_food_01.json",
+      "sha256": "fd70302f68683b9c3eba2063d8f8fd6d70c92f0ea9df341e2151111e40a71514",
+      "bytes": 15655
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_01_16.json",
+      "sha256": "2d69386140e5d165e12f39e89e755b6539dbd165e4685832aaa7c82f37df9a6e",
+      "bytes": 10747
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_01_17.json",
+      "sha256": "b159d0da18f5c22d7bd9847f9a3b78b6ef167a0af6dcad0fccecef5b9d04ef83",
+      "bytes": 9304
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_02_16.json",
+      "sha256": "71f3793dc7af12ebcf0ea2de5c701b2e7403158b9f7c7e94b1fc0bf933f4ebc6",
+      "bytes": 10629
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_02_17.json",
+      "sha256": "4b00c7453aebb57c7a44ef3ae5e38cc73268388e7c105f85afdae30a9e32ec71",
+      "bytes": 9262
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_03_16.json",
+      "sha256": "61f974b0e08cfa02dd1d8397424950435986ef7bec4e3b1c23a8736cc499f847",
+      "bytes": 10232
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_03_17.json",
+      "sha256": "4eeacb78811e9fda10108fc4214bb839d10d0425c1c2405be8d5e14b6b8ad17f",
+      "bytes": 9323
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_04_17.json",
+      "sha256": "9a26bd3681a568011612afddbd08d56c68d0233a924d395ca7f2734ca8fddc38",
+      "bytes": 9452
+    },
+    {
+      "local": "content-src/vocab_a2_foundation_05_17.json",
+      "sha256": "216fef79f3546a218cbfcdcc7efc7672889b8a5996c5a3627a4b03abb4fbdabd",
+      "bytes": 9282
+    },
+    {
+      "local": "content-src/vocab_a2_health_01.json",
+      "sha256": "9ae441ecda7f916e40e2e19d69bea05580c36caede92a6ac690a80967ffc1a36",
+      "bytes": 18735
+    },
+    {
+      "local": "content-src/vocab_a2_housing_01.json",
+      "sha256": "d1b8aaac81d4eeb768680e5db5f7e7be633ca63de1ca5d0936f30c110df75c9a",
+      "bytes": 18813
+    },
+    {
+      "local": "content-src/vocab_a2_housing_places_15.json",
+      "sha256": "dd12410a383bb6a66ec0b9472203a3229a1687d55a29c1854547afddb5915443",
+      "bytes": 8690
+    },
+    {
+      "local": "content-src/vocab_a2_office_02.json",
+      "sha256": "15407411ae86acb0e2d307a72813194df4e8ad674b4411fe076b1856f1943a33",
+      "bytes": 5858
+    },
+    {
+      "local": "content-src/vocab_a2_people_work_15.json",
+      "sha256": "472f2ff19a651b9307f7b587e6f2dcdd0742a2312842e7e13732a5278a148525",
+      "bytes": 3973
+    },
+    {
+      "local": "content-src/vocab_a2_routine_01.json",
+      "sha256": "ef6ef72c00bc9024305691620d2206091b27fc8ec3bcc338608ced8bcee0a542",
+      "bytes": 15915
+    },
+    {
+      "local": "content-src/vocab_a2_services_02.json",
+      "sha256": "e93551083bf8bfc9f5006439baadd9a0736298412d1b03ea360b2b757da9e7cc",
+      "bytes": 3326
+    },
+    {
+      "local": "content-src/vocab_a2_shopping_01.json",
+      "sha256": "621e918d4f60ac31e88c3206d518c398b783dfcc040a31a6f9c0e7865bb772a2",
+      "bytes": 15701
+    },
+    {
+      "local": "content-src/vocab_a2_technology_01.json",
+      "sha256": "56b56490f5f4a78eebba145968d72394e027ff7e0be57fea5502a91bcc3669c5",
+      "bytes": 15627
+    },
+    {
+      "local": "content-src/vocab_a2_transport_01.json",
+      "sha256": "8f5194478ceadc85cd13dcec5bff4b3c02c369303d329a7f212a013bc7d44e8a",
+      "bytes": 16099
+    },
+    {
+      "local": "content-src/vocab_a2_travel_01.json",
+      "sha256": "9aed6fdcf997e434a99b704f8bbf925717b035efb6b3b7d5d67f2abd598eb9bd",
+      "bytes": 18676
+    },
+    {
+      "local": "content-src/vocab_a2_weather_01.json",
+      "sha256": "0ba0c191d995cf134b3165dae7e0e02e5a484f985ce354223c25c39fb6674e93",
+      "bytes": 14878
+    },
+    {
+      "local": "content-src/vocab_b1_business_verbs_07.json",
+      "sha256": "7479a2e526b9b887b0bc8081733f1e10cd42025b9d5dcda6972f67b95341d706",
+      "bytes": 7410
+    },
+    {
+      "local": "content-src/vocab_b1_collocations_07.json",
+      "sha256": "3771ade9212939f13e91287478d9a21b6bfc126584b0bbaea6d96182a2bfdd04",
+      "bytes": 11159
+    },
+    {
+      "local": "content-src/vocab_b1_communication_01.json",
+      "sha256": "ff33c3f13cce807a25a3981e02436c8906b359130a9b45f315ee5de0cf646d1a",
+      "bytes": 20671
+    },
+    {
+      "local": "content-src/vocab_b1_community_10.json",
+      "sha256": "a551007f1e16ca88002fd133b5d95ae92908500194b545f37bd1a94cb1524a55",
+      "bytes": 11337
+    },
+    {
+      "local": "content-src/vocab_b1_community_services_11.json",
+      "sha256": "eeb1993109284aa787cefe325f69ef26e14158b97a28eb71a89f4e435a680927",
+      "bytes": 6592
+    },
+    {
+      "local": "content-src/vocab_b1_customer_service_02.json",
+      "sha256": "9d95e56c65c163838721eccf4fa6e3c5b47fb44c5fb82702d1e5de4a3c117387",
+      "bytes": 7860
+    },
+    {
+      "local": "content-src/vocab_b1_customer_words_08.json",
+      "sha256": "f784db4d531edd3130fbcdf0f86b1586218c36f915b86afffd817228cd8abc25",
+      "bytes": 7812
+    },
+    {
+      "local": "content-src/vocab_b1_education.py",
+      "sha256": "c2833cf4637e35c3512d1929345eaee0fd63ba29fd89d7c3aed026c3e37eb1a6",
+      "bytes": 21227
+    },
+    {
+      "local": "content-src/vocab_b1_environment_01.json",
+      "sha256": "9da035dcc987e5a5b7d93edf1a27845e4f22a0574f23482f48c7b1e45891db37",
+      "bytes": 16587
+    },
+    {
+      "local": "content-src/vocab_b1_events_04.json",
+      "sha256": "34fb62cafa096ec8f94c565e712f8eb158f0832bb17e4e7245efd866ec3ac405",
+      "bytes": 9672
+    },
+    {
+      "local": "content-src/vocab_b1_facilities_04.json",
+      "sha256": "c5c5e8bf72fccf7a9433185e936f351a75d34276cb89a884da1a13fdfcd5786c",
+      "bytes": 9407
+    },
+    {
+      "local": "content-src/vocab_b1_facilities_08.json",
+      "sha256": "8a0682e19cbccc33314401662f06976781e8c155425ff829dd5bbd8260157095",
+      "bytes": 9390
+    },
+    {
+      "local": "content-src/vocab_b1_food_events_09.json",
+      "sha256": "5d16c9e579e6bfe1369171c9d23c5ac94254467c1fce5115ea37a81c77799c36",
+      "bytes": 11338
+    },
+    {
+      "local": "content-src/vocab_b1_general_communication_05.json",
+      "sha256": "cb7b8e947cc6bd675981ebad7dac1acf62881b900e8883ec797ed2e18c89943d",
+      "bytes": 9847
+    },
+    {
+      "local": "content-src/vocab_b1_hospitality_09.json",
+      "sha256": "9a0a79f4320ab3a2a5552da9f438be9a5a6f28cccf86f8c809ea024a6c748a9e",
+      "bytes": 10086
+    },
+    {
+      "local": "content-src/vocab_b1_learning_projects_11.json",
+      "sha256": "f9e12e9041cc8e788c27d9e05569b86491b755235f27633b44c1bd310dbbe154",
+      "bytes": 8496
+    },
+    {
+      "local": "content-src/vocab_b1_logistics_01.json",
+      "sha256": "117a69762a6c23b8e3e9294f09d025ec3deab9059480ebf4cfa6d7a5ce4af51d",
+      "bytes": 7506
+    },
+    {
+      "local": "content-src/vocab_b1_logistics_packing_07.json",
+      "sha256": "8a37d789d525d4c89bc05bb403985b4d0eb50096f44d2978afecbdb33ef3a276",
+      "bytes": 9494
+    },
+    {
+      "local": "content-src/vocab_b1_media_01.json",
+      "sha256": "241e0a4276337dbd885b6f46571e1688ea7ce197da420293708c8bccc8d13c2f",
+      "bytes": 16429
+    },
+    {
+      "local": "content-src/vocab_b1_money_documents_08.json",
+      "sha256": "21ae96331bf4ed8b556eb86880cb9e005d69cb045cfbf2f7b4379b11e4c2a759",
+      "bytes": 9926
+    },
+    {
+      "local": "content-src/vocab_b1_notices_09.json",
+      "sha256": "7eeca360f4d59c7e0f29c5db6d8154689650bf39c758e93a765bec4ae716d835",
+      "bytes": 10931
+    },
+    {
+      "local": "content-src/vocab_b1_office_03.json",
+      "sha256": "4738c87879aef77086d13fb8751e91f8660d5fd1a4fa87709ea2bcf99f50622b",
+      "bytes": 6292
+    },
+    {
+      "local": "content-src/vocab_b1_office_documents_07.json",
+      "sha256": "709cd18a7a88becb3f7b98da9fd2b3879b51ec4497402c422c3b4b55174cd0d8",
+      "bytes": 10244
+    },
+    {
+      "local": "content-src/vocab_b1_office_messages_04.json",
+      "sha256": "58d27a276c831517ae9bb7706e9941fd6f2395235a065646909b8f155f67c83d",
+      "bytes": 10380
+    },
+    {
+      "local": "content-src/vocab_b1_office_practical_08.json",
+      "sha256": "915fa8b3b75b1f538acc0d95ca66eff43e58412871ab73155e99475de70e1f3b",
+      "bytes": 10317
+    },
+    {
+      "local": "content-src/vocab_b1_retail_09.json",
+      "sha256": "aa80e5500650616a30611a3b2b8b14ae9ecc45a19bdd689f7b92c5559c040073",
+      "bytes": 10960
+    },
+    {
+      "local": "content-src/vocab_b1_retail_orders_04.json",
+      "sha256": "3af2872fe03b413e0e07d561f19bb79f8031a6340011ec68423d15c0e3b0228a",
+      "bytes": 10161
+    },
+    {
+      "local": "content-src/vocab_b1_society_01.json",
+      "sha256": "afb7ecb735d3f6c4c6c7d3d12f9c1121ebf2514fe3e105c50e87ec6fdb228630",
+      "bytes": 18106
+    },
+    {
+      "local": "content-src/vocab_b1_study_speaking_10.json",
+      "sha256": "7ae8ec6959413cd7941125568290d7f20d54383bc06d667afc6a8d3c2172c00c",
+      "bytes": 11181
+    },
+    {
+      "local": "content-src/vocab_b1_tech_01.json",
+      "sha256": "c82ebc0c6e2ba2a6edd28cfaa43bc635942d793b0faedaa8780cfd06f1c38d05",
+      "bytes": 19216
+    },
+    {
+      "local": "content-src/vocab_b1_travel_02.json",
+      "sha256": "e5f0ae52ee0a1cda37b8685132062eb72355aa752fb1a25b870a0610f5d04636",
+      "bytes": 16571
+    },
+    {
+      "local": "content-src/vocab_b1_travel_business_08.json",
+      "sha256": "89bd2f270bd58079d5e8f95772d8f46fac45d1dc53d379be04c398e9eba182bd",
+      "bytes": 10690
+    },
+    {
+      "local": "content-src/vocab_b1_travel_services_03.json",
+      "sha256": "180292e23a27ba7a9f58afed68192493563efc0b26c9329a277f2aeb14db098a",
+      "bytes": 4190
+    },
+    {
+      "local": "content-src/vocab_b1_work_01.json",
+      "sha256": "ad25c9b6142da9c31e3e1df20fd9f03a8b5ef961dc68697d19ecf2bb6a177cf6",
+      "bytes": 26649
+    },
+    {
+      "local": "content-src/vocab_b1_work_02.json",
+      "sha256": "94dc8b7a93967fd2c9b09a4e228bc577ae356c2c52aacb1a996cbc678f59075c",
+      "bytes": 17186
+    },
+    {
+      "local": "content-src/vocab_b1_work_actions_05.json",
+      "sha256": "bfd4ce63c00bbd7f5ec50f4b8a1c9dfe6c86627b439ca9f1c9a40ec0f74a73af",
+      "bytes": 10165
+    },
+    {
+      "local": "content-src/vocab_b1_work_descriptions_07.json",
+      "sha256": "d07fcf458fd87e10fd4a304854746f25b9cfd836b32190a50034ecbbffed9fb3",
+      "bytes": 8023
+    },
+    {
+      "local": "content-src/vocab_b1_work_routines_09.json",
+      "sha256": "1384e6b72ade3cee5fb885260818e363e1f13e6b6f2cab5c7a7bc53468db622d",
+      "bytes": 11498
+    },
+    {
+      "local": "content-src/vocab_b1_work_travel_06.json",
+      "sha256": "c10d072be854137675a6fc9ffdda645db6da4dfd601218a871c47a550fd5f58b",
+      "bytes": 9220
+    },
+    {
+      "local": "content-src/vocab_b2_academic_01.json",
+      "sha256": "4245b8e40e3609e220650c4a78969af0a21ac68c018a4535f76b3873402db258",
+      "bytes": 18579
+    },
+    {
+      "local": "content-src/vocab_b2_archival_environment_11.json",
+      "sha256": "b99df091b55168ba37723409aa550f3a0ef15a38b19a2e08480b2c11b0ecbb9f",
+      "bytes": 9276
+    },
+    {
+      "local": "content-src/vocab_b2_business_01.json",
+      "sha256": "74f528f60cc4765a495713b7580c3c2219431d8a1b84e725c6e70d58df53f359",
+      "bytes": 20701
+    },
+    {
+      "local": "content-src/vocab_b2_business_analysis_08.json",
+      "sha256": "4916e639965217be47c3b5a1e6b0fab612dc84f629cacdd1766851896d703eaa",
+      "bytes": 10117
+    },
+    {
+      "local": "content-src/vocab_b2_business_finance_08.json",
+      "sha256": "d7882cb8a42dc15140a3b74a68fc6f32c67dc62eb9663901a9a6fc42d1a970b1",
+      "bytes": 11183
+    },
+    {
+      "local": "content-src/vocab_b2_business_planning_04.json",
+      "sha256": "9b42b0bcf21ac4e393a7514f2cddc94d2621cd4d3e6f07ae5065121dbabe17fe",
+      "bytes": 10727
+    },
+    {
+      "local": "content-src/vocab_b2_commercial_02.json",
+      "sha256": "a559ef81a8e45485242260772ed7781399f17bf0c9bb39f7501d797200275667",
+      "bytes": 8272
+    },
+    {
+      "local": "content-src/vocab_b2_commercial_adjectives_09.json",
+      "sha256": "b1e7e71bc147cfbcfb2a9274d5a2a41cf17059197397dd7078cae3297db74864",
+      "bytes": 12378
+    },
+    {
+      "local": "content-src/vocab_b2_commercial_collocations_07.json",
+      "sha256": "05834dea0a46bdf052fea5458c159da9f8c727c2cee24abc97dd107f64c408c5",
+      "bytes": 11101
+    },
+    {
+      "local": "content-src/vocab_b2_commercial_verbs_09.json",
+      "sha256": "ecb04b486b7935a2a20046454445da6f1b68ebfd47b4aab73446da676a71a39c",
+      "bytes": 10450
+    },
+    {
+      "local": "content-src/vocab_b2_contracts_04.json",
+      "sha256": "f05e54122a804e75eb34ee237bdebbd99c2416f44dc09b8e7f2b54176307f238",
+      "bytes": 10745
+    },
+    {
+      "local": "content-src/vocab_b2_discussion_10.json",
+      "sha256": "634888ffeaba05e6765c2c833ac4d2494ce6798cd2c393bb13a9c349cec4628b",
+      "bytes": 11346
+    },
+    {
+      "local": "content-src/vocab_b2_environment_01.json",
+      "sha256": "e35c21921a2a54246701607035fd7ba397cb70cd6952e2a796a00c856b65dc90",
+      "bytes": 21465
+    },
+    {
+      "local": "content-src/vocab_b2_finance_02.json",
+      "sha256": "240da6b98ca8c409fd760aaa68020f99119880c8659f7fc78409e850779c1365",
+      "bytes": 7770
+    },
+    {
+      "local": "content-src/vocab_b2_financial_terms_09.json",
+      "sha256": "28b6d458f9e4d25169d01f9c7c47579a1a4b64221f3871e5725bcfd407a85124",
+      "bytes": 11325
+    },
+    {
+      "local": "content-src/vocab_b2_formal_connectors_07.json",
+      "sha256": "f4e9e7d18d47d714edc74c42e3bd547619d0efa5d11a3c3af57085a926585c78",
+      "bytes": 10429
+    },
+    {
+      "local": "content-src/vocab_b2_formal_verbs_07.json",
+      "sha256": "12256350a0f57171c72c8d91708e6612ed910ca2a7505e34847a5fb55e59f9bc",
+      "bytes": 11307
+    },
+    {
+      "local": "content-src/vocab_b2_health_01.json",
+      "sha256": "cf4c1c2f25a82ad1acc914cf597a4f21e4f6a1b96cfc627f7b177d6dcc96df91",
+      "bytes": 18328
+    },
+    {
+      "local": "content-src/vocab_b2_hr_03.json",
+      "sha256": "9eb091861cdff1c93b645c4aac093a8a0e32038354b7890526bf3ced7cd6666f",
+      "bytes": 8763
+    },
+    {
+      "local": "content-src/vocab_b2_human_resources_08.json",
+      "sha256": "f946d269d68cfed0a589c3b5af60b32aedb6527203d41990682f92fd1f6d20a1",
+      "bytes": 11516
+    },
+    {
+      "local": "content-src/vocab_b2_learning_01.json",
+      "sha256": "811800345d3b03a29bc168c718621d6fe563626f56f7b17489bf26d777c7defe",
+      "bytes": 17665
+    },
+    {
+      "local": "content-src/vocab_b2_logistics_08.json",
+      "sha256": "99e5ab2fbd9f68b4e649d990dfe24fa03d917784679fde7d1eda5d9e0212c3be",
+      "bytes": 9912
+    },
+    {
+      "local": "content-src/vocab_b2_management_02.json",
+      "sha256": "af9d0821c355bbd32793f92dfcffcedb3782a54269283eabb7401ab231acc25e",
+      "bytes": 8829
+    },
+    {
+      "local": "content-src/vocab_b2_marketing_04.json",
+      "sha256": "410522db78aa1e80949ce209d59ad58cfaa79c25fdc3431aabeba3e78665ac5a",
+      "bytes": 11231
+    },
+    {
+      "local": "content-src/vocab_b2_media_01.json",
+      "sha256": "fe38cd1a4169586629cfe5eb519eabceabecfc0f237dc29e166466b9805a14a0",
+      "bytes": 18109
+    },
+    {
+      "local": "content-src/vocab_b2_operations_03.json",
+      "sha256": "5d85b553126a8770545af45309a4b7953371090003bdf05aad5886fde1ea564b",
+      "bytes": 8573
+    },
+    {
+      "local": "content-src/vocab_b2_problem_solving_07.json",
+      "sha256": "279ea4e3fbca484b84b756c6bc75312b1c0b662d175bd344fe5d317739e24a2d",
+      "bytes": 9985
+    },
+    {
+      "local": "content-src/vocab_b2_project_09.json",
+      "sha256": "3e0d7da4b33a23f70fdd893347d4b30378b58fda9d8fd222abb44cbd4ae23e30",
+      "bytes": 14053
+    },
+    {
+      "local": "content-src/vocab_b2_quality_control_06.json",
+      "sha256": "43bc2c34a1f113af18ba86d3d459e943bd08b04fccfc8b99e0649a65d0d3b2fd",
+      "bytes": 10863
+    },
+    {
+      "local": "content-src/vocab_b2_quality_procurement_09.json",
+      "sha256": "3e06a27c719110d392d51f57eac0585313fd0bf6f13cf86aa9a46f84537c3969",
+      "bytes": 12166
+    },
+    {
+      "local": "content-src/vocab_b2_reporting_05.json",
+      "sha256": "8926d28da47437182ba6020a6c1a9dbb0f05e96c319d7076584d22b786051111",
+      "bytes": 10255
+    },
+    {
+      "local": "content-src/vocab_b2_society_01.json",
+      "sha256": "09d6fe861532227eb96e8a8600b19697cf37a0d7a162518b0b87959b7e5634c4",
+      "bytes": 17926
+    },
+    {
+      "local": "content-src/vocab_b2_technology_work_05.json",
+      "sha256": "5d08e13b95fb8586954d162f4d9d08a791894df449558addfe26aa672cfb93af",
+      "bytes": 11128
+    },
+    {
+      "local": "content-src/vocab_b2_work_abstract_nouns_07.json",
+      "sha256": "c6abd364aa7e220f84f6742f306355d1c94ec22576356a0c5e283a46437d3deb",
+      "bytes": 7942
+    },
+    {
+      "local": "content-src/vocab_b2_work_evaluation_11.json",
+      "sha256": "f8e61ef6146d1969f27862739e58387be079b94518b29c97a4e3c53455846ce3",
+      "bytes": 9475
+    },
+    {
+      "local": "content-src/vstep/PIPER-OFFLINE.md",
+      "sha256": "686e61e65a77eb4cccdde2a5a480a62a3ed59a578f7d570d8f28099bf853e646",
+      "bytes": 8973
+    },
+    {
+      "local": "content-src/vstep/README.md",
+      "sha256": "f2113c6ad8407e2d1c8d3767403f3116655de56e62d538e7d8c21b4acc5a98cf",
+      "bytes": 18564
+    },
+    {
+      "local": "content-src/vstep/RUBRIC-V2.md",
+      "sha256": "f0b674d66fbc5a9587d04154219a301724d8d30844443908487d6c5922a83475",
+      "bytes": 15233
+    },
+    {
+      "local": "content-src/vstep/daily/README.md",
+      "sha256": "83b70461b0240b73d25a794dfed88dd3e50243cfdd801ed1a315bd996a9da3b6",
+      "bytes": 6431
+    },
+    {
+      "local": "content-src/vstep/daily/policy.json",
+      "sha256": "3e6b1140b66d8932d07f310893ecbf0efa973e56f76397a7ae3b513d322368dd",
+      "bytes": 600
+    },
+    {
+      "local": "content-src/vstep/exam/README.md",
+      "sha256": "fe5b9ad9b709e244a41cb176155f8e072d541cb3a67d124988cb7bfe37813f98",
+      "bytes": 5986
+    },
+    {
+      "local": "content-src/vstep/exam/policy.json",
+      "sha256": "b6289730bf9d556e6f099597f53325cf1f8ef23e95104e27b51ca5feedd01111",
+      "bytes": 716
+    },
+    {
+      "local": "content-src/vstep/lo10.public.json",
+      "sha256": "d23770095b424c27e367a0d5cd4963b67e3cab74105508e35bf9c060f421f605",
+      "bytes": 54024
+    },
+    {
+      "local": "content-src/vstep/lo11.public.json",
+      "sha256": "3cf066d6494b9b30244241b0e9450f615c7bb1b028f2b8ee2f5e66c128e8ee2e",
+      "bytes": 69453
+    },
+    {
+      "local": "content-src/vstep/lo12.public.json",
+      "sha256": "2ec71d20e481d9f5d6508a80ec148560f367ac61c9d20e35f80117b4864083fc",
+      "bytes": 59095
+    },
+    {
+      "local": "content-src/vstep/lo13.public.json",
+      "sha256": "ac9e275f1a37554c8b1422174b223e92e302e8e4eedb34a8e0bee3a2c6746c68",
+      "bytes": 59185
+    },
+    {
+      "local": "content-src/vstep/lo13.references.json",
+      "sha256": "1f12809ae734d75bbc575ad9215d400f8ee9cb0dd901fe3a8f6ec94d4b5e0d93",
+      "bytes": 46340
+    },
+    {
+      "local": "content-src/vstep/lo14.public.json",
+      "sha256": "a53732eb5f45b5e1a9e89ee7075306f15d9345d6cdefbae24207bbca7c9fa853",
+      "bytes": 82489
+    },
+    {
+      "local": "content-src/vstep/lo14.references.json",
+      "sha256": "cced98acfb10265f6be0e897ed9d6e9b2da5c085a1e4dfee1a34fb85257a01f1",
+      "bytes": 21884
+    },
+    {
+      "local": "content-src/vstep/lo15.public.json",
+      "sha256": "3ac6f662db0ef977a86dff602fef233db3a21bc1b2a53b803b33d9c8605b455d",
+      "bytes": 34991
+    },
+    {
+      "local": "content-src/vstep/lo15.references.json",
+      "sha256": "ad0c462981cb60818d89f85359ba22aaca99019fbde17a9cdca34778bf2e8f55",
+      "bytes": 11343
+    },
+    {
+      "local": "content-src/vstep/lo16.public.json",
+      "sha256": "f067fa55bc3ec9fe8dd1712ff6ea7b65bb4871f77dfaf5a357efc82f3d36da45",
+      "bytes": 34302
+    },
+    {
+      "local": "content-src/vstep/lo16.references.json",
+      "sha256": "4fd3d5da03c974e59cc256bf59db3ea23d33ebc7499738c8f43a74d6ce32b1f6",
+      "bytes": 12710
+    },
+    {
+      "local": "content-src/vstep/lo18.public.json",
+      "sha256": "52a37393121838092aaaa003115d7d9f5e3001a5a5392b9ae6e75528b2335703",
+      "bytes": 170089
+    },
+    {
+      "local": "content-src/vstep/lo18.references.json",
+      "sha256": "521192d7ade5743ca6cf83ded30cbdae8652389642e6f4f48a5f0a007a6dda0e",
+      "bytes": 22338
+    },
+    {
+      "local": "content-src/vstep/lo19.public.json",
+      "sha256": "ad68329be6d6ec46b146416bedf13670493e1a7e76a9399fbf8b8a76c608e456",
+      "bytes": 74935
+    },
+    {
+      "local": "content-src/vstep/lo19.references.json",
+      "sha256": "6989c56c0bb6839aea24c43cb700e62f286573460c4a83c95099191e988e3f7f",
+      "bytes": 58176
+    },
+    {
+      "local": "content-src/vstep/lo20.public.json",
+      "sha256": "e367d3e361c3ee320f02ece4140e940540b26960c821df967d2521c3e62f7c22",
+      "bytes": 13632
+    },
+    {
+      "local": "content-src/vstep/lo20.references.json",
+      "sha256": "30d52b745ede77c56b7b59fc270bf2aea14d2cffcff8e303f7f0385352988471",
+      "bytes": 25548
+    },
+    {
+      "local": "content-src/vstep/placement/README.md",
+      "sha256": "c15120bef6e71e633ec103fbec75268c910adf25416854a1da8fb7060a882a65",
+      "bytes": 8170
+    },
+    {
+      "local": "content-src/vstep/placement/diagnostic.public.json",
+      "sha256": "fe1daaeb92563d1f153ab2ae017e2b4c3f5bf3fa91d73784243c874a0c7b73f2",
+      "bytes": 17190
+    },
+    {
+      "local": "content-src/vstep/placement/policy.json",
+      "sha256": "b02d036ce677309f5303a38d7090dbe72883c529adc2cb415c87bd54f4a25981",
+      "bytes": 2228
+    },
+    {
+      "local": "content-src/vstep/release-v1/README.md",
+      "sha256": "054250717be79cf2bf9a8e9d03e120c0b688f38019c320a1e3e04f3b8c635e61",
+      "bytes": 4562
+    },
+    {
+      "local": "content-src/vstep/srs/README.md",
+      "sha256": "e0260684f273877806bf989ee5999147542d177957df29720f2927d16ea6a14f",
+      "bytes": 6243
+    },
+    {
+      "local": "content-src/vstep/srs/policy.json",
+      "sha256": "d98ed0ce394675afff8287a817defde47717f99b84ad98bb82d1abe5d9112f00",
+      "bytes": 672
+    },
+    {
+      "local": "content-src/vstep/strategy/README.md",
+      "sha256": "d4d783a29c8add82b71deddf91fe5d1b15dfcf0cd52a84e2b971b2b879eb8135",
+      "bytes": 9002
+    },
+    {
+      "local": "content-src/vstep/strategy/lessons.json",
+      "sha256": "26190229197b8d8cc7a8e2445519906fb85243b16e2f321b32e4aee0bb73996f",
+      "bytes": 58960
+    },
+    {
+      "local": "content-src/vstep/strategy/policy.json",
+      "sha256": "75d1988ea9f2d32841849282a717602e3518defc7c8f686dba2f58e75c325bd6",
+      "bytes": 6272
+    },
+    {
+      "local": "tools/build_content.py",
+      "sha256": "1ae9bea870db601d469c577db89422abfafabf58eba2869932d7abca6fc72c15",
+      "bytes": 13172
+    },
+    {
+      "local": "tools/piper_offline_guard.py",
+      "sha256": "6e7e894ef8a467e596408091f1ce52b2272e0a371b8df3dcc8f62acab1330d67",
+      "bytes": 2852
+    },
+    {
+      "local": "tools/render_vstep_piper.py",
+      "sha256": "bdea0e9bb2f180a81d4c79b6b078bfb5a3e24fa236f62aa3d7793ffcb16554d5",
+      "bytes": 11597
+    },
+    {
+      "local": "tools/test_content.py",
+      "sha256": "5ae53e87e147c24d77b761031a9278dbb3cc5b8795b995fe00702328237c9645",
+      "bytes": 13100
+    },
+    {
+      "local": "tools/test_render_vstep_piper.py",
+      "sha256": "e7adaf52d5ea95870121a8ee242e7e11623bab6a9f80798a1dacca5083fe7127",
+      "bytes": 4645
+    },
+    {
+      "local": "tools/test_vstep_daily.py",
+      "sha256": "c46cf30096ab1f0952ee12cf921685c9780014992eb1ab3d12a4a1b663f5f506",
+      "bytes": 5939
+    },
+    {
+      "local": "tools/test_vstep_draft.py",
+      "sha256": "2a70a0126b0d29c1c7a33a1b4356d1cdefe5f3e77efd5c92b6fd83fbf3ae05e5",
+      "bytes": 16460
+    },
+    {
+      "local": "tools/test_vstep_exam.py",
+      "sha256": "8ee1b1b66c864836fd4461c25157e6ce06def504afbc546dd8e35eb867bd5caf",
+      "bytes": 5794
+    },
+    {
+      "local": "tools/test_vstep_placement.py",
+      "sha256": "03282d0da59c418fa1e5ff0076e3d2e1e02c7e49035f28d3f60c91490706c83c",
+      "bytes": 7137
+    },
+    {
+      "local": "tools/test_vstep_srs.py",
+      "sha256": "d003f8862d16252f9e899b0355e86b2369ef074a19b0c2991ba1b646e4f01749",
+      "bytes": 7551
+    },
+    {
+      "local": "tools/test_vstep_strategy.py",
+      "sha256": "6b1a70a23cc85a15b431dae1b37f1dcad4b386a5d2ff8ca11134f3105c151079",
+      "bytes": 2258
+    },
+    {
+      "local": "tools/toeic_content.py",
+      "sha256": "4dbac61fb405cd60d1c875e5d8bdc08cb22f5de5e18f8d225b353891ea460677",
+      "bytes": 5501
+    },
+    {
+      "local": "tools/validate_content.py",
+      "sha256": "b1c50055904efada83395e59ec5925c8978fa473f4a5d0f8e3bdbc1cc2eb4cf5",
+      "bytes": 17350
+    },
+    {
+      "local": "tools/verify_vstep_audio.py",
+      "sha256": "0aa1cffcb1ce44ee5d99ea3c3634543287a50aea5c8de4e64670397ef13179f0",
+      "bytes": 4718
+    },
+    {
+      "local": "tools/vstep_daily.py",
+      "sha256": "7347408a8f39c5f9929c484d957a7402832b9c063f8b6cd97ff930092cd06a4e",
+      "bytes": 9845
+    },
+    {
+      "local": "tools/vstep_draft.py",
+      "sha256": "359840a889a023f7421e4cfaa0f9bfdb3f92e8eb645a7c2b63d33fafbd112a90",
+      "bytes": 13300
+    },
+    {
+      "local": "tools/vstep_exam.py",
+      "sha256": "43f432cd200d8be2da4be38343735888dc04bf05ff4da78f0c27b5f5c2c0e230",
+      "bytes": 10887
+    },
+    {
+      "local": "tools/vstep_placement.py",
+      "sha256": "ed90ec4485cfd7bab2cd0a9bac360f47f5a2905a07ff97a7374b7544dc4147db",
+      "bytes": 13359
+    },
+    {
+      "local": "tools/vstep_release.py",
+      "sha256": "e273e94de81c2c9294c1b56ea1fa03d83247a4d7ec66a8783ade475c994c9e68",
+      "bytes": 5766
+    },
+    {
+      "local": "tools/vstep_srs.py",
+      "sha256": "2c13127635826b523980135519fea80ae3b19023b90eadc6a6a8ca9a22d78558",
+      "bytes": 9849
+    },
+    {
+      "local": "tools/vstep_strategy.py",
+      "sha256": "3dd900f81b7d358eb93795860d6d52a5f3889cfc5001314bc332565745125ec9",
+      "bytes": 7388
+    }
+  ],
+  "private_handoff": {
+    "repository": "Hiep-h/English-Learning-Private",
+    "commit": "be480226ef77e76a61eefccf306d04b44903f944",
+    "path": "release/vstep-v1.0/index.json"
+  },
+  "counts": {
+    "vstep_units": 320,
+    "reading": 60,
+    "listening": 140,
+    "writing": 60,
+    "speaking": 60,
+    "mcq": 950,
+    "mock_forms": 10,
+    "unit_guides": 95,
+    "unit_models": 36,
+    "audio_review_pass": 140,
+    "vocab_cards": 2268,
+    "grammar_lessons": 48,
+    "grammar_exercises": 1440,
+    "model_answers": 50,
+    "dictation": 100,
+    "shadowing": 100,
+    "toeic_sets": 48,
+    "toeic_questions": 265
+  }
+}
