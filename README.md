@@ -61,6 +61,18 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   3. Gộp **`work/content-dom` @ `05ce7f2` (lô 10–12)** (thống nhất `card_deck` như đã chốt + mở rộng `lvs` ở `renderPreDecks()` cho `C1/C2`), rebuild `content/`.
   4. Chạy lại `tests/e2e/run_qa.py` bản mở rộng (48 ca từ `work/frontend-sprint2` @ `ecefa1a`, kỳ vọng **48/48 PASS** sau khi sửa `busy_grading`) rồi bàn giao chốt base cho Frontend làm `A03–A06`. Sau đó mới làm **`C05`** (Rubric v2).
 
+### 20/12/2026 – 13:25 · Ngân hàng đề VSTEP lô 10 (staging) → đủ lô 10–14 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
+
+- Gói `VSTEP-Lot10-private-handoff.zip` (ngoài repo): SHA256 36/36 OK; `test_vstep_draft.py` OK; `units.public.json` giống từng byte `content-src/vstep/lo10.public.json`.
+- 28 unit (4 Đọc / 40 câu, 14 Nghe / 35 câu, 6 Nói, 4 Viết, 10 dàn ý), tất cả `draft`, `practice`, Nghe `missing`.
+- **Không dùng 28 clip libflite trong gói.** Antigravity đã nghe thấy giọng rè; audio chờ Piper.
+- Theo review 23:36, 4 bài Đọc lô 10 (366–433 từ) chỉ dùng luyện từng bài, không ghép thành đề chuẩn.
+- Kiểm của Claude: không lộ đáp án, đủ phần riêng; 0 trùng ID/family/văn bản; so gần đúng 634 đoạn (gồm script) của lô 10 với gốc và lô 11–14: 0 cặp ≥ 0,6.
+- **Staging đủ lô 10–14:** seed lô 10 → 14 + `support_lot10_13.sql` (60 dàn ý, 7 bài mẫu), chạy 2 lần không lỗi → **199 unit** (Đọc 30, Nghe 84, Nói 51, Viết 34), khớp con số dự kiến của Đốm; tất cả draft.
+- Chấm thử **96/96 bài Đọc/Nghe (435 câu)**: đúng hết → tối đa, sai hết → 0 (rollback). E2E `e2e_lots.js` (5 lô): 12/12 PASS.
+
+**Chờ Hiệp duyệt production (theo thứ tự):** (1) migration 005; (2) seed lô 10, 11, 12, 13, 14; (3) seed hỗ trợ `support_lot10_13.sql`; (4) gộp nhánh vào main. Sau khi nạp, đề vẫn là nháp, người học chưa thấy.
+
 ### 20/12/2026 – 13:10 · Ngân hàng đề VSTEP lô 13–14 (staging) (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
 
 **Gói riêng** (`VSTEP-Lot13-private-handoff.zip`, `VSTEP-Lot14-private-handoff.zip`): giải nén ngoài repo.
