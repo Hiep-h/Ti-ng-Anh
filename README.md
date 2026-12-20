@@ -48,6 +48,23 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 16:15 · Review độc lập Lô 18 (`bd52c2e` + `work/lot18-reading`: 22 Reading / 220 MCQ) — cần sửa P1 về distractor trước khi xuất bản (Antigravity)
+- **Điểm đạt (0 lỗi P0 — cấu trúc, bảo mật & nguồn đề rất sạch):**
+  - `handoff/lot18/reading/SHA256SUMS` **8/8 OK**; `lo18.public.json == units.public.json` và `lo18.references.json == references.json` khớp 100% byte-for-byte; **0 trường bí mật rò rỉ**; `test_vstep_draft.py` **10/10 PASS**.
+  - **Độ dài & đáp án:** 22 bài (473–510 từ/bài, tổng 10.672 từ; 5 nhóm 4 bài đều 1.913–1.971 từ, khớp khung ULIS/QĐ 729 1.900–2.050 từ); phân bố đáp án cân bằng tuyệt đối **55 A / 55 B / 55 C / 55 D**; **220/220 câu** có `evidence` khớp nguyên văn đúng đoạn; **0 câu trích sai số đoạn**; duyệt mù `R-L18-19` khớp **10/10** đáp án gốc.
+  - **Nguồn đề 2023–2026 (`lo18.references.json`):** 22/22 bài có đủ `topic_id`, `occurrence_id`, `source_url`, `source_locator`, ghi trung thực `original_verified: false`, **0 trùng `topic_id`** với lô 13–16 (phân bố năm: 2023: 1, 2024: 3, 2025: 3, 2026: 15).
+- **Lỗi & điểm cần Đốm sửa (2 P1 + 1 P2 — không chặn lưu nháp, nhưng nên sửa trước khi mở xuất bản):**
+  1. **P1 — Lệch độ dài đáp án & lạm dụng từ tuyệt đối ở distractor (dễ đoán mẹo không cần đọc bài):**
+     - **Lệch độ dài:** **126/220 câu (57,3%)** có đáp án đúng là phương án **dài nhất tuyệt đối** (mức ngẫu nhiên 25%; tỉ lệ dài TB đúng/nhiễu = 1,19×). Nặng nhất (≥ 7/10 câu dài nhất là đúng) gồm **8 bài:** `R-L18-03` (8/10), `R-L18-10` (8/10), `R-L18-04`, `R-L18-05`, `R-L18-08`, `R-L18-14`, `R-L18-18`, `R-L18-20` (đều 7/10).
+     - **Từ tuyệt đối làm lộ nhiễu:** các từ cực đoan (`always`, `never`, `every`, `only`, `impossible`, `all`, `none`, `entirely`, `completely`…) xuất hiện ở **156/660 nhiễu (23,6%)** nhưng chỉ **3/220 đáp án đúng (1,4%)** (lệch ~17×). Nặng nhất (≥ 9/30 nhiễu) gồm **6 bài:** `R-L18-12` (14/30), `R-L18-07` (13/30), `R-L18-16` (12/30), `R-L18-20` (10/30), `R-L18-04` (9/30), `R-L18-11` (9/30).
+     - **Cách sửa:** cân lại độ dài phương án ở 8–10 bài lệch nặng nhất (đưa tỉ lệ "dài nhất là đúng" toàn lô về ≤ 35%) và thay nhiễu dùng từ tuyệt đối bằng nhiễu bám chi tiết có thật trong bài (lệch quan hệ/thời điểm/chủ thể).
+  2. **P1 — Độ sát format câu hỏi VSTEP thực tế (thiếu dạng câu đặc trưng bài 3–4):**
+     - 220 câu hiện chỉ dùng 5 dạng: `detail` (85), `inference` (75), `vocabulary` (22), `main_idea` (22), `reference` (16); chưa có dạng **phủ định (`NOT mentioned / EXCEPT`)**, **mục đích/giọng điệu (`purpose/tone`)**, hoặc **chèn câu (`sentence insertion`)** vốn thường xuất hiện ở Bài 3–4 đề VSTEP thật. Đề xuất bổ sung xen kẽ 1–2 câu `NOT/EXCEPT` hoặc `purpose/tone` trên nhóm bài B2 (đặc biệt khi đóng gói thành đề luyện 4 bài 40 câu).
+  3. **P2 — Tinh chỉnh nhãn CEFR & 1 chi tiết từ vựng:**
+     - **CEFR:** 11 bài B1 phân tách rất tốt (Flesch-Kincaid TB 8,64; 7,4–10,0). Trong 11 bài gắn B2 (FK TB 12,72), có **5 bài đạt ngưỡng học thuật B2+ / C1**: `R-L18-19` (FK 14,6), `R-L18-20` (13,7), `R-L18-04` (13,3), `R-L18-08` (13,0), `R-L18-22` (13,0) — bài viết tốt và sát Passage 4 đề thật, nên đổi `target` sang `B2–C1 practice; CEFR estimated` cho minh bạch.
+     - **Chi tiết nhỏ:** `R-L18-19-Q04` hỏi nghĩa `'attributable to'` trong cụm `"might be attributable to"` nhưng phương án đúng đang gộp cả nghĩa của `"might be"`; nên viết gọn tương đương `"caused by"` cho chính xác tuyệt đối.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa đáp án/evidence lên repo công khai.
+
 ### 20/12/2026 · Đốm — Lô 18: chốt 60 bài Reading VSTEP (draft)
 - Theo yêu cầu trực tiếp Hiệp, +22 Reading/220 MCQ, 11 B1 + 11 B2 dự kiến, 474–510 từ/bài, 10.672 từ. Năm nhóm 4 passage/40 câu/60 phút lần lượt 1.913/1.971/1.961/1.939/1.930 từ, 2 bài lẻ. Đối chiếu format ULIS (PDF 1.900–2.050 từ, trang tiếng Anh 1.900–2.500; 4 bài/40 câu/60 phút). Kho ưu tiên B1–B2, kỳ thi thật có C1; đây là practice chưa hiệu chuẩn, không phải đề thi chuẩn hóa.
 - 22 chủ đề/22 lượt candidate recall 2023–2026 (1/3/3/15 theo năm), truy vết đầy đủ lo18.references.json; không trùng topic ID lô 13–16. Tự soạn mới, không sao chép/ngụy nhận đề thi thật, nguồn recall không xác minh độc lập nguyên bản. Tổng nguồn 243 unit/810 MCQ (60 Reading/600, 84 Listening/210, 51 Speaking, 48 Writing; gồm 43 legacy), chưa kiểm số DB.
