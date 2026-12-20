@@ -929,6 +929,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/b1-practical-admin-26.json",
+    "sha256": "92e05dc47eaecc75311bdd6d5973c1ad94fad8f04984313b266db1375ec903a7",
+    "bytes": 6485,
+    "id": "b1-practical-admin-26",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Education & learning",
+    "n": 13,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/b1-retail-09.json",
     "sha256": "486980b39258f6e2a64b183bbe850394926ee498b05456ae668f766350c6fd1b",
     "bytes": 7843,
@@ -1070,6 +1082,18 @@
     "cat": "topic",
     "topic": "Work & careers",
     "n": 12,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/b1-work-phrases-26.json",
+    "sha256": "f8490a7f23b0a196974702aa0e9e7a2061a863f7965aa1dfee68c96c5b25b34c",
+    "bytes": 6934,
+    "id": "b1-work-phrases-26",
+    "version": 1,
+    "lvl": "B1",
+    "cat": "topic",
+    "topic": "Work & careers",
+    "n": 13,
     "status": "pilot"
    },
    {
@@ -2083,8 +2107,8 @@
   "dictionary": [
    {
     "path": "dict/index.json",
-    "sha256": "bbd0e6ead986003fc6e19102c7bdb3aa8d0e0af7122d4c826ba3424f8704f872",
-    "bytes": 227385
+    "sha256": "b5ccaf03aec1aeb29ef483e86130407420efbb6d9fc371d8b55d2d5c9f4bc431",
+    "bytes": 229546
    }
   ],
   "curriculum": [
@@ -2223,6 +2247,30 @@
     "part": 7,
     "level": "B2",
     "title": "Đọc hai tài liệu: đăng ký workshop",
+    "count": 4,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p5-b1-workplace-26.json",
+    "sha256": "6a019dd2a1f268f6ace14a45b413e25d7f517a6c740dbb8693aa856983fa489b",
+    "bytes": 2991,
+    "id": "toeic-p5-b1-workplace-26",
+    "part": 5,
+    "level": "B1",
+    "title": "Workplace notices and correspondence",
+    "count": 8,
+    "split": "practice",
+    "version": 1
+   },
+   {
+    "path": "toeic/toeic-p7-b1-training-26.json",
+    "sha256": "a98db7025f88f1f83409d353e3439a670d151310663c97e88f708e3438ba37be",
+    "bytes": 3372,
+    "id": "toeic-p7-b1-training-26",
+    "part": 7,
+    "level": "B1",
+    "title": "Training notice and staff email",
     "count": 4,
     "split": "practice",
     "version": 1
@@ -2674,25 +2722,25 @@
   ]
  },
  "counts": {
-  "vocab_cards": 2268,
+  "vocab_cards": 2294,
   "grammar_lessons": 48,
   "grammar_exercises": 1440,
   "model_prompts": 25,
   "model_answers": 50,
   "dictation": 100,
   "shadowing": 100,
-  "dictionary_forms": 4946,
+  "dictionary_forms": 4972,
   "curriculum_units": 48,
-  "toeic_sets": 48,
-  "toeic_questions": 265
+  "toeic_sets": 50,
+  "toeic_questions": 277
  },
  "vocab_by_level": {
   "A1": 534,
-  "A2": 478,
-  "B1": 671,
-  "B2": 573,
+  "A2": 479,
+  "B1": 691,
+  "B2": 578,
   "C1": 8,
   "C2": 4
  },
- "content_revision": "b0067d70788b9a3229bdfb142da8fa5029c895621aa37d0e4b645fb0b2f642ec"
+ "content_revision": "8f98ee2655e26893ecc63311a2484d9f880904a70b4090e0a233a331f7476d52"
 }

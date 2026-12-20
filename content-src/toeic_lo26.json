@@ -1,0 +1,237 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p5-b1-workplace-26",
+      "version": 1,
+      "part": 5,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Workplace notices and correspondence",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b1-workplace-26-01",
+          "q": "Please _____ for the safety workshop by Thursday.",
+          "options": [
+            "register",
+            "registration",
+            "registered",
+            "registering"
+          ],
+          "answer": 0,
+          "explain_vi": "Sau please dùng động từ nguyên mẫu register; các dạng khác không phù hợp.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-02",
+          "q": "The parcel will be ready for _____ after 2 p.m.",
+          "options": [
+            "collect",
+            "collects",
+            "collection",
+            "collected"
+          ],
+          "answer": 2,
+          "explain_vi": "Cụm ready for collection = sẵn sàng đến lấy; danh từ collection phù hợp với thông báo trạng thái bưu kiện.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-03",
+          "q": "All staff must attend the training session _____ they completed it last month.",
+          "options": [
+            "until",
+            "unless",
+            "during",
+            "despite"
+          ],
+          "answer": 1,
+          "explain_vi": "Unless nghĩa là trừ khi, câu nêu ngoại lệ; during/despite không nối mệnh đề theo cách này.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-04",
+          "q": "We look forward to _____ your feedback on the new timetable.",
+          "options": [
+            "receive",
+            "received",
+            "receipt",
+            "receiving"
+          ],
+          "answer": 3,
+          "explain_vi": "Look forward to + V-ing; receiving your feedback đúng cấu trúc.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-05",
+          "q": "The replacement lamp is currently out _____ stock.",
+          "options": [
+            "of",
+            "from",
+            "to",
+            "over"
+          ],
+          "answer": 0,
+          "explain_vi": "Out of stock là cụm cố định: hết hàng.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-06",
+          "q": "The event organiser emailed the participants _____ the venue had changed.",
+          "options": [
+            "despite",
+            "unless",
+            "because",
+            "during"
+          ],
+          "answer": 2,
+          "explain_vi": "Because nêu lý do gửi email: địa điểm đã thay đổi.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-07",
+          "q": "Please submit proof of payment _____ the application form.",
+          "options": [
+            "between",
+            "along with",
+            "instead",
+            "across"
+          ],
+          "answer": 1,
+          "explain_vi": "Along with = cùng với; nộp bằng chứng thanh toán kèm đơn đăng ký.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-workplace-26-08",
+          "q": "The coordinator has not yet _____ the final list of volunteers.",
+          "options": [
+            "confirm",
+            "confirmation",
+            "confirming",
+            "confirmed"
+          ],
+          "answer": 3,
+          "explain_vi": "Has not yet + quá khứ phân từ, confirmed.",
+          "tag": "tense"
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null,
+        "level_note": "Tự soạn TOEIC-style, CEFR ước tính, không phải đề ETS."
+      }
+    },
+    {
+      "id": "toeic-p7-b1-training-26",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Training notice and staff email",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "notice26",
+          "title": "Staff training notice",
+          "text": "To all customer service staff: The training session on 8 May will take place in Room 204 instead of the usual meeting room. Please register using the staff portal by 5 May. Staff who attended the same session in March do not need to register again. Bring your staff ID and a notebook. The coordinator will email the session materials on 7 May. If you cannot attend, contact your supervisor before the registration deadline."
+        },
+        {
+          "id": "email26",
+          "title": "Email from a staff member",
+          "text": "Dear Ms Lee, I completed the March training session, but my colleague Daniel joined the team in April. He tried to register yesterday, but his staff portal account is not active yet. Could you tell us how he can register? He is available on 8 May and has his staff ID. Kind regards, Rosa"
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b1-training-26-01",
+          "q": "What is different about the May session?",
+          "options": [
+            "The start date",
+            "The location",
+            "The required identification",
+            "The course materials"
+          ],
+          "answer": 1,
+          "explain_vi": "Room 204 instead of the usual meeting room nghĩa là đổi địa điểm.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "notice26",
+              "quote": "The training session on 8 May will take place in Room 204 instead of the usual meeting room."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-training-26-02",
+          "q": "When will the materials be sent?",
+          "options": [
+            "5 May",
+            "6 May",
+            "8 May",
+            "7 May"
+          ],
+          "answer": 3,
+          "explain_vi": "Thông báo ghi email tài liệu ngày 7 May.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "notice26",
+              "quote": "The coordinator will email the session materials on 7 May."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-training-26-03",
+          "q": "Who needs help with registration?",
+          "options": [
+            "Daniel",
+            "Rosa",
+            "Ms Lee",
+            "The supervisor"
+          ],
+          "answer": 0,
+          "explain_vi": "Daniel không đăng ký được vì tài khoản chưa hoạt động.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "email26",
+              "quote": "I completed the March training session, but my colleague Daniel joined the team in April. He tried to register yesterday, but his staff portal account is not active yet."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b1-training-26-04",
+          "q": "Why does Rosa not need to register again?",
+          "options": [
+            "She is a supervisor.",
+            "She has a staff ID.",
+            "She attended the March session.",
+            "She will be absent in May."
+          ],
+          "answer": 2,
+          "explain_vi": "Rosa đã học buổi tháng 3; thông báo miễn đăng ký lại cho người đã tham dự.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "email26",
+              "quote": "I completed the March training session, but my colleague Daniel joined the team in April."
+            },
+            {
+              "source_id": "notice26",
+              "quote": "Staff who attended the same session in March do not need to register again."
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "author": "Đốm (ChatGPT)",
+        "status": "pilot",
+        "reviewer": null,
+        "level_note": "Tự soạn TOEIC-style, CEFR ước tính, không phải đề ETS."
+      }
+    }
+  ]
+}
