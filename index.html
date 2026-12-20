@@ -644,7 +644,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
     <section><div class="line"><h2>Luyện theo kỹ năng</h2><button data-go="vle">Kho đề</button></div><div class="sheet" id="home-skills"></div></section>
     <section><div class="line"><h2>Kế hoạch hôm nay</h2><button data-go="today">Mở hồ sơ</button></div><div class="sheet" id="home-plan"></div><p class="src" id="h4-src"></p></section>
   </div>
-  <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b> · Lộ trình 4 tháng <b id="st-road">0%</b></p>
+  <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b></p>
 </div>
 
 <!-- ================= ÔN TẬP ================= -->
@@ -917,7 +917,6 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
       <div class="row" style="margin-top:14px;gap:14px;align-items:center"><span class="big" id="sc-avg">—</span><span class="lvlpill" id="sc-lvl">—</span></div>
       <p class="mute" id="sc-hint"></p>
     </div>
-    <div class="panel"><h2>Lộ trình ~4 tháng (10–12 giờ/tuần)</h2><div class="check" id="roadmap"></div></div>
     <div class="panel"><h2>Lịch tuần mẫu</h2><div class="tw"><table>
       <tr><th>Ngày</th><th>Việc</th></tr>
       <tr><td>T2/T4/T6</td><td>30' thẻ từ + 60' Listening, rồi nghe chép chính tả và nhại theo transcript</td></tr>
@@ -971,7 +970,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const STANDALONE=true;
-const BUILD='1797765772';
+const BUILD='1797766270';
 /* bản web: có bản mới thì tự tải lại (điện thoại khó bấm Ctrl+F5) */
 let bootT=Date.now();
 function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)||BUILD.startsWith('__'))return;
@@ -2252,7 +2251,6 @@ function renderHome(){
   const v=['VSTEP Nghe','VSTEP Đọc','VSTEP Viết','VSTEP Nói'].map(k=>state.last[k]);
   renderRulerYou(v);
   $('#st-n').textContent=state.hist.length;$('#st-due').textContent=dueList().length;
-  $('#st-road').textContent=Math.round(Object.values(state.road).filter(Boolean).length/ROAD.length*100)+'%';
   try{renderHomeV4();}catch(e){console.error(e);}
 }
 
@@ -2391,7 +2389,7 @@ const ROAD=[['Tuần 1','Hỏi Phòng Đào tạo: khóa mình cần bậc 3 hay
  ['Tháng 3','Speaking: mỗi ngày 1 đề, nói kín thời gian'],['Tháng 3–4','Đăng ký thi VSTEP sớm (đợt thi thường đầy chỗ)'],
  ['Tháng 4','2 tuần/lần thi thử đầy đủ, theo dõi điểm ở mục Tiến độ'],['Tháng 4','TB thi thử ≥ mục tiêu + 0,5 trong 2 lần liên tiếp → sẵn sàng đi thi'],
  ['Sau VSTEP','Nếu cần TOEIC: 6–10 tuần chiến thuật Part 1–7 + đề ETS'],['Sau VSTEP','Nếu cần S&W: 4–6 tuần luyện Q1–11 Nói và Q1–8 Viết']];
-function renderRoad(){$('#roadmap').innerHTML=ROAD.map((r,i)=>`<label><input type="checkbox" data-i="${i}" ${state.road[i]?'checked':''}><span><span class="tag">${r[0]}</span> ${esc(r[1])}</span></label>`).join('');
+function renderRoad(){if(!$('#roadmap'))return;$('#roadmap').innerHTML=ROAD.map((r,i)=>`<label><input type="checkbox" data-i="${i}" ${state.road[i]?'checked':''}><span><span class="tag">${r[0]}</span> ${esc(r[1])}</span></label>`).join('');
   $('#roadmap').querySelectorAll('input').forEach(c=>c.onchange=()=>{state.road[c.dataset.i]=c.checked;save();});}
 function renderScore(){
   const m={l:'VSTEP Nghe',r:'VSTEP Đọc',w:'VSTEP Viết',s:'VSTEP Nói'};
