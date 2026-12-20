@@ -167,6 +167,36 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 **Phân công không đổi:** Đốm ưu tiên phương pháp học/ôn tập, xử lý review học liệu và hoàn thiện audio; không nhận triển khai UI trong đợt này. Claude phụ trách frontend V4 + tích hợp lộ trình; Anti kiểm định. 
 
+## STAGING REVIEW — nhánh `review/web-staging` (chưa gộp main, chờ Hiệp duyệt)
+
+Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo [WEB-REVIEW.md](content-src/vstep/review/WEB-REVIEW.md). Ghi lỗi theo mẫu issue `[WEB-Rxx]` trong file đó, kèm commit bên dưới.
+
+| Mục | Giá trị |
+| --- | --- |
+| Preview theo nhánh (luôn là bản mới nhất) | https://review-web-staging.tu-hoc-tieng-anh.pages.dev |
+| Preview cố định của commit | https://02aece90.tu-hoc-tieng-anh.pages.dev |
+| Commit đã deploy | `ff2ab85` (Cloudflare Pages: Deploy successful, 20/12/2026 22:2x giờ VN) |
+| Gốc | `main` @ `8375c1a` (VSTEP v1.0 + Zero AI, PR #10) |
+| Thêm so với main | Học liệu Lô 26 Anti đã duyệt (`893e1db`, duyệt `a93865c`): 26 thẻ từ (2.268 → 2.294), 2 set TOEIC 12 câu (265 → 277); WEB-REVIEW.md; tools/validate_vstep_model_addendum.py |
+| Backend | **Chưa có Supabase staging riêng.** Mọi bản preview `*.tu-hoc-tieng-anh.pages.dev` không nối CSDL production (index.html: `IS_STAGING`, `STAGING_SUPA` để trống, chặn cấu hình trỏ về `cuhuatjgrskpafdebgpb`), góc trên có nhãn STAGING. Dữ liệu chỉ lưu trong trình duyệt. Web chính `tu-hoc-tieng-anh.pages.dev` vẫn dùng CSDL thật như cũ. |
+| AI | Không gọi AI tự động (giữ từ PR #10). Khi chưa có backend staging thì nút "Yêu cầu AI chấm bài này" cũng không gửi được gì. |
+
+**Giới hạn hiện tại:** gói Supabase miễn phí đã đủ 2 dự án nên chưa tạo được CSDL staging. Khi chưa có, preview chỉ review được giao diện, mobile, học liệu tĩnh (từ vựng, ngữ pháp, TOEIC, dictation) và zero AI. Các phần cần máy chủ (Kho đề, Thi thử, Đầu vào, Kế hoạch VSTEP, SRS đồng bộ, RLS 2 tài khoản) chưa review được trên preview. Có CSDL staging thì điền `STAGING_SUPA` rồi nạp migration 001–008 + học liệu v1.0 + 12 bài mẫu Lô 26 (private) bằng tài khoản giả lập.
+
+### Nghiệm thu R01–R09 (cập nhật theo từng commit)
+
+| ID | Trạng thái @ `ff2ab85` | Ghi chú |
+|---|---|---|
+| R01 Zero AI | Claude: ĐẠT phần tĩnh | E2E 65/65 (có 3 ca ZERO-AI). Mở preview ở 360/390/768/1280px: 0 request tới Supabase/functions/Gemini, 0 lỗi JS. Chờ Anti kiểm network; luồng W/S chờ backend staging. |
+| R02 Tách staging, RLS | Một phần | Preview không thể ghi production (đã kiểm). RLS 2 tài khoản chờ backend staging. |
+| R03 Mobile V4 | Chờ Đốm + Anti | 360/390/768px không tràn ngang (Claude đo trang chủ). |
+| R04 Học hôm nay | Chờ backend staging | Kế hoạch VSTEP lưu máy chủ. |
+| R05 Học liệu | Chờ Đốm + Anti | build/validate 0 lỗi, test_content PASS: 2.294 thẻ, 277 câu TOEIC. Bank 320 unit/140 audio nằm ở CSDL. |
+| R06 Thi thử | Chờ backend staging | |
+| R07 Mastery/SRS | Chờ backend staging | |
+| R08 Hiệu năng | Chờ Anti | |
+| R09 Báo lỗi học liệu | Chưa làm | Web chưa có nút báo lỗi theo task/card ID; cần Đốm chốt trường dữ liệu. |
+
 ## YÊU CẦU CHỐT CỦA HIỆP 20/12/2026 — Zero AI tự động (Claude ưu tiên P0)
 
 **Mệnh lệnh triển khai mới nhất, thay thế các mô tả AI mặc định trong README cũ:** mọi hoạt động học, làm đề, xếp lịch, sửa MCQ, tra từ, ôn lỗi, chấm/hiển thị kết quả khách quan, mở tài liệu và xem lịch sử phải dùng dữ liệu soạn sẵn + code. Không tự động gọi bất kỳ API AI/LLM nào (Gemini, Claude, ChatGPT, endpoint AI Edge, dịch vụ AI thay thế). Supabase Auth/DB/RPC/storage và tải file tĩnh vẫn cần để lưu học liệu/tiến độ; không nhầm với API AI. **Chỉ giữ AI tùy chọn chấm Writing/Speaking khi Hiệp chủ động yêu cầu từng bài sau nộp.** Không ẩn nút rồi coi như đã bỏ. Không xóa dữ liệu cũ. Phần này cần Claude triển khai trên nhánh frontend/backend riêng, Anti kiểm, Hiệp duyệt mới merge.
@@ -201,6 +231,10 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+### 20/12/2026 — Claude: dựng nhánh staging review/web-staging + Cloudflare Preview (chưa gộp main)
+- Nhánh `review/web-staging` từ main `8375c1a`, thêm học liệu Lô 26 đã Anti duyệt, preview không nối CSDL thật. Chi tiết, URL và bảng R01–R09 ở mục STAGING REVIEW phía trên. Kiểm: E2E 65/65, build/validate 0 lỗi, test_content PASS, Cloudflare Pages deploy thành công `ff2ab85`.
+- Chưa làm: Supabase staging riêng (hết chỗ gói miễn phí, chờ Hiệp chọn), 12 bài mẫu W/S Lô 26 (private, chỉ nạp vào CSDL), R09.
 
 ### 20/12/2026 — Claude: tích hợp VSTEP v1.0 vào frontend V4 (PR #10, ĐÃ lên production theo duyệt của Hiệp 21:47)
 
