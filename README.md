@@ -232,6 +232,10 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 23:16 — Claude: gộp PR #11 (`review/web-staging`) vào main (Hiệp chọn "Gộp main ngay")
+- Squash-merge; đổi `const BUILD='1797783382'` để máy người học nhận bản mới. Web chính có: học liệu Lô 26–27, sửa 4 P1 + 5 P2 review V4, Tiến độ 7 ngày, ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ. Máy chủ (009, 010, 27 bài mẫu) đã chạy trước đó.
+- Kiểm trước khi gộp: E2E 67/67, SQL 32/32 + 18/18. Anti chưa retest các mục P1/P2 và giao diện ôn mới: review lại trên web chính.
+
 ### 20/12/2026 — Claude: chạy 009 + 010 trên production, nạp 27 bài mẫu Lô 26–27, ôn ngữ pháp và lỗi đầu vào ở máy chủ (`review/web-staging`, chưa gộp main)
 - **Production (Hiệp duyệt "chạy migration 009… Làm hết đi"):** migration 009 `vle_progress_week` đã chạy; anon không gọi được, user chỉ gọi được `vle_progress_week`. Thử bằng tài khoản thật trong giao dịch rollback.
 - **27 bài mẫu Viết/Nói Lô 26–27** (private, `English-Learning-Private` nhánh `work/lot26-models` 3ce1e82, `work/lot27-models` d288e2c) đã nạp vào `vle_unit_support.model` trên production. 27 `prompt_sha256` khớp đề trên production, SHA256SUMS private khớp; không ghi đè hướng dẫn cũ. Tổng production: 63 bài mẫu. Không có nội dung bài mẫu trong repo này.
