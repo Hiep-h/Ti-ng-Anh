@@ -8,6 +8,13 @@ delete from storage.buckets where id = 'vle-audio' and not exists (select 1 from
 drop function if exists public.vle_is_pilot(), public.vle_ai_claim(uuid,uuid,text,text,integer), public.vle_ai_release(uuid,uuid,text,text), public.vle_ai_release(uuid,uuid,text),
   public.vle_ai_quota(uuid,text,integer), public.vle_admin_pilot(text,boolean), public.vle_admin_pilot_list(),
   public.vle_save_ai_assessment(uuid,uuid,jsonb,text,boolean,text);
+drop policy if exists vle_unit_audio_read on storage.objects;  -- 006
+drop policy if exists vle_unit_audio_upload on storage.objects;
+delete from storage.buckets where id = 'vle-unit-audio' and not exists (select 1 from storage.objects where bucket_id = 'vle-unit-audio');
+drop function if exists public.vle_admin_audio_list(), public.vle_admin_attach_audio(text,integer,text), public.vle_can_upload_unit_audio(text),
+  public.vle_can_read_unit_audio(text), public.vle_audio_approve(text,integer,text,text,numeric,text,text,jsonb),
+  public.vle_unit_payload(text,integer,jsonb), public.vle_audio_ready(text,integer);
+drop table if exists public.vle_unit_audio;
 drop table if exists public.vle_unit_support;  -- 005
 drop table if exists public.vle_ai_claims, public.vle_ai_usage, public.vle_pilot_users;
 -- schema vle_backup giữ lại (bản sao lưu), xoá tay nếu chắc chắn

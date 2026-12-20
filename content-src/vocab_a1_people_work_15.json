@@ -1,0 +1,392 @@
+{
+  "id": "a1-people-work-15",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "boy.n.1",
+      "w": "boy",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/bɔɪ/",
+      "accent": "BrE",
+      "vi": "bé trai",
+      "def": "a male child",
+      "ex": "The boy is playing football.",
+      "ex_vi": "Bé trai đang đá bóng.",
+      "col": [
+        "little boy",
+        "young boy"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "girl",
+          "type": "liên quan",
+          "vi": "bé gái"
+        }
+      ],
+      "forms": [
+        "boys"
+      ]
+    },
+    {
+      "id": "girl.n.1",
+      "w": "girl",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɡɜːl/",
+      "accent": "BrE",
+      "vi": "bé gái",
+      "def": "a female child",
+      "ex": "The girl has a red bag.",
+      "ex_vi": "Bé gái có một chiếc túi đỏ.",
+      "col": [
+        "little girl",
+        "young girl"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "boy",
+          "type": "liên quan",
+          "vi": "bé trai"
+        }
+      ],
+      "forms": [
+        "girls"
+      ]
+    },
+    {
+      "id": "man.n.1",
+      "w": "man",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/mæn/",
+      "accent": "BrE",
+      "vi": "đàn ông",
+      "def": "an adult male person",
+      "ex": "A man is waiting outside.",
+      "ex_vi": "Một người đàn ông đang đợi bên ngoài.",
+      "col": [
+        "young man",
+        "old man"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "woman",
+          "type": "liên quan",
+          "vi": "phụ nữ"
+        }
+      ],
+      "forms": [
+        "men"
+      ]
+    },
+    {
+      "id": "woman.n.1",
+      "w": "woman",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈwʊmən/",
+      "accent": "BrE",
+      "vi": "phụ nữ",
+      "def": "an adult female person",
+      "ex": "The woman teaches English.",
+      "ex_vi": "Người phụ nữ dạy tiếng Anh.",
+      "col": [
+        "young woman",
+        "old woman"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "man",
+          "type": "liên quan",
+          "vi": "đàn ông"
+        }
+      ],
+      "forms": [
+        "women"
+      ]
+    },
+    {
+      "id": "person.n.1",
+      "w": "person",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈpɜːsən/",
+      "accent": "BrE",
+      "vi": "người",
+      "def": "one human being",
+      "ex": "There is one person in the room.",
+      "ex_vi": "Có một người trong phòng.",
+      "col": [
+        "one person",
+        "another person"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "people",
+          "type": "liên quan",
+          "vi": "mọi người"
+        }
+      ],
+      "forms": [
+        "people",
+        "persons"
+      ]
+    },
+    {
+      "id": "people.n.1",
+      "w": "people",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈpiːpəl/",
+      "accent": "BrE",
+      "vi": "mọi người; nhiều người",
+      "def": "more than one person",
+      "ex": "Three people are waiting.",
+      "ex_vi": "Ba người đang chờ.",
+      "col": [
+        "young people",
+        "many people"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "person",
+          "type": "liên quan",
+          "vi": "người"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "group.n.1",
+      "w": "group",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɡruːp/",
+      "accent": "BrE",
+      "vi": "nhóm",
+      "def": "a number of people or things together",
+      "ex": "We work in a group.",
+      "ex_vi": "Chúng tôi làm việc theo nhóm.",
+      "col": [
+        "a small group",
+        "group of students"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "team",
+          "type": "liên quan",
+          "vi": "đội"
+        }
+      ],
+      "forms": [
+        "groups"
+      ]
+    },
+    {
+      "id": "farmer.n.1",
+      "w": "farmer",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈfɑːmə/",
+      "accent": "BrE",
+      "vi": "nông dân",
+      "def": "a person who grows crops or keeps farm animals",
+      "ex": "My uncle is a farmer.",
+      "ex_vi": "Chú tôi là nông dân.",
+      "col": [
+        "local farmer",
+        "dairy farmer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "farm",
+          "type": "liên quan",
+          "vi": "nông trại"
+        }
+      ],
+      "forms": [
+        "farmers"
+      ]
+    },
+    {
+      "id": "worker.n.1",
+      "w": "worker",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈwɜːkə/",
+      "accent": "BrE",
+      "vi": "người lao động",
+      "def": "a person who works",
+      "ex": "The workers start at eight.",
+      "ex_vi": "Các công nhân bắt đầu lúc tám giờ.",
+      "col": [
+        "factory worker",
+        "office worker"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "work",
+          "type": "liên quan",
+          "vi": "làm việc"
+        }
+      ],
+      "forms": [
+        "workers"
+      ]
+    },
+    {
+      "id": "singer.n.1",
+      "w": "singer",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsɪŋə/",
+      "accent": "BrE",
+      "vi": "ca sĩ",
+      "def": "a person who sings",
+      "ex": "My favourite singer is on TV.",
+      "ex_vi": "Ca sĩ yêu thích của tôi đang lên TV.",
+      "col": [
+        "pop singer",
+        "famous singer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "song",
+          "type": "liên quan",
+          "vi": "bài hát"
+        }
+      ],
+      "forms": [
+        "singers"
+      ]
+    },
+    {
+      "id": "job.n.1",
+      "w": "job",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/dʒɒb/",
+      "accent": "BrE",
+      "vi": "công việc",
+      "def": "regular work that you do for money",
+      "ex": "My brother has a new job.",
+      "ex_vi": "Anh tôi có công việc mới.",
+      "col": [
+        "find a job",
+        "part-time job"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "work",
+          "type": "liên quan",
+          "vi": "việc làm"
+        }
+      ],
+      "forms": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "office.n.1",
+      "w": "office",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɒfɪs/",
+      "accent": "BrE",
+      "vi": "văn phòng",
+      "def": "a room or building where people do business or administrative work",
+      "ex": "I work in a small office.",
+      "ex_vi": "Tôi làm việc trong văn phòng nhỏ.",
+      "col": [
+        "office worker",
+        "at the office"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "job",
+          "type": "liên quan",
+          "vi": "công việc"
+        }
+      ],
+      "forms": [
+        "offices"
+      ]
+    },
+    {
+      "id": "birthday.n.1",
+      "w": "birthday",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbɜːθdeɪ/",
+      "accent": "BrE",
+      "vi": "sinh nhật",
+      "def": "the yearly date of someone's birth",
+      "ex": "Today is my sister's birthday.",
+      "ex_vi": "Hôm nay là sinh nhật em gái tôi.",
+      "col": [
+        "birthday party",
+        "birthday card"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "party",
+          "type": "liên quan",
+          "vi": "bữa tiệc"
+        }
+      ],
+      "forms": [
+        "birthdays"
+      ]
+    },
+    {
+      "id": "party.n.1",
+      "w": "party",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈpɑːti/",
+      "accent": "BrE",
+      "vi": "bữa tiệc",
+      "def": "a social event where people meet for enjoyment",
+      "ex": "We have a party on Friday.",
+      "ex_vi": "Chúng tôi có một bữa tiệc vào thứ Sáu.",
+      "col": [
+        "birthday party",
+        "have a party"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "birthday",
+          "type": "liên quan",
+          "vi": "sinh nhật"
+        }
+      ],
+      "forms": [
+        "parties"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; mục không có Oxford được kiểm A2 Key Cambridge (2025). Mức nghĩa cụ thể/IPA chưa được review độc lập; nội dung tự soạn."
+  }
+}

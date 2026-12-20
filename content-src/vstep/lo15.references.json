@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "lot": 15,
+  "status": "draft",
+  "method": "topic-only adaptation, not verified past paper wording; Reading part unreported, CEFR estimate",
+  "reference_banks": [
+    "VSTEP_Reference_Bank_2023-2026.json",
+    "VSTEP_Reading_Listening_Reference_2023-2026.json"
+  ],
+  "units": [
+    {
+      "unit_id": "R-L15-01",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "RL-T-c9a85342c85f",
+          "skill": "reading",
+          "summary_vi": "Bữa trưa ở trường qua góc nhìn học sinh",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-8a431028340d",
+              "reported_date": "2026-10-11",
+              "year": 2026,
+              "institution": "Đại học Phenikaa",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "Phenikaa 11/10",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L15-02",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "RL-T-0ae581aac7bf",
+          "skill": "reading",
+          "summary_vi": "Học ngôn ngữ mới",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-2325056cfb9c",
+              "reported_date": "2026-11-28",
+              "year": 2026,
+              "institution": "Đại học Sài Gòn",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "TA28",
+                  "source_url": "https://anhnguthienan.edu.vn/review-de-thi-vstep-sgu-28-11-2026-goi-y-cach-giai/",
+                  "source_locator": "SGU 28/11",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L15-03",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "RL-T-dee26772f8b9",
+          "skill": "reading",
+          "summary_vi": "Người Viking",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-105ad38cbc88",
+              "reported_date": "2026-08-01",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "V26",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Mục Reading theo ngày thi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L15-04",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "RL-T-e8bc59b886f1",
+          "skill": "reading",
+          "summary_vi": "Màn hình thiết bị di động tương lai",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-9d813c539b9b",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L15-01",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-915053f64f54",
+          "skill": "writing",
+          "summary_vi": "Cung cấp thông tin đăng ký hội thảo",
+          "occurrences": [
+            {
+              "occurrence_id": "O-06938741ff96",
+              "reported_date": "2025-04-20",
+              "year": 2025,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 20/04/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L15-02",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-450974f4c59f",
+          "skill": "writing",
+          "summary_vi": "Trả lời lời mời phỏng vấn",
+          "occurrences": [
+            {
+              "occurrence_id": "O-e323b272ac3a",
+              "reported_date": "2025-08-22",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 22/08/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L15-03",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-f66e0bcf548a",
+          "skill": "writing",
+          "summary_vi": "Hướng dẫn làm áp phích thu hút",
+          "occurrences": [
+            {
+              "occurrence_id": "O-ab0790048039",
+              "reported_date": "2025-03-14",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 14/03/2025, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-2de9e387688d",
+              "reported_date": "2025-06-29",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 29/06/2025, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L15-01",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-369528527f5b",
+          "skill": "writing",
+          "summary_vi": "Vai trò giới và chia sẻ việc nhà",
+          "occurrences": [
+            {
+              "occurrence_id": "O-9a26a095c51a",
+              "reported_date": "2025-01-17",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 17/01/2025, mục 4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-e2cf9017043e",
+              "reported_date": "2025-06-08",
+              "year": 2025,
+              "institution": "Đại học Hà Nội",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "HANU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-ha-noi/",
+                  "source_locator": "Kỳ thi ngày 08/06/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L15-02",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-09927ad22d58",
+          "skill": "writing",
+          "summary_vi": "Nguyên nhân và hệ quả của khoảng cách số",
+          "occurrences": [
+            {
+              "occurrence_id": "O-7bd123c32e4c",
+              "reported_date": "2026-01-24",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 24/01/2026, mục 6",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L15-03",
+      "adaptation": "Distinct practice scenario and wording, based only on reported theme.",
+      "references": [
+        {
+          "topic_id": "T-5e7851c653cc",
+          "skill": "writing",
+          "summary_vi": "Hai mặt của trò chơi máy tính với trẻ",
+          "occurrences": [
+            {
+              "occurrence_id": "O-4bf0f415d74f",
+              "reported_date": "2023-05-16",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "E23W",
+                  "source_url": "https://vstepeasy.edu.vn/de-vstep-Writing-2023",
+                  "source_locator": "2023-05-16 / V2 / mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

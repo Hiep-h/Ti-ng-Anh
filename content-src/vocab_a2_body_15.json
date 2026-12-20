@@ -1,0 +1,175 @@
+{
+  "id": "a2-body-15",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Health & fitness",
+  "cards": [
+    {
+      "id": "neck.n.1",
+      "w": "neck",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/nek/",
+      "accent": "BrE",
+      "vi": "cổ",
+      "def": "the part that joins the head and body",
+      "ex": "I wear a scarf around my neck.",
+      "ex_vi": "Tôi quàng khăn quanh cổ.",
+      "col": [
+        "around your neck",
+        "long neck"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "head",
+          "type": "liên quan",
+          "vi": "đầu"
+        }
+      ],
+      "forms": [
+        "necks"
+      ]
+    },
+    {
+      "id": "finger.n.1",
+      "w": "finger",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfɪŋɡə/",
+      "accent": "BrE",
+      "vi": "ngón tay",
+      "def": "one of the long thin parts of your hand",
+      "ex": "She points with her finger.",
+      "ex_vi": "Cô ấy chỉ bằng ngón tay.",
+      "col": [
+        "little finger",
+        "point a finger"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hand",
+          "type": "liên quan",
+          "vi": "bàn tay"
+        }
+      ],
+      "forms": [
+        "fingers"
+      ]
+    },
+    {
+      "id": "shoulder.n.1",
+      "w": "shoulder",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈʃəʊldə/",
+      "accent": "BrE",
+      "vi": "vai",
+      "def": "the part of the body between the neck and upper arm",
+      "ex": "He carries his bag on one shoulder.",
+      "ex_vi": "Anh ấy đeo túi trên một vai.",
+      "col": [
+        "left shoulder",
+        "shoulder bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "arm",
+          "type": "liên quan",
+          "vi": "cánh tay"
+        }
+      ],
+      "forms": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "skin.n.1",
+      "w": "skin",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/skɪn/",
+      "accent": "BrE",
+      "vi": "da",
+      "def": "the outer covering of the body",
+      "ex": "His skin is dry.",
+      "ex_vi": "Da anh ấy khô.",
+      "col": [
+        "dry skin",
+        "soft skin"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "body",
+          "type": "liên quan",
+          "vi": "cơ thể"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "stomach.n.1",
+      "w": "stomach",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈstʌmək/",
+      "accent": "BrE",
+      "vi": "dạ dày, bụng",
+      "def": "the part inside your body where food goes after swallowing",
+      "ex": "I have a pain in my stomach.",
+      "ex_vi": "Tôi bị đau bụng.",
+      "col": [
+        "empty stomach",
+        "stomach pain"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "body",
+          "type": "liên quan",
+          "vi": "cơ thể"
+        }
+      ],
+      "forms": [
+        "stomachs"
+      ]
+    },
+    {
+      "id": "beard.n.1",
+      "w": "beard",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bɪəd/",
+      "accent": "BrE",
+      "vi": "râu cằm",
+      "def": "hair growing on the chin and cheeks of a man",
+      "ex": "My grandfather has a grey beard.",
+      "ex_vi": "Ông tôi có bộ râu bạc.",
+      "col": [
+        "short beard",
+        "grey beard"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hair",
+          "type": "liên quan",
+          "vi": "tóc"
+        }
+      ],
+      "forms": [
+        "beards"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; mục không có Oxford được kiểm A2 Key Cambridge (2025). Mức nghĩa cụ thể/IPA chưa được review độc lập; nội dung tự soạn."
+  }
+}

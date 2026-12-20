@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L15-01",
+      "family_id": "R-L15-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "School lunches",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A change to the school lunch routine",
+      "text": "[1] At a secondary school, students were given forty minutes for lunch each day. Many of them bought a meal in the school dining hall, but some preferred to bring food from home. When the school asked students what they liked least about lunchtime, teachers expected most complaints to concern the menu. Instead, many students reported that they spent too much of the break waiting in a queue. By the time they reached a table, they often had only a few minutes to finish their meals. Some said they would rather eat quickly outside than wait inside the busy hall.\n\n[2] A group of student volunteers decided to investigate the problem. For one week, they noted when different classes arrived and how long students waited. They found that the longest queues formed shortly after the bell, because nearly everyone tried to enter the hall at the same time. The volunteers also discovered that students who wanted cold food had to stand in the same line as those waiting for a hot meal, even though the two types of food were served at separate counters.\n\n[3] The school experimented with a different arrangement. Students who wanted sandwiches or fruit could use a separate entrance, while the hot meal counter continued to operate as before. At first, staff worried that students would enter through the wrong door. The volunteers made signs using simple pictures as well as words, and a teacher stood beside the entrances during the first few days. The new system did not require the school to employ extra workers or increase the size of the hall. It simply allowed different groups of students to move through the building more easily.\n\n[4] There was one difficulty with the trial. Some students had planned to buy a sandwich but changed their minds after seeing the hot meal menu. They then had to leave one queue and join another. To help them choose earlier, the dining hall staff started displaying the menu on a board near the classrooms before lunch. Students could find out which meals were available without entering the hall. The volunteers also asked staff to update the board whenever an item had sold out, so that students did not wait for food that was no longer available.\n\n[5] At the end of the month, the school collected another set of waiting-time records. The lines still became busy just after the bell, but students generally had more time to sit and talk with their friends. More importantly, the project had shown students that small changes could improve a service without making it more expensive. The head teacher invited the volunteers to share their findings with the school council. They recommended checking the system again when a new school year began, because patterns of demand might change as different groups of students joined the school. The dining hall would therefore continue to collect feedback instead of treating the new arrangement as a permanent solution.",
+      "questions": [
+        {
+          "id": "R-L15-01-Q01",
+          "qtype": "detail",
+          "q": "What were students most concerned about in the original survey?",
+          "options": [
+            "Spending too much lunchtime in a queue.",
+            "The absence of cold food.",
+            "The number of dining hall tables.",
+            "The price of the meals."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q02",
+          "qtype": "detail",
+          "q": "When were the queues longest?",
+          "options": [
+            "Just after the lunch bell.",
+            "Near the end of the break.",
+            "Before classes began.",
+            "When the menu was updated."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q03",
+          "qtype": "inference",
+          "q": "Why did the volunteers suggest separate food entrances?",
+          "options": [
+            "All students wanted cold meals instead.",
+            "The school planned to employ more cooks.",
+            "The dining hall had stopped selling hot meals.",
+            "Students buying different meals could avoid sharing one line."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q04",
+          "qtype": "detail",
+          "q": "How did volunteers help students recognise the correct entrance?",
+          "options": [
+            "They changed the colour of the food trays.",
+            "They asked students to bring meals from home.",
+            "They used signs with pictures and words.",
+            "They issued a new ticket for each student."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q05",
+          "qtype": "reference",
+          "q": "What does \"It\" in the final sentence of paragraph 3 refer to?",
+          "options": [
+            "The group of lunchtime staff.",
+            "The teacher standing near a door.",
+            "The size of the school dining hall.",
+            "The new arrangement of entrances."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q06",
+          "qtype": "detail",
+          "q": "Why did some students have to change queues?",
+          "options": [
+            "They changed their food choice after seeing the menu.",
+            "The hot food entrance was closed.",
+            "They were asked to leave by teachers.",
+            "They did not have enough money to buy lunch."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q07",
+          "qtype": "vocab",
+          "q": "The phrase \"sold out\" in paragraph 4 means:",
+          "options": [
+            "reserved for teachers only.",
+            "no longer available because all has been bought.",
+            "available for a lower price.",
+            "served at a different counter."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q08",
+          "qtype": "detail",
+          "q": "What improvement was observed after the trial?",
+          "options": [
+            "All students began buying sandwiches.",
+            "Students had more time to sit with friends.",
+            "The queues completely disappeared.",
+            "The dining hall opened for longer hours."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q09",
+          "qtype": "inference",
+          "q": "Why did volunteers recommend reviewing the system next year?",
+          "options": [
+            "The school had decided to close the hall.",
+            "The new signs would automatically disappear.",
+            "All existing students would stop using it.",
+            "The needs of future students might differ."
+          ]
+        },
+        {
+          "id": "R-L15-01-Q10",
+          "qtype": "main",
+          "q": "What is the main idea?",
+          "options": [
+            "Using student observations can improve a school service.",
+            "Lunch breaks should always last an hour.",
+            "Schools should replace hot meals with sandwiches.",
+            "Dining halls require larger buildings to function."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L15-02",
+      "family_id": "R-L15-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Learning languages",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Sharing languages with a partner",
+      "text": "[1] During her first month at a new language centre, Nhi felt that she was making good progress with grammar exercises but found it difficult to speak without preparing every sentence in advance. Her teacher suggested joining a language exchange group. In this group, two learners who spoke different first languages met regularly and helped each other practise. Nhi was interested in speaking English, while her partner Emma wanted to improve her Vietnamese. They agreed to meet in a quiet café every Saturday afternoon, spending half of each meeting on each language.\n\n[2] Their first meeting did not go quite as planned. Emma was very patient and often explained new English words to Nhi. After an hour, however, they realised they had spent almost all the time speaking English. Emma had hardly practised Vietnamese at all. Before the next meeting, they decided to divide the session into two separate periods and use a timer. They also agreed to bring a topic that they both knew something about. This meant neither learner would have to spend the entire session explaining unfamiliar background information.\n\n[3] Nhi initially asked Emma to correct every mistake as soon as she made it. The frequent interruptions made her lose track of the story she was trying to tell. Emma experienced a similar problem when practising Vietnamese. Together they developed a new method. During conversation, each learner wrote down a few important errors made by the other person without immediately stopping the discussion. At the end of the period, they looked at these notes together and practised saying the difficult sentences again. They still asked for immediate help when a mistake made communication impossible.\n\n[4] After several weeks, the partners started preparing short tasks based on situations that they might encounter outside the café. They practised asking for directions, returning an unsuitable item to a shop and explaining their plans for a weekend trip. Sometimes they recorded a conversation with each other's permission and listened to it later. Nhi discovered that she was often communicating successfully even when she had not used perfect grammar. Emma noticed that knowing a polite way to ask someone to repeat a question was particularly helpful when she did not understand every word.\n\n[5] The language centre asked both learners whether they would recommend the exchange to others. They agreed that it was useful but explained that the meetings were not a replacement for every part of their language course. A partner might be able to demonstrate a natural expression without knowing how to explain the grammar behind it. They therefore continued attending classes and asked their teachers about difficult points. The exchange gave them something different: a regular chance to use their languages for real communication. What made the arrangement successful was not simply the amount of time they spent together, but the clear agreement that each person should have opportunities to speak, receive feedback and try again.",
+      "questions": [
+        {
+          "id": "R-L15-02-Q01",
+          "qtype": "detail",
+          "q": "What difficulty did Nhi have at the centre?",
+          "options": [
+            "Remembering the grammar rules in exercises.",
+            "Understanding her teacher's written instructions.",
+            "Speaking without preparing each sentence first.",
+            "Finding a quiet place to study."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q02",
+          "qtype": "detail",
+          "q": "What problem occurred during the first exchange?",
+          "options": [
+            "Emma had very little time to practise Vietnamese.",
+            "They disagreed about the meeting day.",
+            "The café closed before they arrived.",
+            "Neither learner could explain English words."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q03",
+          "qtype": "inference",
+          "q": "Why did they choose familiar topics?",
+          "options": [
+            "They could spend more time practising the language itself.",
+            "They wanted to avoid learning any new expressions.",
+            "They needed to prepare a formal lecture each week.",
+            "They preferred to discuss only grammar rules."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q04",
+          "qtype": "detail",
+          "q": "Why did Nhi stop asking for immediate correction of every error?",
+          "options": [
+            "Nhi could already speak without mistakes.",
+            "Interruptions made it difficult to continue her story.",
+            "Emma refused to give any feedback.",
+            "The timer could not be used during conversation."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q05",
+          "qtype": "detail",
+          "q": "When did they still request immediate help?",
+          "options": [
+            "When an error prevented communication.",
+            "Whenever one learner used the past tense.",
+            "Only when the recording equipment failed.",
+            "Before either person began a sentence."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q06",
+          "qtype": "vocab",
+          "q": "In paragraph 4, \"encounter\" is closest in meaning to:",
+          "options": [
+            "avoid completely",
+            "experience or meet",
+            "describe in writing",
+            "prepare in advance"
+          ]
+        },
+        {
+          "id": "R-L15-02-Q07",
+          "qtype": "detail",
+          "q": "What did Emma find especially helpful?",
+          "options": [
+            "Using the same grammar as Nhi.",
+            "Recording every sentence during a lesson.",
+            "A polite way to ask someone to repeat a question.",
+            "Learning to return purchases without speaking."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q08",
+          "qtype": "reference",
+          "q": "What does \"it\" in \"it was useful\" refer to?",
+          "options": [
+            "The recording equipment.",
+            "The language exchange.",
+            "The language centre's final test.",
+            "The grammar exercise."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q09",
+          "qtype": "inference",
+          "q": "Why did both partners continue attending classes?",
+          "options": [
+            "They had changed which languages they wanted to study.",
+            "The exchange prevented them from learning new words.",
+            "Their partner might not explain difficult grammar points.",
+            "They were no longer interested in conversation."
+          ]
+        },
+        {
+          "id": "R-L15-02-Q10",
+          "qtype": "main",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How a café replaced a language centre.",
+            "Why grammar is unnecessary in language learning.",
+            "Why learners should correct every spoken mistake immediately.",
+            "How partners made a language exchange fair and effective."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L15-03",
+      "family_id": "R-L15-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Viking voyages",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Reconstructing a journey from limited evidence",
+      "text": "[1] A maritime studies class was asked to investigate how people travelling by sea in the Viking period might have selected places to stop during a long voyage. The teacher did not expect the students to reconstruct the precise route of a particular historical crew. Instead, she provided simplified maps, descriptions of coastal features and summaries of archaeological evidence from several sites. The purpose of the exercise was to distinguish between possible explanations and conclusions that could be supported with greater confidence. Students were encouraged to consider the practical needs of travellers rather than treat a map as a complete record of their decisions.\n\n[2] The students initially concentrated on geographical distance. They marked the shortest route between two points and selected several possible stopping places along it. During a discussion, one student pointed out that a location close to this route might still be difficult to reach under particular conditions. Another suggested that the availability of shelter and supplies could influence decisions. The class therefore added information about coastal geography to their maps. This did not produce an exact answer, but it helped explain why people following different priorities might make different choices even when their destinations were the same.\n\n[3] A more difficult problem concerned the interpretation of archaeological material. A site might contain objects associated with travellers without revealing whether those people had arrived directly from a distant place. Goods could have been exchanged several times before reaching the location where researchers found them. The students were reminded that evidence of contact does not necessarily establish the path taken by a particular individual or object. They were asked to distinguish statements about connections between regions from claims about the movements of individual crews. Some of their earlier descriptions were revised to reflect that distinction.\n\n[4] The class also examined the value of experimental reconstruction. A modern crew using a replica vessel could record how the vessel behaved under particular conditions. Such observations might show that a proposed journey was feasible, but they could not establish that a historical crew had actually undertaken it. Equipment, knowledge and the purpose of the journey might influence the decisions made by both modern and historical travellers. As a result, students were encouraged to use reconstructions to test practical possibilities rather than regard them as direct records of past events.\n\n[5] At the end of the project, each group presented two alternative routes and explained the evidence supporting its suggestions. The teacher awarded marks for clear reasoning, including an honest account of what could not be determined. This approach reflected a wider challenge in historical research. The absence of a complete account does not make investigation pointless, because surviving evidence can still narrow the range of reasonable explanations. However, the strength of a historical conclusion depends on the quality and limits of the information available. For the students, the exercise was less about choosing one impressive journey than learning how to develop a convincing interpretation without confusing possibility with certainty.",
+      "questions": [
+        {
+          "id": "R-L15-03-Q01",
+          "qtype": "detail",
+          "q": "What did the teacher aim to teach through the project?",
+          "options": [
+            "Designing a vessel for a modern competition.",
+            "Memorising the exact route of a famous crew.",
+            "Identifying every historical site on a complete map.",
+            "Distinguishing possible explanations from better-supported conclusions."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q02",
+          "qtype": "inference",
+          "q": "Why did the students add coastal information?",
+          "options": [
+            "Distance was impossible to measure on their maps.",
+            "The shortest route might not be the most practical.",
+            "All nearby locations provided identical shelter.",
+            "Their teacher had changed the destination of every journey."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q03",
+          "qtype": "detail",
+          "q": "What additional factors were mentioned?",
+          "options": [
+            "The age of each crew member.",
+            "Shelter and supplies.",
+            "The cost of modern museum admission.",
+            "The colour of a reconstructed vessel."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q04",
+          "qtype": "inference",
+          "q": "Why might an object not prove a direct journey from its place of origin?",
+          "options": [
+            "It could not be transported by sea.",
+            "It was necessarily made at the discovery site.",
+            "It might have passed through several exchanges.",
+            "It had always belonged to one crew."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q05",
+          "qtype": "reference",
+          "q": "What does \"that distinction\" refer to in paragraph 3?",
+          "options": [
+            "Historical voyages versus modern maps.",
+            "Regional connections versus the movements of particular crews.",
+            "Real objects versus replicas.",
+            "Sheltered locations versus open water."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q06",
+          "qtype": "vocab",
+          "q": "The word \"feasible\" in paragraph 4 means:",
+          "options": [
+            "possible to carry out.",
+            "officially recorded.",
+            "certain to have happened.",
+            "difficult to describe."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q07",
+          "qtype": "detail",
+          "q": "What limitation of replica voyages did the class identify?",
+          "options": [
+            "They cannot provide any information about a vessel.",
+            "They always require the shortest possible route.",
+            "They necessarily employ identical knowledge to historical crews.",
+            "They cannot prove that a historical crew made the same journey."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q08",
+          "qtype": "detail",
+          "q": "What did each group present at the end?",
+          "options": [
+            "A collection of original historical vessels.",
+            "One route declared historically certain.",
+            "A comparison of the students' travel expenses.",
+            "Two possible routes with supporting evidence."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q09",
+          "qtype": "vocab",
+          "q": "In paragraph 5, \"narrow the range\" means:",
+          "options": [
+            "make an explanation less clear.",
+            "remove every uncertain claim.",
+            "reduce the number of reasonable possibilities.",
+            "increase the distance of a journey."
+          ]
+        },
+        {
+          "id": "R-L15-03-Q10",
+          "qtype": "main",
+          "q": "What is the central message?",
+          "options": [
+            "The shortest sea route is always historically correct.",
+            "Modern replicas can prove every ancient journey.",
+            "Historical reasoning should acknowledge the limits of surviving evidence.",
+            "Archaeological material has little value for studying travel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L15-04",
+      "family_id": "R-L15-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Future mobile displays",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A screen designed for different settings",
+      "text": "[1] A product design team was investigating how the display on a future mobile device might adapt to different situations. Some team members proposed increasing the brightness so that users could read the screen outdoors. Others suggested developing a display that could change its appearance depending on the task. A student reading a long document, for example, might prefer different settings from someone watching a short video. The team decided to investigate how people used their devices rather than concentrate immediately on producing a screen with the most impressive technical specifications.\n\n[2] The researchers asked volunteers to perform a set of ordinary tasks using prototypes with adjustable displays. Participants read instructions, checked a map and reviewed a series of photographs. In one environment, a bright display helped participants find information quickly; in another, several volunteers found the same setting uncomfortable. The researchers noticed that immediate performance and longer-term comfort did not always lead to the same preference. They therefore asked participants to comment on their experiences after completing longer tasks, rather than base the design entirely on the results of a short demonstration.\n\n[3] Automatic adjustment was one possibility. A device might respond to changes in its surroundings without requiring the user to open a settings menu. However, the project team discovered that people did not necessarily want an automatic system to make every decision. A participant who was sharing a photograph with a friend disliked the display changing unexpectedly as the device moved. Another preferred automatic brightness because she frequently moved between different rooms. The designers considered offering an easily accessible manual control alongside the automatic mode, so that a user could override a change when necessary.\n\n[4] The team also investigated how the prototype would be evaluated. A single test of how accurately a screen reproduced an image would provide useful information, but it would say little about whether users could read important text in different conditions. Conversely, a prototype that worked well for reading might not satisfy everyone who used it for other purposes. The designers developed a set of tests linked to common activities and recorded the energy required under each setting. They wanted to understand the trade-offs involved rather than select a display on the basis of one particularly favourable result.\n\n[5] The final report did not recommend making every mobile screen behave in the same way. It proposed testing flexible settings and clear controls before deciding which features should become standard. The authors recognised that adding more adjustable options could itself create difficulties if users had to navigate a complicated menu. They therefore considered both display performance and the ease of controlling it. The project illustrates a broader principle of technology design: a feature should be judged partly by the problem it solves and by the circumstances in which people actually use it. A device with impressive measurements may still be unsuitable if those measurements fail to represent the activities that matter to the user.",
+      "questions": [
+        {
+          "id": "R-L15-04-Q01",
+          "qtype": "detail",
+          "q": "What did the design team decide to investigate first?",
+          "options": [
+            "How to remove all display settings.",
+            "Which prototype had the highest selling price.",
+            "Which technical demonstration looked most impressive.",
+            "How people used devices in practice."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q02",
+          "qtype": "inference",
+          "q": "Why did the researchers ask participants about longer tasks?",
+          "options": [
+            "All prototypes had the same brightness.",
+            "The researchers wanted to avoid testing photographs.",
+            "Quick task performance did not fully reflect sustained comfort.",
+            "Participants could not complete any short tasks."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q03",
+          "qtype": "detail",
+          "q": "What did one participant dislike during photo sharing?",
+          "options": [
+            "The map did not show enough roads.",
+            "The display changed unexpectedly when the device moved.",
+            "The automatic mode could never change brightness.",
+            "The prototype contained no photographs."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q04",
+          "qtype": "vocab",
+          "q": "In paragraph 3, \"override\" means:",
+          "options": [
+            "cancel or replace an automatic decision.",
+            "make a screen permanently brighter.",
+            "repeat an earlier measurement.",
+            "prevent a device from starting."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q05",
+          "qtype": "inference",
+          "q": "Why did the team consider manual control as well as automatic mode?",
+          "options": [
+            "Changing settings required a new screen.",
+            "Manual control would guarantee identical displays.",
+            "All users rejected automatic brightness.",
+            "Users' preferences differed depending on circumstances."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q06",
+          "qtype": "detail",
+          "q": "Which additional factor was recorded during tests?",
+          "options": [
+            "The weight of every participant's bag.",
+            "The date each volunteer bought a phone.",
+            "Energy required by each setting.",
+            "The price paid for each mobile device."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q07",
+          "qtype": "reference",
+          "q": "What does \"Conversely\" in paragraph 4 introduce?",
+          "options": [
+            "A description of travel map design.",
+            "The reverse limitation of a display designed mainly for reading.",
+            "A comparison of volunteer ages.",
+            "A second example of outdoor brightness."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q08",
+          "qtype": "vocab",
+          "q": "The word \"trade-offs\" most nearly means:",
+          "options": [
+            "compromises between competing benefits or costs.",
+            "errors that prevent all testing.",
+            "changes in ownership of a device.",
+            "improvements that have no disadvantages."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q09",
+          "qtype": "inference",
+          "q": "Why could more adjustable options become a problem?",
+          "options": [
+            "The screens would automatically have identical appearances.",
+            "Users would be unable to view photographs in any setting.",
+            "Controls might become difficult to navigate.",
+            "Energy tests would no longer be possible."
+          ]
+        },
+        {
+          "id": "R-L15-04-Q10",
+          "qtype": "main",
+          "q": "What is the author's main point?",
+          "options": [
+            "Image accuracy alone determines display quality.",
+            "Automatic adjustment is the only acceptable solution.",
+            "Screens should always be set to maximum brightness.",
+            "Display design should be assessed in relation to real user needs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W1-L15-01",
+      "family_id": "W1-L15-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Workshop registration",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "An international student has heard about a workshop at your college and has emailed you asking for information. You are helping to organise it. Write an email of at least 120 words.",
+      "requirements": [
+        "Describe the topic and planned activities.",
+        "Explain the date, location and registration procedure.",
+        "Mention what participants should prepare or bring."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L15-02",
+      "family_id": "W1-L15-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Job interview invitation",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You have received an invitation from a company to attend a job interview on a day when you have an important class. Write to the recruitment officer. Write an email of at least 120 words.",
+      "requirements": [
+        "Thank the officer and confirm your interest in the position.",
+        "Explain why you cannot attend at the proposed time.",
+        "Suggest two alternative times and ask what documents to bring."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L15-03",
+      "family_id": "W1-L15-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Making a poster",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your English-speaking friend is helping a student club prepare a poster for an upcoming charity event and asks for your advice. Write an email of at least 120 words.",
+      "requirements": [
+        "Suggest information that the poster should include.",
+        "Recommend a layout and images.",
+        "Explain where and how the club could display the poster."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W2-L15-01",
+      "family_id": "W2-L15-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Sharing household responsibilities",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "In some families, household responsibilities are shared equally, while in others one person does most of the work at home. Discuss both approaches and give your own opinion. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L15-02",
+      "family_id": "W2-L15-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Digital divide",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Although many services are now available online, some people have difficulty using them. What are the main causes of this digital divide, and what measures could reduce it? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L15-03",
+      "family_id": "W2-L15-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Computer games for children",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some people believe computer games can be beneficial for children, while others are concerned about their effects. Discuss the advantages and disadvantages of computer games for children and give your opinion. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    }
+  ]
+}
