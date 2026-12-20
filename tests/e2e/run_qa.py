@@ -209,13 +209,34 @@ SUPABASE_MOCK_JS = r"""
       functions: {
         invoke: async (fn, opts) => {
           window.__QA.aiCalls.push({ fn, body: opts && opts.body, mode: window.__QA.aiMode });
-          if (window.__QA.aiMode === '429') {
+          const m = window.__QA.aiMode;
+          if (m === '429') {
             return { data: null, error: { message: 'Too Many Requests', context: { status: 429, json: async () => ({ error: 'quota' }) } } };
           }
-          if (window.__QA.aiMode === '503') {
+          if (m === '503') {
             return { data: null, error: { message: 'Service Unavailable', context: { status: 503, json: async () => ({ error: 'busy' }) } } };
           }
-          if (window.__QA.aiMode === 'network') {
+          if (m === 'busy_grading') {
+            return { data: null, error: { message: 'Conflict', context: { status: 409, json: async () => ({ error: 'busy_grading' }) } } };
+          }
+          if (m === 'daily_cap') {
+            return { data: null, error: { message: 'Too Many Requests', context: { status: 429, json: async () => ({ error: 'daily_cap', cap: 20 }) } } };
+          }
+          if (m === 'too_many') {
+            return { data: null, error: { message: 'Too Many Requests', context: { status: 429, json: async () => ({ error: 'too_many' }) } } };
+          }
+          if (m === 'cached') {
+            const attId = opts && opts.body && opts.body.vle_attempt;
+            if (attId && store.attempts[attId]) {
+              store.attempts[attId].assessments = [{
+                estimated_score: 6.5, rubric_version: 'v1', model_version: 'mock-cached',
+                criteria: [{ name: 'task_fulfillment', score: 6.5, comment_vi: 'Đủ ý.' }],
+                feedback: { strengths_vi: 'Rõ ràng.', errors: [], next_steps_vi: 'Luyện thêm.' },
+              }];
+            }
+            return { data: { cached: true }, error: null };
+          }
+          if (m === 'network') {
             throw new TypeError('Failed to fetch');
           }
           return { data: { result: { estimated_score: 6.5 } }, error: null };
@@ -227,14 +248,14 @@ SUPABASE_MOCK_JS = r"""
         }
         if (fn === 'vle_is_admin') return { data: false, error: null };
         if (fn === 'vle_list_units') return { data: units, error: null };
-        if (fn === 'vle_review_due') return { data: [], error: null };
+        if (fn === 'vle_review_due') return { data: window.__QA.dueItems || [], error: null };
         if (fn === 'vle_progress') return { data: { skills: [], qtypes: [], topics: [], history: [], profile: {} }, error: null };
         if (fn === 'vle_start_attempt') {
           const id = 'att-' + args.p_unit_id + '-' + Object.keys(store.attempts).length;
           const u = unitPayload[args.p_unit_id];
           const a = {
-            attempt_id: id, unit_id: args.p_unit_id, version: 1,
-            skill: u.skill, mode: args.p_mode || 'practice',
+            attempt_id: id, unit_id: args.p_unit_id, version: 1, unit_version: 1,
+            skill: u.skill, mode: window.__QA.forceMode || args.p_mode || 'practice',
             status: 'in_progress', started_at: new Date().toISOString(),
             unit: u,
           };
@@ -260,6 +281,7 @@ SUPABASE_MOCK_JS = r"""
         if (fn === 'vle_attempt_review') {
           const a = store.attempts[args.p_id];
           if (!a) return { data: null, error: { message: 'Not found' } };
+          const locked = !!window.__QA.forceLocked;
           if (a.skill === 'reading') {
             const ansMap = Object.fromEntries((a.responses || []).map(r => [r.question_id, r.selected_index]));
             const qs = a.unit.questions.map((q, idx) => ({
@@ -273,11 +295,11 @@ SUPABASE_MOCK_JS = r"""
             const correct = qs.filter(q => q.selected_index === q.answer).length;
             return {
               data: {
-                unit_id: a.unit_id, skill: a.skill, submitted_at: a.submitted_at,
-                first_unassisted: true, is_retry: false, locked: false,
+                unit_id: a.unit_id, unit_version: 1, mode: a.mode, skill: a.skill, submitted_at: a.submitted_at,
+                first_unassisted: true, is_retry: false, locked,
                 raw_correct: correct, raw_total: qs.length,
                 estimated_score: (correct / qs.length) * 10, duration_ms: 15000,
-                unit: a.unit, questions: qs,
+                unit: a.unit, questions: locked ? null : qs,
               },
               error: null,
             };
@@ -285,9 +307,10 @@ SUPABASE_MOCK_JS = r"""
           const r0 = (a.responses || [])[0] || {};
           return {
             data: {
-              unit_id: a.unit_id, skill: a.skill, submitted_at: a.submitted_at,
-              first_unassisted: true, is_retry: false, locked: false,
-              unit: a.unit, response: r0, assessments: [],
+              unit_id: a.unit_id, unit_version: 1, mode: a.mode, skill: a.skill, submitted_at: a.submitted_at,
+              first_unassisted: true, is_retry: false, locked,
+              raw_correct: 0, raw_total: 1,
+              unit: a.unit, response: r0, assessments: a.assessments || [],
             },
             error: null,
           };
@@ -380,6 +403,8 @@ class QARunner:
                 self.test_a02_mobile_responsive(browser)
                 self.test_a02_nav_and_keyboard(browser)
                 self.test_a02_mic_audio_popup(browser)
+                self.test_s2_contract_and_toeic_cache(browser)
+                self.test_s2_open_task_drill_race(browser)
             finally:
                 browser.close()
 
@@ -787,14 +812,295 @@ class QARunner:
         finally:
             ctx.close()
 
+    def test_s2_contract_and_toeic_cache(self, browser: Any) -> None:
+        # 1. Các mã lỗi chấm AI theo mục 3 sprint2-contract-final.md: busy_grading, daily_cap, too_many, cached
+        for mode, expected_txt, expect_retry in [
+            ("busy_grading", "đang được chấm", True),
+            ("daily_cap", "hết lượt chấm AI", True),
+            ("too_many", "đủ 5 lần", True),
+            ("cached", "6,5", False),
+        ]:
+            ctx, page, gem, perrs, cerrs = self.new_page(browser)
+            try:
+                page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+                page.wait_for_timeout(200)
+                page.locator('[data-start="W1-01"]').click()
+                page.wait_for_timeout(200)
+                page.locator("#vle-txt").fill(" ".join(["practice"] * 125))
+                page.evaluate(f"window.__QA.aiMode = '{mode}'")
+                page.locator("#vle-sub").click()
+                page.wait_for_timeout(300)
+                body_txt = page.locator("#vle-body").inner_text()
+                has_retry = page.locator("#vle-regrade").count() == 1
+                ok = (expected_txt in body_txt) and (has_retry == expect_retry) and not perrs
+                self.record(
+                    "S2-ai-codes", f"VLE Writing xử lý đúng phản hồi AI '{mode}'",
+                    ok,
+                    f"match={expected_txt in body_txt}, retryBtn={has_retry}, pageErrors={len(perrs)}",
+                )
+            finally:
+                ctx.close()
+
+        # 2. Quy tắc chặn lộ gợi ý/đáp án theo mục 4: mode === 'mock' || locked === true
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+            page.wait_for_timeout(200)
+            page.evaluate("window.__QA.forceMode = 'mock'; window.__QA.forceLocked = true;")
+            page.locator('[data-start="W1-01"]').click()
+            page.wait_for_timeout(250)
+            model_hidden_in_room = page.locator("#vle-model details").count() == 0
+            dict_is_locked = page.evaluate("dictLocked()")
+            page.evaluate("dictPopup('graduated', 100, 100)")
+            page.wait_for_timeout(150)
+            pop_blocked = page.locator(".dict-pop").count() == 0
+            self.record(
+                "S2-mock-lock", "Phòng thi mode='mock' ẩn dàn ý/bài mẫu và khoá tra từ",
+                model_hidden_in_room and dict_is_locked and pop_blocked and not perrs,
+                f"modelHidden={model_hidden_in_room}, dictLocked={dict_is_locked}, popBlocked={pop_blocked}",
+            )
+            page.locator("#vle-txt").fill(" ".join(["practice"] * 125))
+            page.evaluate("window.__QA.aiMode = 'cached'")
+            page.locator("#vle-sub").click()
+            page.wait_for_timeout(250)
+            rev_txt = page.locator("#vle-body").inner_text()
+            rev_model_hidden = page.locator("#vle-model details").count() == 0
+            self.record(
+                "S2-mock-lock", "Review locked=true giữ kín đáp án và không hiện bài mẫu",
+                ("giữ kín" in rev_txt) and rev_model_hidden and not perrs,
+                f"lockedMsg={'giữ kín' in rev_txt}, modelHidden={rev_model_hidden}",
+            )
+        finally:
+            ctx.close()
+
+        # 3. Nghe chép: drDiff trừ điểm từ thừa + drPlay ưu tiên x.audio thay TTS
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.goto(f"{self.base_url}/index.html#drill", wait_until="networkidle")
+            page.wait_for_timeout(200)
+            res = page.evaluate("""() => {
+              const d = drDiff('I have a book', 'I have a book foo bar baz extra');
+              window.__QA.ttsSpeak = 0;
+              let played = null;
+              window.Audio = function(src) {
+                this.src = src; this.playbackRate = 1; this.currentTime = 0;
+                this.play = () => { played = { src, rate: this.playbackRate, t: this.currentTime }; };
+                this.pause = () => {};
+              };
+              drPlay({ audio: 'content/audio/sample.mp3', seg_times: [[2.5, 5.0]] }, 0, 'hello');
+              return { err: d.err, score: Math.round(100 * d.score), played, ttsSpeak: window.__QA.ttsSpeak };
+            }""")
+            ok = (res["err"] == 4 and res["score"] < 100 and res["played"] and res["played"]["src"] == "content/audio/sample.mp3" and res["played"]["t"] == 2.5 and res["ttsSpeak"] == 0)
+            self.record(
+                "S2-drill-audio", "drDiff trừ từ thừa và drPlay phát x.audio (không gọi TTS)",
+                bool(ok),
+                f"err={res['err']}, score={res['score']}%, played={res['played']}, ttsSpeak={res['ttsSpeak']}",
+            )
+        finally:
+            ctx.close()
+
+        # 4. Trang TOEIC soạn sẵn (lazy-load) + Cache Storage (tuhoc-content-v1) & offline + content_revision
+        ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+        toeic_reqs: list[str] = []
+        page.on("request", lambda req: toeic_reqs.append(req.url) if "/content/toeic/" in req.url else None)
+        try:
+            page.goto(f"{self.base_url}/index.html#toeic", wait_until="networkidle")
+            page.wait_for_timeout(250)
+            init_toeic_reqs = len(toeic_reqs)
+            part_btns = page.locator('#toeic-bank [data-tp]').count()
+            page.locator('#toeic-bank [data-tp="5"]').click()
+            page.wait_for_timeout(150)
+            after_switch_reqs = len(toeic_reqs)
+            self.record(
+                "S2-toeic-cache", "Mở #toeic và đổi Part tải 0 file bộ đề (lazy-load)",
+                part_btns >= 6 and init_toeic_reqs == 0 and after_switch_reqs == 0 and not perrs,
+                f"partBtns={part_btns}, initReqs={init_toeic_reqs}, afterSwitchReqs={after_switch_reqs}",
+            )
+
+            # Mở 1 bộ Part 5: chỉ tải 1 file, chấm cục bộ 0 Gemini, lưu Cache Storage + cnt-rev
+            first_set_id = page.locator('#toeic-bank [data-ts]').first.get_attribute("data-ts")
+            page.locator('#toeic-bank [data-ts]').first.click()
+            page.wait_for_timeout(300)
+            open_reqs = len(toeic_reqs)
+            cache_info = page.evaluate("""async () => {
+              const c = await caches.open('tuhoc-content-v1');
+              const keys = (await c.keys()).map(r => r.url);
+              return { rev: localStorage.getItem('cnt-rev') || '', cachedToeic: keys.filter(u => u.includes('/content/toeic/')).length };
+            }""")
+            self.record(
+                "S2-toeic-cache", "Mở 1 bộ TOEIC tải đúng 1 file, lưu Cache Storage và cnt-rev",
+                open_reqs == 1 and cache_info["cachedToeic"] == 1 and len(cache_info["rev"]) >= 16 and len(gem) == 0,
+                f"set={first_set_id}, reqs={open_reqs}, cachedToeic={cache_info['cachedToeic']}, revLen={len(cache_info['rev'])}",
+            )
+
+            # Tải lại trang khi chặn mạng content/toeic/* và manifest.json -> mở lại đúng bộ từ Cache Storage
+            page.route("**/content/toeic/*", lambda route: route.abort())
+            page.route("**/content/manifest.json*", lambda route: route.abort())
+            page.reload(wait_until="networkidle")
+            page.wait_for_timeout(250)
+            page.locator('#toeic-bank [data-ts="' + first_set_id + '"]').click()
+            page.wait_for_timeout(250)
+            room_has_qs = page.locator("#room .q").count() >= 1
+            self.record(
+                "S2-toeic-cache", "Mất mạng sau reload vẫn mở được bộ TOEIC đã cache từ Cache Storage",
+                room_has_qs and not perrs and len(gem) == 0,
+                f"roomQuestions={page.locator('#room .q').count()}, pageErrors={len(perrs)}",
+            )
+        finally:
+            ctx.close()
+
+        self.test_s2_c06_planner(browser)
+
+    def test_s2_c06_planner(self, browser: Any) -> None:
+        ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+        try:
+            page.goto(f"{self.base_url}/index.html#today", wait_until="networkidle")
+            page.wait_for_timeout(250)
+            has_c06 = page.evaluate(
+                "typeof openTask === 'function' && typeof taskDraft === 'function' && typeof vleDueCount === 'function' && typeof planMark === 'function'"
+            )
+            if not has_c06:
+                self.record(
+                    "S2-c06-planner", "Bỏ qua test C06 (nhánh hiện tại chưa có helper C06)",
+                    True, "chờ gộp C06 từ work/backend-claude",
+                )
+                return
+
+            # 1. makePlanLocal sinh task có target_id/available/source/drill, mỗi ngày tối đa 1 task thiếu, 0 Gemini
+            plan_info = page.evaluate("""async () => {
+              await makePlan({ goal: 'VSTEP bậc 4 (B2)', minutes: 60, dpw: 5, examDate: '2027-03-01' });
+              const days = (P().plan && P().plan.days) || [];
+              const allTasks = days.flatMap(d => d.tasks || []);
+              const drills = allTasks.filter(t => t.type === 'drill' && t.target_id && (t.drill_tab === 'dict' || t.drill_tab === 'shadow'));
+              const withMeta = allTasks.filter(t => typeof t.available === 'boolean' && !!t.source);
+              const maxMissingPerDay = Math.max(0, ...days.map(d => (d.tasks || []).filter(t => t.available === false).length));
+              return { days: days.length, total: allTasks.length, drills: drills.length, withMeta: withMeta.length, maxMissingPerDay };
+            }""")
+            self.record(
+                "S2-c06-planner", "makePlanLocal trả target_id/available/source/drill và <=1 task thiếu/ngày",
+                plan_info["days"] == 20 and plan_info["drills"] > 0 and plan_info["withMeta"] == plan_info["total"] and plan_info["maxMissingPerDay"] <= 1 and len(gem) == 0,
+                str(plan_info),
+            )
+
+            # 2. taskDraft nhận diện bài VLE đang làm dở và bài AI trong dk-index
+            draft_res = page.evaluate("""() => {
+              localStorage.setItem('vle-unit-att-R1-01', 'att-test-1');
+              localStorage.setItem('vle-ans-att-test-1', JSON.stringify({ q1: 0 }));
+              const vleDraft = taskDraft({ type: 'skill', source: 'vle', target_id: 'R1-01' });
+              const vleNoDraft = taskDraft({ type: 'skill', source: 'vle', target_id: 'R1-99' });
+              dkIndexSet('plan:2026-12-20:t2', true);
+              const aiDraft = taskDraft({ type: 'skill', source: 'content' }, { day: '2026-12-20', k: 't2' });
+              return { vleDraft, vleNoDraft, aiDraft };
+            }""")
+            self.record(
+                "S2-c06-planner", "taskDraft nhận diện đúng bài VLE & AI đang làm dở",
+                draft_res["vleDraft"] is True and draft_res["vleNoDraft"] is False and draft_res["aiDraft"] is True,
+                str(draft_res),
+            )
+
+            # 3. vleDueCount trả đúng số lỗi đến hạn và không throw khi lỗi mạng
+            due_res = page.evaluate("""async () => {
+              _vleDue = { n: 0, t: 0 };
+              window.__QA.dueItems = [{ id: 'd1' }, { id: 'd2' }, { id: 'd3' }];
+              const n1 = await vleDueCount();
+              _vleDue = { n: 0, t: 0 };
+              window.__QA.rpcOffline = true;
+              const nOffline = await vleDueCount();
+              window.__QA.rpcOffline = false;
+              return { n1, nOffline };
+            }""")
+            self.record(
+                "S2-c06-planner", "vleDueCount trả đúng số lỗi và trả 0 an toàn khi mất mạng",
+                due_res["n1"] == 3 and due_res["nOffline"] == 0,
+                str(due_res),
+            )
+
+            # 4. openTask không mở khi available=false, mở đúng bài grammar; planMark đánh dấu xong task hôm nay
+            mark_res = page.evaluate("""async () => {
+              await renderToday();
+              const d = P().daily.days[todayKey()];
+              const drillTask = d && d.tasks && d.tasks.find(t => t.type === 'drill' && t.target_id);
+              const idx = drillTask ? d.tasks.indexOf(drillTask) : -1;
+              if (drillTask) planMark('drill', drillTask.target_id);
+              const markedDone = idx >= 0 ? !!(d.done && d.done['t' + idx]) : false;
+              await openTask({ type: 'grammar', target_id: 'b1-ppps', available: false });
+              const blockedOpen = !$('#v-grammar').classList.contains('on');
+              await openTask({ type: 'grammar', target_id: 'b1-ppps', available: true });
+              const openedGram = $('#v-grammar').classList.contains('on');
+              return { markedDone, blockedOpen, openedGram };
+            }""")
+            self.record(
+                "S2-c06-planner", "openTask tôn trọng available & planMark đánh dấu xong task hôm nay",
+                mark_res["markedDone"] and mark_res["blockedOpen"] and mark_res["openedGram"] and len(gem) == 0,
+                str(mark_res),
+            )
+
+            # 5. Task available=false trên #today hiện nút "Bỏ qua" và đánh dấu done mà không gọi AI
+            skip_res = page.evaluate("""async () => {
+              const d = P().daily.days[todayKey()];
+              d.tasks.push({ type: 'vocab', level: 'B2', topic: 'Test Missing', available: false, missing_reason_vi: 'Chưa có bộ từ B2 chủ đề thử nghiệm', source: 'content', min: 10 });
+              const missIdx = d.tasks.length - 1;
+              save();
+              show('today');
+              await renderToday();
+              const btn = document.querySelector('#td-list [data-p="t' + missIdx + '"]');
+              const txt = btn ? btn.textContent.trim() : '';
+              if (btn) btn.click();
+              await new Promise(r => setTimeout(r, 80));
+              return { btnText: txt, doneAfterSkip: !!d.done['t' + missIdx] };
+            }""")
+            self.record(
+                "S2-c06-planner", "Task thiếu học liệu hiện nút 'Bỏ qua' và đánh dấu xong (0 AI)",
+                skip_res["btnText"] == "Bỏ qua" and skip_res["doneAfterSkip"] is True and len(gem) == 0 and not perrs,
+                str(skip_res),
+            )
+        finally:
+            ctx.close()
+
+    def test_s2_open_task_drill_race(self, browser: Any) -> None:
+        # openTask(drill): danh sách #drill tải chậm không được vẽ đè lên bài vừa mở
+        first = json.loads((REPO_ROOT / "content" / "dictation" / "lo1.json").read_text(encoding="utf-8"))
+        target = (first.get("items") or [{}])[0].get("id", "")
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+            # Làm chậm lần tải đầu (của renderDrill() gọi từ show) để nó về sau lần tải của openTask
+            page.evaluate("""() => {
+              window.__drFetch = 0;
+              const of = window.fetch.bind(window);
+              window.fetch = (u, o) => {
+                if (String(u).includes('content/dictation/lo1.json') && ++window.__drFetch === 1)
+                  return new Promise(r => setTimeout(r, 800)).then(() => of(u, o));
+                return of(u, o);
+              };
+            }""")
+            page.evaluate(f"openTask({{type:'drill', drill_tab:'dict', target_id:{json.dumps(target)}, available:true}})")
+            page.wait_for_timeout(2000)
+            res = page.evaluate("""() => ({
+              opened: !!document.querySelector('#dr-body #dr-check'),
+              list: document.querySelectorAll('#dr-body [data-dr]').length,
+              tab: DR.tab,
+              fetches: window.__drFetch,
+            })""")
+            self.record(
+                "S2-c06-planner", "openTask(drill) mở đúng bài, danh sách tải chậm không vẽ đè",
+                bool(target) and res["opened"] and res["list"] == 0 and res["tab"] == "dict" and not perrs,
+                f"target={target}, fetches={res['fetches']}, {res}, pageErrors={len(perrs)}",
+            )
+        finally:
+            ctx.close()
+
+
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Chạy bộ E2E QA A01 & A02")
+    parser = argparse.ArgumentParser(description="Chạy bộ E2E QA A01, A02 và Sprint 2")
     parser.add_argument("--json", help="Đường dẫn lưu báo cáo JSON")
+    parser.add_argument("--root", help="Thư mục gốc phục vụ web (mặc định: repo hiện tại)")
     args = parser.parse_args()
 
+    serve_root = Path(args.root).resolve() if args.root else REPO_ROOT
     commit = get_git_commit()
-    httpd, port = start_static_server(REPO_ROOT)
+    httpd, port = start_static_server(serve_root)
     base_url = f"http://127.0.0.1:{port}"
     print(f"=== A01 & A02 QA Baseline | commit={commit} | {base_url} ===")
     t0 = time.time()

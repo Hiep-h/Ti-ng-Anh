@@ -3826,7 +3826,8 @@ const VLE_ERR={auth_required:'Bạn cần đăng nhập.',unit_not_available:'B�
   admin_only:'Chỉ người quản trị dùng được mục này.',bad_transition:'Không chuyển trạng thái kiểu này được (phải đi lần lượt: nháp → phản biện → thử nghiệm → xuất bản).',
   busy:'Gemini đang quá tải, thử lại sau ít phút.',quota:'AI chung đã hết lượt miễn phí hôm nay, thử lại sau.',timeout:'AI chấm quá lâu, thử lại.',too_many:'Bài này đã chấm đủ 5 lần.',notallowed:'AI chung của web chỉ dành cho chủ web.',
   bad_ai_output:'AI trả kết quả lỗi, thử chấm lại.',daily_cap:'Hôm nay bạn đã dùng hết lượt chấm AI. Bài vẫn được lưu, mai chấm tiếp được.',busy_grading:'Bài này đang được chấm, chờ một chút rồi tải lại trang.',mode_status_mismatch:'Bài này chưa xuất bản nên chỉ mở được ở chế độ làm thử (hoặc ngược lại).',save_failed:'Không lưu được kết quả chấm.'};
-const vleMsg=e=>{const m=String(e&&(e.message||e.error||e)||'');const k=Object.keys(VLE_ERR).find(k=>m.includes(k));return k?VLE_ERR[k]:(m||'Có lỗi, thử lại.');};
+/* Khớp chính xác trước, rồi mới tìm mã dài nhất nằm trong chuỗi: 'busy_grading' không bị mã 'busy' nuốt */
+const vleMsg=e=>{const m=String(e&&(e.message||e.error||e)||'');if(VLE_ERR[m])return VLE_ERR[m];const k=Object.keys(VLE_ERR).filter(k=>m.includes(k)).sort((a,b)=>b.length-a.length)[0];return k?VLE_ERR[k]:(m||'Có lỗi, thử lại.');};
 const vleNum=x=>x==null?'—':(+x).toFixed(2).replace('.',',');
 const vleDate=s=>s?new Date(s).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
 const vleIdem=()=>(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2))+'-'+Date.now().toString(36);
@@ -4266,7 +4267,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('.dict-pop'))document
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.dict-pop').forEach(x=>x.remove());});
 
 /* ---------- Nghe chép (dictation) và Nói nhại (shadowing) ---------- */
-var DR={tab:'dict',lv:''};
+var DR={tab:'dict',lv:'',seq:0};
 let drAudio=null;
 function drSpeak(t,rate){if(window.speechSynthesis){sayEn(t,rate||+($('#dr-rate')&&$('#dr-rate').value)||0.85);}}
 /* Phát đoạn i: dùng file audio đã duyệt nếu bài có (x.audio + x.seg_times), không thì đọc bằng giọng máy */
@@ -4288,10 +4289,11 @@ function drDiff(ref,got){const a=drNorm(ref),b=drNorm(got),n=a.length,m=b.length
   const err=D[n][m];return {err,total:n,ok:Math.max(0,n-err),score:n?Math.max(0,1-err/n):0,out};}
 function drBest(seg,alts,got){let best=drDiff(seg,got);for(const a of alts||[]){const d=drDiff(a,got);if(d.err<best.err)best=d;}return best;}
 async function renderDrill(){
-  const box=$('#dr-body');if(!box||!DR)return;box.innerHTML=spin('Đang tải…');
+  const box=$('#dr-body');if(!box||!DR)return;const seq=++DR.seq;box.innerHTML=spin('Đang tải…');
   const tabs=$('#dr-tabs');tabs.innerHTML=[['dict','Nghe chép'],['shadow','Nói nhại']].map(([k,l])=>`<button data-t="${k}" class="${DR.tab===k?'on':''}">${l}</button>`).join('');
   tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>{stopMedia();DR.tab=b.dataset.t;renderDrill();});
   const items=[];for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing'))items.push(...(f.items||[]).filter(x=>cntOk(x.provenance)));
+  if(seq!==DR.seq)return; /* đã có lần render mới hoặc đã mở một bài (openTask) trong lúc chờ tải: không vẽ danh sách đè lên */
   if(!items.length){box.innerHTML='<p class="mute">Chưa có bài. Học liệu chỉ có trên bản web có tên miền (tu-hoc-tieng-anh.pages.dev).</p>';return;}
   const lvls=[...new Set(items.map(x=>x.level))],done=(state.drill||{});
   const list=items.filter(x=>!DR.lv||x.level===DR.lv);
@@ -4388,9 +4390,10 @@ async function openTask(x){
   if(!x||x.available===false)return;
   if(x.type==='grammar')return openGram(x.target_id||x.id);
   if(x.type==='vocab'){show('vocab');if(x.target_id){const d=await cntDeck(x.target_id);if(d){const r=await installDeck(d);renderVocab();openDeck(r.id);}}return;}
-  if(x.type==='drill'){show('drill');DR.tab=x.drill_tab==='shadow'?'shadow':'dict';let it=null;
-    for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing')){it=(f.items||[]).find(i=>i.id===x.target_id);if(it)break;}
-    if(it)(DR.tab==='dict'?drDict:drShadow)(it);else renderDrill();return;}
+  if(x.type==='drill'){const tab=x.drill_tab==='shadow'?'shadow':'dict';DR.tab=tab;show('drill');let it=null;
+    for(const f of await cntList(tab==='dict'?'dictation':'shadowing')){it=(f.items||[]).find(i=>i.id===x.target_id);if(it)break;}
+    if(DR.tab!==tab)return; /* người học đã đổi tab trong lúc chờ */
+    if(it){DR.seq++;(tab==='dict'?drDict:drShadow)(it);}else renderDrill();return;}
   if(x.type==='skill'){
     if(x.source==='vle'&&x.target_id){VLE.tab='do';VLE.pendingStart={id:x.target_id,version:x.version,status:x.status||'published'};show('vle');return;}
     const [a,b]=String(x.act||'').split(':');if(a)runAct(a,b);}

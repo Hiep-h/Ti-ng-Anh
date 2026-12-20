@@ -48,6 +48,13 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:57 · Sửa 2 lỗi `vleMsg`/`openTask(drill)` + gộp bộ E2E 53 ca (nhánh `claude/project-thread-6unnhr`, CHƯA gộp main)
+- **`vleMsg`:** khớp chính xác `VLE_ERR[m]` trước; nếu không có thì lấy mã dài nhất nằm trong chuỗi. Trước đây `busy` đứng trước nên lỗi `busy_grading` hiện thành "Gemini đang quá tải"; giờ hiện đúng "Bài này đang được chấm…".
+- **`openTask(drill)`:** gán `DR.tab` trước `show('drill')`; `renderDrill()` có bộ đếm `DR.seq`, sau khi tải xong danh sách mà đã có lần render mới hoặc đã mở bài thì bỏ, không vẽ danh sách đè lên bài vừa mở. Nếu người học đổi tab trong lúc chờ thì `openTask` không mở bài nữa.
+- **E2E:** lấy `tests/e2e/run_qa.py` (53 ca) từ `work/frontend-sprint2` @ `d4aa501`, thêm 1 ca `openTask(drill)` (làm chậm lần tải đầu của `content/dictation/lo1.json` để tái hiện race). Trên `main` cũ: 52/54 (fail `busy_grading` và ca race mới). Sau khi sửa: **54/54 PASS** (53 ca gốc + 1 ca mới), 0 request Gemini, kết quả ở `docs/qa/sprint2-e2e-claude-fix.json`. Chạy bằng Playwright Chromium + server tĩnh + Supabase giả lập, không phải production.
+- **Chưa làm:** chưa đổi `BUILD` (đổi khi gộp main); chưa gộp 2 đặc tả `A03`/`A04` và các file `docs/qa/` khác của `work/frontend-sprint2`; chưa làm `C07`.
+- **Cần review:** đoạn `renderDrill()`/`openTask` trong `index.html`.
+
 ### 20/12/2026 – 11:30 · Điều phối & Phân công cho Claude (Antigravity quét chéo 3 nhánh @ `0f8993c`)
 - **Review nhanh phần mới (`f883755`..`0f8993c`):**
   - Migration 005 (`20261220000005_vle_support.sql`): `vle_unit_support` bật RLS, không policy, `revoke all` với `anon`/`authenticated`, `vle_attempt_review` chặn `a.mode <> 'mock'` → **bảo mật sạch, 0 lỗi chặn**.

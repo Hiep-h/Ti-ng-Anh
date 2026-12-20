@@ -1,0 +1,338 @@
+{
+  "commit": "f74eb34",
+  "run_at": "2026-12-20T04:57:13.908631+00:00",
+  "elapsed_sec": 61.03,
+  "summary": {
+    "pass": 54,
+    "fail": 0,
+    "findings": 0
+  },
+  "environment": "Playwright Chromium (local static server + Supabase mock; NOT production)",
+  "results": [
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #home",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #today",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #practice",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #vocab",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #grammar",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #tips",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #vle",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #drill",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #bank",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #progress",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #toeic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #coach",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-direct",
+      "name": "Mở thẳng #gpt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-core",
+      "name": "Vocab cài 2 lần không nhân bản",
+      "status": "PASS",
+      "detail": "decks=1, cards=52"
+    },
+    {
+      "group": "A01-core",
+      "name": "Grammar b1-ppps mở bài soạn sẵn (30 câu)",
+      "status": "PASS",
+      "detail": "Kho bài này có 30 câu (trắc nghiệm 8, điền dạng đúng 7, tìm lỗi sai 5, sắp xếp câu 4, viết lại câu 3, dịch sang tiếng anh 3)"
+    },
+    {
+      "group": "A01-core",
+      "name": "Today tạo lộ trình local (makePlanLocal)",
+      "status": "PASS",
+      "detail": "days=20, local=True"
+    },
+    {
+      "group": "A01-core",
+      "name": "Drill dictation chấm bằng code",
+      "status": "PASS",
+      "detail": "Điểm 3% · Đúng 1/35 từ, 34 lỗi (tính cả từ gõ thừa). Từ gạch dưới đỏ là từ đúng bạn bỏ sót hoặc gõ sai; từ gạch ngang là từ bạn gõ thừa hoặc nhầm."
+    },
+    {
+      "group": "A01-core",
+      "name": "Tra từ dictPopup (có từ + thiếu từ)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A01-core",
+      "name": "VLE Reading (chặn thiếu audio, giữ nháp, nộp & review)",
+      "status": "PASS",
+      "detail": "noAudioDisabled=True, draftKept=True, score=2/2"
+    },
+    {
+      "group": "A01-zero-ai",
+      "name": "Toàn bộ luồng core phát sinh 0 request Gemini",
+      "status": "PASS",
+      "detail": "geminiHttp=0, edgeAiCalls=0, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi 429 giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi 503 giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "VLE Writing gặp lỗi network giữ bài + có nút Chấm lại",
+      "status": "PASS",
+      "detail": "outline=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "A01-fault",
+      "name": "Mất mạng khi tải manifest.json không crash trang #drill",
+      "status": "PASS",
+      "detail": "pageErrors=0"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 360px (light)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 390px (light)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 430px (light)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 360px (dark)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 390px (dark)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Không tràn ngang 430px (dark)",
+      "status": "PASS",
+      "detail": "0 tràn ngang trên 13 trang"
+    },
+    {
+      "group": "A02-a11y",
+      "name": "Dropdown Thêm hỗ trợ aria-expanded, ArrowDown, Escape trả focus",
+      "status": "PASS",
+      "detail": "expanded=True, closed=True, focusBack=True"
+    },
+    {
+      "group": "A02-nav",
+      "name": "Không có nút chết trên thanh điều hướng mobile 390px",
+      "status": "PASS",
+      "detail": "13/13 nút hoạt động"
+    },
+    {
+      "group": "A02-a11y",
+      "name": "Logo trang chủ focus được bằng bàn phím",
+      "status": "PASS",
+      "detail": "logoFocusable=True"
+    },
+    {
+      "group": "A02-mic",
+      "name": "VLE Speaking từ chối mic có thông báo hướng dẫn",
+      "status": "PASS",
+      "detail": "Không mở được micro. Cho phép micro trong trình duyệt, hoặc gõ lại phần nói ở ô bên dưới."
+    },
+    {
+      "group": "A02-mic",
+      "name": "Drill Shadowing từ chối mic có hướng dẫn mở quyền",
+      "status": "PASS",
+      "detail": "Trình duyệt đang chặn micro. Bấm biểu tượng ổ khoá cạnh địa chỉ web → Quyền → Micro → Cho phép, rồi tải lại trang."
+    },
+    {
+      "group": "A02-audio",
+      "name": "Dừng micro khi đổi tab nội bộ trong #drill",
+      "status": "PASS",
+      "detail": "recordingActive=True, stoppedOnTabSwitch=True"
+    },
+    {
+      "group": "A02-audio",
+      "name": "Dừng TTS khi bấm Danh sách và khi rời #drill",
+      "status": "PASS",
+      "detail": "cancelsBefore=1, afterBack=2, afterNav=3"
+    },
+    {
+      "group": "A02-mobile",
+      "name": "Popup tra từ gần mép dưới 390x844 nằm trọn trong viewport",
+      "status": "PASS",
+      "detail": "rect={'top': 341, 'bottom': 780.3125, 'innerHeight': 844}, clippedBottom=False"
+    },
+    {
+      "group": "S2-ai-codes",
+      "name": "VLE Writing xử lý đúng phản hồi AI 'busy_grading'",
+      "status": "PASS",
+      "detail": "match=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "S2-ai-codes",
+      "name": "VLE Writing xử lý đúng phản hồi AI 'daily_cap'",
+      "status": "PASS",
+      "detail": "match=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "S2-ai-codes",
+      "name": "VLE Writing xử lý đúng phản hồi AI 'too_many'",
+      "status": "PASS",
+      "detail": "match=True, retryBtn=True, pageErrors=0"
+    },
+    {
+      "group": "S2-ai-codes",
+      "name": "VLE Writing xử lý đúng phản hồi AI 'cached'",
+      "status": "PASS",
+      "detail": "match=True, retryBtn=False, pageErrors=0"
+    },
+    {
+      "group": "S2-mock-lock",
+      "name": "Phòng thi mode='mock' ẩn dàn ý/bài mẫu và khoá tra từ",
+      "status": "PASS",
+      "detail": "modelHidden=True, dictLocked=True, popBlocked=True"
+    },
+    {
+      "group": "S2-mock-lock",
+      "name": "Review locked=true giữ kín đáp án và không hiện bài mẫu",
+      "status": "PASS",
+      "detail": "lockedMsg=True, modelHidden=True"
+    },
+    {
+      "group": "S2-drill-audio",
+      "name": "drDiff trừ từ thừa và drPlay phát x.audio (không gọi TTS)",
+      "status": "PASS",
+      "detail": "err=4, score=0%, played={'src': 'content/audio/sample.mp3', 'rate': 0.85, 't': 2.5}, ttsSpeak=0"
+    },
+    {
+      "group": "S2-toeic-cache",
+      "name": "Mở #toeic và đổi Part tải 0 file bộ đề (lazy-load)",
+      "status": "PASS",
+      "detail": "partBtns=6, initReqs=0, afterSwitchReqs=0"
+    },
+    {
+      "group": "S2-toeic-cache",
+      "name": "Mở 1 bộ TOEIC tải đúng 1 file, lưu Cache Storage và cnt-rev",
+      "status": "PASS",
+      "detail": "set=toeic-p5-b1-lo10-01, reqs=1, cachedToeic=1, revLen=64"
+    },
+    {
+      "group": "S2-toeic-cache",
+      "name": "Mất mạng sau reload vẫn mở được bộ TOEIC đã cache từ Cache Storage",
+      "status": "PASS",
+      "detail": "roomQuestions=8, pageErrors=0"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "makePlanLocal trả target_id/available/source/drill và <=1 task thiếu/ngày",
+      "status": "PASS",
+      "detail": "{'days': 20, 'total': 80, 'drills': 20, 'withMeta': 80, 'maxMissingPerDay': 0}"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "taskDraft nhận diện đúng bài VLE & AI đang làm dở",
+      "status": "PASS",
+      "detail": "{'vleDraft': True, 'vleNoDraft': False, 'aiDraft': True}"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "vleDueCount trả đúng số lỗi và trả 0 an toàn khi mất mạng",
+      "status": "PASS",
+      "detail": "{'n1': 3, 'nOffline': 0}"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "openTask tôn trọng available & planMark đánh dấu xong task hôm nay",
+      "status": "PASS",
+      "detail": "{'markedDone': True, 'blockedOpen': True, 'openedGram': True}"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "Task thiếu học liệu hiện nút 'Bỏ qua' và đánh dấu xong (0 AI)",
+      "status": "PASS",
+      "detail": "{'btnText': 'Bỏ qua', 'doneAfterSkip': True}"
+    },
+    {
+      "group": "S2-c06-planner",
+      "name": "openTask(drill) mở đúng bài, danh sách tải chậm không vẽ đè",
+      "status": "PASS",
+      "detail": "target=dc-a2-001, fetches=2, {'opened': True, 'list': 0, 'tab': 'dict', 'fetches': 2}, pageErrors=0"
+    }
+  ],
+  "findings": []
+}
