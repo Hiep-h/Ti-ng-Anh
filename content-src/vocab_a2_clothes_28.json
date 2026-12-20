@@ -1,0 +1,700 @@
+{
+  "id": "a2-clothes-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "blouse.n.1",
+      "w": "blouse",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/blaʊz/",
+      "accent": "BrE",
+      "vi": "áo kiểu nữ",
+      "def": "a shirt-like piece of clothing usually worn by women",
+      "ex": "She wore a white blouse to work.",
+      "ex_vi": "Cô ấy mặc áo kiểu trắng đi làm.",
+      "col": [
+        "white blouse",
+        "silk blouse"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shirt",
+          "type": "liên quan",
+          "vi": "áo sơ mi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "shorts.n.1",
+      "w": "shorts",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ʃɔːts/",
+      "accent": "BrE",
+      "vi": "quần đùi",
+      "def": "short trousers that end above or near the knee",
+      "ex": "I wear shorts in summer.",
+      "ex_vi": "Tôi mặc quần đùi vào mùa hè.",
+      "col": [
+        "a pair of shorts",
+        "wear shorts"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trousers",
+          "type": "liên quan",
+          "vi": "quần dài"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "suit.n.1",
+      "w": "suit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/suːt/",
+      "accent": "BrE",
+      "vi": "bộ com-lê",
+      "def": "a set of matching formal clothes",
+      "ex": "He wore a dark suit to the interview.",
+      "ex_vi": "Anh ấy mặc bộ com-lê tối màu đến buổi phỏng vấn.",
+      "col": [
+        "business suit",
+        "wear a suit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jacket",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "jumper.n.1",
+      "w": "jumper",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdʒʌmpə/",
+      "accent": "BrE",
+      "vi": "áo len chui đầu",
+      "def": "a warm piece of knitted clothing for the upper body",
+      "ex": "Take a jumper because it is cold.",
+      "ex_vi": "Mang theo áo len vì trời lạnh.",
+      "col": [
+        "woollen jumper",
+        "warm jumper"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sweater",
+          "type": "liên quan",
+          "vi": "áo len"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cardigan.n.1",
+      "w": "cardigan",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɑːdɪɡən/",
+      "accent": "BrE",
+      "vi": "áo len cài trước",
+      "def": "a knitted jacket that opens at the front",
+      "ex": "She put on a blue cardigan.",
+      "ex_vi": "Cô ấy mặc áo len cài trước màu xanh.",
+      "col": [
+        "wool cardigan",
+        "wear a cardigan"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jumper",
+          "type": "liên quan",
+          "vi": "áo len"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "hoodie.n.1",
+      "w": "hoodie",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhʊdi/",
+      "accent": "BrE",
+      "vi": "áo có mũ",
+      "def": "a casual top with a hood",
+      "ex": "He wore a hoodie in the park.",
+      "ex_vi": "Anh ấy mặc áo có mũ ở công viên.",
+      "col": [
+        "black hoodie",
+        "wear a hoodie"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jacket",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sandals.n.1",
+      "w": "sandals",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsændəlz/",
+      "accent": "BrE",
+      "vi": "dép quai",
+      "def": "open shoes held on by straps",
+      "ex": "I wear sandals at the beach.",
+      "ex_vi": "Tôi đi dép quai ở bãi biển.",
+      "col": [
+        "a pair of sandals",
+        "wear sandals"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shoes",
+          "type": "liên quan",
+          "vi": "giày"
+        }
+      ],
+      "forms": [
+        "sandal"
+      ]
+    },
+    {
+      "id": "trainers.n.1",
+      "w": "trainers",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtreɪnəz/",
+      "accent": "BrE",
+      "vi": "giày thể thao",
+      "def": "comfortable shoes used for sports or casual wear",
+      "ex": "Bring trainers for the sports lesson.",
+      "ex_vi": "Mang giày thể thao đến tiết học thể dục.",
+      "col": [
+        "running trainers",
+        "a pair of trainers"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shoes",
+          "type": "liên quan",
+          "vi": "giày"
+        }
+      ],
+      "forms": [
+        "trainer"
+      ]
+    },
+    {
+      "id": "slippers.n.1",
+      "w": "slippers",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈslɪpəz/",
+      "accent": "BrE",
+      "vi": "dép đi trong nhà",
+      "def": "soft shoes worn indoors",
+      "ex": "He put on his slippers at home.",
+      "ex_vi": "Anh ấy đi dép trong nhà khi về nhà.",
+      "col": [
+        "a pair of slippers",
+        "warm slippers"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shoes",
+          "type": "liên quan",
+          "vi": "giày"
+        }
+      ],
+      "forms": [
+        "slipper"
+      ]
+    },
+    {
+      "id": "tie.n.1",
+      "w": "tie",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/taɪ/",
+      "accent": "BrE",
+      "vi": "cà vạt",
+      "def": "a long narrow piece of cloth worn around the neck",
+      "ex": "He wore a red tie with his shirt.",
+      "ex_vi": "Anh ấy đeo cà vạt đỏ cùng áo sơ mi.",
+      "col": [
+        "wear a tie",
+        "silk tie"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shirt",
+          "type": "liên quan",
+          "vi": "áo sơ mi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pocket.n.1",
+      "w": "pocket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpɒkɪt/",
+      "accent": "BrE",
+      "vi": "túi áo hoặc quần",
+      "def": "a small bag sewn into clothing",
+      "ex": "My key is in my pocket.",
+      "ex_vi": "Chìa khóa của tôi ở trong túi quần.",
+      "col": [
+        "shirt pocket",
+        "inside pocket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "key",
+          "type": "liên quan",
+          "vi": "chìa khóa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "zip.n.1",
+      "w": "zip",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/zɪp/",
+      "accent": "BrE",
+      "vi": "khóa kéo",
+      "def": "a device with two rows of teeth for opening and closing clothing",
+      "ex": "The zip on my jacket is broken.",
+      "ex_vi": "Khóa kéo áo khoác của tôi bị hỏng.",
+      "col": [
+        "broken zip",
+        "close the zip"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jacket",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": [
+        "zipper"
+      ]
+    },
+    {
+      "id": "sleeve.n.1",
+      "w": "sleeve",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/sliːv/",
+      "accent": "BrE",
+      "vi": "tay áo",
+      "def": "the part of clothing that covers an arm",
+      "ex": "The sleeve of this shirt is too long.",
+      "ex_vi": "Tay áo sơ mi này quá dài.",
+      "col": [
+        "long sleeve",
+        "short sleeve"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shirt",
+          "type": "liên quan",
+          "vi": "áo sơ mi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "collar.n.1",
+      "w": "collar",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒlə/",
+      "accent": "BrE",
+      "vi": "cổ áo",
+      "def": "the part of a shirt or coat around the neck",
+      "ex": "The collar of my shirt is dirty.",
+      "ex_vi": "Cổ áo sơ mi của tôi bị bẩn.",
+      "col": [
+        "shirt collar",
+        "open collar"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shirt",
+          "type": "liên quan",
+          "vi": "áo sơ mi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "uniform.n.1",
+      "w": "uniform",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "accent": "BrE",
+      "vi": "đồng phục",
+      "def": "clothes worn by members of a group at work or school",
+      "ex": "Students wear a uniform at this school.",
+      "ex_vi": "Học sinh mặc đồng phục ở trường này.",
+      "col": [
+        "school uniform",
+        "work uniform"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clothes",
+          "type": "liên quan",
+          "vi": "quần áo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "handbag.n.1",
+      "w": "handbag",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhændbæɡ/",
+      "accent": "BrE",
+      "vi": "túi xách tay",
+      "def": "a small bag used to carry personal items",
+      "ex": "Her phone is in her handbag.",
+      "ex_vi": "Điện thoại của cô ấy nằm trong túi xách.",
+      "col": [
+        "leather handbag",
+        "carry a handbag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bag",
+          "type": "liên quan",
+          "vi": "túi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "purse.n.1",
+      "w": "purse",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pɜːs/",
+      "accent": "BrE",
+      "vi": "ví nhỏ",
+      "def": "a small container for carrying money",
+      "ex": "She took a coin from her purse.",
+      "ex_vi": "Cô ấy lấy một đồng xu từ ví.",
+      "col": [
+        "small purse",
+        "coin purse"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "wallet",
+          "type": "liên quan",
+          "vi": "ví"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "raincoat.n.1",
+      "w": "raincoat",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈreɪnkəʊt/",
+      "accent": "BrE",
+      "vi": "áo mưa",
+      "def": "a coat that protects the body from rain",
+      "ex": "Take your raincoat today.",
+      "ex_vi": "Hôm nay hãy mang áo mưa.",
+      "col": [
+        "wear a raincoat",
+        "waterproof raincoat"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "umbrella",
+          "type": "liên quan",
+          "vi": "ô"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sunglasses.n.1",
+      "w": "sunglasses",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsʌnɡlɑːsɪz/",
+      "accent": "BrE",
+      "vi": "kính râm",
+      "def": "glasses with dark lenses that protect the eyes from sunlight",
+      "ex": "I forgot my sunglasses at home.",
+      "ex_vi": "Tôi quên kính râm ở nhà.",
+      "col": [
+        "a pair of sunglasses",
+        "wear sunglasses"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "glasses",
+          "type": "liên quan",
+          "vi": "kính"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "necklace.n.1",
+      "w": "necklace",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈnekləs/",
+      "accent": "BrE",
+      "vi": "dây chuyền",
+      "def": "a piece of jewellery worn around the neck",
+      "ex": "She received a necklace for her birthday.",
+      "ex_vi": "Cô ấy nhận được dây chuyền vào sinh nhật.",
+      "col": [
+        "gold necklace",
+        "wear a necklace"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "jewellery",
+          "type": "liên quan",
+          "vi": "đồ trang sức"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bracelet.n.1",
+      "w": "bracelet",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbreɪslət/",
+      "accent": "BrE",
+      "vi": "vòng tay",
+      "def": "a piece of jewellery worn around the wrist",
+      "ex": "My sister made a bracelet for me.",
+      "ex_vi": "Chị tôi làm một chiếc vòng tay cho tôi.",
+      "col": [
+        "silver bracelet",
+        "wear a bracelet"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "wrist",
+          "type": "liên quan",
+          "vi": "cổ tay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ring.n.1",
+      "w": "ring",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/rɪŋ/",
+      "accent": "BrE",
+      "vi": "nhẫn",
+      "def": "a circular piece of jewellery worn on a finger",
+      "ex": "She wore a silver ring.",
+      "ex_vi": "Cô ấy đeo một chiếc nhẫn bạc.",
+      "col": [
+        "wedding ring",
+        "silver ring"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "finger",
+          "type": "liên quan",
+          "vi": "ngón tay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "earrings.n.1",
+      "w": "earrings",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɪərɪŋz/",
+      "accent": "BrE",
+      "vi": "khuyên tai",
+      "def": "pieces of jewellery worn on the ears",
+      "ex": "She bought a pair of earrings.",
+      "ex_vi": "Cô ấy mua một đôi khuyên tai.",
+      "col": [
+        "gold earrings",
+        "a pair of earrings"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "ear",
+          "type": "liên quan",
+          "vi": "tai"
+        }
+      ],
+      "forms": [
+        "earring"
+      ]
+    },
+    {
+      "id": "cotton.n.1",
+      "w": "cotton",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒtən/",
+      "accent": "BrE",
+      "vi": "vải bông",
+      "def": "a soft material made from a plant",
+      "ex": "This shirt is made of cotton.",
+      "ex_vi": "Áo này làm từ vải bông.",
+      "col": [
+        "cotton shirt",
+        "cotton bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fabric",
+          "type": "liên quan",
+          "vi": "vải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "wool.n.1",
+      "w": "wool",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/wʊl/",
+      "accent": "BrE",
+      "vi": "len",
+      "def": "soft hair from sheep used to make clothes",
+      "ex": "This scarf is made of wool.",
+      "ex_vi": "Khăn này làm bằng len.",
+      "col": [
+        "wool jumper",
+        "soft wool"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "scarf",
+          "type": "liên quan",
+          "vi": "khăn choàng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "silk.n.1",
+      "w": "silk",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/sɪlk/",
+      "accent": "BrE",
+      "vi": "lụa",
+      "def": "a smooth fine cloth made from silkworm thread",
+      "ex": "Her scarf is made of silk.",
+      "ex_vi": "Khăn của cô ấy làm bằng lụa.",
+      "col": [
+        "silk scarf",
+        "silk shirt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cloth",
+          "type": "liên quan",
+          "vi": "vải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "leather.n.1",
+      "w": "leather",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈleðə/",
+      "accent": "BrE",
+      "vi": "da thuộc",
+      "def": "material made from animal skin",
+      "ex": "His bag is made of leather.",
+      "ex_vi": "Túi của anh ấy làm bằng da.",
+      "col": [
+        "leather bag",
+        "leather shoes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bag",
+          "type": "liên quan",
+          "vi": "túi"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

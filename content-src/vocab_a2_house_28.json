@@ -1,0 +1,515 @@
+{
+  "id": "a2-house-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Housing & cities",
+  "cards": [
+    {
+      "id": "basement.n.1",
+      "w": "basement",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbeɪsmənt/",
+      "accent": "BrE",
+      "vi": "tầng hầm",
+      "def": "a room or floor below ground level",
+      "ex": "The boxes are in the basement.",
+      "ex_vi": "Các hộp ở tầng hầm.",
+      "col": [
+        "in the basement",
+        "basement room"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "floor",
+          "type": "liên quan",
+          "vi": "tầng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "toothpaste.n.1",
+      "w": "toothpaste",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtuːθpeɪst/",
+      "accent": "BrE",
+      "vi": "kem đánh răng",
+      "def": "a thick substance used for cleaning teeth",
+      "ex": "I need some toothpaste.",
+      "ex_vi": "Tôi cần một ít kem đánh răng.",
+      "col": [
+        "a tube of toothpaste",
+        "mint toothpaste"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "toothbrush",
+          "type": "liên quan",
+          "vi": "bàn chải đánh răng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tap.n.1",
+      "w": "tap",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/tæp/",
+      "accent": "BrE",
+      "vi": "vòi nước",
+      "def": "a device that controls the flow of water",
+      "ex": "Turn off the tap, please.",
+      "ex_vi": "Vui lòng tắt vòi nước.",
+      "col": [
+        "turn on the tap",
+        "water tap"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sink",
+          "type": "liên quan",
+          "vi": "bồn rửa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "broom.n.1",
+      "w": "broom",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bruːm/",
+      "accent": "BrE",
+      "vi": "chổi",
+      "def": "a brush with a long handle for sweeping floors",
+      "ex": "There is a broom behind the door.",
+      "ex_vi": "Có một chiếc chổi sau cửa.",
+      "col": [
+        "a new broom",
+        "sweep with a broom"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "brush",
+          "type": "liên quan",
+          "vi": "bàn chải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "mop.n.1",
+      "w": "mop",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/mɒp/",
+      "accent": "BrE",
+      "vi": "cây lau nhà",
+      "def": "a tool with a long handle for washing floors",
+      "ex": "I use a mop to clean the kitchen floor.",
+      "ex_vi": "Tôi dùng cây lau nhà để lau sàn bếp.",
+      "col": [
+        "wet mop",
+        "use a mop"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bucket",
+          "type": "liên quan",
+          "vi": "xô"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bucket.n.1",
+      "w": "bucket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbʌkɪt/",
+      "accent": "BrE",
+      "vi": "xô",
+      "def": "a container with a handle used to carry water",
+      "ex": "Fill the bucket with water.",
+      "ex_vi": "Đổ đầy nước vào xô.",
+      "col": [
+        "a bucket of water",
+        "empty the bucket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mop",
+          "type": "liên quan",
+          "vi": "cây lau nhà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "kettle.n.1",
+      "w": "kettle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈketəl/",
+      "accent": "BrE",
+      "vi": "ấm đun nước",
+      "def": "a container used for boiling water",
+      "ex": "Put the kettle on for some tea.",
+      "ex_vi": "Bật ấm đun nước để pha trà nhé.",
+      "col": [
+        "electric kettle",
+        "boil the kettle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tea",
+          "type": "liên quan",
+          "vi": "trà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pan.n.1",
+      "w": "pan",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pæn/",
+      "accent": "BrE",
+      "vi": "chảo",
+      "def": "a metal container used for cooking food",
+      "ex": "Heat a little oil in the pan.",
+      "ex_vi": "Đun nóng một ít dầu trong chảo.",
+      "col": [
+        "frying pan",
+        "heat the pan"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pot",
+          "type": "liên quan",
+          "vi": "nồi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pot.n.1",
+      "w": "pot",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pɒt/",
+      "accent": "BrE",
+      "vi": "nồi",
+      "def": "a deep container used to cook food",
+      "ex": "Put the potatoes in a pot.",
+      "ex_vi": "Cho khoai tây vào nồi.",
+      "col": [
+        "a pot of soup",
+        "cooking pot"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pan",
+          "type": "liên quan",
+          "vi": "chảo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tray.n.1",
+      "w": "tray",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/treɪ/",
+      "accent": "BrE",
+      "vi": "khay",
+      "def": "a flat object used to carry things",
+      "ex": "Put the cups on this tray.",
+      "ex_vi": "Đặt các cốc lên khay này.",
+      "col": [
+        "a food tray",
+        "carry a tray"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "plate",
+          "type": "liên quan",
+          "vi": "đĩa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "jug.n.1",
+      "w": "jug",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dʒʌɡ/",
+      "accent": "BrE",
+      "vi": "bình có quai",
+      "def": "a container with a handle used for pouring liquids",
+      "ex": "There is a jug of milk on the table.",
+      "ex_vi": "Có một bình sữa trên bàn.",
+      "col": [
+        "a jug of water",
+        "milk jug"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bottle",
+          "type": "liên quan",
+          "vi": "chai"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "freezer.n.1",
+      "w": "freezer",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfriːzə/",
+      "accent": "BrE",
+      "vi": "tủ đông",
+      "def": "a machine that keeps food frozen",
+      "ex": "Keep the ice cream in the freezer.",
+      "ex_vi": "Hãy để kem trong tủ đông.",
+      "col": [
+        "a large freezer",
+        "put in the freezer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fridge",
+          "type": "liên quan",
+          "vi": "tủ lạnh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "microwave.n.1",
+      "w": "microwave",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmaɪkrəweɪv/",
+      "accent": "BrE",
+      "vi": "lò vi sóng",
+      "def": "a machine that heats food quickly using microwaves",
+      "ex": "Heat the soup in the microwave.",
+      "ex_vi": "Hâm nóng súp bằng lò vi sóng.",
+      "col": [
+        "microwave oven",
+        "use the microwave"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "oven",
+          "type": "liên quan",
+          "vi": "lò nướng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "dishwasher.n.1",
+      "w": "dishwasher",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdɪʃwɒʃə/",
+      "accent": "BrE",
+      "vi": "máy rửa bát",
+      "def": "a machine for washing dishes",
+      "ex": "Put the plates in the dishwasher.",
+      "ex_vi": "Cho đĩa vào máy rửa bát.",
+      "col": [
+        "load the dishwasher",
+        "empty the dishwasher"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "plate",
+          "type": "liên quan",
+          "vi": "đĩa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "socket.n.1",
+      "w": "socket",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsɒkɪt/",
+      "accent": "BrE",
+      "vi": "ổ cắm điện",
+      "def": "a place where an electric plug is connected",
+      "ex": "There is a socket next to the bed.",
+      "ex_vi": "Có một ổ cắm điện cạnh giường.",
+      "col": [
+        "wall socket",
+        "electric socket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "plug",
+          "type": "liên quan",
+          "vi": "phích cắm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "switch.n.1",
+      "w": "switch",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/swɪtʃ/",
+      "accent": "BrE",
+      "vi": "công tắc",
+      "def": "a device for turning electricity on or off",
+      "ex": "The light switch is near the door.",
+      "ex_vi": "Công tắc đèn ở gần cửa.",
+      "col": [
+        "light switch",
+        "power switch"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "light",
+          "type": "liên quan",
+          "vi": "đèn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "fence.n.1",
+      "w": "fence",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/fens/",
+      "accent": "BrE",
+      "vi": "hàng rào",
+      "def": "a structure that separates an area from another",
+      "ex": "A wooden fence surrounds the garden.",
+      "ex_vi": "Một hàng rào gỗ bao quanh khu vườn.",
+      "col": [
+        "wooden fence",
+        "garden fence"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "gate",
+          "type": "liên quan",
+          "vi": "cổng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ladder.n.1",
+      "w": "ladder",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈlædə/",
+      "accent": "BrE",
+      "vi": "thang",
+      "def": "a piece of equipment with steps for climbing",
+      "ex": "Use a ladder to reach the top shelf.",
+      "ex_vi": "Dùng thang để với tới kệ trên cùng.",
+      "col": [
+        "climb a ladder",
+        "wooden ladder"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "step",
+          "type": "liên quan",
+          "vi": "bậc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "garage.n.1",
+      "w": "garage",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡærɑːʒ/",
+      "accent": "BrE",
+      "vi": "ga-ra",
+      "def": "a building or room for keeping a car",
+      "ex": "The car is in the garage.",
+      "ex_vi": "Xe ô tô ở trong ga-ra.",
+      "col": [
+        "garage door",
+        "park in the garage"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "car",
+          "type": "liên quan",
+          "vi": "ô tô"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "hallway.n.1",
+      "w": "hallway",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhɔːlweɪ/",
+      "accent": "BrE",
+      "vi": "hành lang trong nhà",
+      "def": "a passage inside a house or building",
+      "ex": "Leave your shoes in the hallway.",
+      "ex_vi": "Hãy để giày ở hành lang.",
+      "col": [
+        "narrow hallway",
+        "walk down the hallway"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "door",
+          "type": "liên quan",
+          "vi": "cửa"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

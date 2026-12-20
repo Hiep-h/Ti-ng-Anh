@@ -1,0 +1,440 @@
+{
+  "id": "a2-direction-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Travel & tourism",
+  "cards": [
+    {
+      "id": "catch-a-bus.phr.1",
+      "w": "catch a bus",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/kætʃ ə bʌs/",
+      "accent": "BrE",
+      "vi": "đón xe buýt",
+      "def": "to get on a bus in time to travel",
+      "ex": "I catch a bus to school every day.",
+      "ex_vi": "Tôi đón xe buýt đến trường mỗi ngày.",
+      "col": [
+        "catch a bus to town",
+        "catch a bus home"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bus",
+          "type": "liên quan",
+          "vi": "xe buýt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "miss-the-bus.phr.1",
+      "w": "miss the bus",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/mɪs ðə bʌs/",
+      "accent": "BrE",
+      "vi": "lỡ xe buýt",
+      "def": "to arrive too late to get on the bus",
+      "ex": "Hurry up or we will miss the bus.",
+      "ex_vi": "Nhanh lên kẻo chúng ta lỡ xe buýt.",
+      "col": [
+        "miss the last bus",
+        "miss the bus to work"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bus",
+          "type": "liên quan",
+          "vi": "xe buýt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "get-lost.phr.1",
+      "w": "get lost",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɡet lɒst/",
+      "accent": "BrE",
+      "vi": "bị lạc đường",
+      "def": "to be unable to find the way",
+      "ex": "Take a map so you do not get lost.",
+      "ex_vi": "Mang bản đồ để không bị lạc.",
+      "col": [
+        "get lost in a city",
+        "get lost easily"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "map",
+          "type": "liên quan",
+          "vi": "bản đồ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ask-for-directions.phr.1",
+      "w": "ask for directions",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɑːsk fə dəˈrekʃənz/",
+      "accent": "BrE",
+      "vi": "hỏi đường",
+      "def": "to ask someone how to reach a place",
+      "ex": "We stopped to ask for directions.",
+      "ex_vi": "Chúng tôi dừng lại để hỏi đường.",
+      "col": [
+        "ask for directions to a station",
+        "ask for directions politely"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "map",
+          "type": "liên quan",
+          "vi": "bản đồ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cross-the-road.phr.1",
+      "w": "cross the road",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/krɒs ðə rəʊd/",
+      "accent": "BrE",
+      "vi": "băng qua đường",
+      "def": "to go from one side of a road to the other",
+      "ex": "Look both ways before you cross the road.",
+      "ex_vi": "Nhìn hai phía trước khi băng qua đường.",
+      "col": [
+        "cross the road safely",
+        "cross the road at the lights"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "road",
+          "type": "liên quan",
+          "vi": "đường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "go-straight.phr.1",
+      "w": "go straight",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɡəʊ streɪt/",
+      "accent": "BrE",
+      "vi": "đi thẳng",
+      "def": "to continue in the same direction",
+      "ex": "Go straight until you reach the bridge.",
+      "ex_vi": "Đi thẳng cho đến khi bạn tới cây cầu.",
+      "col": [
+        "go straight ahead",
+        "go straight past a shop"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "turn",
+          "type": "liên quan",
+          "vi": "rẽ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "turn-left.phr.1",
+      "w": "turn left",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/tɜːn left/",
+      "accent": "BrE",
+      "vi": "rẽ trái",
+      "def": "to change direction to the left",
+      "ex": "Turn left after the supermarket.",
+      "ex_vi": "Rẽ trái sau siêu thị.",
+      "col": [
+        "turn left at the lights",
+        "turn left into a street"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "turn right",
+          "type": "liên quan",
+          "vi": "rẽ phải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "turn-right.phr.1",
+      "w": "turn right",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/tɜːn raɪt/",
+      "accent": "BrE",
+      "vi": "rẽ phải",
+      "def": "to change direction to the right",
+      "ex": "Turn right after the bridge.",
+      "ex_vi": "Rẽ phải sau cây cầu.",
+      "col": [
+        "turn right at a corner",
+        "turn right into a road"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "turn left",
+          "type": "liên quan",
+          "vi": "rẽ trái"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-the-corner.phr.1",
+      "w": "at the corner",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ət ðə ˈkɔːnə/",
+      "accent": "BrE",
+      "vi": "ở góc đường",
+      "def": "at a place where two streets meet",
+      "ex": "There is a bakery at the corner.",
+      "ex_vi": "Có một tiệm bánh ở góc đường.",
+      "col": [
+        "stop at the corner",
+        "meet at the corner"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "street",
+          "type": "liên quan",
+          "vi": "đường phố"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-the-left.phr.1",
+      "w": "on the left",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɒn ðə left/",
+      "accent": "BrE",
+      "vi": "ở bên trái",
+      "def": "on the left-hand side",
+      "ex": "The bank is on the left.",
+      "ex_vi": "Ngân hàng ở bên trái.",
+      "col": [
+        "the first shop on the left",
+        "the door on the left"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "on the right",
+          "type": "liên quan",
+          "vi": "ở bên phải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-the-right.phr.1",
+      "w": "on the right",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɒn ðə raɪt/",
+      "accent": "BrE",
+      "vi": "ở bên phải",
+      "def": "on the right-hand side",
+      "ex": "The library is on the right.",
+      "ex_vi": "Thư viện ở bên phải.",
+      "col": [
+        "the entrance on the right",
+        "the building on the right"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "on the left",
+          "type": "liên quan",
+          "vi": "ở bên trái"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-front-of.prep.1",
+      "w": "in front of",
+      "pos": "prep",
+      "lvl": "A2",
+      "ipa": "/ɪn frʌnt əv/",
+      "accent": "BrE",
+      "vi": "ở phía trước",
+      "def": "in a position before something or someone",
+      "ex": "We met in front of the station.",
+      "ex_vi": "Chúng tôi gặp nhau trước nhà ga.",
+      "col": [
+        "stand in front of",
+        "park in front of"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "behind",
+          "type": "liên quan",
+          "vi": "phía sau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "next-to.prep.1",
+      "w": "next to",
+      "pos": "prep",
+      "lvl": "A2",
+      "ipa": "/nekst tə/",
+      "accent": "BrE",
+      "vi": "ngay cạnh",
+      "def": "very close to the side of something",
+      "ex": "The café is next to the library.",
+      "ex_vi": "Quán cà phê ngay cạnh thư viện.",
+      "col": [
+        "sit next to",
+        "stand next to"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "beside",
+          "type": "liên quan",
+          "vi": "bên cạnh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "across-from.prep.1",
+      "w": "across from",
+      "pos": "prep",
+      "lvl": "A2",
+      "ipa": "/əˈkrɒs frəm/",
+      "accent": "BrE",
+      "vi": "đối diện",
+      "def": "on the opposite side of something",
+      "ex": "The hotel is across from the park.",
+      "ex_vi": "Khách sạn đối diện công viên.",
+      "col": [
+        "across from the station",
+        "across from the school"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "opposite",
+          "type": "liên quan",
+          "vi": "đối diện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "far-away.phr.1",
+      "w": "far away",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/fɑːr əˈweɪ/",
+      "accent": "BrE",
+      "vi": "ở xa",
+      "def": "at a great distance",
+      "ex": "My grandparents live far away.",
+      "ex_vi": "Ông bà tôi sống ở xa.",
+      "col": [
+        "very far away",
+        "live far away"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "near",
+          "type": "liên quan",
+          "vi": "gần"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "by-bus.phr.1",
+      "w": "by bus",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/baɪ bʌs/",
+      "accent": "BrE",
+      "vi": "bằng xe buýt",
+      "def": "travelling on a bus",
+      "ex": "We went there by bus.",
+      "ex_vi": "Chúng tôi đến đó bằng xe buýt.",
+      "col": [
+        "travel by bus",
+        "go by bus"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bus",
+          "type": "liên quan",
+          "vi": "xe buýt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-holiday.phr.1",
+      "w": "on holiday",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɒn ˈhɒlədeɪ/",
+      "accent": "BrE",
+      "vi": "đang đi nghỉ",
+      "def": "spending time away from work or school for a holiday",
+      "ex": "My sister is on holiday this week.",
+      "ex_vi": "Chị tôi đang đi nghỉ tuần này.",
+      "col": [
+        "go on holiday",
+        "be on holiday"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "holiday",
+          "type": "liên quan",
+          "vi": "kỳ nghỉ"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

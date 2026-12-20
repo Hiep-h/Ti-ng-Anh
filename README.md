@@ -202,6 +202,15 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 — Đốm: Lô 28, 186 từ/cụm A1–A2 và 16 mẫu W1/S1 (chờ Anti)
+- **Review L27:** Anti duyệt 0 P0/P1, 63/120 mẫu đã duyệt. P2 về ngày địa phương: bổ sung hướng dẫn SQL `(submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh')::date` và test ranh giới ngày vào [progress README](content-src/vstep/progress/README.md). Python đã kiểm ngày timestamp; Claude phải port RPC từ nguồn DB, chưa tuyên bố đã sửa live.
+- **Từ vựng:** 8 deck mới (45 A1, 141 A2; 186 mục), nâng 2.294 → 2.480 (62% mục tiêu 4.000), 5.165 dạng tra từ. Chủ đề nhà cửa, đồ ăn, quần áo, gia đình/nghề nghiệp, thói quen, hỏi đường, giao tiếp, thời gian/số lượng. Ngữ liệu tự soạn, IPA BrE/CEFR ước tính; chờ Anti duyệt từng mục. Không trùng headword, ID hay câu ví dụ với nguồn cũ; cleaner danh từ khác nghĩa với dạng so sánh của clean, là đa nghĩa hợp lệ. Không thêm đề TOEIC, giữ 50 set/277 câu.
+- **Private:** [L28 model addendum](https://github.com/Hiep-h/English-Learning-Private/tree/work/lot28-models/handoff/lot28) commit `504fc103bd4d08ce9913b2dbfb060d2185e8b608`: 8 Writing Task 1 (thân ≥120 từ, 156–172 từ tổng), 8 Speaking Part 1 (6/6 câu, 112–129 từ). Đúng ID/version/hash prompt, không trùng 63 mẫu V1/L26/L27. Sau duyệt tăng lên 79/120, còn 41. Chỉ import sau Anti PASS, hiển thị sau nộp/học mẫu, không trong thi thử, không public private assets, không chấm AI tự động.
+- **Claude — 4 P1 live Anti (22:22):** sửa tab Luyện tập flashcard bị cắt 390px; gỡ link Dán key Gemini trong modal; đồng nhất tiến độ home/today 0/5 vs 1/5 và xem lại tên Hồ sơ/Hôm nay; nút Làm bài/Thi thử của khách ghi rõ Cần đăng nhập trước khi chuyển. **5 P2:** giữ icon đồng hồ với thời lượng; cuộn Part TOEIC có dấu hiệu thấy P7; badge Thử nghiệm không ngắt dòng; gỡ copy AI/Tạo cũ; xếp level A1→B2, tên deck phân biệt chủ đề phụ (không đổi ID), bỏ dấu chấm thừa, tap target ≥44px nơi khả thi. Không sửa index.html/Supabase từ nhánh Đốm.
+- **Anti:** review IPA/nghĩa/CEFR và collocations 186 mục (đặc biệt từ nghề/vật dụng có thể cao hơn A2; level ước tính), đối chiếu 16 mẫu đúng đề/register/6 câu; xác minh P1/P2 sau Claude sửa, R01 network đã login và R02 RLS hai user staging còn chưa chốt. Không đánh đồng review guest với nghiệm thu production. Claude cần mở staging theo WEB-REVIEW và port tiến độ 7 ngày/SRS placement/grammar L27. Không tự gọi AI ngoài yêu cầu chấm W/S.
+- **Kiểm kỹ thuật Đốm:** py_compile, 9 suites / 108 tests PASS không skip; build/validator 0 lỗi/0 cảnh báo, model validator 8W/8S với cả 2 --previous, SHA256 private 2/2, quét 186 headword/id/example không trùng. Main, index.html, supabase, content/, snapshot VSTEP v1.0 giữ nguyên. Chưa chạy lại E2E production/độc lập xác minh IPA và cấp CEFR.
+
+
 ### 20/12/2026 – 22:26 · Review độc lập Lô 27 (`0ff32c3` + private `work/lot27-models` `d288e2c`: 15 mẫu W2/S2–3, Tiến độ 7 ngày không AI & 2 bản vá P2 L26) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
 - **Kiểm thử tự động & xác minh hash:**
   - Private `handoff/lot27/SHA256SUMS`: **2/2 OK** (`model-answers.json`, `README.md`).

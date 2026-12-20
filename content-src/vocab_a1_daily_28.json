@@ -1,0 +1,515 @@
+{
+  "id": "a1-daily-28",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "get-dressed.phr.1",
+      "w": "get dressed",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɡet drest/",
+      "accent": "BrE",
+      "vi": "mặc quần áo",
+      "def": "to put clothes on your body",
+      "ex": "I get dressed before breakfast.",
+      "ex_vi": "Tôi mặc quần áo trước bữa sáng.",
+      "col": [
+        "get dressed quickly",
+        "get dressed for school"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clothes",
+          "type": "liên quan",
+          "vi": "quần áo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "take-a-shower.phr.1",
+      "w": "take a shower",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/teɪk ə ˈʃaʊə/",
+      "accent": "BrE",
+      "vi": "tắm vòi sen",
+      "def": "to wash your body under a shower",
+      "ex": "I take a shower every evening.",
+      "ex_vi": "Tôi tắm vòi sen mỗi tối.",
+      "col": [
+        "take a quick shower",
+        "take a shower before bed"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shower",
+          "type": "liên quan",
+          "vi": "vòi sen"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "brush-your-teeth.phr.1",
+      "w": "brush your teeth",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/brʌʃ jɔː tiːθ/",
+      "accent": "BrE",
+      "vi": "đánh răng",
+      "def": "to clean your teeth with a toothbrush",
+      "ex": "Remember to brush your teeth before bed.",
+      "ex_vi": "Nhớ đánh răng trước khi đi ngủ.",
+      "col": [
+        "brush your teeth twice a day",
+        "brush your teeth after breakfast"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "toothpaste",
+          "type": "liên quan",
+          "vi": "kem đánh răng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "make-the-bed.phr.1",
+      "w": "make the bed",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/meɪk ðə bed/",
+      "accent": "BrE",
+      "vi": "dọn giường",
+      "def": "to arrange the covers on a bed neatly",
+      "ex": "Please make the bed before you leave.",
+      "ex_vi": "Vui lòng dọn giường trước khi đi.",
+      "col": [
+        "make the bed neatly",
+        "make the bed in the morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bed",
+          "type": "liên quan",
+          "vi": "giường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "wash-the-dishes.phr.1",
+      "w": "wash the dishes",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/wɒʃ ðə ˈdɪʃɪz/",
+      "accent": "BrE",
+      "vi": "rửa bát",
+      "def": "to clean plates and other things used for eating",
+      "ex": "I wash the dishes after dinner.",
+      "ex_vi": "Tôi rửa bát sau bữa tối.",
+      "col": [
+        "wash the dishes by hand",
+        "wash the dishes after lunch"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "dishwasher",
+          "type": "liên quan",
+          "vi": "máy rửa bát"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "hang-up.phr.1",
+      "w": "hang up",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/hæŋ ʌp/",
+      "accent": "BrE",
+      "vi": "treo lên",
+      "def": "to put something on a hook or hanger",
+      "ex": "Please hang up your coat here.",
+      "ex_vi": "Hãy treo áo khoác ở đây.",
+      "col": [
+        "hang up a coat",
+        "hang up a jacket"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "coat",
+          "type": "liên quan",
+          "vi": "áo khoác"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pick-up.phr.1",
+      "w": "pick up",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/pɪk ʌp/",
+      "accent": "BrE",
+      "vi": "nhặt lên",
+      "def": "to lift something from a surface or the ground",
+      "ex": "Please pick up the book.",
+      "ex_vi": "Vui lòng nhặt quyển sách lên.",
+      "col": [
+        "pick up a pen",
+        "pick up a bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lift",
+          "type": "liên quan",
+          "vi": "nâng lên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "put-down.phr.1",
+      "w": "put down",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/pʊt daʊn/",
+      "accent": "BrE",
+      "vi": "đặt xuống",
+      "def": "to place something on a surface",
+      "ex": "Put down the box carefully.",
+      "ex_vi": "Hãy đặt hộp xuống cẩn thận.",
+      "col": [
+        "put down a bag",
+        "put down a book"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "place",
+          "type": "liên quan",
+          "vi": "đặt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sit-down.phr.1",
+      "w": "sit down",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/sɪt daʊn/",
+      "accent": "BrE",
+      "vi": "ngồi xuống",
+      "def": "to move into a sitting position",
+      "ex": "Please sit down and relax.",
+      "ex_vi": "Mời bạn ngồi xuống và thư giãn.",
+      "col": [
+        "sit down here",
+        "sit down on a chair"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stand up",
+          "type": "liên quan",
+          "vi": "đứng lên"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "stand-up.phr.1",
+      "w": "stand up",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/stænd ʌp/",
+      "accent": "BrE",
+      "vi": "đứng lên",
+      "def": "to rise from a sitting position",
+      "ex": "Please stand up when your name is called.",
+      "ex_vi": "Vui lòng đứng lên khi được gọi tên.",
+      "col": [
+        "stand up slowly",
+        "stand up straight"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sit down",
+          "type": "liên quan",
+          "vi": "ngồi xuống"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "come-in.phr.1",
+      "w": "come in",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/kʌm ɪn/",
+      "accent": "BrE",
+      "vi": "đi vào",
+      "def": "to enter a place",
+      "ex": "Come in and close the door.",
+      "ex_vi": "Hãy vào và đóng cửa.",
+      "col": [
+        "come in quietly",
+        "come in through the door"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "enter",
+          "type": "liên quan",
+          "vi": "đi vào"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "go-out.phr.1",
+      "w": "go out",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɡəʊ aʊt/",
+      "accent": "BrE",
+      "vi": "đi ra ngoài",
+      "def": "to leave home to spend time elsewhere",
+      "ex": "We go out on Saturday evenings.",
+      "ex_vi": "Chúng tôi đi chơi vào tối thứ Bảy.",
+      "col": [
+        "go out with friends",
+        "go out for dinner"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "stay home",
+          "type": "liên quan",
+          "vi": "ở nhà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "go-to-bed.phr.1",
+      "w": "go to bed",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɡəʊ tə bed/",
+      "accent": "BrE",
+      "vi": "đi ngủ",
+      "def": "to get into bed in order to sleep",
+      "ex": "I go to bed at ten.",
+      "ex_vi": "Tôi đi ngủ lúc mười giờ.",
+      "col": [
+        "go to bed early",
+        "go to bed late"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sleep",
+          "type": "liên quan",
+          "vi": "ngủ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "have-a-rest.phr.1",
+      "w": "have a rest",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/hæv ə rest/",
+      "accent": "BrE",
+      "vi": "nghỉ ngơi",
+      "def": "to stop an activity and relax for a while",
+      "ex": "Let's have a rest before we continue.",
+      "ex_vi": "Hãy nghỉ một chút trước khi tiếp tục.",
+      "col": [
+        "have a short rest",
+        "have a rest at home"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "relax",
+          "type": "liên quan",
+          "vi": "thư giãn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "have-breakfast.phr.1",
+      "w": "have breakfast",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/hæv ˈbrekfəst/",
+      "accent": "BrE",
+      "vi": "ăn sáng",
+      "def": "to eat the first meal of the day",
+      "ex": "We have breakfast at seven.",
+      "ex_vi": "Chúng tôi ăn sáng lúc bảy giờ.",
+      "col": [
+        "have breakfast together",
+        "have breakfast at home"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "breakfast",
+          "type": "liên quan",
+          "vi": "bữa sáng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "have-lunch.phr.1",
+      "w": "have lunch",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/hæv lʌntʃ/",
+      "accent": "BrE",
+      "vi": "ăn trưa",
+      "def": "to eat the midday meal",
+      "ex": "I have lunch with my classmates.",
+      "ex_vi": "Tôi ăn trưa cùng các bạn học.",
+      "col": [
+        "have lunch at work",
+        "have lunch together"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lunch",
+          "type": "liên quan",
+          "vi": "bữa trưa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "have-dinner.phr.1",
+      "w": "have dinner",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/hæv ˈdɪnə/",
+      "accent": "BrE",
+      "vi": "ăn tối",
+      "def": "to eat the main evening meal",
+      "ex": "We have dinner at six thirty.",
+      "ex_vi": "Chúng tôi ăn tối lúc sáu giờ rưỡi.",
+      "col": [
+        "have dinner at home",
+        "have dinner with friends"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "dinner",
+          "type": "liên quan",
+          "vi": "bữa tối"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "go-for-a-walk.phr.1",
+      "w": "go for a walk",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɡəʊ fər ə wɔːk/",
+      "accent": "BrE",
+      "vi": "đi dạo",
+      "def": "to walk for pleasure or exercise",
+      "ex": "I go for a walk after dinner.",
+      "ex_vi": "Tôi đi dạo sau bữa tối.",
+      "col": [
+        "go for a short walk",
+        "go for a walk in the park"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "walk",
+          "type": "liên quan",
+          "vi": "đi bộ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-the-morning.phr.1",
+      "w": "in the morning",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɪn ðə ˈmɔːnɪŋ/",
+      "accent": "BrE",
+      "vi": "vào buổi sáng",
+      "def": "during the morning",
+      "ex": "I study English in the morning.",
+      "ex_vi": "Tôi học tiếng Anh vào buổi sáng.",
+      "col": [
+        "early in the morning",
+        "exercise in the morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "morning",
+          "type": "liên quan",
+          "vi": "buổi sáng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-night.phr.1",
+      "w": "at night",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ət naɪt/",
+      "accent": "BrE",
+      "vi": "vào ban đêm",
+      "def": "during the night",
+      "ex": "The streets are quiet at night.",
+      "ex_vi": "Đường phố yên tĩnh vào ban đêm.",
+      "col": [
+        "late at night",
+        "work at night"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "night",
+          "type": "liên quan",
+          "vi": "ban đêm"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

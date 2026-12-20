@@ -1,0 +1,315 @@
+{
+  "id": "a2-common-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Communication & language",
+  "cards": [
+    {
+      "id": "a-little.phr.1",
+      "w": "a little",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ə ˈlɪtəl/",
+      "accent": "BrE",
+      "vi": "một ít",
+      "def": "a small amount of something",
+      "ex": "Add a little milk to the tea.",
+      "ex_vi": "Thêm một ít sữa vào trà.",
+      "col": [
+        "a little water",
+        "a little time"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "a few",
+          "type": "liên quan",
+          "vi": "một vài"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-few.phr.1",
+      "w": "a few",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ə fjuː/",
+      "accent": "BrE",
+      "vi": "một vài",
+      "def": "a small number of things or people",
+      "ex": "I have a few questions.",
+      "ex_vi": "Tôi có một vài câu hỏi.",
+      "col": [
+        "a few friends",
+        "a few minutes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "a little",
+          "type": "liên quan",
+          "vi": "một ít"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-least.phr.1",
+      "w": "at least",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ət liːst/",
+      "accent": "BrE",
+      "vi": "ít nhất",
+      "def": "not less than a particular amount",
+      "ex": "We need at least two chairs.",
+      "ex_vi": "Chúng ta cần ít nhất hai chiếc ghế.",
+      "col": [
+        "at least five minutes",
+        "at least once"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "minimum",
+          "type": "liên quan",
+          "vi": "mức tối thiểu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-first.phr.1",
+      "w": "at first",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ət fɜːst/",
+      "accent": "BrE",
+      "vi": "lúc đầu",
+      "def": "at the beginning of a situation",
+      "ex": "At first, I found the exercise difficult.",
+      "ex_vi": "Lúc đầu tôi thấy bài tập khó.",
+      "col": [
+        "difficult at first",
+        "confusing at first"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "later",
+          "type": "liên quan",
+          "vi": "sau đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "for-a-while.phr.1",
+      "w": "for a while",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/fə ə waɪl/",
+      "accent": "BrE",
+      "vi": "trong một lúc",
+      "def": "for a short period of time",
+      "ex": "Let's sit here for a while.",
+      "ex_vi": "Hãy ngồi đây một lúc.",
+      "col": [
+        "wait for a while",
+        "stay for a while"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "moment",
+          "type": "liên quan",
+          "vi": "khoảnh khắc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "right-now.phr.1",
+      "w": "right now",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/raɪt naʊ/",
+      "accent": "BrE",
+      "vi": "ngay bây giờ",
+      "def": "at this very moment",
+      "ex": "I am busy right now.",
+      "ex_vi": "Tôi đang bận ngay lúc này.",
+      "col": [
+        "leave right now",
+        "available right now"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "now",
+          "type": "liên quan",
+          "vi": "bây giờ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "of-course.phr.1",
+      "w": "of course",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/əv kɔːs/",
+      "accent": "BrE",
+      "vi": "tất nhiên",
+      "def": "used to express agreement or something expected",
+      "ex": "Of course, you can borrow my pen.",
+      "ex_vi": "Tất nhiên bạn có thể mượn bút của tôi.",
+      "col": [
+        "of course you can",
+        "of course not"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "certainly",
+          "type": "liên quan",
+          "vi": "chắc chắn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "by-hand.phr.1",
+      "w": "by hand",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/baɪ hænd/",
+      "accent": "BrE",
+      "vi": "bằng tay",
+      "def": "using the hands rather than a machine",
+      "ex": "We wash these cups by hand.",
+      "ex_vi": "Chúng tôi rửa các cốc này bằng tay.",
+      "col": [
+        "write by hand",
+        "wash by hand"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "hand",
+          "type": "liên quan",
+          "vi": "bàn tay"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "by-mistake.phr.1",
+      "w": "by mistake",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/baɪ mɪˈsteɪk/",
+      "accent": "BrE",
+      "vi": "do nhầm lẫn",
+      "def": "without intending to do something",
+      "ex": "I took your book by mistake.",
+      "ex_vi": "Tôi lấy nhầm sách của bạn.",
+      "col": [
+        "send by mistake",
+        "take by mistake"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mistake",
+          "type": "liên quan",
+          "vi": "lỗi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-a-hurry.phr.1",
+      "w": "in a hurry",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɪn ə ˈhʌri/",
+      "accent": "BrE",
+      "vi": "đang vội",
+      "def": "needing to do something quickly",
+      "ex": "I am in a hurry this morning.",
+      "ex_vi": "Sáng nay tôi đang vội.",
+      "col": [
+        "leave in a hurry",
+        "be in a hurry"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "rush",
+          "type": "liên quan",
+          "vi": "vội vã"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "once-a-week.phr.1",
+      "w": "once a week",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/wʌns ə wiːk/",
+      "accent": "BrE",
+      "vi": "mỗi tuần một lần",
+      "def": "one time each week",
+      "ex": "I visit my grandmother once a week.",
+      "ex_vi": "Tôi thăm bà mỗi tuần một lần.",
+      "col": [
+        "meet once a week",
+        "exercise once a week"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "week",
+          "type": "liên quan",
+          "vi": "tuần"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "twice-a-day.phr.1",
+      "w": "twice a day",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/twaɪs ə deɪ/",
+      "accent": "BrE",
+      "vi": "mỗi ngày hai lần",
+      "def": "two times each day",
+      "ex": "I feed the cat twice a day.",
+      "ex_vi": "Tôi cho mèo ăn mỗi ngày hai lần.",
+      "col": [
+        "practise twice a day",
+        "check twice a day"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

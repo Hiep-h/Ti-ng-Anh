@@ -1,0 +1,1019 @@
+{
+  "id": "a2-food-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Food & cooking",
+  "cards": [
+    {
+      "id": "flour.n.1",
+      "w": "flour",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈflaʊə/",
+      "accent": "BrE",
+      "vi": "bột mì",
+      "def": "a powder used to make bread and cakes",
+      "ex": "We need flour to make bread.",
+      "ex_vi": "Chúng ta cần bột mì để làm bánh mì.",
+      "col": [
+        "a bag of flour",
+        "plain flour"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bread",
+          "type": "liên quan",
+          "vi": "bánh mì"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pepper.n.1",
+      "w": "pepper",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpepə/",
+      "accent": "BrE",
+      "vi": "hạt tiêu",
+      "def": "a spice used to give food a strong taste",
+      "ex": "Add some pepper to the soup.",
+      "ex_vi": "Thêm một ít tiêu vào súp.",
+      "col": [
+        "black pepper",
+        "salt and pepper"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "salt",
+          "type": "liên quan",
+          "vi": "muối"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "oil.n.1",
+      "w": "oil",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɔɪl/",
+      "accent": "BrE",
+      "vi": "dầu ăn",
+      "def": "a liquid used for cooking",
+      "ex": "Heat the oil in a pan.",
+      "ex_vi": "Đun nóng dầu trong chảo.",
+      "col": [
+        "cooking oil",
+        "olive oil"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pan",
+          "type": "liên quan",
+          "vi": "chảo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "honey.n.1",
+      "w": "honey",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈhʌni/",
+      "accent": "BrE",
+      "vi": "mật ong",
+      "def": "a sweet substance made by bees",
+      "ex": "I like honey in my tea.",
+      "ex_vi": "Tôi thích cho mật ong vào trà.",
+      "col": [
+        "a jar of honey",
+        "honey and lemon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sugar",
+          "type": "liên quan",
+          "vi": "đường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "jam.n.1",
+      "w": "jam",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dʒæm/",
+      "accent": "BrE",
+      "vi": "mứt",
+      "def": "a sweet food made from fruit and sugar",
+      "ex": "I put jam on my bread.",
+      "ex_vi": "Tôi phết mứt lên bánh mì.",
+      "col": [
+        "strawberry jam",
+        "a jar of jam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bread",
+          "type": "liên quan",
+          "vi": "bánh mì"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "yoghurt.n.1",
+      "w": "yoghurt",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈjɒɡət/",
+      "accent": "BrE",
+      "vi": "sữa chua",
+      "def": "a soft food made from milk",
+      "ex": "I eat yoghurt for breakfast.",
+      "ex_vi": "Tôi ăn sữa chua vào bữa sáng.",
+      "col": [
+        "plain yoghurt",
+        "a pot of yoghurt"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "milk",
+          "type": "liên quan",
+          "vi": "sữa"
+        }
+      ],
+      "forms": [
+        "yogurt"
+      ]
+    },
+    {
+      "id": "cereal.n.1",
+      "w": "cereal",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsɪəriəl/",
+      "accent": "BrE",
+      "vi": "ngũ cốc ăn sáng",
+      "def": "a food made from grains and often eaten with milk",
+      "ex": "Would you like cereal for breakfast?",
+      "ex_vi": "Bạn có muốn ăn ngũ cốc vào bữa sáng không?",
+      "col": [
+        "breakfast cereal",
+        "a bowl of cereal"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "milk",
+          "type": "liên quan",
+          "vi": "sữa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pasta.n.1",
+      "w": "pasta",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpæstə/",
+      "accent": "BrE",
+      "vi": "mì Ý",
+      "def": "a food made from flour and water in various shapes",
+      "ex": "We usually cook pasta on Fridays.",
+      "ex_vi": "Chúng tôi thường nấu mì Ý vào thứ Sáu.",
+      "col": [
+        "cook pasta",
+        "pasta sauce"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "noodles",
+          "type": "liên quan",
+          "vi": "mì"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "noodles.n.1",
+      "w": "noodles",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈnuːdəlz/",
+      "accent": "BrE",
+      "vi": "mì, bún dạng sợi",
+      "def": "long thin strips of food made from flour or rice",
+      "ex": "I had noodles for lunch.",
+      "ex_vi": "Tôi đã ăn mì vào bữa trưa.",
+      "col": [
+        "a bowl of noodles",
+        "rice noodles"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "soup",
+          "type": "liên quan",
+          "vi": "súp"
+        }
+      ],
+      "forms": [
+        "noodle"
+      ]
+    },
+    {
+      "id": "toast.n.1",
+      "w": "toast",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/təʊst/",
+      "accent": "BrE",
+      "vi": "bánh mì nướng",
+      "def": "bread made brown and crisp by heat",
+      "ex": "She had toast with butter.",
+      "ex_vi": "Cô ấy ăn bánh mì nướng với bơ.",
+      "col": [
+        "a slice of toast",
+        "toast and jam"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bread",
+          "type": "liên quan",
+          "vi": "bánh mì"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "sauce.n.1",
+      "w": "sauce",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/sɔːs/",
+      "accent": "BrE",
+      "vi": "nước xốt",
+      "def": "a liquid or soft food served with another food",
+      "ex": "This tomato sauce tastes good.",
+      "ex_vi": "Nước xốt cà chua này ngon.",
+      "col": [
+        "tomato sauce",
+        "add sauce"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pasta",
+          "type": "liên quan",
+          "vi": "mì Ý"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lemonade.n.1",
+      "w": "lemonade",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˌleməˈneɪd/",
+      "accent": "BrE",
+      "vi": "nước chanh",
+      "def": "a sweet drink made with lemon",
+      "ex": "Can I have a glass of lemonade?",
+      "ex_vi": "Cho tôi một cốc nước chanh được không?",
+      "col": [
+        "a glass of lemonade",
+        "fresh lemonade"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lemon",
+          "type": "liên quan",
+          "vi": "chanh vàng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pork.n.1",
+      "w": "pork",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/pɔːk/",
+      "accent": "BrE",
+      "vi": "thịt lợn",
+      "def": "meat from a pig",
+      "ex": "We bought some pork for dinner.",
+      "ex_vi": "Chúng tôi mua một ít thịt lợn cho bữa tối.",
+      "col": [
+        "roast pork",
+        "pork chop"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "meat",
+          "type": "liên quan",
+          "vi": "thịt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "turkey.n.1",
+      "w": "turkey",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtɜːki/",
+      "accent": "BrE",
+      "vi": "thịt gà tây",
+      "def": "meat from a large bird called a turkey",
+      "ex": "They served turkey with vegetables.",
+      "ex_vi": "Họ phục vụ thịt gà tây với rau.",
+      "col": [
+        "roast turkey",
+        "turkey sandwich"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "chicken",
+          "type": "liên quan",
+          "vi": "thịt gà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lamb.n.1",
+      "w": "lamb",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/læm/",
+      "accent": "BrE",
+      "vi": "thịt cừu non",
+      "def": "meat from a young sheep",
+      "ex": "He ordered lamb with rice.",
+      "ex_vi": "Anh ấy gọi thịt cừu với cơm.",
+      "col": [
+        "roast lamb",
+        "lamb dish"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "meat",
+          "type": "liên quan",
+          "vi": "thịt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tuna.n.1",
+      "w": "tuna",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtjuːnə/",
+      "accent": "BrE",
+      "vi": "cá ngừ",
+      "def": "a large sea fish eaten as food",
+      "ex": "I made a tuna sandwich.",
+      "ex_vi": "Tôi làm một chiếc bánh mì kẹp cá ngừ.",
+      "col": [
+        "tuna sandwich",
+        "tinned tuna"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fish",
+          "type": "liên quan",
+          "vi": "cá"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "salmon.n.1",
+      "w": "salmon",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsæmən/",
+      "accent": "BrE",
+      "vi": "cá hồi",
+      "def": "a fish with pink or orange flesh",
+      "ex": "We had salmon for dinner.",
+      "ex_vi": "Chúng tôi ăn cá hồi vào bữa tối.",
+      "col": [
+        "grilled salmon",
+        "fresh salmon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fish",
+          "type": "liên quan",
+          "vi": "cá"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "corn.n.1",
+      "w": "corn",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kɔːn/",
+      "accent": "BrE",
+      "vi": "ngô",
+      "def": "a plant with large yellow grains eaten as food",
+      "ex": "I like sweet corn in salads.",
+      "ex_vi": "Tôi thích ngô ngọt trong món salad.",
+      "col": [
+        "sweet corn",
+        "corn soup"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "grain",
+          "type": "liên quan",
+          "vi": "hạt ngũ cốc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cabbage.n.1",
+      "w": "cabbage",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkæbɪdʒ/",
+      "accent": "BrE",
+      "vi": "bắp cải",
+      "def": "a round vegetable with green or purple leaves",
+      "ex": "Cut the cabbage into small pieces.",
+      "ex_vi": "Cắt bắp cải thành miếng nhỏ.",
+      "col": [
+        "green cabbage",
+        "cabbage soup"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "vegetable",
+          "type": "liên quan",
+          "vi": "rau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lettuce.n.1",
+      "w": "lettuce",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈletɪs/",
+      "accent": "BrE",
+      "vi": "rau xà lách",
+      "def": "a plant with leaves often eaten in salads",
+      "ex": "Put some lettuce in the sandwich.",
+      "ex_vi": "Cho một ít xà lách vào bánh mì kẹp.",
+      "col": [
+        "fresh lettuce",
+        "lettuce leaves"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "salad",
+          "type": "liên quan",
+          "vi": "salad"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "onion.n.1",
+      "w": "onion",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈʌnjən/",
+      "accent": "BrE",
+      "vi": "hành tây",
+      "def": "a vegetable with layers and a strong smell",
+      "ex": "Cut an onion for the soup.",
+      "ex_vi": "Cắt một củ hành tây để nấu súp.",
+      "col": [
+        "chop an onion",
+        "red onion"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "garlic",
+          "type": "liên quan",
+          "vi": "tỏi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "garlic.n.1",
+      "w": "garlic",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡɑːlɪk/",
+      "accent": "BrE",
+      "vi": "tỏi",
+      "def": "a plant with a strong taste used in cooking",
+      "ex": "Add a little garlic to the sauce.",
+      "ex_vi": "Thêm một ít tỏi vào nước xốt.",
+      "col": [
+        "a clove of garlic",
+        "fresh garlic"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "onion",
+          "type": "liên quan",
+          "vi": "hành tây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "potato.n.1",
+      "w": "potato",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/pəˈteɪtəʊ/",
+      "accent": "BrE",
+      "vi": "khoai tây",
+      "def": "a vegetable that grows under the ground",
+      "ex": "I baked a potato for lunch.",
+      "ex_vi": "Tôi nướng một củ khoai tây cho bữa trưa.",
+      "col": [
+        "baked potato",
+        "potato salad"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "vegetable",
+          "type": "liên quan",
+          "vi": "rau củ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "tomato.n.1",
+      "w": "tomato",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/təˈmɑːtəʊ/",
+      "accent": "BrE",
+      "vi": "cà chua",
+      "def": "a round red fruit used as a vegetable",
+      "ex": "Cut a tomato in half.",
+      "ex_vi": "Cắt đôi một quả cà chua.",
+      "col": [
+        "fresh tomato",
+        "tomato sauce"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "salad",
+          "type": "liên quan",
+          "vi": "salad"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cucumber.n.1",
+      "w": "cucumber",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkjuːkʌmbə/",
+      "accent": "BrE",
+      "vi": "dưa chuột",
+      "def": "a long green vegetable eaten raw",
+      "ex": "I put cucumber in my salad.",
+      "ex_vi": "Tôi cho dưa chuột vào salad.",
+      "col": [
+        "fresh cucumber",
+        "cucumber slices"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lettuce",
+          "type": "liên quan",
+          "vi": "xà lách"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pumpkin.n.1",
+      "w": "pumpkin",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpʌmpkɪn/",
+      "accent": "BrE",
+      "vi": "bí ngô",
+      "def": "a large round vegetable with orange flesh",
+      "ex": "We made pumpkin soup.",
+      "ex_vi": "Chúng tôi đã nấu súp bí ngô.",
+      "col": [
+        "pumpkin soup",
+        "roast pumpkin"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "soup",
+          "type": "liên quan",
+          "vi": "súp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "mushroom.n.1",
+      "w": "mushroom",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmʌʃruːm/",
+      "accent": "BrE",
+      "vi": "nấm",
+      "def": "a type of fungus often eaten as food",
+      "ex": "I added a mushroom to the soup.",
+      "ex_vi": "Tôi cho một cây nấm vào súp.",
+      "col": [
+        "mushroom soup",
+        "fresh mushroom"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "vegetable",
+          "type": "liên quan",
+          "vi": "rau củ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "broccoli.n.1",
+      "w": "broccoli",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbrɒkəli/",
+      "accent": "BrE",
+      "vi": "bông cải xanh",
+      "def": "a green vegetable with small flower heads",
+      "ex": "Steam the broccoli for five minutes.",
+      "ex_vi": "Hấp bông cải xanh trong năm phút.",
+      "col": [
+        "steamed broccoli",
+        "fresh broccoli"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cabbage",
+          "type": "liên quan",
+          "vi": "bắp cải"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pear.n.1",
+      "w": "pear",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/peə/",
+      "accent": "BrE",
+      "vi": "quả lê",
+      "def": "a sweet fruit that is narrow at the top",
+      "ex": "She ate a pear after lunch.",
+      "ex_vi": "Cô ấy ăn một quả lê sau bữa trưa.",
+      "col": [
+        "ripe pear",
+        "pear juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "peach.n.1",
+      "w": "peach",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/piːtʃ/",
+      "accent": "BrE",
+      "vi": "quả đào",
+      "def": "a soft round fruit with a large seed",
+      "ex": "This peach is very sweet.",
+      "ex_vi": "Quả đào này rất ngọt.",
+      "col": [
+        "ripe peach",
+        "peach juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "grape.n.1",
+      "w": "grape",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɡreɪp/",
+      "accent": "BrE",
+      "vi": "quả nho",
+      "def": "a small round fruit that grows in bunches",
+      "ex": "I tried a green grape.",
+      "ex_vi": "Tôi đã ăn thử một quả nho xanh.",
+      "col": [
+        "green grape",
+        "grape juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "pineapple.n.1",
+      "w": "pineapple",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpaɪnæpəl/",
+      "accent": "BrE",
+      "vi": "quả dứa",
+      "def": "a large tropical fruit with a rough skin",
+      "ex": "We cut a pineapple for dessert.",
+      "ex_vi": "Chúng tôi cắt một quả dứa làm món tráng miệng.",
+      "col": [
+        "fresh pineapple",
+        "pineapple juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "mango.n.1",
+      "w": "mango",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmæŋɡəʊ/",
+      "accent": "BrE",
+      "vi": "quả xoài",
+      "def": "a sweet tropical fruit with a large seed",
+      "ex": "This mango is ready to eat.",
+      "ex_vi": "Quả xoài này đã chín để ăn.",
+      "col": [
+        "ripe mango",
+        "mango juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "lemon.n.1",
+      "w": "lemon",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈlemən/",
+      "accent": "BrE",
+      "vi": "chanh vàng",
+      "def": "a yellow fruit with a sour taste",
+      "ex": "Put a slice of lemon in my tea.",
+      "ex_vi": "Cho một lát chanh vàng vào trà của tôi.",
+      "col": [
+        "lemon juice",
+        "a slice of lemon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "lemonade",
+          "type": "liên quan",
+          "vi": "nước chanh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "melon.n.1",
+      "w": "melon",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈmelən/",
+      "accent": "BrE",
+      "vi": "dưa ngọt",
+      "def": "a large fruit with a thick skin and sweet flesh",
+      "ex": "We bought a melon at the market.",
+      "ex_vi": "Chúng tôi mua một quả dưa ở chợ.",
+      "col": [
+        "ripe melon",
+        "a slice of melon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "watermelon",
+          "type": "liên quan",
+          "vi": "dưa hấu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "watermelon.n.1",
+      "w": "watermelon",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈwɔːtəmelən/",
+      "accent": "BrE",
+      "vi": "dưa hấu",
+      "def": "a large green fruit with juicy red flesh",
+      "ex": "Would you like some watermelon?",
+      "ex_vi": "Bạn có muốn ăn một ít dưa hấu không?",
+      "col": [
+        "a slice of watermelon",
+        "watermelon juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "melon",
+          "type": "liên quan",
+          "vi": "dưa ngọt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "strawberry.n.1",
+      "w": "strawberry",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈstrɔːbəri/",
+      "accent": "BrE",
+      "vi": "quả dâu tây",
+      "def": "a small red fruit with seeds on the outside",
+      "ex": "She put a strawberry on the cake.",
+      "ex_vi": "Cô ấy đặt một quả dâu tây lên bánh.",
+      "col": [
+        "strawberry jam",
+        "strawberry ice cream"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cherry.n.1",
+      "w": "cherry",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtʃeri/",
+      "accent": "BrE",
+      "vi": "quả anh đào",
+      "def": "a small red or dark fruit with a stone",
+      "ex": "He put a cherry on top of the cake.",
+      "ex_vi": "Anh ấy đặt một quả anh đào lên bánh.",
+      "col": [
+        "fresh cherry",
+        "cherry cake"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "coconut.n.1",
+      "w": "coconut",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkəʊkənʌt/",
+      "accent": "BrE",
+      "vi": "quả dừa",
+      "def": "a large fruit with a hard shell and white flesh",
+      "ex": "We drank coconut water.",
+      "ex_vi": "Chúng tôi uống nước dừa.",
+      "col": [
+        "coconut water",
+        "coconut milk"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fruit",
+          "type": "liên quan",
+          "vi": "trái cây"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "nut.n.1",
+      "w": "nut",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/nʌt/",
+      "accent": "BrE",
+      "vi": "hạt có vỏ cứng",
+      "def": "a dry fruit or seed often eaten as food",
+      "ex": "I found a nut in the cake.",
+      "ex_vi": "Tôi thấy một hạt trong chiếc bánh.",
+      "col": [
+        "a bag of nuts",
+        "mixed nuts"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "peanut",
+          "type": "liên quan",
+          "vi": "đậu phộng"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

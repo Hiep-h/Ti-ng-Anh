@@ -1,0 +1,640 @@
+{
+  "id": "a1-time-quantity-28",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "at-home.phr.1",
+      "w": "at home",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ət həʊm/",
+      "accent": "BrE",
+      "vi": "ở nhà",
+      "def": "in the place where you live",
+      "ex": "I am at home today.",
+      "ex_vi": "Hôm nay tôi ở nhà.",
+      "col": [
+        "stay at home",
+        "work at home"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "home",
+          "type": "liên quan",
+          "vi": "nhà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-work.phr.1",
+      "w": "at work",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ət wɜːk/",
+      "accent": "BrE",
+      "vi": "ở chỗ làm",
+      "def": "in the place where you work",
+      "ex": "My father is at work now.",
+      "ex_vi": "Bố tôi đang ở chỗ làm.",
+      "col": [
+        "be at work",
+        "eat lunch at work"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "office",
+          "type": "liên quan",
+          "vi": "văn phòng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-school.phr.1",
+      "w": "at school",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ət skuːl/",
+      "accent": "BrE",
+      "vi": "ở trường",
+      "def": "in the place where you study",
+      "ex": "The children are at school.",
+      "ex_vi": "Các em nhỏ đang ở trường.",
+      "col": [
+        "learn at school",
+        "meet at school"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "school",
+          "type": "liên quan",
+          "vi": "trường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "at-noon.phr.1",
+      "w": "at noon",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ət nuːn/",
+      "accent": "BrE",
+      "vi": "vào giữa trưa",
+      "def": "at twelve o'clock in the day",
+      "ex": "We have lunch at noon.",
+      "ex_vi": "Chúng tôi ăn trưa lúc mười hai giờ.",
+      "col": [
+        "meet at noon",
+        "leave at noon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "midday",
+          "type": "liên quan",
+          "vi": "giữa trưa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "all-day.phr.1",
+      "w": "all day",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɔːl deɪ/",
+      "accent": "BrE",
+      "vi": "cả ngày",
+      "def": "during the whole day",
+      "ex": "It rained all day.",
+      "ex_vi": "Trời mưa cả ngày.",
+      "col": [
+        "work all day",
+        "study all day"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "day",
+          "type": "liên quan",
+          "vi": "ngày"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "in-bed.phr.1",
+      "w": "in bed",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɪn bed/",
+      "accent": "BrE",
+      "vi": "ở trên giường",
+      "def": "lying or sitting in a bed",
+      "ex": "She likes reading in bed.",
+      "ex_vi": "Cô ấy thích đọc sách trên giường.",
+      "col": [
+        "stay in bed",
+        "read in bed"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bed",
+          "type": "liên quan",
+          "vi": "giường"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-the-phone.phr.1",
+      "w": "on the phone",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ɒn ðə fəʊn/",
+      "accent": "BrE",
+      "vi": "đang nói chuyện điện thoại",
+      "def": "using a phone to talk to someone",
+      "ex": "He is on the phone now.",
+      "ex_vi": "Anh ấy đang nói chuyện điện thoại.",
+      "col": [
+        "talk on the phone",
+        "be on the phone"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "phone",
+          "type": "liên quan",
+          "vi": "điện thoại"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "every-day.phr.1",
+      "w": "every day",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ˈevri deɪ/",
+      "accent": "BrE",
+      "vi": "mỗi ngày",
+      "def": "on each day",
+      "ex": "I drink water every day.",
+      "ex_vi": "Tôi uống nước mỗi ngày.",
+      "col": [
+        "study every day",
+        "walk every day"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "daily",
+          "type": "liên quan",
+          "vi": "hằng ngày"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "every-morning.phr.1",
+      "w": "every morning",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ˈevri ˈmɔːnɪŋ/",
+      "accent": "BrE",
+      "vi": "mỗi sáng",
+      "def": "on each morning",
+      "ex": "I take the bus every morning.",
+      "ex_vi": "Tôi đi xe buýt mỗi sáng.",
+      "col": [
+        "exercise every morning",
+        "read every morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "morning",
+          "type": "liên quan",
+          "vi": "buổi sáng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "every-week.phr.1",
+      "w": "every week",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ˈevri wiːk/",
+      "accent": "BrE",
+      "vi": "mỗi tuần",
+      "def": "during each week",
+      "ex": "We visit our grandparents every week.",
+      "ex_vi": "Chúng tôi thăm ông bà mỗi tuần.",
+      "col": [
+        "meet every week",
+        "shop every week"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "weekly",
+          "type": "liên quan",
+          "vi": "hằng tuần"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "last-night.phr.1",
+      "w": "last night",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/lɑːst naɪt/",
+      "accent": "BrE",
+      "vi": "tối qua",
+      "def": "during the previous evening or night",
+      "ex": "I watched a film last night.",
+      "ex_vi": "Tôi xem một bộ phim tối qua.",
+      "col": [
+        "arrive last night",
+        "call last night"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "yesterday",
+          "type": "liên quan",
+          "vi": "hôm qua"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "last-week.phr.1",
+      "w": "last week",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/lɑːst wiːk/",
+      "accent": "BrE",
+      "vi": "tuần trước",
+      "def": "during the week before this one",
+      "ex": "She visited us last week.",
+      "ex_vi": "Cô ấy thăm chúng tôi tuần trước.",
+      "col": [
+        "finish last week",
+        "start last week"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "next week",
+          "type": "liên quan",
+          "vi": "tuần sau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "next-week.phr.1",
+      "w": "next week",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/nekst wiːk/",
+      "accent": "BrE",
+      "vi": "tuần sau",
+      "def": "during the week after this one",
+      "ex": "The course starts next week.",
+      "ex_vi": "Khóa học bắt đầu tuần sau.",
+      "col": [
+        "meet next week",
+        "travel next week"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "last week",
+          "type": "liên quan",
+          "vi": "tuần trước"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "next-year.phr.1",
+      "w": "next year",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/nekst jɪə/",
+      "accent": "BrE",
+      "vi": "năm sau",
+      "def": "during the year after this one",
+      "ex": "I want to travel next year.",
+      "ex_vi": "Tôi muốn đi du lịch năm sau.",
+      "col": [
+        "graduate next year",
+        "move next year"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "year",
+          "type": "liên quan",
+          "vi": "năm"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "this-morning.phr.1",
+      "w": "this morning",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ðɪs ˈmɔːnɪŋ/",
+      "accent": "BrE",
+      "vi": "sáng nay",
+      "def": "during the morning of today",
+      "ex": "I saw her this morning.",
+      "ex_vi": "Tôi gặp cô ấy sáng nay.",
+      "col": [
+        "call this morning",
+        "leave this morning"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "morning",
+          "type": "liên quan",
+          "vi": "buổi sáng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "this-afternoon.phr.1",
+      "w": "this afternoon",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ðɪs ˌɑːftəˈnuːn/",
+      "accent": "BrE",
+      "vi": "chiều nay",
+      "def": "during the afternoon of today",
+      "ex": "Let's meet this afternoon.",
+      "ex_vi": "Hãy gặp nhau chiều nay.",
+      "col": [
+        "study this afternoon",
+        "arrive this afternoon"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "afternoon",
+          "type": "liên quan",
+          "vi": "buổi chiều"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "this-evening.phr.1",
+      "w": "this evening",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ðɪs ˈiːvnɪŋ/",
+      "accent": "BrE",
+      "vi": "tối nay",
+      "def": "during the evening of today",
+      "ex": "We are cooking together this evening.",
+      "ex_vi": "Chúng tôi sẽ nấu ăn cùng nhau tối nay.",
+      "col": [
+        "meet this evening",
+        "call this evening"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "evening",
+          "type": "liên quan",
+          "vi": "buổi tối"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-lot-of.phr.1",
+      "w": "a lot of",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ə lɒt əv/",
+      "accent": "BrE",
+      "vi": "rất nhiều",
+      "def": "a large number or amount of something",
+      "ex": "There are a lot of books here.",
+      "ex_vi": "Ở đây có rất nhiều sách.",
+      "col": [
+        "a lot of people",
+        "a lot of time"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "many",
+          "type": "liên quan",
+          "vi": "nhiều"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-cup-of.phr.1",
+      "w": "a cup of",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ə kʌp əv/",
+      "accent": "BrE",
+      "vi": "một tách",
+      "def": "the amount that fills a cup",
+      "ex": "Would you like a cup of tea?",
+      "ex_vi": "Bạn có muốn một tách trà không?",
+      "col": [
+        "a cup of coffee",
+        "a cup of tea"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cup",
+          "type": "liên quan",
+          "vi": "tách"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-glass-of.phr.1",
+      "w": "a glass of",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ə ɡlɑːs əv/",
+      "accent": "BrE",
+      "vi": "một cốc",
+      "def": "the amount that fills a drinking glass",
+      "ex": "I would like a glass of water.",
+      "ex_vi": "Tôi muốn một cốc nước.",
+      "col": [
+        "a glass of milk",
+        "a glass of juice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "glass",
+          "type": "liên quan",
+          "vi": "cốc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-piece-of.phr.1",
+      "w": "a piece of",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ə piːs əv/",
+      "accent": "BrE",
+      "vi": "một miếng, một mẩu",
+      "def": "one part of something larger",
+      "ex": "She gave me a piece of cake.",
+      "ex_vi": "Cô ấy cho tôi một miếng bánh.",
+      "col": [
+        "a piece of cake",
+        "a piece of paper"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "piece",
+          "type": "liên quan",
+          "vi": "miếng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "a-pair-of.phr.1",
+      "w": "a pair of",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/ə peər əv/",
+      "accent": "BrE",
+      "vi": "một đôi, một cặp",
+      "def": "two matching things used together",
+      "ex": "I bought a pair of shoes.",
+      "ex_vi": "Tôi mua một đôi giày.",
+      "col": [
+        "a pair of socks",
+        "a pair of shoes"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "pair",
+          "type": "liên quan",
+          "vi": "đôi"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "how-much.phr.1",
+      "w": "how much",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/haʊ mʌtʃ/",
+      "accent": "BrE",
+      "vi": "bao nhiêu (lượng, giá)",
+      "def": "used to ask about an amount or price",
+      "ex": "How much is this bag?",
+      "ex_vi": "Chiếc túi này giá bao nhiêu?",
+      "col": [
+        "how much money",
+        "how much water"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "how many",
+          "type": "liên quan",
+          "vi": "bao nhiêu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "how-many.phr.1",
+      "w": "how many",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/haʊ ˈmeni/",
+      "accent": "BrE",
+      "vi": "bao nhiêu (số lượng)",
+      "def": "used to ask about a number of things",
+      "ex": "How many students are here?",
+      "ex_vi": "Có bao nhiêu học sinh ở đây?",
+      "col": [
+        "how many people",
+        "how many books"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "how much",
+          "type": "liên quan",
+          "vi": "bao nhiêu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "what-time.phr.1",
+      "w": "what time",
+      "pos": "phr",
+      "lvl": "A1",
+      "ipa": "/wɒt taɪm/",
+      "accent": "BrE",
+      "vi": "mấy giờ",
+      "def": "used to ask about the time of an event",
+      "ex": "What time does the class start?",
+      "ex_vi": "Lớp học bắt đầu lúc mấy giờ?",
+      "col": [
+        "what time is it",
+        "what time do you leave"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "time",
+          "type": "liên quan",
+          "vi": "thời gian"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1 ước tính; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}

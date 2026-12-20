@@ -20,3 +20,6 @@
 - Chạy test_vstep_progress.py; kiểm ngày biên, hai user, replay, bài có gợi ý/xem đáp án/lặp family, thiếu dữ liệu, điểm tự chấm W/S không xuất hiện, 0 yêu cầu AI. Kiểm nguồn DB thật ở staging, timestamp, history đầy đủ, không tin client.
 - Kiểm SRS ngữ pháp/đầu vào và daily planner theo checklist R01–R09; 2 tài khoản test giả lập; kiểm mạng đã đăng nhập, mobile, đọc/nghe audio, thi thử, pause/resume, RLS. Chỉ W/S click riêng mới gọi AI. Ưu tiên P0/P1; ghi phát hiện vào README.
 - Không tuyên bố đã triển khai nếu chỉ có reference Python. Đốm cung cấp source & test; Claude kết nối web; Hiệp duyệt production.
+
+## Góp ý Anti L27 (P2) — bắt buộc khi port RPC
+- DB lấy ngày từ thời điểm nộp đáng tin, ví dụ `(a.submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh')::date` với cột timestamptz; không lấy date do trình duyệt gửi. Dùng cùng nguồn ngày cho cả cửa sổ 7 ngày và plan. Test một lượt nộp lúc 17:00 UTC (00:00 ngày kế tiếp tại Việt Nam), ngày biên, client gửi ngày sai và replay. Python hiện đã kiểm khớp timestamp/day; bản vá RPC phải do Claude thực hiện, chưa coi là đã sửa production.

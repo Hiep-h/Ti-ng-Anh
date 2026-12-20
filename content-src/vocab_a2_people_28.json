@@ -1,0 +1,642 @@
+{
+  "id": "a2-people-28",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Family & relationships",
+  "cards": [
+    {
+      "id": "nephew.n.1",
+      "w": "nephew",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈnefjuː/",
+      "accent": "BrE",
+      "vi": "cháu trai (con của anh chị em)",
+      "def": "the son of your brother or sister",
+      "ex": "My nephew is six years old.",
+      "ex_vi": "Cháu trai tôi sáu tuổi.",
+      "col": [
+        "young nephew",
+        "visit my nephew"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "niece",
+          "type": "liên quan",
+          "vi": "cháu gái"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "niece.n.1",
+      "w": "niece",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/niːs/",
+      "accent": "BrE",
+      "vi": "cháu gái (con của anh chị em)",
+      "def": "the daughter of your brother or sister",
+      "ex": "I bought a book for my niece.",
+      "ex_vi": "Tôi mua sách cho cháu gái.",
+      "col": [
+        "little niece",
+        "my niece"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "nephew",
+          "type": "liên quan",
+          "vi": "cháu trai"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "grandson.n.1",
+      "w": "grandson",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡrænsʌn/",
+      "accent": "BrE",
+      "vi": "cháu trai (của ông bà)",
+      "def": "the son of your son or daughter",
+      "ex": "Her grandson lives nearby.",
+      "ex_vi": "Cháu trai của bà sống gần đó.",
+      "col": [
+        "young grandson",
+        "visit a grandson"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "grandparent",
+          "type": "liên quan",
+          "vi": "ông bà"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "granddaughter.n.1",
+      "w": "granddaughter",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡrændɔːtə/",
+      "accent": "BrE",
+      "vi": "cháu gái (của ông bà)",
+      "def": "the daughter of your son or daughter",
+      "ex": "His granddaughter is at school.",
+      "ex_vi": "Cháu gái ông ấy đang ở trường.",
+      "col": [
+        "little granddaughter",
+        "my granddaughter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "grandson",
+          "type": "liên quan",
+          "vi": "cháu trai"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "relative.n.1",
+      "w": "relative",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈrelətɪv/",
+      "accent": "BrE",
+      "vi": "người thân, họ hàng",
+      "def": "a member of your family",
+      "ex": "A relative came to visit us.",
+      "ex_vi": "Một người họ hàng đến thăm chúng tôi.",
+      "col": [
+        "close relative",
+        "visit a relative"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "family",
+          "type": "liên quan",
+          "vi": "gia đình"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "host.n.1",
+      "w": "host",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/həʊst/",
+      "accent": "BrE",
+      "vi": "chủ nhà, người tiếp đón",
+      "def": "a person who invites or receives guests",
+      "ex": "Our host made dinner for us.",
+      "ex_vi": "Chủ nhà nấu bữa tối cho chúng tôi.",
+      "col": [
+        "friendly host",
+        "thank the host"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "guest",
+          "type": "liên quan",
+          "vi": "khách"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "stranger.n.1",
+      "w": "stranger",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈstreɪndʒə/",
+      "accent": "BrE",
+      "vi": "người lạ",
+      "def": "a person you do not know",
+      "ex": "A stranger asked me for directions.",
+      "ex_vi": "Một người lạ hỏi tôi đường đi.",
+      "col": [
+        "complete stranger",
+        "talk to a stranger"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "friend",
+          "type": "liên quan",
+          "vi": "bạn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "beginner.n.1",
+      "w": "beginner",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bɪˈɡɪnə/",
+      "accent": "BrE",
+      "vi": "người mới bắt đầu",
+      "def": "a person who is learning something new",
+      "ex": "This class is suitable for a beginner.",
+      "ex_vi": "Lớp này phù hợp với người mới bắt đầu.",
+      "col": [
+        "complete beginner",
+        "beginner course"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "learner",
+          "type": "liên quan",
+          "vi": "người học"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "teenager.n.1",
+      "w": "teenager",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈtiːneɪdʒə/",
+      "accent": "BrE",
+      "vi": "thiếu niên",
+      "def": "a person aged thirteen to nineteen",
+      "ex": "My cousin is a teenager.",
+      "ex_vi": "Em họ tôi là thiếu niên.",
+      "col": [
+        "young teenager",
+        "meet a teenager"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "adult",
+          "type": "liên quan",
+          "vi": "người lớn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "bride.n.1",
+      "w": "bride",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/braɪd/",
+      "accent": "BrE",
+      "vi": "cô dâu",
+      "def": "a woman at or just before her wedding",
+      "ex": "The bride wore a white dress.",
+      "ex_vi": "Cô dâu mặc váy trắng.",
+      "col": [
+        "beautiful bride",
+        "bride and groom"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "groom",
+          "type": "liên quan",
+          "vi": "chú rể"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "groom.n.1",
+      "w": "groom",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɡruːm/",
+      "accent": "BrE",
+      "vi": "chú rể",
+      "def": "a man at or just before his wedding",
+      "ex": "The groom thanked the guests.",
+      "ex_vi": "Chú rể cảm ơn các vị khách.",
+      "col": [
+        "bride and groom",
+        "the groom's speech"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bride",
+          "type": "liên quan",
+          "vi": "cô dâu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "twins.n.1",
+      "w": "twins",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/twɪnz/",
+      "accent": "BrE",
+      "vi": "cặp sinh đôi",
+      "def": "two children born to the same mother at the same birth",
+      "ex": "The twins are in the same class.",
+      "ex_vi": "Cặp sinh đôi học cùng lớp.",
+      "col": [
+        "identical twins",
+        "a pair of twins"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sister",
+          "type": "liên quan",
+          "vi": "chị em gái"
+        }
+      ],
+      "forms": [
+        "twin"
+      ]
+    },
+    {
+      "id": "roommate.n.1",
+      "w": "roommate",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈruːmmeɪt/",
+      "accent": "BrE",
+      "vi": "bạn cùng phòng",
+      "def": "a person who shares a room with someone",
+      "ex": "My roommate studies English too.",
+      "ex_vi": "Bạn cùng phòng tôi cũng học tiếng Anh.",
+      "col": [
+        "new roommate",
+        "share with a roommate"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "room",
+          "type": "liên quan",
+          "vi": "phòng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "baker.n.1",
+      "w": "baker",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbeɪkə/",
+      "accent": "BrE",
+      "vi": "thợ làm bánh mì",
+      "def": "a person who makes and sells bread or cakes",
+      "ex": "The baker starts work early.",
+      "ex_vi": "Thợ làm bánh bắt đầu làm việc sớm.",
+      "col": [
+        "local baker",
+        "work as a baker"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bakery",
+          "type": "liên quan",
+          "vi": "tiệm bánh"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "butcher.n.1",
+      "w": "butcher",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbʊtʃə/",
+      "accent": "BrE",
+      "vi": "người bán thịt",
+      "def": "a person who prepares and sells meat",
+      "ex": "The butcher sells fresh meat.",
+      "ex_vi": "Người bán thịt bán thịt tươi.",
+      "col": [
+        "local butcher",
+        "work as a butcher"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "meat",
+          "type": "liên quan",
+          "vi": "thịt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "mechanic.n.1",
+      "w": "mechanic",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/məˈkænɪk/",
+      "accent": "BrE",
+      "vi": "thợ sửa máy, xe",
+      "def": "a person who repairs machines or vehicles",
+      "ex": "The mechanic fixed my car.",
+      "ex_vi": "Thợ sửa xe đã sửa ô tô cho tôi.",
+      "col": [
+        "car mechanic",
+        "visit a mechanic"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "repair",
+          "type": "liên quan",
+          "vi": "sửa chữa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "electrician.n.1",
+      "w": "electrician",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ɪˌlekˈtrɪʃən/",
+      "accent": "BrE",
+      "vi": "thợ điện",
+      "def": "a person who installs or repairs electrical equipment",
+      "ex": "We called an electrician to fix the lights.",
+      "ex_vi": "Chúng tôi gọi thợ điện sửa đèn.",
+      "col": [
+        "call an electrician",
+        "qualified electrician"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "electricity",
+          "type": "liên quan",
+          "vi": "điện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "plumber.n.1",
+      "w": "plumber",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈplʌmə/",
+      "accent": "BrE",
+      "vi": "thợ sửa ống nước",
+      "def": "a person who repairs water pipes",
+      "ex": "A plumber repaired the tap.",
+      "ex_vi": "Thợ sửa ống nước đã sửa vòi nước.",
+      "col": [
+        "call a plumber",
+        "local plumber"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tap",
+          "type": "liên quan",
+          "vi": "vòi nước"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "painter.n.1",
+      "w": "painter",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpeɪntə/",
+      "accent": "BrE",
+      "vi": "thợ sơn",
+      "def": "a person who paints buildings or rooms",
+      "ex": "A painter is working in the kitchen.",
+      "ex_vi": "Một thợ sơn đang làm việc trong bếp.",
+      "col": [
+        "house painter",
+        "hire a painter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "paint",
+          "type": "liên quan",
+          "vi": "sơn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "gardener.n.1",
+      "w": "gardener",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈɡɑːdənə/",
+      "accent": "BrE",
+      "vi": "người làm vườn",
+      "def": "a person who takes care of a garden",
+      "ex": "The gardener planted some flowers.",
+      "ex_vi": "Người làm vườn trồng một số hoa.",
+      "col": [
+        "work as a gardener",
+        "experienced gardener"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "garden",
+          "type": "liên quan",
+          "vi": "vườn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "cleaner.n.1",
+      "w": "cleaner",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkliːnə/",
+      "accent": "BrE",
+      "vi": "nhân viên vệ sinh",
+      "def": "a person whose job is cleaning places",
+      "ex": "A cleaner comes to our office every morning.",
+      "ex_vi": "Nhân viên vệ sinh đến văn phòng chúng tôi mỗi sáng.",
+      "col": [
+        "office cleaner",
+        "work as a cleaner"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clean",
+          "type": "liên quan",
+          "vi": "dọn sạch"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "librarian.n.1",
+      "w": "librarian",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/laɪˈbreəriən/",
+      "accent": "BrE",
+      "vi": "thủ thư",
+      "def": "a person who works in or manages a library",
+      "ex": "Ask the librarian for help.",
+      "ex_vi": "Hãy nhờ thủ thư giúp đỡ.",
+      "col": [
+        "school librarian",
+        "ask a librarian"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "library",
+          "type": "liên quan",
+          "vi": "thư viện"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "postman.n.1",
+      "w": "postman",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈpəʊstmən/",
+      "accent": "BrE",
+      "vi": "nhân viên đưa thư nam",
+      "def": "a man whose job is delivering letters",
+      "ex": "The postman brought a letter today.",
+      "ex_vi": "Nhân viên đưa thư mang thư đến hôm nay.",
+      "col": [
+        "local postman",
+        "the postman's bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "letter",
+          "type": "liên quan",
+          "vi": "thư"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "firefighter.n.1",
+      "w": "firefighter",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈfaɪəfaɪtə/",
+      "accent": "BrE",
+      "vi": "lính cứu hỏa",
+      "def": "a person whose job is putting out fires",
+      "ex": "My uncle is a firefighter.",
+      "ex_vi": "Chú tôi là lính cứu hỏa.",
+      "col": [
+        "work as a firefighter",
+        "local firefighter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fire",
+          "type": "liên quan",
+          "vi": "lửa"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "musician.n.1",
+      "w": "musician",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/mjuˈzɪʃən/",
+      "accent": "BrE",
+      "vi": "nhạc sĩ, người chơi nhạc",
+      "def": "a person who plays or writes music",
+      "ex": "My friend wants to become a musician.",
+      "ex_vi": "Bạn tôi muốn trở thành nhạc sĩ.",
+      "col": [
+        "professional musician",
+        "local musician"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "music",
+          "type": "liên quan",
+          "vi": "âm nhạc"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "reviewer": null,
+    "status": "pilot",
+    "level_note": "Tự soạn; CEFR A1–A2 ước tính theo nghĩa/ngữ cảnh; BrE IPA soạn tay chờ Anti duyệt."
+  }
+}
