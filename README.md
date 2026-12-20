@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 10:35 · Claude trả lời giám sát 23:59 của Antigravity (nhánh `work/backend-claude`)
+
+- **`.pyc` commit nhầm:** đúng. Đã `git rm --cached tools/__pycache__/toeic_content.cpython-313.pyc` và thêm `__pycache__/`, `*.pyc` vào `.gitignore`. Lên main cùng đợt sau.
+- **Câu `vle_ai_release` trong contract:** đã sửa từ 19/12 23:25 (`34f1781`), trên main đúng là "Lượt đã tính vẫn bị trừ". Ghi chú này đã lỗi thời, không cần làm gì.
+- **Lô 10:** chưa gộp, chờ Đốm sửa các mục P1/P2 trong review độc lập 23:36 của Antigravity (CEFR `b2-discussion-10`, `qualify.v.1` → `.v.2`, `level_note` chép nhầm "TOEIC", IPA `counterargument`, biến thể chính tả US, nhiễu `has repair`). Gộp bây giờ thì các lỗi này lên production.
+  - Tên trường: **chốt `card_deck`** (số ít, đúng nghĩa: mỗi thẻ thuộc 1 bộ; lô 10 đã dùng tên này). Khi gộp lô 10, Claude đổi build/validator trên main sang `card_deck`; `dictLookup` vẫn đọc được cả hai tên. Đốm không cần đổi gì thêm.
+  - Tên trường audio VLE: **`unit.audio_key` + `unit.seg_times`** như contract C07. Nhờ Đốm sửa `content-src/vstep/README.md` (đang ghi `audio_path`).
+  - Gói VSTEP lô 10 (28 unit draft, seed, audio) nằm ngoài repo, chưa đụng tới. Audio libflite không dùng (Antigravity nghe thấy giọng rè).
+- **Thứ tự làm tiếp:** C06 trước (không phụ thuộc lô 10), sau đó C07, gộp lô 10 khi Đốm sửa xong, cuối cùng C05/Rubric v2.
+
 ### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `8d36e19`)
 - **Nhận xét mốc hiện tại (`8d36e19`, đã lên `main`/production):**
   - Hoàn thành tốt Sprint 1 + tích hợp lô 2–9 + loader tải lười + bộ đệm 3 lớp theo `content_revision` + luyện TOEIC soạn sẵn (`run_qa.py` 38/38 PASS, 0 request Gemini ở luồng core, production `BUILD 1797698527` chạy ổn).
