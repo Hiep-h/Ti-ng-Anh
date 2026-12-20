@@ -106,6 +106,11 @@ class SRS(unittest.TestCase):
         self.assertEqual(p['reading']['entry_level'],'B1')
         self.assertIsNone(p['listening']['ratio'])
         self.assertIsNone(planner_profiles({'reading':{'entry_level':'B2'}},rows)['reading']['ratio'])
+    def test_review_due_distinct_from_unknown(self):
+        rows=mastery_profile([evidence(1),evidence(2)],D+timedelta(days=31))
+        p=planner_profiles({'reading':{'entry_level':'B1'}},rows)
+        self.assertEqual(p['reading']['review_due_tags'],['detail']);self.assertIsNone(p['reading']['ratio'])
+        self.assertEqual(p['listening']['review_due_tags'],[])
     def test_source_skill_mismatch(self):
         self.assertEqual(mastery_profile([evidence(1,skill='grammar'),evidence(2,source='vocab_scored')],D),[])
     def test_policy(self):

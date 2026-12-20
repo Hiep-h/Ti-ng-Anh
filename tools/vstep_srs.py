@@ -162,6 +162,8 @@ def planner_profiles(placement, mastery_rows):
         entry=placement.get(skill,{}).get('entry_level')
         if entry not in LEVELS:entry=None
         rows=[r for r in mastery_rows if r['skill']==skill and r['level']==entry and r['status'] not in ('insufficient','review_due')]
+        stale=sorted({r['tag'] for r in mastery_rows if r['skill']==skill and r['level']==entry and r['status']=='review_due'})
         result[skill]={'entry_level':entry,'ratio':sum(r['score'] for r in rows)/len(rows) if rows else None,
+                       'review_due_tags':stale,
                        'observed_tags':len(rows),'not_cefr':True}
     return result
