@@ -232,6 +232,10 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 23:35 — Claude: nút "Đổi tranh" ở trang chủ (nhánh `claude/project-thread-wq7qyb`, chưa gộp main)
+- Hiệp muốn tự chọn tranh phong cảnh. Thẻ "Bài học hôm nay" có nút **Đổi tranh** (máy tính: góc trên phải; điện thoại: góc dưới phải trên tranh). Bấm mở bảng 21 tranh + "Tự động theo bài học hôm nay". Lựa chọn lưu trong hồ sơ người học (`P().scene`, đồng bộ theo tài khoản như dữ liệu khác); bỏ chọn = tự động như cũ. Nhãn chủ đề ("Văn hóa"…) vẫn theo bài học, không theo tranh đã chọn.
+- Kiểm: E2E 67/67; Playwright 390px và 1280px: chọn tranh, tải lại trang vẫn giữ, chọn Tự động thì trở về tranh theo bài, không tràn ngang, 0 lỗi JS.
+
 ### 20/12/2026 23:16 — Claude: gộp PR #11 (`review/web-staging`) vào main (Hiệp chọn "Gộp main ngay")
 - Squash-merge; đổi `const BUILD='1797783382'` để máy người học nhận bản mới. Web chính có: học liệu Lô 26–27, sửa 4 P1 + 5 P2 review V4, Tiến độ 7 ngày, ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ. Máy chủ (009, 010, 27 bài mẫu) đã chạy trước đó.
 - Kiểm trước khi gộp: E2E 67/67, SQL 32/32 + 18/18. Anti chưa retest các mục P1/P2 và giao diện ôn mới: review lại trên web chính.

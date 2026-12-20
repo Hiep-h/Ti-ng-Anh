@@ -597,6 +597,16 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
   .seg button.on{border-color:var(--ink)!important}
 }
 .rv-run{border:1px solid var(--line,#ddd);border-radius:12px;padding:14px;margin:10px 0;background:#fff}
+.h4-pick{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:0;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink);font-family:inherit;font-weight:600;font-size:13px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.h4-pick .ic{width:16px;height:16px}
+.scn-box{background:var(--paper,#fff);border-radius:16px;padding:16px;width:min(560px,100%);max-height:86vh;overflow:auto}
+.scn-auto{display:block;width:100%;margin:12px 0;min-height:44px;border:1.5px solid var(--line,#ddd);border-radius:10px;background:none;font:inherit;cursor:pointer}
+.scn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.scn{display:flex;flex-direction:column;gap:4px;padding:4px;border:2px solid transparent;border-radius:10px;background:none;font:inherit;font-size:12px;cursor:pointer;text-align:center}
+.scn img{width:100%;aspect-ratio:1200/468;object-fit:cover;border-radius:6px;background:var(--g-soft)}
+.scn.on,.scn-auto.on{border-color:var(--ink)}
+@media (max-width:420px){.scn-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.h4-pick{top:auto;bottom:12px}}
 </style>
 </head>
 <body>
@@ -646,6 +656,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
   <div class="intro"><div><h1 id="h4-hello">Chào bạn!</h1><p id="h4-date"></p></div><button class="btn ghost exam" id="h-quick"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>Thi thử<span> 15 phút</span></button></div>
   <section class="h4" id="h4" aria-labelledby="h4-title">
     <div class="h4-scene" id="h4-scene"></div>
+    <button class="h4-pick" id="h4-pick" type="button" aria-label="Đổi tranh phong cảnh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg><span>Đổi tranh</span></button>
     <div class="copy">
       <p class="eyebrow">Bài học hôm nay <span id="h4-topic"></span></p>
       <h2 id="h4-title">Bài học hôm nay</h2>
@@ -2161,14 +2172,23 @@ function homeToday(){
     const w=d&&d.words&&d.words[0];if(w){const dk=(state.decks||[]).find(x=>x.id===w[0]);if(dk&&dk.topic)topic=dk.topic;}}
   return{d,rows,topic,min,skill,plan:!!(pl&&pl.days)};
 }
+/* Người học tự chọn tranh trang chủ (lưu trong hồ sơ: P().scene, đồng bộ theo tài khoản như phần còn lại). Trống = tự động theo bài học */
+function openScenePicker(){
+  const d=document.createElement('div');d.className='confirm';const cur=P().scene||'';
+  d.innerHTML=`<div class="scn-box" role="dialog" aria-label="Chọn tranh trang chủ"><div class="row" style="justify-content:space-between"><h2 style="margin:0;font-size:16px">Chọn tranh trang chủ</h2><button class="btn ghost sm" data-x>Đóng</button></div>
+    <button class="scn-auto${cur?'':' on'}" data-s="">Tự động theo bài học hôm nay</button>
+    <div class="scn-grid">${landscapes().map(x=>`<button class="scn${x.id===cur?' on':''}" data-s="${x.id}" aria-label="${esc(x.vi)}: ${esc(x.alt)}"><img src="assets/landscapes/${x.id}.svg" alt="" loading="lazy" decoding="async"><span>${esc(x.vi)}</span></button>`).join('')}</div></div>`;
+  d.onclick=e=>{if(e.target===d)d.remove();};d.querySelector('[data-x]').onclick=()=>d.remove();
+  d.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const v=b.dataset.s;if(v)P().scene=v;else delete P().scene;save();d.remove();renderHomeV4();});
+  document.body.appendChild(d);}
 function renderHomeV4(){
   if(!$('#h4')||!state.profiles)return;
   const {d,rows,topic,min,skill,plan}=homeToday(),done=rows.filter(r=>r.done).length,dt=new Date(),lv=dl().level;
   const nm=(P().name||'').trim();$('#h4-hello').textContent=nm&&nm!=='Bạn'?`Chào ${nm}!`:'Chào bạn!';
   $('#h4-date').textContent=`${['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][dt.getDay()]}, ${dt.getDate()} tháng ${dt.getMonth()+1}`;
-  const g=landscapeFor(topic),sc=$('#h4-scene');
+  const auto=landscapeFor(topic),g=landscapes().find(x=>x.id===P().scene)||auto,sc=$('#h4-scene');
   if(sc.dataset.g!==g.id){sc.dataset.g=g.id;sc.innerHTML=`<img src="assets/landscapes/${g.id}.svg" alt="${esc(g.alt)}" width="1200" height="468" fetchpriority="high" decoding="async">`;}
-  $('#h4-topic').textContent=g.vi;
+  $('#h4-topic').textContent=auto.vi;const pk=$('#h4-pick');if(pk&&!pk.onclick)pk.onclick=openScenePicker;
   $('#h4-title').textContent=topic?topic.charAt(0).toUpperCase()+topic.slice(1):`Học ${lv} mỗi ngày`;
   const mins=min||((P().plan&&P().plan.minutes)||0);
   $('#h4-meta').innerHTML=[svgI('book')+esc(skill?skill.split(':')[0]:'4 kỹ năng'),`<i>·</i>${plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:esc(lv)}`,`<i>·</i>${svgI('clock')}${mins?mins+' phút':'30–45 phút'}`,`<i>·</i>Đã xong ${done}/${rows.length}`].map(x=>`<span class="mi">${x}</span>`).join(' ');
