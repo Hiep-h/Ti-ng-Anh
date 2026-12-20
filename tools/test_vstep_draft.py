@@ -32,7 +32,9 @@ class DraftTests(unittest.TestCase):
         self.assertEqual(validate(lot14),{'units':22,'questions':115,'by_skill':{'reading':8,'listening':14}})
         lot15=json.loads((ROOT/'content-src/vstep/lo15.public.json').read_text())
         self.assertEqual(validate(lot15),{'units':10,'questions':40,'by_skill':{'reading':4,'writing':6}})
-        combined=self.pub['units']+new['units']+lot12['units']+lot13['units']+lot14['units']+lot15['units']
+        lot16=json.loads((ROOT/'content-src/vstep/lo16.public.json').read_text())
+        self.assertEqual(validate(lot16),{'units':12,'questions':40,'by_skill':{'reading':4,'writing':8}})
+        combined=lot16['units']+self.pub['units']+new['units']+lot12['units']+lot13['units']+lot14['units']+lot15['units']
         for field in ('id','family_id'):
             self.assertEqual(len({u[field] for u in combined}),len(combined))
         for field in ('text','prompt'):
@@ -108,6 +110,29 @@ class DraftTests(unittest.TestCase):
         bank=json.loads((ROOT/'content-src/vstep/lo15.public.json').read_text())
         refs=json.loads((ROOT/'content-src/vstep/lo15.references.json').read_text())
         used={r['topic_id'] for lot in (13,14) for u in json.loads((ROOT/f'content-src/vstep/lo{lot}.references.json').read_text())['units'] for r in u['references']}
+        by_id={u['id']:u for u in bank['units']}
+        self.assertEqual(len(refs['units']),len(by_id))
+        self.assertEqual({u['unit_id'] for u in refs['units']},set(by_id))
+        for row in refs['units']:
+            u=by_id[row['unit_id']]
+            self.assertEqual(len(row['references']),1)
+            ref=row['references'][0]
+            self.assertNotIn(ref['topic_id'],used)
+            self.assertEqual(ref['skill'],u['skill'])
+            self.assertTrue(ref['occurrences'])
+            for o in ref['occurrences']:
+                self.assertFalse(o['original_verified'])
+                self.assertTrue(o['occurrence_id'])
+                if u['skill']=='writing': self.assertEqual(o['reported_part'],u['part'])
+                for src in o['sources']:
+                    self.assertTrue(src['source_url'].startswith('https://'))
+                    self.assertTrue(src['source_locator'])
+        recursively_safe(refs)
+
+    def test_lot16_references(self):
+        bank=json.loads((ROOT/'content-src/vstep/lo16.public.json').read_text())
+        refs=json.loads((ROOT/'content-src/vstep/lo16.references.json').read_text())
+        used={r['topic_id'] for lot in (13,14,15) for u in json.loads((ROOT/f'content-src/vstep/lo{lot}.references.json').read_text())['units'] for r in u['references']}
         by_id={u['id']:u for u in bank['units']}
         self.assertEqual(len(refs['units']),len(by_id))
         self.assertEqual({u['unit_id'] for u in refs['units']},set(by_id))

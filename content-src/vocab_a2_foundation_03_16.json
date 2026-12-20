@@ -1,0 +1,447 @@
+{
+  "id": "a2-foundation-03-16",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "brush.n.1",
+      "w": "brush",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/brʌʃ/",
+      "accent": "BrE",
+      "vi": "bàn chải",
+      "ex": "She cleaned her shoes with a brush.",
+      "ex_vi": "Cô ấy dùng bàn chải làm sạch giày.",
+      "col": [
+        "hair brush",
+        "cleaning brush"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clean",
+          "type": "liên quan",
+          "vi": "làm sạch"
+        }
+      ],
+      "forms": [
+        "brushes"
+      ],
+      "def": "a tool with bristles for cleaning or arranging things"
+    },
+    {
+      "id": "camp.n.1",
+      "w": "camp",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kæmp/",
+      "accent": "BrE",
+      "vi": "trại",
+      "ex": "We spent a week at summer camp.",
+      "ex_vi": "Chúng tôi ở trại hè một tuần.",
+      "col": [
+        "summer camp",
+        "camp site"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tent",
+          "type": "liên quan",
+          "vi": "lều"
+        }
+      ],
+      "forms": [
+        "camps"
+      ],
+      "def": "a place where people stay temporarily, often in tents"
+    },
+    {
+      "id": "cartoon.n.1",
+      "w": "cartoon",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kɑːˈtuːn/",
+      "accent": "BrE",
+      "vi": "phim hoạt hình",
+      "ex": "The children watched a cartoon.",
+      "ex_vi": "Bọn trẻ xem phim hoạt hình.",
+      "col": [
+        "watch a cartoon",
+        "cartoon character"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "animation",
+          "type": "liên quan",
+          "vi": "hoạt hình"
+        }
+      ],
+      "forms": [
+        "cartoons"
+      ],
+      "def": "a film or programme made with animated pictures"
+    },
+    {
+      "id": "castle.n.1",
+      "w": "castle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɑːsl/",
+      "accent": "BrE",
+      "vi": "lâu đài",
+      "ex": "We visited a castle on the hill.",
+      "ex_vi": "Chúng tôi thăm một lâu đài trên đồi.",
+      "col": [
+        "old castle",
+        "visit a castle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "palace",
+          "type": "liên quan",
+          "vi": "cung điện"
+        }
+      ],
+      "forms": [
+        "castles"
+      ],
+      "def": "a large strong building built for protection in the past"
+    },
+    {
+      "id": "celebrate.v.1",
+      "w": "celebrate",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/ˈselɪbreɪt/",
+      "accent": "BrE",
+      "vi": "ăn mừng",
+      "ex": "We celebrated her birthday at home.",
+      "ex_vi": "Chúng tôi ăn mừng sinh nhật cô ấy ở nhà.",
+      "col": [
+        "celebrate a birthday",
+        "celebrate together"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "celebration",
+          "type": "liên quan",
+          "vi": "lễ kỷ niệm"
+        }
+      ],
+      "forms": [
+        "celebrates",
+        "celebrated",
+        "celebrating"
+      ],
+      "def": "to do something enjoyable for a special occasion"
+    },
+    {
+      "id": "chance.n.1",
+      "w": "chance",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/tʃɑːns/",
+      "accent": "BrE",
+      "vi": "cơ hội",
+      "ex": "This is your chance to practise.",
+      "ex_vi": "Đây là cơ hội để bạn luyện tập.",
+      "col": [
+        "get a chance",
+        "chance to learn"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "opportunity",
+          "type": "liên quan",
+          "vi": "cơ hội"
+        }
+      ],
+      "forms": [
+        "chances"
+      ],
+      "def": "an opportunity to do something"
+    },
+    {
+      "id": "chef.n.1",
+      "w": "chef",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ʃef/",
+      "accent": "BrE",
+      "vi": "đầu bếp",
+      "ex": "The chef prepared a special meal.",
+      "ex_vi": "Đầu bếp chuẩn bị một bữa ăn đặc biệt.",
+      "col": [
+        "head chef",
+        "professional chef"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cook",
+          "type": "liên quan",
+          "vi": "đầu bếp"
+        }
+      ],
+      "forms": [
+        "chefs"
+      ],
+      "def": "a professional cook"
+    },
+    {
+      "id": "chemistry.n.1",
+      "w": "chemistry",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkemɪstri/",
+      "accent": "BrE",
+      "vi": "hóa học",
+      "ex": "We have a chemistry lesson today.",
+      "ex_vi": "Hôm nay chúng tôi có tiết hóa học.",
+      "col": [
+        "chemistry lab",
+        "study chemistry"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "laboratory",
+          "type": "liên quan",
+          "vi": "phòng thí nghiệm"
+        }
+      ],
+      "forms": [],
+      "def": "the study of substances and their reactions"
+    },
+    {
+      "id": "circle.n.1",
+      "w": "circle",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈsɜːkl/",
+      "accent": "BrE",
+      "vi": "hình tròn",
+      "ex": "Draw a circle on the paper.",
+      "ex_vi": "Vẽ một hình tròn trên giấy.",
+      "col": [
+        "draw a circle",
+        "small circle"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "round",
+          "type": "liên quan",
+          "vi": "tròn"
+        }
+      ],
+      "forms": [
+        "circles"
+      ],
+      "def": "a round shape with all edge points equally far from its centre"
+    },
+    {
+      "id": "classical.adj.1",
+      "w": "classical",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈklæsɪkl/",
+      "accent": "BrE",
+      "vi": "cổ điển",
+      "ex": "He likes classical music.",
+      "ex_vi": "Anh ấy thích nhạc cổ điển.",
+      "col": [
+        "classical music",
+        "classical concert"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "music",
+          "type": "liên quan",
+          "vi": "âm nhạc"
+        }
+      ],
+      "forms": [],
+      "def": "related to traditional formal music or art"
+    },
+    {
+      "id": "coast.n.1",
+      "w": "coast",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kəʊst/",
+      "accent": "BrE",
+      "vi": "bờ biển",
+      "ex": "They live on the east coast.",
+      "ex_vi": "Họ sống ở bờ biển phía đông.",
+      "col": [
+        "on the coast",
+        "east coast"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "beach",
+          "type": "liên quan",
+          "vi": "bãi biển"
+        }
+      ],
+      "forms": [
+        "coasts"
+      ],
+      "def": "land next to the sea"
+    },
+    {
+      "id": "column.n.1",
+      "w": "column",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒləm/",
+      "accent": "BrE",
+      "vi": "cột",
+      "ex": "Write your name in the first column.",
+      "ex_vi": "Viết tên bạn vào cột đầu tiên.",
+      "col": [
+        "first column",
+        "table column"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "row",
+          "type": "liên quan",
+          "vi": "hàng"
+        }
+      ],
+      "forms": [
+        "columns"
+      ],
+      "def": "a vertical arrangement of information"
+    },
+    {
+      "id": "comedy.n.1",
+      "w": "comedy",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒmədi/",
+      "accent": "BrE",
+      "vi": "hài kịch",
+      "ex": "We watched a comedy last night.",
+      "ex_vi": "Tối qua chúng tôi xem một bộ phim hài.",
+      "col": [
+        "romantic comedy",
+        "comedy show"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "humour",
+          "type": "liên quan",
+          "vi": "sự hài hước"
+        }
+      ],
+      "forms": [
+        "comedies"
+      ],
+      "def": "a film, play or show intended to be funny"
+    },
+    {
+      "id": "comment.n.1",
+      "w": "comment",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkɒment/",
+      "accent": "BrE",
+      "vi": "bình luận",
+      "ex": "She left a helpful comment.",
+      "ex_vi": "Cô ấy để lại một bình luận hữu ích.",
+      "col": [
+        "make a comment",
+        "leave a comment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "opinion",
+          "type": "liên quan",
+          "vi": "ý kiến"
+        }
+      ],
+      "forms": [
+        "comments"
+      ],
+      "def": "something said or written to express an opinion"
+    },
+    {
+      "id": "compete.v.1",
+      "w": "compete",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kəmˈpiːt/",
+      "accent": "BrE",
+      "vi": "thi đấu",
+      "ex": "Five teams will compete in the race.",
+      "ex_vi": "Năm đội sẽ thi đấu trong cuộc đua.",
+      "col": [
+        "compete in",
+        "compete against"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "competition",
+          "type": "liên quan",
+          "vi": "cuộc thi"
+        }
+      ],
+      "forms": [
+        "competes",
+        "competed",
+        "competing"
+      ],
+      "def": "to try to win against others"
+    },
+    {
+      "id": "competition.n.1",
+      "w": "competition",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˌkɒmpəˈtɪʃn/",
+      "accent": "BrE",
+      "vi": "cuộc thi",
+      "ex": "Our school organised a singing competition.",
+      "ex_vi": "Trường chúng tôi tổ chức cuộc thi hát.",
+      "col": [
+        "enter a competition",
+        "win a competition"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "contest",
+          "type": "liên quan",
+          "vi": "cuộc thi"
+        }
+      ],
+      "forms": [
+        "competitions"
+      ],
+      "def": "an event in which people try to win"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Headword/POS đối chiếu Oxford 3000 by CEFR; nghĩa, IPA, ví dụ và collocation tự soạn, chờ review độc lập."
+  }
+}

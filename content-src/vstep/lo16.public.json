@@ -1,0 +1,642 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L16-01",
+      "family_id": "R-L16-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Hotel complaints",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A weekend at the Harbour Inn",
+      "text": "[1] When Mia booked a weekend at the Harbour Inn, she chose it because it was close to the railway station. She was travelling with her aunt, who preferred not to walk far with a suitcase. The website offered a room facing the town square, but Mia paid slightly more for a room at the back because she wanted a quiet place to sleep. She also asked for a room on a low floor. The confirmation email mentioned the quiet room but said nothing about the floor.\n\n[2] They arrived at six on Friday evening. The receptionist explained that a water pipe had broken in the room originally reserved for them. Instead of putting them in a cheaper room overlooking the square, he gave them a larger room on the fourth floor. Unfortunately, the lift was being repaired. Mia's aunt managed the stairs, but she was tired by the time they reached the room. When Mia called reception, the receptionist offered to carry their bags downstairs in the morning. This was helpful, but it did not solve the problem of getting to breakfast.\n\n[3] The next morning, Mia went downstairs alone to speak to the manager. She had prepared a short list of problems and showed the confirmation email. Rather than asking for all her money back, she explained what would make the stay more comfortable. The manager found a room on the first floor that would become free at midday. He offered them free drinks while they waited and arranged for a member of staff to move their luggage. He also returned the extra amount Mia had paid for the quiet room, although the replacement room was reasonably quiet.\n\n[4] At first Mia was not sure whether to write an online review. She felt disappointed with the original arrangements but was pleased with the manager's response. Her aunt suggested describing both parts of the experience. Mia eventually posted a review explaining why the hotel had been a poor choice for someone who found stairs difficult. However, she praised the staff member who had helped with the luggage. She did not claim that the hotel was unsuitable for every visitor.\n\n[5] A week later, the hotel replied to her review. The manager explained that the lift was now working and that the booking form had been updated. Customers could select a low-floor room and receive a separate confirmation if one was available. The new form also let guests explain why they had made the request. Mia thought this would help the staff distinguish a personal preference from a practical need. Mia was pleased to learn about the change, even though she had no plans to return immediately. Her experience showed her that a clear complaint could help a business improve its service. It also taught her to ask for written confirmation of any special request before making a booking, particularly when travelling with another person whose needs might differ from her own.",
+      "questions": [
+        {
+          "id": "R-L16-01-Q01",
+          "qtype": "detail",
+          "q": "Why did Mia choose the hotel initially?",
+          "options": [
+            "Her aunt recommended its restaurant.",
+            "It was near the railway station.",
+            "It had a newly repaired lift.",
+            "It offered free transport."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q02",
+          "qtype": "detail",
+          "q": "What did the confirmation email fail to mention?",
+          "options": [
+            "The requested floor.",
+            "The room's location at the back.",
+            "The date of arrival.",
+            "The town square."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q03",
+          "qtype": "detail",
+          "q": "Why was the original room unavailable?",
+          "options": [
+            "A pipe had broken.",
+            "The hotel had sold it twice.",
+            "It faced a busy street.",
+            "Cleaning was not finished."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q04",
+          "qtype": "inference",
+          "q": "Why was the offer to carry bags not enough?",
+          "options": [
+            "They planned to leave before breakfast.",
+            "Her aunt still needed to use the stairs.",
+            "Mia wanted to take the bags herself.",
+            "The bags were already downstairs."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q05",
+          "qtype": "vocabulary",
+          "q": "What does \"reserved\" in paragraph 2 mean?",
+          "options": [
+            "Kept for a particular guest.",
+            "Made larger for visitors.",
+            "Cleaned for the next day.",
+            "Checked by a repair worker."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q06",
+          "qtype": "detail",
+          "q": "What did Mia show the manager?",
+          "options": [
+            "A list of other hotels.",
+            "An online review.",
+            "The booking confirmation.",
+            "A photograph of the staircase."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q07",
+          "qtype": "detail",
+          "q": "When could they move to the first floor?",
+          "options": [
+            "Before breakfast.",
+            "The following week.",
+            "On Friday evening.",
+            "At midday."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q08",
+          "qtype": "inference",
+          "q": "How did Mia make her review balanced?",
+          "options": [
+            "She waited until the manager wrote first.",
+            "She included problems and helpful actions.",
+            "She recommended the hotel to every visitor.",
+            "She omitted the trouble with the stairs."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q09",
+          "qtype": "detail",
+          "q": "What change was made to the booking form?",
+          "options": [
+            "Visitors could book drinks in advance.",
+            "A low-floor request could be confirmed separately.",
+            "Every room became cheaper.",
+            "All bookings required a telephone call."
+          ]
+        },
+        {
+          "id": "R-L16-01-Q10",
+          "qtype": "main_idea",
+          "q": "What is the main message of the passage?",
+          "options": [
+            "Online reviews should focus on praise.",
+            "Booking larger rooms always saves money.",
+            "Specific and reasonable feedback can improve a service.",
+            "Travellers should avoid hotels near stations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L16-02",
+      "family_id": "R-L16-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "School lunch",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Students redesign the lunch break",
+      "text": "[1] For years, pupils at Greenfield School had complained about their lunch break. Although there were two dining rooms, most pupils went to the larger one because it offered a wider choice of meals. They often spent half their break waiting in a queue and had little time to sit with friends. Teachers had tried asking pupils to walk more quickly, but this made very little difference. The head teacher decided to invite a group of students to investigate the problem instead of immediately buying more tables.\n\n[2] The group began by observing the dining rooms for a week. They noticed that a long queue formed even before the doors opened. Some pupils wanted a hot meal, while others only wanted a sandwich, yet everybody had to wait in the same line. Pupils who were undecided about their lunch usually stood in front of the counter reading the menu. The group suggested displaying the menu outside the dining room so that decisions could be made in advance. They also recommended a separate counter for cold food.\n\n[3] The school tested these ideas for two weeks. It did not change the price or the selection of dishes. The students timed the queues at different points during each lunch break, rather than measuring only at the busiest time. They discovered that the average wait had fallen by several minutes, but the tables near the doors were still crowded. Students who bought sandwiches were now receiving their food much sooner, while those buying hot meals were making steady but slower progress.\n\n[4] The next suggestion came from a pupil who usually brought her own lunch. She explained that many pupils used dining room tables without buying anything, because there was no comfortable place elsewhere to eat. The school offered a covered area in the playground for pupils with packed lunches. Tables and benches were moved out of a storage room. On rainy days the area was popular, but when the weather was particularly cold, pupils preferred the dining rooms. The group recommended keeping both options available rather than making the outdoor area compulsory.\n\n[5] At the end of the term, the head teacher asked pupils about the changes. Some still wanted different meals, a question that had not been part of the original project. Others said they enjoyed having extra time to talk to friends. They also asked whether the school could repeat the survey after a few months, once the new arrangements had become familiar to everyone. The group produced a short report explaining what had improved and what still needed attention. They had learnt that a successful project was not necessarily one that solved every problem. It was important to identify the issue, collect information, try an affordable solution and judge the results before taking another step. Next term, a new group will look at ways of reducing the amount of food left on plates.",
+      "questions": [
+        {
+          "id": "R-L16-02-Q01",
+          "qtype": "detail",
+          "q": "Why did most pupils use the larger dining room?",
+          "options": [
+            "It offered more meal choices.",
+            "It served meals at lower prices.",
+            "It was the closest to classrooms.",
+            "It had fewer teachers."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q02",
+          "qtype": "detail",
+          "q": "What did the head teacher do first?",
+          "options": [
+            "Ordered new tables.",
+            "Changed the food supplier.",
+            "Shortened lessons before lunch.",
+            "Asked students to investigate."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q03",
+          "qtype": "detail",
+          "q": "What problem did the group notice at the counter?",
+          "options": [
+            "Some pupils chose their meal there.",
+            "Staff could not hear orders.",
+            "Hot meals ran out early.",
+            "There was no food menu."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q04",
+          "qtype": "vocabulary",
+          "q": "What does \"in advance\" mean in paragraph 2?",
+          "options": [
+            "At the same counter.",
+            "With help from another pupil.",
+            "Before the relevant time.",
+            "Without any choice."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q05",
+          "qtype": "detail",
+          "q": "What stayed the same during the test?",
+          "options": [
+            "The number of food counters.",
+            "The prices and dishes.",
+            "The average waiting time.",
+            "The location of menus."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q06",
+          "qtype": "inference",
+          "q": "Why did the students measure queues at different times?",
+          "options": [
+            "To check which pupil was first.",
+            "To compare food prices.",
+            "To avoid speaking to teachers.",
+            "To obtain a more representative picture."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q07",
+          "qtype": "detail",
+          "q": "What was still crowded after the first change?",
+          "options": [
+            "The storage room.",
+            "The separate sandwich counter.",
+            "The playground benches.",
+            "Tables close to the doors."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q08",
+          "qtype": "detail",
+          "q": "Why were some pupils using tables without buying food?",
+          "options": [
+            "They were waiting for friends to buy meals.",
+            "They had no comfortable alternative place to eat.",
+            "They had forgotten to bring money.",
+            "They were required to sit indoors."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q09",
+          "qtype": "inference",
+          "q": "Why did the group oppose compulsory outdoor eating?",
+          "options": [
+            "It had no roof for rain.",
+            "The area was less suitable in very cold weather.",
+            "It was too expensive to build.",
+            "The pupils disliked eating with friends."
+          ]
+        },
+        {
+          "id": "R-L16-02-Q10",
+          "qtype": "main_idea",
+          "q": "What lesson did the students learn?",
+          "options": [
+            "A project is successful only if every complaint disappears.",
+            "New furniture is the best way to improve lunch.",
+            "School food should always be prepared by students.",
+            "Test a practical solution and evaluate it before expanding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L16-03",
+      "family_id": "R-L16-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Plastic waste",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Why a refill scheme needs more than bottles",
+      "text": "[1] A fictional coastal district introduced a refill scheme to reduce the number of disposable drink containers used by visitors. Rather than banning takeaway drinks, the council asked local cafes to offer customers a reusable cup in exchange for a small deposit. Customers could return the cup to any participating cafe and receive the deposit back. The design was intended to be convenient for tourists, who generally did not return to the same shop. Yet only a minority of customers chose the reusable option during the first month.\n\n[2] Interviews revealed a gap between the council's expectations and customers' experiences. Many people supported reducing waste in principle but were uncertain where the cups could be returned. Others feared losing the deposit if their bus left before they found a participating shop. Cafe owners, meanwhile, worried about storing dirty cups during busy periods. One owner pointed out that the environmental advantages of reusing containers would depend on how frequently they were used before being discarded. Simply distributing durable cups did not guarantee an improvement.\n\n[3] In response, the council changed the scheme rather than increasing the deposit. It placed signs at bus stops and included a map of return points inside tourist information leaflets. A collection service allowed cafes with limited storage to send their used cups to a shared washing facility. Businesses were offered a choice of two collection times so that the service would not interrupt their busiest hours. The council also began recording not just the number of cups lent to customers, but how many were returned and how frequently each batch was replaced.\n\n[4] The revised scheme attracted more cafes, but it introduced a new difficulty. The washing facility required water, electricity and transport, all of which had environmental costs. A local college was asked to compare several models using records from the scheme instead of relying entirely on assumptions. Its students found that concentrating collection routes in the town centre reduced travel distance. However, expanding the service immediately into distant rural areas might make collections much less efficient. They recommended testing a different arrangement for those areas, using local washing facilities if suitable.\n\n[5] The experience illustrates a wider challenge of environmental policy. An attractive alternative to a familiar product will not necessarily succeed unless the system around it makes the alternative easy to use. Moreover, a scheme may perform well in one setting and poorly in another, even when the products themselves are identical. The district therefore chose to publish its results each season, including limitations and costs, rather than reporting only the number of cups issued. Its aim was to improve the scheme over time without treating the initial decision as proof that the environmental problem had been solved. For other towns, the most valuable lesson may be the method of evaluation rather than the precise design of the cup.",
+      "questions": [
+        {
+          "id": "R-L16-03-Q01",
+          "qtype": "detail",
+          "q": "Why could cups be returned to different cafes?",
+          "options": [
+            "The cups belonged to tourists permanently.",
+            "Cafes could not repay deposits themselves.",
+            "Each cafe sold different types of drinks.",
+            "Visitors might not revisit the original shop."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q02",
+          "qtype": "detail",
+          "q": "What discouraged some customers?",
+          "options": [
+            "Uncertainty about locating a return point.",
+            "The lack of takeaway drinks.",
+            "The need to wash cups at home.",
+            "A ban on travelling with drinks."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q03",
+          "qtype": "inference",
+          "q": "What concern did the cafe owner raise?",
+          "options": [
+            "All cups must be made from identical materials.",
+            "A durable cup must be reused enough times to be beneficial.",
+            "Cafes should stop selling takeaway drinks.",
+            "Customers should pay a larger deposit."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q04",
+          "qtype": "detail",
+          "q": "What change helped cafes with little storage?",
+          "options": [
+            "An increase in the number of cup sizes.",
+            "A longer period for returning deposits.",
+            "A restriction on customer numbers.",
+            "A shared collection and washing service."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q05",
+          "qtype": "vocabulary",
+          "q": "What does \"discarded\" in paragraph 2 mean?",
+          "options": [
+            "Returned for a deposit.",
+            "Collected for washing.",
+            "Thrown away.",
+            "Lent to a visitor."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q06",
+          "qtype": "detail",
+          "q": "What additional data did the council record?",
+          "options": [
+            "Tourists' destinations after leaving.",
+            "The ages of cafe owners.",
+            "Returns and replacement frequency.",
+            "The amount customers spent on meals."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q07",
+          "qtype": "inference",
+          "q": "Why was the college asked to compare models?",
+          "options": [
+            "To select the most attractive cup design.",
+            "To persuade cafes to raise prices.",
+            "To assess the real costs of different arrangements.",
+            "To replace the council's collection service."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q08",
+          "qtype": "detail",
+          "q": "What was recommended for distant rural areas?",
+          "options": [
+            "Test an arrangement based on local washing if suitable.",
+            "Use longer routes without further testing.",
+            "Stop offering reusable cups in all cafes.",
+            "Require tourists to return to the town centre."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q09",
+          "qtype": "reference",
+          "q": "What does \"it\" refer to in \"the system around it\" in paragraph 5?",
+          "options": [
+            "The initial decision.",
+            "The environmental problem.",
+            "The alternative product.",
+            "The local college."
+          ]
+        },
+        {
+          "id": "R-L16-03-Q10",
+          "qtype": "main_idea",
+          "q": "Which conclusion best reflects the author's view?",
+          "options": [
+            "Every district should adopt the same scheme.",
+            "Distributing reusable items proves waste has fallen.",
+            "Evaluate a reuse system in context and keep improving it.",
+            "Environmental costs of washing are too small to consider."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L16-04",
+      "family_id": "R-L16-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Silence in communication",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The meaning of a pause",
+      "text": "[1] In a training exercise at an international office, employees were asked to discuss a difficult planning decision in small groups. Each group included colleagues who had previously worked in different organisations. The trainer noticed that some participants responded to suggestions immediately, while others waited several seconds before speaking. An employee who preferred quick exchanges described the silence as a sign that colleagues had nothing to contribute. A quieter participant, however, explained that she was considering the proposal carefully and did not want to interrupt anyone.\n\n[2] The trainer used these observations to introduce the idea that silence is part of communication rather than simply its absence. A pause might indicate uncertainty, disagreement, respect, reflection or a desire to allow somebody else to speak. Its meaning depends on the circumstances and on the relationship between the people involved. Although communication customs may be influenced by the communities in which individuals grow up, it would be misleading to assume that all people from the same country interpret pauses identically. Personal experience, professional roles and the purpose of a conversation can be equally important.\n\n[3] When a manager interprets a pause as agreement, decisions may be made without discovering important concerns. Conversely, demanding immediate answers may prevent employees from expressing ideas that require more thought. In the training exercise, the facilitator suggested a simple rule: before moving to the next item, the chairperson would invite each member to indicate whether they agreed, disagreed or needed more time. Participants could also write a short note instead of speaking immediately. The purpose was not to eliminate silence but to create additional ways of contributing.\n\n[4] During a second discussion, one team tried the rule and found that the meetings initially took longer. However, the notes revealed objections that had not been expressed in the first session. Another team decided to reserve the final five minutes of each meeting for comments on decisions that seemed settled. This approach was especially useful for participants who needed to hear several viewpoints before forming their own opinion. Neither system guaranteed that every concern would be raised, but both reduced the pressure to speak at precisely the right moment.\n\n[5] The trainer warned that these practices should not become rigid procedures. In an emergency, for example, waiting for every participant to reflect might be inappropriate. Informal conversations may also function perfectly well without an organised round of responses. The key is to notice when different expectations about speaking are creating misunderstandings and to choose a method suited to the task. In this sense, effective communication involves more than learning what words mean. It requires an awareness of how other people understand conversational behaviour and a willingness to check one's interpretation rather than treating it as a fact. A short pause may offer an opportunity for curiosity instead of an invitation to make assumptions.",
+      "questions": [
+        {
+          "id": "R-L16-04-Q01",
+          "qtype": "detail",
+          "q": "How did one employee initially interpret silence?",
+          "options": [
+            "As a request for a break.",
+            "As an invitation to continue speaking.",
+            "As a sign of complete agreement.",
+            "As a lack of ideas."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q02",
+          "qtype": "inference",
+          "q": "Why did the quieter employee wait?",
+          "options": [
+            "She was opposed to the entire exercise.",
+            "She wanted to reflect without interrupting.",
+            "She expected the trainer to answer.",
+            "She had not heard the proposal."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q03",
+          "qtype": "main_idea",
+          "q": "What is the main point of paragraph 2?",
+          "options": [
+            "Pauses usually indicate disagreement.",
+            "A pause can carry different meanings depending on context.",
+            "Country of origin is the only guide to communication.",
+            "Silence has the same meaning throughout an organisation."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q04",
+          "qtype": "vocabulary",
+          "q": "What does \"misleading\" in paragraph 2 mean?",
+          "options": [
+            "Likely to cause an incorrect understanding.",
+            "Too polite for a formal situation.",
+            "Difficult to pronounce clearly.",
+            "Impossible to observe directly."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q05",
+          "qtype": "inference",
+          "q": "What risk does the manager face if silence is taken as agreement?",
+          "options": [
+            "Written comments will become unnecessary.",
+            "Meetings will automatically become shorter.",
+            "Unexpressed concerns may be overlooked.",
+            "Employees will always interrupt one another."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q06",
+          "qtype": "detail",
+          "q": "What alternative to speaking immediately was introduced?",
+          "options": [
+            "Speaking only to the trainer.",
+            "Voting anonymously after work.",
+            "Leaving the meeting early.",
+            "Writing a short note."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q07",
+          "qtype": "detail",
+          "q": "What did the first team discover in the second discussion?",
+          "options": [
+            "A quicker way to finish every meeting.",
+            "That no one needed extra time.",
+            "Objections that had previously remained unspoken.",
+            "That written responses were always positive."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q08",
+          "qtype": "inference",
+          "q": "Who benefited particularly from the final five minutes?",
+          "options": [
+            "People who needed to consider several opinions first.",
+            "People who wanted to leave early.",
+            "People who had not attended the meeting.",
+            "People who preferred making instant decisions."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q09",
+          "qtype": "detail",
+          "q": "When might asking everyone to reflect be inappropriate?",
+          "options": [
+            "Whenever participants come from different offices.",
+            "When a meeting includes notes.",
+            "During the first training session.",
+            "During an emergency."
+          ]
+        },
+        {
+          "id": "R-L16-04-Q10",
+          "qtype": "main_idea",
+          "q": "What overall advice does the passage give?",
+          "options": [
+            "Check the meaning of others' behaviour rather than assuming it.",
+            "Train everyone to respond without pauses.",
+            "Avoid discussing communication differences at work.",
+            "Use a fixed meeting rule in every situation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W1-L16-01",
+      "family_id": "W1-L16-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Bookshop job",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your friend has started working at a bookshop and is finding the first week difficult. Write an email to your friend. Write an email of at least 120 words.",
+      "target_words": 120,
+      "requirements": [
+        "Explain how to learn where different kinds of books are kept.",
+        "Suggest how to deal with questions from customers.",
+        "Offer a way to help your friend practise after work."
+      ]
+    },
+    {
+      "id": "W1-L16-02",
+      "family_id": "W1-L16-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Late library return",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You borrowed a library book for a course but have missed the return date. Write to the librarian. Write an email of at least 120 words.",
+      "target_words": 120,
+      "requirements": [
+        "Apologise for returning the book late and explain the reason.",
+        "Say when and how you can return it.",
+        "Ask about the procedure for paying any late fee."
+      ]
+    },
+    {
+      "id": "W1-L16-03",
+      "family_id": "W1-L16-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Product complaint",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You ordered a desk lamp online, but it arrived damaged and cannot be used. Write an email to the seller. Write an email of at least 120 words.",
+      "target_words": 120,
+      "requirements": [
+        "Give details of the order and describe the damage.",
+        "Explain why you need the lamp soon.",
+        "Request an appropriate solution and ask what to do next."
+      ]
+    },
+    {
+      "id": "W1-L16-04",
+      "family_id": "W1-L16-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Music lessons",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your cousin wants to learn a musical instrument but cannot decide whether to take individual lessons or join a group. Write an email giving advice. Write an email of at least 120 words.",
+      "target_words": 120,
+      "requirements": [
+        "Compare the two kinds of lessons.",
+        "Recommend one based on your cousin's interests and available time.",
+        "Suggest how to find a suitable teacher or class."
+      ]
+    },
+    {
+      "id": "W2-L16-01",
+      "family_id": "W2-L16-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Overtourism",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Tourism can bring income to a city, but large numbers of visitors can also affect the daily lives of residents. Discuss the benefits and drawbacks of tourism in cities and give your opinion. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L16-02",
+      "family_id": "W2-L16-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Learning throughout life",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "In a changing world, adults often need to continue learning after leaving school or university. What are the benefits of lifelong learning, and what difficulties may adults face when trying to study? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L16-03",
+      "family_id": "W2-L16-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Traffic solutions",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some people believe that building more roads is the best way to reduce traffic congestion, while others think that improving public transport is more effective. Discuss both views and give your opinion. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L16-04",
+      "family_id": "W2-L16-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Reading habits",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Many young people spend less time reading books for pleasure than in the past. What problems could this trend cause, and what can families and schools do to encourage reading? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    }
+  ]
+}
