@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 · Claude — Frontend V4 đợt 2: dựng lại theo đúng bản demo (nhánh `claude/project-thread-j0k2ol`, chờ Hiệp duyệt)
+- **Nguồn:** mã nguồn demo `vstep-hoc-moi-ngay` (Hiệp tải về và gửi lên dự án). Lấy bố cục, màu, chữ và 21 tranh minh hoạ SVG của demo (`assets/landscapes/`, `assets/books.svg`); không lấy dữ liệu mẫu/đáp án của demo.
+- **Khung:** thanh trên màu trắng, menu giữa (Trang chủ · Phòng học · Kho đề · Tiến độ · Hồ sơ · Sổ tay); mobile có nút ☰ + thanh dưới 5 mục. Màu theo khu: xanh lá (Trang chủ/Hồ sơ), đỏ gạch (Phòng học, phòng làm bài), xanh navy + cột trái (Kho đề, Đề PDF, TOEIC, Tiến độ, Sổ tay, Ngữ pháp, Nghe chép, Bí kíp). "Hồ sơ" gồm 2 tab: Kế hoạch hôm nay và Ôn tập & sổ lỗi sai.
+- **Trang chủ:** lời chào, thẻ "Bài học hôm nay" có tranh theo chủ đề (21 chủ đề, khớp từ khoá, không khớp thì đổi theo ngày), dải 3 ô (Kế hoạch · Hồ sơ năng lực · Sổ lỗi sai), "Luyện theo kỹ năng" và "Kế hoạch hôm nay". Chỉ đọc dữ liệu có sẵn trong máy, không gọi API.
+- **Chữ:** Be Vietnam Pro + Lora tự host trong `assets/fonts/` (giấy phép OFL), bỏ Google Fonts. Bỏ giao diện tối (demo chỉ có nền sáng).
+- **Bỏ:** `tools/build_landscapes.py` (không cần nữa vì đã có tranh demo); nút AI/ChatGPT vẫn ẩn như đợt trước.
+- **Không đổi:** chức năng, dữ liệu học viên (`vstep-state`, `att_*`, `draft_*`), Supabase, Edge Function, BUILD.
+- **Kiểm thử:** E2E 59/59 PASS; không tràn ngang ở 390/768/1024/1280/1440.
+
 ### 20/12/2026 · Claude — Frontend V4 đợt 1: khung điều hướng, Trang chủ “Hôm nay”, Ôn tập, phòng học editorial (nhánh `claude/project-thread-j0k2ol`, chờ Hiệp duyệt)
 - **Demo V4 không xem được:** trang chatgpt.site bắt đăng nhập ChatGPT. Hiệp chọn làm theo đặc tả của Đốm (mục FRONTEND V4 trên `work/content-dom`) và gửi mã nguồn/ảnh demo sau. Chưa có ảnh phong cảnh nào được migrate; hero đang dùng cảnh vẽ SVG nội bộ theo nhóm chủ đề (9 nhóm + mặc định), chờ 21 ảnh demo có giấy phép.
 - **Map cũ → mới (giữ nguyên mọi view id, hash, DOM id, handler, localStorage `vstep-state`, `att_*`, `draft_*`, Supabase/RPC):**

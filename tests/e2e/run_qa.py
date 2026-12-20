@@ -680,12 +680,12 @@ class QARunner:
 
             # 2. Mọi nút trong menu chính và menu Thêm đều chuyển đúng view (không nút chết)
             dead_btns: list[str] = []
-            for v in ["today", "review", "practice", "home"]:
+            for v in ["today", "practice", "vle", "progress", "home"]:
                 page.locator(f'#menu button[data-v="{v}"]').click()
                 page.wait_for_timeout(60)
                 if page.locator(f"#v-{v}.view.on").count() != 1:
                     dead_btns.append(v)
-            for v in ["vocab", "progress", "toeic", "grammar", "tips", "vle", "drill", "bank"]:
+            for v in ["vocab", "review", "toeic", "grammar", "tips", "drill", "bank"]:
                 more_btn.click()
                 page.wait_for_timeout(80)
                 item = page.locator(f'#more-m button[data-v="{v}"]')
