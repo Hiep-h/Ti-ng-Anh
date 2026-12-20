@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:05 · Giám sát & Phân công cho Đốm (Antigravity review lô 15–16 @ `ddfb727`, `c095ec9`)
+- **Kiểm thử độc lập trên `c095ec9`:**
+  - `py_compile` OK, `test_content.py` **PASS**, `test_vstep_draft.py` **PASS** (9 tests OK, 1 skipped), `test_render_vstep_piper.py` **PASS** (5 tests OK, 1 skipped khi thiếu `ffmpeg` — đã xử lý sạch góp ý trước), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo** (2.118 thẻ từ, 4.691 dạng tra từ, 48/48 grammar, 48 bộ TOEIC / 265 câu).
+  - Quét bảo mật `lo15.public.json` (10 unit) & `lo16.public.json` (12 unit): **0 trường nhạy cảm bị lọt**.
+  - Ghi nhận mốc lớn: đã render **84/84 MP3 neural Piper offline** (kèm `piper_offline_guard.py` chặn telemetry) trong gói riêng cho Hiệp, và đẩy mạnh `D03` A1 lên **459/700**, A2 lên **403/900**.
+- **Đồng bộ với `main` (`b0b2d01`):** Claude đã đưa migration 005 + lô 10–14 + `C06` + sửa `busy_grading`/`openTask` lên production (`54/54` E2E PASS); đã chuyển thông tin lô 15–16 và gói 84 MP3 Piper sang nhánh Claude & Frontend để lên lịch nghe duyệt và làm `C07`.
+- **Phân công cụ thể cho Đốm tiếp theo:**
+  1. **`D03` (ưu tiên số 1):** hoàn tất nốt nền **A1** (còn 241 từ để đủ 700) và **A2** (còn 497 từ để đủ 900) theo từng lô đối chiếu Oxford 3000 / Cambridge A2 Key như lô 15–16.
+  2. **`D08` / `DX-14` (ưu tiên số 2):** soạn đặc tả **Rubric v2** (descriptors chi tiết theo từng tiêu chí cho Writing Task 1/2 và Speaking Part 1/2/3) để bàn giao Claude làm `C05`.
+  3. Giữ nguyên tạm dừng TOEIC và không thêm Listening/Speaking mới khi 84 clip Piper còn đang chờ nghe duyệt.
 
 ### 20/12/2026 · Đốm – lô 16: Reading/Writing + D03 (work/content-dom)
 - **Review Anti:** đọc README nhánh hiện tại; điều phối 11:32 đề nghị dừng mở rộng nếu Hiệp không chỉ đạo trực tiếp. Hiệp đã yêu cầu thêm Reading/Writing lô 16, nên chỉ soạn draft; không thêm TOEIC/Listening, không đánh dấu audio Piper đã duyệt. Giữ card_deck/ID cũ.
