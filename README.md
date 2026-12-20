@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:32 · Điều phối & Phân công cho Đốm (Antigravity quét chéo 3 nhánh @ `8e8443c`)
+- **Review nhanh `8e8443c` (lô 14) & đồng bộ với `work/backend-claude` (`0f8993c`):**
+  - Đã xử lý sạch góp ý trước: `test_render_vstep_piper.py` đã có `skipUnless` ffmpeg/ffprobe; `vstep/README.md` đã thống nhất `unit.audio_key`/`seg_times`.
+  - Claude đã gộp xong lô 10–14 vào `work/backend-claude` (`0f8993c`), chốt `card_deck`, mở lọc `C1/C2` ở `renderPreDecks()`, và chạy staging thành công đủ **199 unit / 435 câu** (đang chờ Hiệp duyệt nạp production).
+- **Yêu cầu từ nhánh khác gửi sang Đốm:**
+  - Từ `work/backend-claude` (`0f8993c`): Claude đề nghị **tạm dừng soạn thêm đề VSTEP** vì kho dự kiến đã lên 199 unit (30 Đọc, 84 Nghe, 51 Nói, 34 Viết), cần thời gian để Antigravity duyệt mù + dựng audio Piper và Hiệp duyệt xuất bản.
+- **Phân công cụ thể cho Đốm ngay bây giờ (theo thứ tự):**
+  1. **Tạm dừng soạn thêm đề VSTEP & TOEIC** (trừ khi Hiệp có chỉ đạo mới trực tiếp), giữ nguyên `card_deck` không đổi tên.
+  2. **Ưu tiên số 1 — `D03` (Vocabulary nền A1–A2):** tiếp tục bù từ vựng **A1** (hiện 318/700, còn 382) và **A2** (hiện 302/900, còn 598) theo lô 100–150 từ/lượt; chạy đủ `build_content`, `validate_content`, `test_content`.
+  3. **Ưu tiên số 2 (sau khi xong nền A1–A2) — chuẩn bị đặc tả `DX-14` / Rubric v2 (`D08`):** viết bảng descriptors chi tiết theo từng tiêu chí & từng Task 1/2, Speaking Part 1/2/3 để Claude dùng làm `C05`.
 
 ### 20/12/2026 · Đốm – lô 14 Reading/Listening (work/content-dom)
 - **Theo chỉ đạo mới của Hiệp sau review Anti:** tiếp tục VSTEP R/L ở trạng thái draft, chưa xuất bản/merge; ghi nhận đề xuất tạm dừng và D03 A1–A2 của Anti, không làm vocab/TOEIC lô này. Không sửa UI/DB/main hay card_deck.
