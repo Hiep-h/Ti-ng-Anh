@@ -193,7 +193,7 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 | R04 Học hôm nay | Chờ Anti retest `29b3fe5` (phần khách) | Đã sửa lệch 0/5–1/5, tab Hôm nay, khoá Phòng học cho khách. Kế hoạch VSTEP lưu máy chủ chưa review được (không có CSDL staging, Hiệp bỏ qua). |
 | R05 Học liệu | Chờ Đốm + Anti | build/validate 0 lỗi, test_content PASS: 2.294 thẻ, 277 câu TOEIC. Bank 320 unit/140 audio nằm ở CSDL. |
 | R06 Thi thử | Chờ backend staging | |
-| R07 Mastery/SRS | Chờ backend staging | |
+| R07 Mastery/SRS | Một phần | Tiến độ 7 ngày (L27) có SQL test 18/18 cục bộ. SRS ngữ pháp/đầu vào chưa làm. |
 | R08 Hiệu năng | Chờ Anti | |
 | R09 Báo lỗi học liệu | Chưa làm | Web chưa có nút báo lỗi theo task/card ID; cần Đốm chốt trường dữ liệu. |
 
@@ -231,6 +231,13 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+### 20/12/2026 — Claude: tích hợp Lô 27 vào `review/web-staging` (chưa gộp main, CHƯA chạy SQL production)
+- **Học liệu/công cụ** từ `0ff32c3` (Anti duyệt `f964252`): vá 2 P2 TOEIC `toeic-p7-b1-training-26` lên version 2 (ngày tăng dần, tag detail); `content-src/vstep/progress/` (README, policy), `tools/vstep_progress.py`, `tools/test_vstep_progress.py`, validator addendum mới. build/validate 0 lỗi, test_content + test_vstep_progress PASS.
+- **Tiến độ 7 ngày trên máy chủ:** `supabase/migrations/20261220000009_vle_progress.sql`, RPC `vle_progress_week()` theo auth.uid(), chỉ đọc. Ngày = `submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh'` (theo góp ý P2 của Anti, không tin ngày client). R/L: lần nộp sớm nhất của mỗi family trong toàn bộ lịch sử, `hints_used=0`, không làm lại; % chỉ khi ≥2 family và ≥20 câu Đọc / ≥15 câu Nghe; so 7 ngày trước theo điểm %. W/S: lượt nộp, số đề, ghi âm; `score` luôn null. Kế hoạch: việc `done`/tổng việc của `vle_daily_plans`. Cờ `api_calls 0`, `not_proficiency`, `pass_prediction null`. Không đụng readiness L25.
+- **Kiểm SQL:** `supabase/tests/vle_progress_test.sql` 18/18 PASS trên Postgres 16 cục bộ (stub Supabase + migration 001–009): anon/user khác bị chặn, retry + có gợi ý không tính, biên 00:05 và 23:55 giờ VN, đề đã retired vẫn tính lịch sử, 2 tài khoản tách riêng, chạy lại được.
+- **Giao diện:** Kho đề › Hồ sơ năng lực có 2 phần **Tiến độ luyện tập** (thẻ 7 ngày, gợi ý, nút Học tiếp mở Hôm nay) và **Đánh giá có chấm** (mastery + readiness cũ). Máy chủ chưa có migration 009 thì phần tiến độ tự ẩn. E2E 66/66 (thêm ca L27-PROGRESS).
+- **Chưa làm (cần Hiệp duyệt hoặc làm đợt sau):** chạy migration 009 trên production; SRS ngữ pháp có khoá version + ledger (mục 3 progress README); SRS lỗi bài đầu vào qua máy chủ (mục 4); nạp 27 bài mẫu W/S Lô 26–27 (private) vào CSDL; số "tự soát" W/S chưa lưu ở máy chủ nên hiện null, chưa gợi ý tự soát. Preview không có CSDL staging (Hiệp bỏ qua) nên phần này chỉ kiểm bằng SQL cục bộ + E2E giả lập.
 
 ### 20/12/2026 — Claude: sửa 4 P1 + 5 P2 từ review bản live V4 của Antigravity (22:22) trên `review/web-staging` (`29b3fe5`, chưa gộp main)
 - P1 `[WEB-R03]` thanh Danh sách/Thẻ nhớ/Luyện tập và mọi thanh chọn (`.seg`) xuống dòng trên màn ≤600px, nút cao 44px, không còn bị cắt.

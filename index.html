@@ -588,6 +588,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
 .tag{white-space:nowrap}
 #h4-meta .mi{white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
 .seg:empty{display:none}
+.vle-part{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:18px 0 8px}
 .tcard .go.locked .ic{width:15px;height:15px;margin-right:5px;vertical-align:-2px}.tcard .go.locked small{font-weight:400;color:var(--mute)}
 .note-lock{display:flex;gap:10px;align-items:flex-start;margin-top:14px}.note-lock .ic{flex:none;width:18px;height:18px;margin-top:2px}
 @media (max-width:600px){
@@ -4349,9 +4350,9 @@ function vleSpark(series){
 }
 async function vleProg(){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải tiến độ…');let p;
-  let m=null;try{[p,m]=await Promise.all([vleRpc('vle_progress'),vleRpc('vle_mastery').catch(()=>null)]);}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
+  let m=null,wk=null;try{[p,m,wk]=await Promise.all([vleRpc('vle_progress'),vleRpc('vle_mastery').catch(()=>null),vleRpc('vle_progress_week').catch(()=>null)]);}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
   const pf=p.profile||{},sk=p.skills||{};
-  let h=vleMasteryHTML(m)+`<div class="panel"><h2>Mục tiêu</h2><div class="row"><label class="mute">Bậc <select id="vp-lv"><option value="">Chưa chọn</option>${['B1','B2','C1'].map(l=>`<option ${pf.goal_level===l?'selected':''}>${l}</option>`).join('')}</select></label>
+  let h=vleWeekHTML(wk)+(wk?'<h2 class="vle-part">Đánh giá có chấm</h2>':'')+vleMasteryHTML(m)+`<div class="panel"><h2>Mục tiêu</h2><div class="row"><label class="mute">Bậc <select id="vp-lv"><option value="">Chưa chọn</option>${['B1','B2','C1'].map(l=>`<option ${pf.goal_level===l?'selected':''}>${l}</option>`).join('')}</select></label>
     <label class="mute">Ngày thi <input type="date" id="vp-date" value="${esc(pf.goal_date||'')}"></label><label class="mute">Phút/ngày <input type="number" id="vp-min" min="5" max="480" step="5" style="width:80px" value="${esc(pf.preferred_daily_minutes||'')}"></label><button class="btn sm" id="vp-save">Lưu</button><span id="vp-msg" class="mute" aria-live="polite"></span></div>
     ${pf.goal_date?`<p class="mute" style="margin-bottom:0">Còn ${Math.max(0,Math.ceil((new Date(pf.goal_date)-Date.now())/864e5))} ngày.</p>`:''}</div>`;
   h+=`<div class="vle-skills">${['reading','listening','writing','speaking'].map(s=>{const x=sk[s];return `<div class="panel vle-sk"><div class="mute">${VLE_SK[s]}</div>${x?`<div class="vle-big">${vleNum(x.last_score)}</div><div class="mute">${x.n} bài · ${x.n_first} lần đầu</div>${vleSpark(x.series)}${x.enough?'':'<div class="mute">Chưa đủ dữ liệu để đánh giá mạnh, yếu</div>'}`:'<div class="mute" style="margin-top:6px">Chưa làm bài nào</div>'}</div>`;}).join('')}</div>
@@ -4365,7 +4366,7 @@ async function vleProg(){
   if((p.recommend||[]).length)h+=`<div class="panel"><h2>Gợi ý bài tiếp theo</h2>${p.recommend.map(r=>`<div class="vle-row"><div><div class="vle-t">${esc(vleClip(r.title))}</div><div class="mute">${VLE_SK[r.skill]} · ${esc(r.topic)} · ${esc(r.reason)}</div></div><button class="btn sm" data-rec="${esc(r.id)}" data-v="${r.version}">Làm bài</button></div>`).join('')}</div>`;
   h+=`<div class="panel"><h2>Lịch sử</h2>${(p.history||[]).length?`<div class="tw"><table><tr><th>Ngày</th><th>Bài</th><th>Kết quả</th><th></th></tr>${p.history.map(x=>`<tr><td>${vleDate(x.submitted_at)}</td><td>${esc(vleClip(x.title))}<div class="mute">${VLE_SK[x.skill]} · ${x.is_retry?'làm lại':x.first_unassisted?'lần đầu':'lần sau'}</div></td><td>${x.raw_total?x.raw_correct+'/'+x.raw_total+' · ':''}${x.estimated_score!=null?vleNum(x.estimated_score):'<span class="mute">'+esc(VLE_GS[x.grading_status]||'')+'</span>'}</td><td><button class="btn ghost sm" data-att="${x.attempt_id}">Xem</button></td></tr>`).join('')}</table></div>`:'<p class="mute">Chưa có bài nào.</p>'}</div>`;
   h+=`<div class="panel"><h2>Dữ liệu của bạn</h2><p class="mute" style="margin-top:0">Xoá toàn bộ lịch sử làm bài, điểm, lỗi cần ôn và bản ghi âm của ngân hàng đề. Không xoá được khôi phục. Dữ liệu ở các phần khác của web không bị ảnh hưởng.</p><button class="btn ghost sm" id="vp-del">Xoá dữ liệu ngân hàng đề của tôi</button><span id="vp-dmsg" class="mute"></span></div>`;
-  box.innerHTML=h;const vmp=$('#vm-place');if(vmp)vmp.onclick=e=>{e.preventDefault();VLE.tab='place';vleTabs();};
+  box.innerHTML=h;const vwg=$('#vw-go');if(vwg)vwg.onclick=()=>show('today');const vmp=$('#vm-place');if(vmp)vmp.onclick=e=>{e.preventDefault();VLE.tab='place';vleTabs();};
   $('#vp-save').onclick=async()=>{const m=$('#vp-msg');try{await vleRpc('vle_update_profile',{p_goal_level:$('#vp-lv').value||null,p_goal_date:$('#vp-date').value||null,p_minutes:+$('#vp-min').value||null});m.textContent='Đã lưu.';}catch(e){m.textContent=/check/.test(e.message)?'Giá trị không hợp lệ (phút/ngày từ 1 đến 480).':vleMsg(e);}};
   const dd=$('#vp-due');if(dd)dd.onclick=()=>{VLE.tab='due';vleTabs();};
   box.querySelectorAll('[data-att]').forEach(b=>b.onclick=()=>{VLE.tab='do';vleTabs(false);vleReview(b.dataset.att);});
@@ -4829,6 +4830,22 @@ function vlePlaceResult(r,pub,info){
     try{vlePlaceResult(await vlePlaceSubmit(info,a),pub,info);}catch(e){$('#pl-lmsg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
 }
 
+/* ---------- Tiến độ luyện tập 7 ngày (Lô 27, RPC vle_progress_week) ----------
+   Số liệu do máy chủ tính từ bài đã nộp (ngày Việt Nam). Là HOẠT ĐỘNG luyện tập, không phải năng lực/bậc/dự báo đỗ.
+   Đọc/Nghe: chỉ lần nộp đầu của mỗi family, không gợi ý; thiếu dữ liệu thì không hiện %. Viết/Nói: chỉ đếm lượt, không điểm. */
+const VLE_WK_ACT={collect_fresh_practice:'làm thêm bài mới chưa làm',review_errors_then_fresh_practice:'ôn lỗi trước rồi làm bài mới',complete_two_distinct_tasks:'làm 2 đề khác nhau trong tuần',self_review_submitted_task:'tự soát bài đã nộp'};
+function vleWeekHTML(w){if(!w||!w.current)return '';const c=w.current,sk=c.skills||{},pl=c.plan||{};
+  const rl=k=>{const x=sk[k]||{};const pct=x.accuracy_pct!=null?`<b>${viNum(x.accuracy_pct)}%</b> (${x.correct}/${x.questions} câu)`:`<span class="mute">chưa đủ dữ liệu</span>`;
+    const need=k==='reading'?20:15;const d=x.delta_pp!=null?` <span class="mute">· ${x.delta_pp>=0?'+':''}${viNum(x.delta_pp)} điểm % so với 7 ngày trước</span>`:'';
+    return `<tr><td>${VLE_SKV[k]}</td><td>${x.submitted||0} lượt · ${x.distinct_families||0} đề</td><td>${pct}${d}${x.accuracy_pct==null?`<div class="mute" style="font-size:12px">Cần ≥2 đề làm lần đầu, không gợi ý, đủ ${need} câu</div>`:''}</td></tr>`;};
+  const os=k=>{const x=sk[k]||{};return `<tr><td>${VLE_SKV[k]}</td><td>${x.submitted||0} lượt · ${x.distinct_families||0} đề${k==='speaking'?` · ${x.recordings||0} ghi âm`:''}</td><td><span class="mute">Đã nộp · Chưa chấm</span></td></tr>`;};
+  const rec=(w.recommendations||[]).map(r=>`<li>${VLE_SKV[r.skill]}: ${esc(VLE_WK_ACT[r.action]||r.action)}</li>`).join('');
+  return `<h2 class="vle-part">Tiến độ luyện tập</h2><div class="panel vle-week"><h2 style="margin-top:0">7 ngày qua</h2>
+    <p style="margin-top:0">${c.active_days||0}/7 ngày có nộp bài · ${c.submissions||0} lượt nộp · Kế hoạch ${pl.assigned?`${pl.done}/${pl.assigned} việc (${viNum(pl.completion_pct)}%)`:'<span class="mute">chưa có dữ liệu</span>'}</p>
+    <div class="tw"><table><tr><th>Kỹ năng</th><th>Hoạt động</th><th>Kết quả luyện tập</th></tr>${rl('reading')}${rl('listening')}${os('writing')}${os('speaking')}</table></div>
+    ${rec?`<p style="margin-bottom:4px"><b>Nên làm tiếp</b></p><ul style="margin-top:0">${rec}</ul>`:''}
+    <p class="mute">Đây là hoạt động luyện tập, không phải điểm năng lực hay bậc VSTEP, không dự báo đỗ. Ngưỡng 70% chỉ để ưu tiên ôn. Viết/Nói không có điểm tự chấm.</p>
+    <button class="btn sm" id="vw-go">Học tiếp</button></div>`;}
 /* ---------- Hồ sơ năng lực (mastery) ---------- */
 function vleMasteryHTML(m){if(!m)return '';const sk=m.skills||{},pl=m.placement&&m.placement.skills;
   return `<div class="panel"><h2 style="margin-top:0">Hồ sơ năng lực</h2><div class="tw"><table><tr><th>Kỹ năng</th><th>Đúng (60 ngày, lần đầu)</th><th>Điểm luyện TB</th><th>Đầu vào</th></tr>${['reading','listening','writing','speaking'].map(k=>{const x=sk[k];

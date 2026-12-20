@@ -2265,15 +2265,15 @@
    },
    {
     "path": "toeic/toeic-p7-b1-training-26.json",
-    "sha256": "a98db7025f88f1f83409d353e3439a670d151310663c97e88f708e3438ba37be",
-    "bytes": 3372,
+    "sha256": "9fe46077113fe3ce6d32a1c83af8f1163dbb4dffce0363c4b5e634d6c2a217ec",
+    "bytes": 3364,
     "id": "toeic-p7-b1-training-26",
     "part": 7,
     "level": "B1",
     "title": "Training notice and staff email",
     "count": 4,
     "split": "practice",
-    "version": 1
+    "version": 2
    },
    {
     "path": "toeic/toeic-p2-b1-response-01.json",
@@ -2742,5 +2742,5 @@
   "C1": 8,
   "C2": 4
  },
- "content_revision": "8f98ee2655e26893ecc63311a2484d9f880904a70b4090e0a233a331f7476d52"
+ "content_revision": "3c16c97236692e41d1df0c18260be2c49e7b454e40f318c194c2b949dd957505"
 }
