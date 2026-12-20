@@ -1,0 +1,2442 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "L1-L19-01",
+      "family_id": "L1-L19-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Changing a holiday booking",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-01-Q01",
+          "qtype": "detail",
+          "q": "What will change in the booking?",
+          "options": [
+            "The number of guests",
+            "The departure day",
+            "The type of accommodation",
+            "The arrival day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-02",
+      "family_id": "L1-L19-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Parking permit",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-02-Q01",
+          "qtype": "detail",
+          "q": "What must the woman do for her brother to collect the card?",
+          "options": [
+            "Send a signed note",
+            "Pay for a second permit",
+            "Book a new parking space",
+            "Return her old card in person"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-03",
+      "family_id": "L1-L19-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Summer club registration",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-03-Q01",
+          "qtype": "detail",
+          "q": "Which class can someone still join?",
+          "options": [
+            "Tuesday music",
+            "Saturday art",
+            "Photography",
+            "Painting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-04",
+      "family_id": "L1-L19-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "University transfer",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-04-Q01",
+          "qtype": "detail",
+          "q": "What should the student provide?",
+          "options": [
+            "The original certificate",
+            "A new transfer form",
+            "A photo of the campus",
+            "A copy of recent results"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-05",
+      "family_id": "L1-L19-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Football update",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-05-Q01",
+          "qtype": "detail",
+          "q": "What has been changed?",
+          "options": [
+            "The teams playing",
+            "The entrance to the stadium",
+            "The ticket price",
+            "The match time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-06",
+      "family_id": "L1-L19-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Music request",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-06-Q01",
+          "qtype": "inference",
+          "q": "When does the man suggest increasing the volume?",
+          "options": [
+            "When the party ends",
+            "Before guests arrive",
+            "When dancing begins",
+            "While dinner is served"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-07",
+      "family_id": "L1-L19-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Garden opening",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-07-Q01",
+          "qtype": "detail",
+          "q": "When does the guided visit begin?",
+          "options": [
+            "At noon",
+            "At ten",
+            "At eleven",
+            "At nine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-08",
+      "family_id": "L1-L19-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Workplace preference",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-08-Q01",
+          "qtype": "inference",
+          "q": "Why does the speaker prefer the afternoon shift now?",
+          "options": [
+            "It suits his study schedule.",
+            "It involves fewer tasks.",
+            "It pays considerably more.",
+            "It has shorter breaks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-09",
+      "family_id": "L1-L19-09",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Holiday location",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-09-Q01",
+          "qtype": "inference",
+          "q": "Why do the speakers prefer the station hotel?",
+          "options": [
+            "Transport will be easier.",
+            "It is nearer the lake.",
+            "It offers free meals.",
+            "The rooms are larger."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-10",
+      "family_id": "L1-L19-10",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Guest teacher",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-10-Q01",
+          "qtype": "detail",
+          "q": "Who will teach the Monday workshop?",
+          "options": [
+            "A university student",
+            "The visiting teacher",
+            "The course manager",
+            "The regular teacher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-11",
+      "family_id": "L1-L19-11",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Cooking contest",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-11-Q01",
+          "qtype": "detail",
+          "q": "What helped the salad win?",
+          "options": [
+            "It was served first.",
+            "It used accessible local ingredients.",
+            "It was the largest dish.",
+            "It cost the most."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-12",
+      "family_id": "L1-L19-12",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Song preference",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-12-Q01",
+          "qtype": "detail",
+          "q": "Why does he often play the song now?",
+          "options": [
+            "It is shorter than other songs.",
+            "It brings back memories of friends.",
+            "It has recently become popular.",
+            "It helps him learn an instrument."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-13",
+      "family_id": "L1-L19-13",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Classroom skills",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-13-Q01",
+          "qtype": "detail",
+          "q": "What should the students bring?",
+          "options": [
+            "A card with key points",
+            "A new presentation textbook",
+            "A complete printed speech",
+            "A recording of the lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-14",
+      "family_id": "L1-L19-14",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Remote team check-in",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-14-Q01",
+          "qtype": "detail",
+          "q": "How should colleagues give their update today?",
+          "options": [
+            "Through a paper form",
+            "In a meeting",
+            "By email",
+            "By telephone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-15",
+      "family_id": "L1-L19-15",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Museum exhibit",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-15-Q01",
+          "qtype": "detail",
+          "q": "How can visitors reach the exhibition without using the closed stairs?",
+          "options": [
+            "Enter through the shop",
+            "Wait until the exhibition closes",
+            "Walk through the café",
+            "Use the lift"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-16",
+      "family_id": "L1-L19-16",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Plant experiment",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-16-Q01",
+          "qtype": "detail",
+          "q": "What should remain the same in the experiment?",
+          "options": [
+            "The time each plant grows",
+            "The type of sound",
+            "The amount of water",
+            "The names of the groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-17",
+      "family_id": "L1-L19-17",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Holiday postponement",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-17-Q01",
+          "qtype": "inference",
+          "q": "Why does the woman favour postponing the journey?",
+          "options": [
+            "It allows them to visit more islands.",
+            "It avoids extra hotel costs.",
+            "It extends their original stay by two nights.",
+            "It guarantees better weather."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-18",
+      "family_id": "L1-L19-18",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Parking renewal",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-18-Q01",
+          "qtype": "detail",
+          "q": "What should the woman do next?",
+          "options": [
+            "Submit a parking payment receipt",
+            "Cancel her existing application",
+            "Provide the correct vehicle registration",
+            "Purchase another annual permit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-19",
+      "family_id": "L1-L19-19",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Summer activities",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-19-Q01",
+          "qtype": "inference",
+          "q": "Under what condition will the plan change?",
+          "options": [
+            "If the indoor room is available",
+            "When the design session finishes",
+            "If the weather becomes severe",
+            "Whenever light rain begins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-20",
+      "family_id": "L1-L19-20",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Course credit recognition",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-20-Q01",
+          "qtype": "detail",
+          "q": "What determines whether the earlier module will count?",
+          "options": [
+            "Whether the student paid the original fee",
+            "Whether it was taught in the same building",
+            "Whether its title is identical",
+            "Matching course content"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-21",
+      "family_id": "L1-L19-21",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Football broadcast",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-21-Q01",
+          "qtype": "detail",
+          "q": "What will the report primarily discuss?",
+          "options": [
+            "The history of the stadium",
+            "Predictions about the next game",
+            "The final score alone",
+            "Changes made during the match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-22",
+      "family_id": "L1-L19-22",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Event music",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-22-Q01",
+          "qtype": "detail",
+          "q": "How will the speaker handle the repeated requests?",
+          "options": [
+            "Play it once at peak time",
+            "Play it before the guests arrive",
+            "Remove the requested song from the programme",
+            "Repeat it throughout the evening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-23",
+      "family_id": "L1-L19-23",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Garden volunteer",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-23-Q01",
+          "qtype": "inference",
+          "q": "What problem is the change intended to prevent?",
+          "options": [
+            "Volunteers forgetting the species names",
+            "Confusion about where visitors can walk",
+            "Visitors removing flowers from containers",
+            "The labels becoming difficult to read at night"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-24",
+      "family_id": "L1-L19-24",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Job satisfaction",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-24-Q01",
+          "qtype": "detail",
+          "q": "What does the speaker value most about her job?",
+          "options": [
+            "Independence in organizing tasks",
+            "A guaranteed promotion",
+            "The possibility of early retirement",
+            "The size of the company"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-25",
+      "family_id": "L1-L19-25",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Holiday itinerary",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-25-Q01",
+          "qtype": "inference",
+          "q": "Why is the woman doubtful about the lodge?",
+          "options": [
+            "A separate transfer is included free of charge.",
+            "Getting there would take time away from sightseeing.",
+            "She dislikes mountain scenery.",
+            "The lodge refuses short bookings."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-26",
+      "family_id": "L1-L19-26",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Visiting instructor",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-26-Q01",
+          "qtype": "detail",
+          "q": "What will the guest instructor assess?",
+          "options": [
+            "Written course registration forms",
+            "The live presentations",
+            "Recordings submitted by Friday",
+            "Applications for travel funding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-27",
+      "family_id": "L1-L19-27",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Food judging criteria",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-27-Q01",
+          "qtype": "inference",
+          "q": "Why did the dish win?",
+          "options": [
+            "It received an additional score for preparation time.",
+            "It scored well across categories.",
+            "The flavour score was ignored.",
+            "It had the most attractive appearance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-28",
+      "family_id": "L1-L19-28",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Music review",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-28-Q01",
+          "qtype": "inference",
+          "q": "How has the woman's opinion changed?",
+          "options": [
+            "She now believes the singer is less skilled.",
+            "She thinks the original recording is incomplete.",
+            "She understands the purpose of the simpler arrangement.",
+            "She prefers the original's fuller instrumentation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-29",
+      "family_id": "L1-L19-29",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Student assessment",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-29-Q01",
+          "qtype": "detail",
+          "q": "What does the teacher require next?",
+          "options": [
+            "Another group practical task",
+            "A written complaint about the assessment",
+            "A joint decision on individual grades",
+            "An independent explanation from each student"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-30",
+      "family_id": "L1-L19-30",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "International project",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-30-Q01",
+          "qtype": "detail",
+          "q": "What does the woman propose?",
+          "options": [
+            "A shared record of decisions",
+            "A series of meetings held by regional offices",
+            "A phone call whenever staff go offline",
+            "An individual project for each region"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-31",
+      "family_id": "L1-L19-31",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Ocean research display",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-31-Q01",
+          "qtype": "inference",
+          "q": "What caution does the speaker give about the map?",
+          "options": [
+            "Some values are estimated rather than directly observed.",
+            "Changes in colour correspond to changes in the instrument.",
+            "The measurement points were chosen by visitors.",
+            "The map cannot show any actual measurements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L19-32",
+      "family_id": "L1-L19-32",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Plant study design",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L19-32-Q01",
+          "qtype": "inference",
+          "q": "Why will the researchers repeat the experiment?",
+          "options": [
+            "To select the fastest-growing plant for display",
+            "To move the pots closer to the window",
+            "To investigate which recording the plants respond to",
+            "To separate possible effects of light from sound"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-01",
+      "family_id": "L2-L19-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Holiday coach arrangements",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-01-Q01",
+          "qtype": "detail",
+          "q": "Why is the woman changing the tickets?",
+          "options": [
+            "She has chosen another destination.",
+            "The original coach is full.",
+            "Her friend cannot travel on Saturday.",
+            "Her friend lost a ticket."
+          ]
+        },
+        {
+          "id": "L2-L19-01-Q02",
+          "qtype": "detail",
+          "q": "Where does the Sunday coach depart from?",
+          "options": [
+            "The town square",
+            "The railway station",
+            "The hotel entrance",
+            "The coastal bus station"
+          ]
+        },
+        {
+          "id": "L2-L19-01-Q03",
+          "qtype": "detail",
+          "q": "When should they arrive at the latest?",
+          "options": [
+            "Eight fifteen",
+            "Eight forty-five",
+            "Nine fifteen",
+            "Half past eight"
+          ]
+        },
+        {
+          "id": "L2-L19-01-Q04",
+          "qtype": "detail",
+          "q": "How can the woman present the revised tickets?",
+          "options": [
+            "On her phone",
+            "As a newly printed ticket from the station",
+            "With the original paper ticket",
+            "Through her friend's passport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-02",
+      "family_id": "L2-L19-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Community parking space",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-02-Q01",
+          "qtype": "detail",
+          "q": "How did the man learn about the spaces?",
+          "options": [
+            "Through a payment reminder",
+            "From a colleague's email",
+            "From his driving instructor",
+            "From an advertisement near the library"
+          ]
+        },
+        {
+          "id": "L2-L19-02-Q02",
+          "qtype": "detail",
+          "q": "What differs between the spaces?",
+          "options": [
+            "Their yearly rental price",
+            "Their width",
+            "Their starting dates",
+            "Their payment method"
+          ]
+        },
+        {
+          "id": "L2-L19-02-Q03",
+          "qtype": "inference",
+          "q": "Why does the man choose the space by the entrance?",
+          "options": [
+            "His car is small enough for it.",
+            "It costs less than the other one.",
+            "It is available from an earlier date.",
+            "It offers a larger area."
+          ]
+        },
+        {
+          "id": "L2-L19-02-Q04",
+          "qtype": "detail",
+          "q": "What should the man remember about Thursday?",
+          "options": [
+            "The parking spaces cannot be inspected.",
+            "Payment must be made online.",
+            "His rental period begins that day.",
+            "The office closes at four."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-03",
+      "family_id": "L2-L19-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Transferring to a new campus",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-03-Q01",
+          "qtype": "detail",
+          "q": "What must the woman check before optional courses?",
+          "options": [
+            "The computer lab schedule",
+            "Campus accommodation",
+            "Compulsory modules",
+            "The cost of electives"
+          ]
+        },
+        {
+          "id": "L2-L19-03-Q02",
+          "qtype": "detail",
+          "q": "What does the department need to assess her old course?",
+          "options": [
+            "Her new campus ID",
+            "A list of classmates",
+            "Its course description",
+            "A timetable for the next term"
+          ]
+        },
+        {
+          "id": "L2-L19-03-Q03",
+          "qtype": "detail",
+          "q": "Why does she select Wednesday?",
+          "options": [
+            "She cannot send an email on Tuesday.",
+            "The adviser is absent on Monday.",
+            "The adviser has recommended Wednesday.",
+            "She has a practical class on Monday."
+          ]
+        },
+        {
+          "id": "L2-L19-03-Q04",
+          "qtype": "detail",
+          "q": "When should she send the description?",
+          "options": [
+            "By Tuesday",
+            "After Wednesday's appointment",
+            "At the end of term",
+            "On Monday afternoon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-04",
+      "family_id": "L2-L19-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Summer volunteering",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-04-Q01",
+          "qtype": "detail",
+          "q": "Which group has no places left?",
+          "options": [
+            "Reading",
+            "Gardening",
+            "Sports",
+            "Introduction"
+          ]
+        },
+        {
+          "id": "L2-L19-04-Q02",
+          "qtype": "detail",
+          "q": "How often does the reading club meet?",
+          "options": [
+            "Four afternoons a week",
+            "On Saturdays",
+            "Twice a week",
+            "Once a month"
+          ]
+        },
+        {
+          "id": "L2-L19-04-Q03",
+          "qtype": "inference",
+          "q": "Why does the man prefer reading to gardening?",
+          "options": [
+            "He wants to gain experience working with children.",
+            "He owns gardening supplies.",
+            "He wants to volunteer once a week.",
+            "He is unavailable on Saturdays."
+          ]
+        },
+        {
+          "id": "L2-L19-04-Q04",
+          "qtype": "detail",
+          "q": "What should he bring to the introduction?",
+          "options": [
+            "An identification card",
+            "Gardening equipment",
+            "A set of books",
+            "A prepared lesson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-05",
+      "family_id": "L2-L19-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Visiting language teacher",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-05-Q01",
+          "qtype": "detail",
+          "q": "Why is the seminar room preferred?",
+          "options": [
+            "Its furniture can be rearranged.",
+            "It has a better entrance.",
+            "It is available on more dates.",
+            "It holds more students."
+          ]
+        },
+        {
+          "id": "L2-L19-05-Q02",
+          "qtype": "detail",
+          "q": "How many students can attend the first session?",
+          "options": [
+            "Twenty",
+            "Forty",
+            "Twenty-four",
+            "Thirty"
+          ]
+        },
+        {
+          "id": "L2-L19-05-Q03",
+          "qtype": "inference",
+          "q": "When will a second session be offered?",
+          "options": [
+            "If the first session has to be postponed",
+            "If enough students want it",
+            "If the projector is unavailable",
+            "Whenever the teacher has printed worksheets"
+          ]
+        },
+        {
+          "id": "L2-L19-05-Q04",
+          "qtype": "detail",
+          "q": "Who will produce the worksheets?",
+          "options": [
+            "The man",
+            "The guest teacher",
+            "The students",
+            "The room manager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-06",
+      "family_id": "L2-L19-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Music at a community event",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-06-Q01",
+          "qtype": "detail",
+          "q": "What kind of music is suggested for the first hour?",
+          "options": [
+            "Fast dance music",
+            "The dance group's recording",
+            "Songs suggested by arriving guests",
+            "Quiet background music"
+          ]
+        },
+        {
+          "id": "L2-L19-06-Q02",
+          "qtype": "detail",
+          "q": "When will the dance group perform?",
+          "options": [
+            "During registration",
+            "At seven",
+            "At six",
+            "At half past seven"
+          ]
+        },
+        {
+          "id": "L2-L19-06-Q03",
+          "qtype": "inference",
+          "q": "Why label the dance recording separately?",
+          "options": [
+            "To make it available for sale",
+            "To replace the short speech",
+            "To send it to the dance group before the performance",
+            "To avoid mixing it with the other songs"
+          ]
+        },
+        {
+          "id": "L2-L19-06-Q04",
+          "qtype": "detail",
+          "q": "When will requests be considered?",
+          "options": [
+            "During the final half hour",
+            "Before registration",
+            "After the event has finished",
+            "During the speech"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-07",
+      "family_id": "L2-L19-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Distributed project team",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-07-Q01",
+          "qtype": "inference",
+          "q": "What caused the recurring problem?",
+          "options": [
+            "The local team refused to share its template.",
+            "The overseas office had received the wrong design.",
+            "Different working hours",
+            "Routine approvals had been delayed by other offices."
+          ]
+        },
+        {
+          "id": "L2-L19-07-Q02",
+          "qtype": "detail",
+          "q": "Which decisions would receive a review period?",
+          "options": [
+            "Decisions already approved last month",
+            "Decisions about staff recruitment",
+            "Decisions requiring cross-office input",
+            "Routine local decisions"
+          ]
+        },
+        {
+          "id": "L2-L19-07-Q03",
+          "qtype": "inference",
+          "q": "Why record who has been consulted?",
+          "options": [
+            "Silence should not be interpreted as approval.",
+            "To assign responsibility for approving local changes",
+            "It will eliminate the need for a review period.",
+            "The team wants to remove local decision-making."
+          ]
+        },
+        {
+          "id": "L2-L19-07-Q04",
+          "qtype": "detail",
+          "q": "What will happen before wider implementation?",
+          "options": [
+            "A complete schedule replacement",
+            "A review meeting with overseas managers",
+            "A two-week trial",
+            "A new recruitment process"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-08",
+      "family_id": "L2-L19-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Job satisfaction survey",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-08-Q01",
+          "qtype": "inference",
+          "q": "Why is the overall satisfaction result insufficient?",
+          "options": [
+            "It measured salaries but no other factors.",
+            "It reflects comments from employees planning to leave.",
+            "The questions were restricted to recently recruited staff.",
+            "It hides departmental differences."
+          ]
+        },
+        {
+          "id": "L2-L19-08-Q02",
+          "qtype": "detail",
+          "q": "Which factor was included in the survey?",
+          "options": [
+            "Distance from home to the office",
+            "Number of annual company events",
+            "Employees' preferred office colours",
+            "Opportunities to learn new skills"
+          ]
+        },
+        {
+          "id": "L2-L19-08-Q03",
+          "qtype": "inference",
+          "q": "Why might one solution not suit all teams?",
+          "options": [
+            "The departments have received different training budgets.",
+            "Different groups place value on different working conditions.",
+            "Training programmes affect employees’ working schedules.",
+            "Experienced staff have already selected new jobs."
+          ]
+        },
+        {
+          "id": "L2-L19-08-Q04",
+          "qtype": "detail",
+          "q": "How should very small teams be reported?",
+          "options": [
+            "Combine salaries with employee names.",
+            "Discuss themes anonymously.",
+            "Publish individual comments with department names.",
+            "Report the numerical scores for each small team."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-09",
+      "family_id": "L2-L19-09",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Sound and plant growth project",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-09-Q01",
+          "qtype": "detail",
+          "q": "What did the students initially observe?",
+          "options": [
+            "The comparison plants were heavier.",
+            "The music-exposed plants were taller.",
+            "Plants near the window stopped growing.",
+            "Both groups grew at exactly the same rate."
+          ]
+        },
+        {
+          "id": "L2-L19-09-Q02",
+          "qtype": "inference",
+          "q": "Why does the man question the conclusion?",
+          "options": [
+            "The students used different growth measures in the two groups.",
+            "Both groups had grown at a similar rate.",
+            "The students had not used any music.",
+            "Light exposure differed between the groups."
+          ]
+        },
+        {
+          "id": "L2-L19-09-Q03",
+          "qtype": "inference",
+          "q": "What concern does the woman raise about measurement?",
+          "options": [
+            "Height may not represent overall growth.",
+            "Temperature cannot be measured in classrooms.",
+            "The measuring instrument was too expensive.",
+            "Measurements should be collected at the beginning of the study."
+          ]
+        },
+        {
+          "id": "L2-L19-09-Q04",
+          "qtype": "detail",
+          "q": "What will the students be asked to include?",
+          "options": [
+            "Limitations and a revised design",
+            "A comparison of different songs",
+            "A claim that music certainly improves growth",
+            "A description of the fastest-growing plant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-10",
+      "family_id": "L2-L19-10",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Cooking contest criteria",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-10-Q01",
+          "qtype": "detail",
+          "q": "What did some visitors misunderstand?",
+          "options": [
+            "The date of the contest",
+            "The number of judges",
+            "The location of the competition",
+            "The role of cost in choosing winners"
+          ]
+        },
+        {
+          "id": "L2-L19-10-Q02",
+          "qtype": "detail",
+          "q": "How was cost treated in the rules?",
+          "options": [
+            "As a separate criterion with its own score",
+            "As part of ingredient suitability",
+            "As an automatic penalty",
+            "As part of the presentation score"
+          ]
+        },
+        {
+          "id": "L2-L19-10-Q03",
+          "qtype": "inference",
+          "q": "Why show a sample judging sheet?",
+          "options": [
+            "To guarantee that cheap dishes win",
+            "To remove the need for feedback",
+            "To help contestants understand all criteria",
+            "To publish personal rankings in advance"
+          ]
+        },
+        {
+          "id": "L2-L19-10-Q04",
+          "qtype": "detail",
+          "q": "What will be published by default?",
+          "options": [
+            "Only the overall winners",
+            "A ranked list of participants",
+            "The full ingredients of each dish",
+            "The judges’ detailed feedback for contestants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-11",
+      "family_id": "L2-L19-11",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Ocean science exhibition",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-11-Q01",
+          "qtype": "inference",
+          "q": "What is the woman's concern about the model?",
+          "options": [
+            "It visually suggests more precise data than are available.",
+            "The depth colours are too similar to distinguish.",
+            "It includes too many actual measurement points.",
+            "Visitors cannot identify the ocean on it."
+          ]
+        },
+        {
+          "id": "L2-L19-11-Q02",
+          "qtype": "detail",
+          "q": "What could help explain the estimated surface?",
+          "options": [
+            "Displaying the estimated values as a separate numerical table",
+            "Adding photographs of the designers",
+            "Repeating the same model at a larger scale",
+            "Showing actual measurement points"
+          ]
+        },
+        {
+          "id": "L2-L19-11-Q03",
+          "qtype": "detail",
+          "q": "How do the speakers plan to organize the displays?",
+          "options": [
+            "A single detailed diagram without labels",
+            "A simple overview plus a separate explanation",
+            "A detailed display containing the raw measurements",
+            "A technical lecture instead of a model"
+          ]
+        },
+        {
+          "id": "L2-L19-11-Q04",
+          "qtype": "inference",
+          "q": "What does the man want the legend to communicate?",
+          "options": [
+            "How the different colours correspond to exact depths",
+            "The price of the equipment",
+            "The limits of certainty in the representation",
+            "The designers' qualifications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L19-12",
+      "family_id": "L2-L19-12",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Plans for a young couple",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L19-12-Q01",
+          "qtype": "detail",
+          "q": "What was the originally proposed focus?",
+          "options": [
+            "Housing construction",
+            "Community employment",
+            "Wedding expenses",
+            "Organizing childcare"
+          ]
+        },
+        {
+          "id": "L2-L19-12-Q02",
+          "qtype": "detail",
+          "q": "What additional topic did participants request?",
+          "options": [
+            "Preparing a speech for guests",
+            "Finding cheaper invitations",
+            "Choosing wedding clothes",
+            "Managing shared responsibilities after marriage"
+          ]
+        },
+        {
+          "id": "L2-L19-12-Q03",
+          "qtype": "inference",
+          "q": "Why use fictional situations?",
+          "options": [
+            "To allow discussion without exposing private details",
+            "To establish a single correct arrangement",
+            "To remove the need for a facilitator",
+            "To avoid discussing everyday decisions"
+          ]
+        },
+        {
+          "id": "L2-L19-12-Q04",
+          "qtype": "inference",
+          "q": "What principle does the woman emphasize?",
+          "options": [
+            "A focus on the ceremony alone",
+            "Respectful choice and voluntary participation",
+            "Agreement on household arrangements before the workshop",
+            "An identical household arrangement for everyone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-01",
+      "family_id": "L3-L19-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Community flower garden",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-01-Q01",
+          "qtype": "detail",
+          "q": "What was the garden site previously?",
+          "options": [
+            "An unused area beside a public building",
+            "A railway station garden",
+            "A school sports field",
+            "A private flower shop"
+          ]
+        },
+        {
+          "id": "L3-L19-01-Q02",
+          "qtype": "inference",
+          "q": "Why did volunteers select plants that flower at different times?",
+          "options": [
+            "To establish separate beds for each flower variety",
+            "To avoid having children visit",
+            "To provide displays across several seasons",
+            "To shorten the gardening year"
+          ]
+        },
+        {
+          "id": "L3-L19-01-Q03",
+          "qtype": "detail",
+          "q": "Where may visitors pick flowers on special days?",
+          "options": [
+            "In a bed beside the entrance gate",
+            "From the main garden",
+            "Near the empty fence",
+            "In a separate bed"
+          ]
+        },
+        {
+          "id": "L3-L19-01-Q04",
+          "qtype": "detail",
+          "q": "When is the guided walk?",
+          "options": [
+            "At ten",
+            "At eleven",
+            "At noon",
+            "During the autumn planting session"
+          ]
+        },
+        {
+          "id": "L3-L19-01-Q05",
+          "qtype": "inference",
+          "q": "Why are some areas empty?",
+          "options": [
+            "The volunteers have abandoned the garden.",
+            "They are reserved for future planting.",
+            "The flowers there were removed during open days.",
+            "The fence is being replaced."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-02",
+      "family_id": "L3-L19-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Preparing a school presentation",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-02-Q01",
+          "qtype": "detail",
+          "q": "What will the presentations be about?",
+          "options": [
+            "Books borrowed from the library",
+            "Projects completed during the term",
+            "The next school competition",
+            "The teachers' classroom plans"
+          ]
+        },
+        {
+          "id": "L3-L19-02-Q02",
+          "qtype": "inference",
+          "q": "What should pictures primarily do?",
+          "options": [
+            "Provide a record of the project activities",
+            "Replace what students say",
+            "Support an explanation",
+            "Make each presentation longer"
+          ]
+        },
+        {
+          "id": "L3-L19-02-Q03",
+          "qtype": "detail",
+          "q": "How much speaking time does each group have before questions?",
+          "options": [
+            "Eight minutes",
+            "Two minutes",
+            "Ten minutes",
+            "Six minutes"
+          ]
+        },
+        {
+          "id": "L3-L19-02-Q04",
+          "qtype": "inference",
+          "q": "What should groups do if their talk exceeds the time limit?",
+          "options": [
+            "Speak much more quickly",
+            "Ask for a longer question session",
+            "Cut less essential information",
+            "Remove the main argument"
+          ]
+        },
+        {
+          "id": "L3-L19-02-Q05",
+          "qtype": "detail",
+          "q": "Why must slides be uploaded in advance?",
+          "options": [
+            "So the equipment can be tested",
+            "So the teacher can grade the project immediately",
+            "So partners can write the whole presentation",
+            "So the teacher can agree the order of the talks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-03",
+      "family_id": "L3-L19-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Museum pottery workshop",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-03-Q01",
+          "qtype": "detail",
+          "q": "Who is the workshop intended for?",
+          "options": [
+            "People without previous clay experience",
+            "Visitors who already own pottery tools",
+            "Children who have completed an advanced course",
+            "Researchers studying museum collections"
+          ]
+        },
+        {
+          "id": "L3-L19-03-Q02",
+          "qtype": "detail",
+          "q": "What will participants examine first?",
+          "options": [
+            "Their own finished containers",
+            "Photographs of collection objects",
+            "A list of museum prices",
+            "Modern kitchen equipment"
+          ]
+        },
+        {
+          "id": "L3-L19-03-Q03",
+          "qtype": "inference",
+          "q": "What is the main purpose of making a container?",
+          "options": [
+            "To explore simple techniques and functional choices",
+            "To prepare objects for sale in the museum shop",
+            "To prove the age of an ancient object",
+            "To produce a perfect historical replica"
+          ]
+        },
+        {
+          "id": "L3-L19-03-Q04",
+          "qtype": "detail",
+          "q": "What will be supplied at the workshop?",
+          "options": [
+            "Postal packages",
+            "Storage for large bags",
+            "Aprons",
+            "A change of clothes"
+          ]
+        },
+        {
+          "id": "L3-L19-03-Q05",
+          "qtype": "detail",
+          "q": "When can visitors collect their finished containers?",
+          "options": [
+            "Immediately after making them",
+            "At the end of the first lecture",
+            "The next morning",
+            "The following week"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-04",
+      "family_id": "L3-L19-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "A weekend holiday programme",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-04-Q01",
+          "qtype": "detail",
+          "q": "How long is the village walk?",
+          "options": [
+            "About two hours",
+            "Most of the afternoon",
+            "About an hour",
+            "Until Sunday"
+          ]
+        },
+        {
+          "id": "L3-L19-04-Q02",
+          "qtype": "detail",
+          "q": "Why is a minibus used for the farm visit?",
+          "options": [
+            "The farm is close to the railway station.",
+            "Guests prefer to travel together in one vehicle.",
+            "The guesthouse has no bicycles.",
+            "The road and parking arrangements are limited."
+          ]
+        },
+        {
+          "id": "L3-L19-04-Q03",
+          "qtype": "detail",
+          "q": "When must guests register for the farm visit?",
+          "options": [
+            "Before breakfast ends",
+            "On Sunday morning",
+            "After the village walk",
+            "At the farm gate"
+          ]
+        },
+        {
+          "id": "L3-L19-04-Q04",
+          "qtype": "detail",
+          "q": "What can guests borrow if they stay behind?",
+          "options": [
+            "Farm tools",
+            "Rail tickets",
+            "Books",
+            "Bicycles"
+          ]
+        },
+        {
+          "id": "L3-L19-04-Q05",
+          "qtype": "inference",
+          "q": "Why should luggage be brought to reception before breakfast on Sunday?",
+          "options": [
+            "To receive a discount on the room",
+            "To help the staff load the vehicle on time",
+            "To have it inspected by farm workers",
+            "To make room for another breakfast group"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-05",
+      "family_id": "L3-L19-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Local football league report",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-05-Q01",
+          "qtype": "detail",
+          "q": "What was Saturday's match result?",
+          "options": [
+            "A victory for the home side",
+            "A postponed match",
+            "A draw",
+            "A victory for the visitors"
+          ]
+        },
+        {
+          "id": "L3-L19-05-Q02",
+          "qtype": "detail",
+          "q": "When did the visitors equalize?",
+          "options": [
+            "Before the home team scored",
+            "In the final minute",
+            "At the start of the second half",
+            "Shortly before the interval"
+          ]
+        },
+        {
+          "id": "L3-L19-05-Q03",
+          "qtype": "inference",
+          "q": "Why are next week's games important?",
+          "options": [
+            "The same two teams have to replay the match.",
+            "The matches will determine changes in the league divisions.",
+            "The adult competition is ending that morning.",
+            "Both leaders face teams close behind them."
+          ]
+        },
+        {
+          "id": "L3-L19-05-Q04",
+          "qtype": "detail",
+          "q": "What is the new starting time for the first junior match?",
+          "options": [
+            "Two in the afternoon",
+            "Midday",
+            "Nine in the evening",
+            "Ten in the morning"
+          ]
+        },
+        {
+          "id": "L3-L19-05-Q05",
+          "qtype": "detail",
+          "q": "Where should spectators obtain the current timetable?",
+          "options": [
+            "The old printed copies",
+            "The league's noticeboard",
+            "A report from last winter",
+            "The home team's dressing room"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-06",
+      "family_id": "L3-L19-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "A song collection",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-06-Q01",
+          "qtype": "detail",
+          "q": "What did participants submit?",
+          "options": [
+            "A complete copy of the lyrics",
+            "A song choice and an explanation",
+            "A list of music examination scores",
+            "A recording of themselves singing"
+          ]
+        },
+        {
+          "id": "L3-L19-06-Q02",
+          "qtype": "inference",
+          "q": "What did many participants emphasize?",
+          "options": [
+            "The price of buying music",
+            "Personal associations with the songs",
+            "When the songs were first recorded",
+            "The technical skill of the musicians"
+          ]
+        },
+        {
+          "id": "L3-L19-06-Q03",
+          "qtype": "detail",
+          "q": "Where will the accounts be displayed?",
+          "options": [
+            "In the school library",
+            "On the radio",
+            "In the sports centre",
+            "In a local concert hall"
+          ]
+        },
+        {
+          "id": "L3-L19-06-Q04",
+          "qtype": "detail",
+          "q": "How often are new entries expected?",
+          "options": [
+            "At the end of the school year",
+            "Once a week",
+            "Every month",
+            "Each morning"
+          ]
+        },
+        {
+          "id": "L3-L19-06-Q05",
+          "qtype": "detail",
+          "q": "Who can help change an existing entry?",
+          "options": [
+            "A student from another school",
+            "The school bus driver",
+            "The librarian",
+            "A music shop owner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-07",
+      "family_id": "L3-L19-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "A lesson on marine mapping",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-07-Q01",
+          "qtype": "detail",
+          "q": "Why are values between measurement points often represented?",
+          "options": [
+            "To replace the original observations permanently",
+            "To compare the depth at locations where samples were taken",
+            "To provide a useful overview of the surface",
+            "To avoid comparing any measured values"
+          ]
+        },
+        {
+          "id": "L3-L19-07-Q02",
+          "qtype": "inference",
+          "q": "What potential problem does the speaker identify?",
+          "options": [
+            "The image may imply more accuracy than the evidence supports.",
+            "The map may conceal the geographical position of observation points.",
+            "Colour cannot be used to represent measurements.",
+            "Isolated measurements are necessarily incorrect."
+          ]
+        },
+        {
+          "id": "L3-L19-07-Q03",
+          "qtype": "detail",
+          "q": "What will the students produce?",
+          "options": [
+            "Two maps using different estimation methods",
+            "A set of new instruments",
+            "Two tables of identical measurements",
+            "A map constructed from seabed photographs"
+          ]
+        },
+        {
+          "id": "L3-L19-07-Q04",
+          "qtype": "inference",
+          "q": "What may disagreements between maps indicate?",
+          "options": [
+            "That no conclusions can be drawn from any data",
+            "An error in the depth-measuring equipment",
+            "That the two maps represent different oceans",
+            "Insufficient observations to establish detailed shape"
+          ]
+        },
+        {
+          "id": "L3-L19-07-Q05",
+          "qtype": "main_idea",
+          "q": "What is the main objective of the exercise?",
+          "options": [
+            "Organizing measurements in tables for storage",
+            "Critical evaluation of scientific maps",
+            "Selecting colours that show depth more precisely",
+            "Learning to draw the most attractive map"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-08",
+      "family_id": "L3-L19-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Evaluating a plant investigation",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-08-Q01",
+          "qtype": "detail",
+          "q": "What is the fictional experiment investigating?",
+          "options": [
+            "How soil composition affects plant development",
+            "The relationship between music and plant growth",
+            "The ability of students to identify recorded songs",
+            "The effect of measuring equipment on sound"
+          ]
+        },
+        {
+          "id": "L3-L19-08-Q02",
+          "qtype": "inference",
+          "q": "Why compare environmental conditions in the two rooms?",
+          "options": [
+            "Other factors could explain differences in growth.",
+            "The plants must be measured in different ways.",
+            "The recording may affect the temperature of the room.",
+            "Watering arrangement is irrelevant to experiments."
+          ]
+        },
+        {
+          "id": "L3-L19-08-Q03",
+          "qtype": "detail",
+          "q": "What limitation is mentioned about height?",
+          "options": [
+            "It may not fully represent development.",
+            "It is unaffected by room conditions.",
+            "It cannot be recorded consistently.",
+            "It may depend on the type of recording used."
+          ]
+        },
+        {
+          "id": "L3-L19-08-Q04",
+          "qtype": "inference",
+          "q": "Why are repetitions needed?",
+          "options": [
+            "To avoid describing measurement procedures",
+            "To compare the plants at different stages of development",
+            "To guarantee that music improves growth",
+            "To reduce individual variation"
+          ]
+        },
+        {
+          "id": "L3-L19-08-Q05",
+          "qtype": "main_idea",
+          "q": "What principle does the speaker emphasize?",
+          "options": [
+            "Researchers should discard results that challenge predictions.",
+            "The first observation provides a complete explanation.",
+            "An experiment should prioritize the simplest measurement.",
+            "Experiments should test ideas rather than selectively support them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-09",
+      "family_id": "L3-L19-09",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Decision-making across time zones",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-09-Q01",
+          "qtype": "inference",
+          "q": "Why might online meetings create problems for distributed teams?",
+          "options": [
+            "They make the recording of decisions more time-consuming.",
+            "They prevent participants asking immediate questions.",
+            "They may require employees to be available outside working hours.",
+            "They cannot be attended from different countries."
+          ]
+        },
+        {
+          "id": "L3-L19-09-Q02",
+          "qtype": "detail",
+          "q": "What is suggested for decisions suited to written contributions?",
+          "options": [
+            "An immediate vote without explanation",
+            "A clear deadline and shared decision record",
+            "A separate meeting for each employee",
+            "A rule prohibiting deadlines"
+          ]
+        },
+        {
+          "id": "L3-L19-09-Q03",
+          "qtype": "inference",
+          "q": "When might a conversation be especially useful?",
+          "options": [
+            "When announcing a routine approval",
+            "Whenever there is no possible shared schedule",
+            "When resolving a complicated disagreement",
+            "When colleagues need confirmation of a decision already made"
+          ]
+        },
+        {
+          "id": "L3-L19-09-Q04",
+          "qtype": "detail",
+          "q": "What should not automatically be regarded as approval?",
+          "options": [
+            "A confirmation from the responsible person",
+            "A recorded decision after discussion",
+            "An explicit written agreement",
+            "A message receiving no reply"
+          ]
+        },
+        {
+          "id": "L3-L19-09-Q05",
+          "qtype": "main_idea",
+          "q": "What is the speaker's central recommendation?",
+          "options": [
+            "Use the number of meetings as the main performance indicator.",
+            "Adjust working hours to match regional office schedules",
+            "Match communication to the decision.",
+            "Use synchronous meetings for routine decisions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-10",
+      "family_id": "L3-L19-10",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Understanding employee feedback",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-10-Q01",
+          "qtype": "inference",
+          "q": "Why could a high average satisfaction score be misleading?",
+          "options": [
+            "A high score necessarily indicates biased questions.",
+            "It means that employees value salaries equally.",
+            "It may hide differences in employees' experiences.",
+            "The survey may have focused on a limited range of working conditions."
+          ]
+        },
+        {
+          "id": "L3-L19-10-Q02",
+          "qtype": "detail",
+          "q": "What problem could one department have?",
+          "options": [
+            "Limited access to training",
+            "The absence of any survey questions",
+            "An unnecessary increase in office space",
+            "Too many public reports"
+          ]
+        },
+        {
+          "id": "L3-L19-10-Q03",
+          "qtype": "inference",
+          "q": "Why distinguish importance from current evaluation?",
+          "options": [
+            "A highly valued condition may still be poorly provided.",
+            "Employees' priorities can be calculated from salary alone.",
+            "The two measures necessarily produce equal results.",
+            "Positive ratings may reflect employees’ length of service."
+          ]
+        },
+        {
+          "id": "L3-L19-10-Q04",
+          "qtype": "detail",
+          "q": "What precaution is advised when publishing small-group responses?",
+          "options": [
+            "Release raw personal comments publicly.",
+            "Avoid details that identify participants.",
+            "List the names of people who answered.",
+            "Include the small teams as separate named categories."
+          ]
+        },
+        {
+          "id": "L3-L19-10-Q05",
+          "qtype": "main_idea",
+          "q": "What should employee surveys primarily help organizations do?",
+          "options": [
+            "Identify issues for follow-up",
+            "Select a shared policy based on the average score",
+            "Summarize the findings in a numerical report",
+            "Confirm the effectiveness of the current working conditions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-11",
+      "family_id": "L3-L19-11",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Regional cooperation exercise",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-11-Q01",
+          "qtype": "detail",
+          "q": "What is the workshop's task?",
+          "options": [
+            "Arrange a competition between tourism companies",
+            "Design an identical information desk in each region",
+            "Draft regional travel regulations for the participating organizations",
+            "Develop a shared approach to traveller information"
+          ]
+        },
+        {
+          "id": "L3-L19-11-Q02",
+          "qtype": "inference",
+          "q": "Why might regions prefer different communication channels?",
+          "options": [
+            "The workshop prevents them using local knowledge.",
+            "The regions have different numbers of local information staff.",
+            "Their access to digital information differs.",
+            "They receive exactly the same travellers."
+          ]
+        },
+        {
+          "id": "L3-L19-11-Q03",
+          "qtype": "detail",
+          "q": "What should participants identify first?",
+          "options": [
+            "A single compulsory distribution channel",
+            "The strongest individual proposal",
+            "The cost of maintaining regional information centres",
+            "Shared objectives"
+          ]
+        },
+        {
+          "id": "L3-L19-11-Q04",
+          "qtype": "inference",
+          "q": "What can groups agree on without using identical delivery channels?",
+          "options": [
+            "The charges associated with individual traveller services",
+            "The number of employees needed to distribute information",
+            "The information travellers should receive",
+            "The exact opening times of information desks"
+          ]
+        },
+        {
+          "id": "L3-L19-11-Q05",
+          "qtype": "main_idea",
+          "q": "What does the workshop illustrate about cooperation?",
+          "options": [
+            "Shared aims can precede detailed plans.",
+            "An agreement in principle guarantees immediate implementation.",
+            "The strongest initial proposal provides the basis for implementation.",
+            "Common implementation methods should be settled before shared aims."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L19-12",
+      "family_id": "L3-L19-12",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Interpreting historical displays",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L19-12-Q01",
+          "qtype": "detail",
+          "q": "What is the display principally concerned with?",
+          "options": [
+            "A complete chronology of ancient China",
+            "The lives of rulers connected with surviving objects",
+            "The estimated economic value of the exhibited objects",
+            "How surviving objects are interpreted"
+          ]
+        },
+        {
+          "id": "L3-L19-12-Q02",
+          "qtype": "inference",
+          "q": "Why distinguish shape from possible function?",
+          "options": [
+            "The form of an object reveals more than its surroundings.",
+            "Researchers cannot observe an object's shape.",
+            "The function can be inferred reliably from the object's broad category.",
+            "Form does not uniquely determine use."
+          ]
+        },
+        {
+          "id": "L3-L19-12-Q03",
+          "qtype": "detail",
+          "q": "What activity may visitors be asked to perform?",
+          "options": [
+            "Estimate the value of objects based on their shape",
+            "Compare alternative explanations",
+            "Produce a model of a surviving object",
+            "Memorize the entire exhibition chronology"
+          ]
+        },
+        {
+          "id": "L3-L19-12-Q04",
+          "qtype": "inference",
+          "q": "What caution is given about missing objects in a collection?",
+          "options": [
+            "They must have been destroyed recently.",
+            "They may nevertheless have existed in the wider society.",
+            "They prove the society had no such objects.",
+            "They make the available collection unsuitable for interpretation."
+          ]
+        },
+        {
+          "id": "L3-L19-12-Q05",
+          "qtype": "main_idea",
+          "q": "What is the primary aim of the exhibition?",
+          "options": [
+            "To replace evidence with imaginative stories",
+            "To show how historical conclusions are evaluated",
+            "To establish the practical function of the exhibited objects",
+            "To teach a complete list of historical dates"
+          ]
+        }
+      ]
+    }
+  ]
+}

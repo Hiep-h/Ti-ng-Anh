@@ -59,7 +59,7 @@ def load_units(paths):
         for u in json.loads(outside(path).read_text())['units']:
             if u['skill']!='listening':continue
             uid=u['id'];v=u['version'];part=u['part']
-            need(re.fullmatch(r'L[123]-(?:L(?:10|11|12|13|14)-)?\d{2}',uid) is not None,'Unexpected unit ID')
+            need(re.fullmatch(r'L[123]-(?:L(?:10|11|12|13|14|19)-)?\d{2}',uid) is not None,'Unexpected unit ID')
             need(type(v) is int and v>=1 and type(part) is int and part in (1,2,3),'Bad metadata')
             need(uid.startswith(f'L{part}-'),'ID/part mismatch')
             need((uid,v) not in seen,'Duplicate ID/version')
@@ -137,6 +137,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('units',nargs='+',type=Path)
     p.add_argument('--plan',action='store_true')
+    p.add_argument('--threads',type=int,default=0,help='Limit ONNX intra-op CPU threads; 0 uses Piper defaults')
     p.add_argument('--output',type=Path)
     p.add_argument('--phonetic-overrides',type=Path,help='Owner-only JSON map unit ID -> exact word -> raw IPA phonemes')
     p.add_argument('--select',nargs='+',help='Optional exact unit IDs for a smaller private batch')
@@ -165,7 +166,16 @@ def main():
     except ImportError:
         try:api=importlib.import_module('piper')
         except ImportError:raise SystemExit('Piper not installed; use approved offline environment')
-    voices={r:api.PiperVoice.load(str(m),use_cuda=False) for r,m in models.items()}
+    need(0<=a.threads<=16,'Invalid CPU thread limit')
+    if a.threads:
+        # Explicit session options avoid oversubscribing CPU on constrained hosts.
+        options=ort.SessionOptions()
+        options.intra_op_num_threads=a.threads
+        options.inter_op_num_threads=1
+        voices={r:api.PiperVoice(config=api.PiperConfig.from_dict(json.loads(Path(str(m)+'.json').read_text())),
+                               session=ort.InferenceSession(str(m),sess_options=options,providers=['CPUExecutionProvider'])) for r,m in models.items()}
+    else:
+        voices={r:api.PiperVoice.load(str(m),use_cuda=False) for r,m in models.items()}
     def synth(role,txt,dest,scale):
         if '[[' in txt:
             raw=voices[role].phonemize(txt)
@@ -184,7 +194,7 @@ def main():
                     entry.update(phonetic_overrides=u['phonetic_overrides'],synthesis_turns_sha256=u['synthesis_turns_sha256'])
                 entries.append(entry)
                 print(f"{u['id']}: {entries[-1]['wpm']} wpm (preview, not reviewed)",flush=True)
-        (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',network_guard='linux_seccomp',telemetry_disabled=True,piper_version=importlib.metadata.version('piper-tts'),status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
+        (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',network_guard='linux_seccomp',telemetry_disabled=True,piper_version=importlib.metadata.version('piper-tts'),cpu_threads=a.threads,status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
         os.rename(stage,out)
     print(f'Rendered {len(entries)} private previews; listen before publishing. No DB change.')
 if __name__=='__main__':main()

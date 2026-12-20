@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "S1-L20-01",
+      "family_id": "S1-L20-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Job interviews and payments",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Job interviews\n1. Have you ever prepared for a job interview?\n2. What do you think is the most useful way to prepare?\n3. Would you prefer an online or face-to-face interview? Why?\nTopic 2: Payments\n1. How do you usually pay for everyday purchases?\n2. When is cash more convenient than electronic payment?\n3. Do you think people should learn to manage their spending at school?"
+    },
+    {
+      "id": "S1-L20-02",
+      "family_id": "S1-L20-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Flowers and numbers",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Flowers\n1. Do you like receiving flowers?\n2. Where do people in your area usually buy flowers?\n3. Should schools have a small garden? Why or why not?\nTopic 2: Numbers\n1. Do you have a favourite number?\n2. Are any numbers considered special in your culture?\n3. Do you find it easy to remember telephone numbers?"
+    },
+    {
+      "id": "S1-L20-03",
+      "family_id": "S1-L20-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Online orders and public transport",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Online shopping\n1. What kinds of things do you buy online?\n2. What information do you check before ordering?\n3. Would you buy an expensive item online? Why?\nTopic 2: Public transport\n1. How often do you use public transport?\n2. What could make buses more convenient for you?\n3. How might public transport change in your town in the future?"
+    },
+    {
+      "id": "S2-L20-01",
+      "family_id": "S2-L20-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Choosing a new team member",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "A student club needs to recruit one person for a small project. Which quality should be given the greatest importance?",
+      "options": [
+        "Reliability",
+        "Creativity",
+        "Previous experience"
+      ]
+    },
+    {
+      "id": "S2-L20-02",
+      "family_id": "S2-L20-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Learning guitar",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your friend wants to learn guitar but has a busy weekly schedule. Which option would you recommend?",
+      "options": [
+        "A weekly group class",
+        "Short online lessons with a regular practice plan",
+        "Individual lessons at a music centre"
+      ]
+    },
+    {
+      "id": "S2-L20-03",
+      "family_id": "S2-L20-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "End-of-year event",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your class wants to celebrate the end of the academic year. The budget is limited and some students cannot stay late. Which option is most suitable?",
+      "options": [
+        "An afternoon picnic in a public park",
+        "Dinner in a restaurant",
+        "A full-day trip outside the city"
+      ]
+    },
+    {
+      "id": "S3-L20-01",
+      "family_id": "S3-L20-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Soft skills",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Soft skills are important for university students. Develop the topic using the suggested ideas or your own ideas.",
+      "ideas": [
+        "Communication",
+        "Cooperation",
+        "Problem-solving"
+      ],
+      "follow_up": [
+        "How can universities help students develop soft skills?",
+        "Can soft skills be assessed fairly in the same way as academic knowledge?"
+      ]
+    },
+    {
+      "id": "S3-L20-02",
+      "family_id": "S3-L20-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Learning from setbacks",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Setbacks can provide valuable learning opportunities. Develop the topic using these ideas or your own ideas.",
+      "ideas": [
+        "Recognizing weaknesses",
+        "Changing strategies",
+        "Building persistence"
+      ],
+      "follow_up": [
+        "When can support from other people be useful after a setback?",
+        "Should schools reward improvement as well as high achievement?"
+      ]
+    },
+    {
+      "id": "S3-L20-03",
+      "family_id": "S3-L20-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Volunteering",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Volunteering can benefit communities and the people who take part. Develop the topic.",
+      "ideas": [
+        "Supporting local needs",
+        "Learning practical skills",
+        "Challenges of commitment"
+      ],
+      "follow_up": [
+        "How can organizations make volunteering accessible to people with limited free time?",
+        "Should volunteering always be unpaid? Why or why not?"
+      ]
+    },
+    {
+      "id": "W1-L20-01",
+      "family_id": "W1-L20-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Joint seminar planning",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your classmate Alex has invited you to help organize a seminar for new students. Write an email of at least 120 words replying to Alex.",
+      "requirements": [
+        "Confirm whether you can help and explain when you are available.",
+        "Suggest a useful seminar topic and explain why.",
+        "Recommend a way to share the preparation tasks."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L20-02",
+      "family_id": "W1-L20-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Delayed baggage",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "An airport baggage service has asked for more information about a suitcase that did not arrive with your flight. Write a reply of at least 120 words.",
+      "requirements": [
+        "Describe the suitcase and a distinctive feature.",
+        "Explain how the delayed baggage has affected your plans.",
+        "Ask how you will be informed and how delivery can be arranged."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L20-03",
+      "family_id": "W1-L20-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Academic event speaker",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "A researcher has accepted an invitation to speak at a student academic event. Write an email of at least 120 words confirming the arrangements.",
+      "requirements": [
+        "Thank the speaker and confirm the proposed time and format.",
+        "Explain the audience and what they would find useful.",
+        "Ask about equipment or materials needed for the talk."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L20-04",
+      "family_id": "W1-L20-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Event service feedback",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You manage a small catering business. A customer has complained about the timing of food delivery at a company event. Write an email of at least 120 words responding.",
+      "requirements": [
+        "Acknowledge the problem and apologize.",
+        "Explain what you have checked and what remains uncertain.",
+        "Suggest a practical next step and a way to prevent recurrence."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L20-05",
+      "family_id": "W1-L20-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Concert ticket offer",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your friend Sam has offered you a concert ticket because they can no longer attend. Write a reply of at least 120 words.",
+      "requirements": [
+        "Say whether you would like the ticket and why.",
+        "Ask for information about ticket transfer and the event.",
+        "Suggest another activity you could enjoy together later."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L20-06",
+      "family_id": "W1-L20-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Local event enquiry",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You have seen a notice about a local craft festival and would like to take part as a visitor. Write an email of at least 120 words to the organizers.",
+      "requirements": [
+        "Explain why you are interested.",
+        "Ask about registration and workshop availability.",
+        "Ask about transport and what visitors should bring."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W2-L20-01",
+      "family_id": "W2-L20-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Textbook choice",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some people believe schools should choose their own foreign-language textbooks, while others support a common textbook for all schools. Discuss both views and give your opinion.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L20-02",
+      "family_id": "W2-L20-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Remote work",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Working remotely has become common in some occupations. What are the advantages and disadvantages of remote work for employees and organizations?",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L20-03",
+      "family_id": "W2-L20-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Studying abroad",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Many students consider studying in another country. Discuss the benefits and challenges of studying abroad, and explain how students can prepare for the experience.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L20-04",
+      "family_id": "W2-L20-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Renewable energy",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Many communities are considering renewable energy projects. Discuss the potential benefits and limitations of such projects, and give your opinion on how decisions should be made.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L20-05",
+      "family_id": "W2-L20-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Historical exhibitions",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some people argue that historical exhibitions are an effective way to improve public understanding of the past. To what extent do you agree? Give reasons and examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L20-06",
+      "family_id": "W2-L20-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Cultural exchange through food and film",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Food and films are often used to introduce people to other cultures. Discuss how they can promote cultural understanding and what limitations they may have.",
+      "target_words": 250
+    }
+  ]
+}

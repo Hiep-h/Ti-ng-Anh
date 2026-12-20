@@ -48,6 +48,13 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 · Đốm – lô 19–20 + Reading lô 18 v2 (work/content-dom)
+- L19: +56 Listening/140 MCQ (32 P1, 12 P2, 12 P3; B1/B2 28 mỗi mức); 4 chuỗi 35 câu, 20 motif tham khảo hồi tưởng 2023–2026; câu/script tự soạn, không phải đề thật. Piper offline preview riêng, seed missing/null, không publish trước kiểm nghe.
+- L20: +9 Speaking, +12 Writing, 21 guide + 21 mẫu tự soạn; 10 blueprint luyện 4 kỹ năng (230 ID không trùng, ghim version). Tích lũy 60R/140L/60S/60W = 320 unit, 950 MCQ tính cả gốc; chưa xác minh DB, không phải mock chuẩn hóa; Listening ngắn hơn thời lượng thi thật.
+- Theo Anti L18: 22 Reading chuyển v2, không đổi key; correct longest 126/220 -> 66/220, shortest 34 -> 64; loại cue cực đoan theo danh sách 9 từ (149 -> 0); thêm 3 NOT, 5 purpose, 5 bài ghi B2–C1, sửa attributable to. Chưa thêm dạng insertion; cần review mù.
+- Private: repo English-Learning-Private, branch work/lot19-20, handoff/lot19/listening, handoff/lot20/open-skills, handoff/lot18/reading-v2. Dùng HEAD mới nhất, đối chiếu SHA256. Không đưa đáp án, script, audio, seed lên public. Không upload storage, import DB hay merge main.
+- QA: test_vstep_draft, test_render_vstep_piper, test_content, build_content và validate_content chạy local; mở rộng schema v2/profile 19/20. Anti phản biện nội dung, độ khó, rubrics, audio trước Claude staging; chấm MCQ bằng code, mẫu/guide sau nộp; không thêm API.
+
 ### 20/12/2026 – 16:15 · Review độc lập Lô 18 (`bd52c2e` + `work/lot18-reading`: 22 Reading / 220 MCQ) — cần sửa P1 về distractor trước khi xuất bản (Antigravity)
 - **Điểm đạt (0 lỗi P0 — cấu trúc, bảo mật & nguồn đề rất sạch):**
   - `handoff/lot18/reading/SHA256SUMS` **8/8 OK**; `lo18.public.json == units.public.json` và `lo18.references.json == references.json` khớp 100% byte-for-byte; **0 trường bí mật rò rỉ**; `test_vstep_draft.py` **10/10 PASS**.

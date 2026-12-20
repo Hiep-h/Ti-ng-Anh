@@ -190,6 +190,43 @@ class DraftTests(unittest.TestCase):
         bad['units'][0]['questions'][0]['answer']=0
         with self.assertRaises(ValueError):validate(bad)
 
+    def test_lot19_lot20_and_cross_lot(self):
+        import collections
+        lots=(10,11,12,13,14,15,16,18,19,20)
+        data={lot:json.loads((ROOT/f'content-src/vstep/lo{lot}.public.json').read_text()) for lot in lots}
+        self.assertEqual(validate(data[19]),{'units':56,'questions':140,'by_skill':{'listening':56}})
+        self.assertEqual(validate(data[20]),{'units':21,'questions':0,'by_skill':{'speaking':9,'writing':12}})
+        combined=[u for lot in lots for u in data[lot]['units']]
+        for field in ('id','family_id','text','prompt'):
+            values=[u[field].strip().casefold() for u in combined if field in u]
+            self.assertEqual(len(values),len(set(values)),field)
+        used={r['topic_id'] for lot in (13,14,15,16,18) for u in json.loads((ROOT/f'content-src/vstep/lo{lot}.references.json').read_text())['units'] for r in u['references']}
+        for lot in (19,20):
+            refs=json.loads((ROOT/f'content-src/vstep/lo{lot}.references.json').read_text())
+            byid={u['id']:u for u in data[lot]['units']}
+            self.assertEqual(set(byid),{row['unit_id'] for row in refs['units']})
+            topic_ids=set()
+            for row in refs['units']:
+                u=byid[row['unit_id']]
+                self.assertEqual(len(row['references']),2 if u['skill']=='speaking' and u['part']==1 else 1)
+                for r in row['references']:
+                    self.assertEqual(r['skill'],u['skill'])
+                    self.assertTrue(r['occurrences'])
+                    if lot==20:
+                        self.assertNotIn(r['topic_id'],used|topic_ids)
+                    topic_ids.add(r['topic_id'])
+                    for o in r['occurrences']:
+                        self.assertFalse(o['original_verified'])
+                        self.assertIn(o['year'],range(2023,2027))
+                        if lot==20:self.assertEqual(o['reported_part'],u['part'])
+                        for src in o['sources']:
+                            self.assertTrue(src['source_url'].startswith('https://'))
+                            self.assertTrue(src['source_locator'])
+            recursively_safe(refs)
+        self.assertEqual(collections.Counter(u['part'] for u in data[19]['units']),{1:32,2:12,3:12})
+        bad=copy.deepcopy(data[19]);bad['units'][0]['script']='hidden'
+        with self.assertRaises(ValueError):validate(bad)
+
     def test_reject_answer_and_transcript(self):
         bad=copy.deepcopy(self.pub)
         bad['units'][0]['questions'][0]['answer']=0
@@ -226,15 +263,21 @@ class DraftTests(unittest.TestCase):
         sql=sql_seed(pub,priv)
         self.assertTrue(sql.endswith('commit;\n'))
         self.assertEqual(sql.count('insert into public.vle_units('),len(expected['units']))
-        bad=copy.deepcopy(src)
-        bad['units'][0]['questions'][0]['evidence'][0]['quote']='not in the passage'
-        with self.assertRaises(ValueError):project(bad)
-        bad=copy.deepcopy(src)
-        bad['units'][0]['questions'][0]['answer']=True
-        with self.assertRaises(ValueError):project(bad)
-        bad=copy.deepcopy(src)
-        for u in bad['units']:
-            for q in u.get('questions',[]):q['answer']=0
-        with self.assertRaises(ValueError):project(bad)
+        if any(u.get('questions') for u in src['units']):
+            bad=copy.deepcopy(src)
+            u=next(u for u in bad['units'] if u.get('questions'))
+            if u['skill']=='reading':u['questions'][0]['evidence'][0]['quote']='not in the passage'
+            else:u['questions'][0]['evidence_quote']='not in the recording'
+            with self.assertRaises(ValueError):project(bad)
+            bad=copy.deepcopy(src)
+            next(u for u in bad['units'] if u.get('questions'))['questions'][0]['answer']=True
+            with self.assertRaises(ValueError):project(bad)
+            bad=copy.deepcopy(src)
+            for u in bad['units']:
+                for q in u.get('questions',[]):q['answer']=0
+            with self.assertRaises(ValueError):project(bad)
+        else:
+            bad=copy.deepcopy(src);bad['units'][0]['prompt']=''
+            with self.assertRaises(ValueError):project(bad)
 
 if __name__=='__main__':unittest.main()
