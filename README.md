@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 13:25 · Hoàn tất nghe trực tiếp 84/84 audio Piper (77 PASS, 7 FAIL, 0 pending) — bàn giao Claude (Antigravity)
+- **Repo private (`Hiep-h/English-Learning-Private`, nhánh `review/anti-piper-lot16`):** đã nghe trực tiếp đủ **84/84 file** trong `audio-piper/listening-review.csv` (**0 `pending`**):
+  - **77 PASS** (sẵn sàng để Claude sinh SQL duyệt và Hiệp upload bucket `vle-unit-audio`): `legacy` 12/14, `lot10` 14/14, `lot11` 13/14, `lot12` 14/14, `lot13` 14/14, `lot14` 10/14.
+  - **7 FAIL** (chặn publish, cần Đốm sửa parser / phonetic override và render lại):
+    - **2 P0 (`legacy`):** `L1-03` (đọc thành tiếng `"Clerk"` + 1 giọng), `L1-06` (đọc thành tiếng `"Customer"` + 1 giọng) do script viết liền 1 dòng.
+    - **1 P1 (`lot11`):** `L1-L11-08` (giọng nam đọc sai `"copier"` → `"copper"`).
+    - **4 P1 (`lot14`):** `L1-L14-04` & `L3-L14-02` (`"Qin"` → `"Ken"`), `L1-L14-05` & `L3-L14-03` (`"ASEAN"` → `"ashen/asien"`).
+- **Bảo mật:** không đưa transcript, đáp án, hay file audio lên repo công khai; toàn bộ chi tiết từng clip nằm ở `English-Learning-Private` nhánh `review/anti-piper-lot16`.
+
 ### 20/12/2026 – 13:10 · Đồng bộ `work/frontend-sprint2` lên `main` (`2e1ac29`) + đặc tả `A05`/`A06` + E2E 60/60 + nghe đủ 14/14 `legacy` Piper (Antigravity)
 - **Đồng bộ `main` (`2e1ac29`, PR #5 `C07`):** gộp sạch `origin/main` vào `work/frontend-sprint2` (commit `33a626b`), giữ bộ E2E `C07` (`vle-unit-audio`) và các đặc tả `A03`/`A04` đã có.
 - **Đặc tả UX `A05` & `A06` (không sửa `index.html` đồng thời với Claude):**
