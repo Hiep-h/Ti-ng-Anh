@@ -4011,13 +4011,26 @@ async function vleReview(id,fresh,gradeErr){
     if(resp.response_text)h+=`<details class="vle-ck" ${r.skill==='writing'?'open':''}><summary>${r.skill==='writing'?'Bài viết của bạn':'Phần bạn gõ lại'}</summary><div class="ptext">${esc(resp.response_text)}</div></details>`;
     if(gradeErr||!as){h+=`<div class="note">${gradeErr?'Chưa chấm được: '+esc(vleMsg(gradeErr))+' ':'Bài chưa được chấm. '}Bài đã nộp và được lưu, chưa chấm không có nghĩa là 0 điểm.</div><button class="btn" id="vle-regrade">Chấm lại</button>`;}
     else h+=vleAssessHTML(as,r.skill);
+    if(r.support)h+=vleSupportHTML(r.support,r.attempt_id||id);
     h+='<div id="vle-model" style="margin-top:14px"></div>';
   }
   h+='</div>';box.innerHTML=h;$('#vle-back').onclick=vleList;
   const rg=$('#vle-regrade');if(rg)rg.onclick=()=>vleGrade(id);
-  if(!r.questions&&!r.locked)cntModel(r.unit_id,r.unit_version,r.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML='<h3>Bài mẫu và dàn ý</h3>'+modelHTML(v,true);});
+  box.querySelectorAll('[data-ck]').forEach(c=>c.onchange=()=>{try{const k='vle-ck-'+(r.attempt_id||id),o=JSON.parse(localStorage.getItem(k)||'{}');o[c.dataset.ck]=c.checked;localStorage.setItem(k,JSON.stringify(o));}catch(e){}});
+  if(!r.questions&&!r.locked&&!(r.support&&r.support.model))cntModel(r.unit_id,r.unit_version,r.mode).then(v=>{if(v&&$('#vle-model'))$('#vle-model').innerHTML='<h3>Bài mẫu và dàn ý</h3>'+modelHTML(v,true);});
   const ab=$('#vle-aud');if(ab)ab.onclick=async()=>{const{data,error}=await supa.storage.from('vle-audio').createSignedUrl(r.response.audio_object_key,120);$('#vle-audp').innerHTML=error?`<div class="note">Không mở được bản ghi.</div>`:`<audio controls autoplay src="${esc(/^https?:/.test(data.signedUrl)?data.signedUrl:SUPA_URL+'/storage/v1'+data.signedUrl)}" style="width:100%"></audio>`;};
   if(fresh)box.scrollIntoView({block:'start'});
+}
+/* Dàn ý, cụm từ, checklist tự kiểm và bài mẫu minh hoạ (migration 005): máy chủ chỉ trả sau khi nộp, không trả cho đề thi thử.
+   Checklist chỉ để tự soát (lưu trên máy), không phải điểm. */
+function vleSupportHTML(sp,aid){
+  const g=sp.guide||{},m=sp.model;let ck={};try{ck=JSON.parse(localStorage.getItem('vle-ck-'+aid)||'{}');}catch(e){}
+  let h='<div class="panel" style="margin-top:14px"><h3 style="margin-top:0">Tự soát bài</h3>';
+  if(g.outline_vi)h+=`<p><b>Dàn ý gợi ý:</b> ${esc(g.outline_vi)}</p>`;
+  if((g.phrases||[]).length)h+=`<p style="margin-bottom:4px"><b>Cụm từ nên dùng:</b></p><ul style="margin-top:0">${g.phrases.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  if((g.checklist||[]).length)h+=`<p style="margin-bottom:4px"><b>Đánh dấu những gì bài của bạn đã làm được:</b></p>${g.checklist.map((x,i)=>`<label class="opt" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" data-ck="${i}" ${ck[i]?'checked':''}><span>${esc(x)}</span></label>`).join('')}<p class="mute" style="font-size:12px">Chỉ để tự kiểm, không tính điểm.</p>`;
+  if(m&&m.answer)h+=`<details style="margin-top:10px"><summary><b>Bài mẫu minh hoạ</b>${m.level_estimate?` <span class="tag">ước lượng ${esc(m.level_estimate)}</span>`:''}</summary><div class="ptext" style="margin-top:8px">${esc(m.answer)}</div><p class="mute" style="font-size:12px">Bài mẫu tự soạn để tham khảo cách triển khai ý, không phải đáp án chuẩn hay điểm chính thức.</p></details>`;
+  return h+'</div>';
 }
 function vleAssessHTML(as,skill){
   const f=as.feedback||{};
