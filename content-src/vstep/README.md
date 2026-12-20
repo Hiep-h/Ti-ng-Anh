@@ -57,3 +57,9 @@ Nguồn kiểm **nhãn từ** lô 15 (không sao chép định nghĩa/ví dụ):
 
 ## Lô 16 (draft)
 Theo yêu cầu trực tiếp của Hiệp, thêm 4 Reading (40 MCQ, 2 B1/2 B2 dự kiến, tổng 1.906 từ) và 8 Writing (4 mỗi Task, 8 guide và 2 model riêng). Chủ đề 12/12 có provenance recall 2023–2026 mới so với lô 13–15; không khẳng định nguyên văn đề thi. lo16.public.json chỉ chứa đề/phương án, lo16.references.json chứa truy vết; ZIP VSTEP-Lot16-private-handoff.zip giữ đáp án/evidence/seed/dàn ý/bài mẫu ngoài repo. Không audio mới, không thay trạng thái Piper lô 15. Không thêm API. Anti review mù, Claude kiểm staging và chỉ phát hành khi Hiệp duyệt.
+
+
+## Lô 17 — bản vá review, không thêm đề
+3 prompt email W1-L16-01/03/04 sửa lặp câu, tăng version 2 và giữ family/requirements. Bản nguồn sửa + seed delta + guide nằm trong repo private Hiep-h/English-Learning-Private, nhánh work/lot17-patch, handoff/lot17/writing-lot16-v2. Không ghi đè v1 hoặc lịch sử.
+7 audio Piper FAIL được sửa: 2 legacy tách nhãn giữa dòng, 1 copier và 4 Qin/ASEAN dùng raw phoneme override; giữ source_version 1 và script SHA, audio_revision 2 riêng. 7 MP3 mới trong handoff/lot17/audio-piper-fix; chờ Anti nghe lại, giữ 77 PASS cũ theo đúng hash. Không tự chuyển ready.
+Rubric v2 (draft): RUBRIC-V2.md cung cấp descriptors 4/5 tiêu chí tùy Task/Part, thang 0–10 nội bộ, audio evidence/score null, cache và QA cho Claude C05. Chưa hiệu chuẩn, không phải điểm thi chính thức.

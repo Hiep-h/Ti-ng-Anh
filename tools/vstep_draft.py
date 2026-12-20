@@ -52,7 +52,8 @@ def validate(bank, private=False):
         need(isinstance(uid,str) and re.fullmatch(rf'(?:R|L[123]|S[123]|W[12])-L{lot}-\d{{2}}',uid),f'invalid ID {uid}')
         need(uid not in ids and u.get('family_id')==uid and uid not in families,f'duplicate ID/family {uid}')
         ids.add(uid);families.add(uid)
-        need(type(u.get('version')) is int and u['version']==1,f'{uid}: draft version 1 required')
+        allowed_versions={1,2} if uid in {'W1-L16-01','W1-L16-03','W1-L16-04'} else {1}
+        need(type(u.get('version')) is int and u['version'] in allowed_versions,f'{uid}: invalid draft version')
         need(u.get('status')=='draft' and u.get('split')=='practice' and u.get('origin')=='original_practice',f'{uid}: invalid status/split/origin')
         sk=u.get('skill');part=u.get('part');k=(sk,part)
         need(k in expected,f'{uid}: invalid skill/part');counts[k]+=1

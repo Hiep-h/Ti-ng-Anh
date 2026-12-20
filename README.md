@@ -48,6 +48,13 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 · Đốm — Lô 17: bản vá 7 audio + D03 + Rubric v2
+- Đã xử lý review Anti 13:35: 77/84 PASS, 7/84 FAIL. Sửa parser tách nhãn người nói giữa dòng (Clerk/Customer/Waiter), 2 clip legacy; thêm phonetic override cho copier, Qin, ASEAN, 5 clip. Giữ nguyên hash transcript và source version, audio revision 2 riêng, 77 clip PASS cũ không đổi. Bản vá 7 file ở Hiep-h/English-Learning-Private nhánh work/lot17-patch, handoff/lot17/audio-piper-fix. Chờ Anti nghe lại, chưa chuyển ready; không upload DB.
+- Sửa nghĩa/VD background, blog, birth: 2 deck lô 16 version 2, giữ card ID. Bỏ lặp hướng dẫn 3 W1-L16-01/03/04, unit version 2, giữ family/requirements. Nguồn private + SQL delta chỉ 3 unit và self-check guide version tương ứng tại handoff/lot17/writing-lot16-v2. Claude đối chiếu staging, không ghi đè lịch sử.
+- D03: +150 thẻ A1 +75, A2 +75 (10 deck) đối chiếu headword/POS Oxford 3000, nội dung tự soạn; IPA/CEFR sense chờ Anti. Tổng 2.268, A1 534/700 còn 166, A2 478/900 còn 422; B1 671, B2 573, C1 8, C2 4; dictionary 4.946. TOEIC/ngữ pháp/Listening/Speaking mới không đổi.
+- DX-14 / D08: content-src/vstep/RUBRIC-V2.md, descriptors riêng Writing Task 1/2, Speaking Part 1/2/3, giữ tên tiêu chí/thang 0–10 tham khảo, null nếu thiếu bằng chứng, không suy âm từ chữ, cache/cap như C05 và test cases. Chưa hiệu chuẩn/triển khai.
+- Kiểm: py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo, test_vstep_draft 9/9 với v2, test_render_vstep_piper 7/7; 84 script hash khớp nguồn cũ, chỉ 2 word count thay đổi do loại nhãn; 0 trùng lemma/POS toàn kho. Không sử dụng API trả phí; không chỉnh UI/DB/main. Anti review 7 clip vá + lô 17, Claude tích hợp staging sau duyệt.
+
 ### 20/12/2026 – 13:35 · Chốt nghe trực tiếp 84/84 audio Piper (77 PASS, 7 FAIL, 0 pending) — danh sách 7 clip cần Đốm render lại (Antigravity)
 - **Kết quả nghe trực tiếp đủ 84/84 clip** (chi tiết từng clip ở repo private `Hiep-h/English-Learning-Private`, nhánh `review/anti-piper-lot16` @ `6e84f4d`, `audio-piper/listening-review.csv` và `REVIEW-PIPER-LOT16.md`):
   - **77/84 PASS:** `legacy` 12/14, `lot10` 14/14, `lot11` 13/14, `lot12` 14/14, `lot13` 14/14, `lot14` 10/14 (âm thanh sạch, hết rè kim loại, phân biệt giọng nam/nữ rõ).

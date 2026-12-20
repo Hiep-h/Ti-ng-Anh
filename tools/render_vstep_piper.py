@@ -18,7 +18,7 @@ from piper_offline_guard import deny_network
 
 ROOT = Path(__file__).resolve().parents[1]
 ROLES = {'woman':'female','maya':'female','ella':'female','nina':'female',
-         'man':'male','tom':'male','leo':'male','ben':'male','customer':'female','waiter':'male'}
+         'man':'male','tom':'male','leo':'male','ben':'male','customer':'female','waiter':'male','clerk':'male'}
 RATE = 22050
 def need(ok, msg):
     if not ok: raise ValueError(msg)
@@ -30,16 +30,25 @@ def sha(path):
 def outside(path):
     p=Path(path).resolve();need(not p.is_relative_to(ROOT),'Private input/output must be outside repo');return p
 def split_turns(script):
+    # Match known role labels at a line start or after whitespace within a line.
+    # Preserve the original script for DB hashes; only the synthesis view is split.
+    labels='|'.join(re.escape(x) for x in sorted(ROLES,key=len,reverse=True))
+    inline=re.compile(r'(?<!\S)('+labels+r'):\s*',re.I)
     rows=[];role='female'
     for line in script.splitlines():
-        if not line.strip():continue
-        m=re.match(r'^([A-Za-z ]{1,20}):\s*(.+)$',line.strip())
-        if m:
-            speaker=m.group(1).casefold()
-            need(speaker in ROLES,'Unknown speaker; add explicit mapping only after review')
-            role=ROLES[speaker]
-            rows.append((role,m.group(2)))
-        else:rows.append((role,line.strip()))
+        line=line.strip()
+        if not line:continue
+        lead=re.match(r'^([A-Za-z ]{1,20}):\s*',line)
+        if lead:need(lead.group(1).casefold() in ROLES,'Unknown speaker; add explicit mapping only after review')
+        matches=list(inline.finditer(line))
+        cursor=0
+        for m in matches:
+            fragment=line[cursor:m.start()].strip()
+            if fragment:rows.append((role,fragment))
+            role=ROLES[m.group(1).casefold()]
+            cursor=m.end()
+        fragment=line[cursor:].strip()
+        if fragment:rows.append((role,fragment))
     need(bool(rows),'No speech')
     return rows
 def word_count(turns):
@@ -61,6 +70,26 @@ def load_units(paths):
                                script_sha256=hashlib.sha256(u['script'].encode()).hexdigest()))
     need(result,'No listening units')
     return result
+def apply_overrides(units, mapping):
+    # Keep script hash and word count tied to original transcript; change synthesis only.
+    need(isinstance(mapping,dict) and set(mapping)<={u['id'] for u in units},'Unknown override unit')
+    for u in units:
+        replacements=mapping.get(u['id'],{})
+        if not replacements:continue
+        need(isinstance(replacements,dict),'Invalid override map')
+        turns=u['turns']
+        for word,phonemes in replacements.items():
+            need(re.fullmatch(r'[A-Za-z]+',word) is not None and isinstance(phonemes,str)
+                 and re.fullmatch(r"[A-Za-zɪʃɑːˈˌæəɛɒʊʌɔɜɡŋθðʒɹ]+",phonemes) is not None,
+                 'Invalid raw phoneme override')
+            pattern=r'\b'+re.escape(word)+r'\b'
+            need(sum(len(re.findall(pattern,t)) for _,t in turns)==1,'Override must match exactly one token')
+            turns=[(role,re.sub(pattern,lambda _: '[['+phonemes+']]',t)) for role,t in turns]
+        u['turns']=turns
+        u['phonetic_overrides']=replacements
+        u['synthesis_turns_sha256']=hashlib.sha256(json.dumps(turns,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
+    return units
+
 def run(args):
     # Never place transcript in external command args or tool logs.
     subprocess.run(args,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
@@ -109,6 +138,7 @@ def main():
     p.add_argument('units',nargs='+',type=Path)
     p.add_argument('--plan',action='store_true')
     p.add_argument('--output',type=Path)
+    p.add_argument('--phonetic-overrides',type=Path,help='Owner-only JSON map unit ID -> exact word -> raw IPA phonemes')
     p.add_argument('--select',nargs='+',help='Optional exact unit IDs for a smaller private batch')
     for role in ('female','male'):
         p.add_argument('--'+role+'-model',type=Path);p.add_argument('--'+role+'-card',type=Path)
@@ -118,6 +148,7 @@ def main():
         chosen=set(a.select)
         need(len(chosen)==len(a.select) and chosen<={u['id'] for u in units},'Unknown/duplicate selected IDs')
         units=[u for u in units if u['id'] in chosen]
+    if a.phonetic_overrides:apply_overrides(units,json.loads(outside(a.phonetic_overrides).read_text()))
     if a.plan:
         print(json.dumps({'count':len(units),'ids':[u['id'] for u in units],'status':'plan_only_no_audio'}));return
     need(a.output and a.licenses_reviewed and all(getattr(a,r+'_'+f) for r in ('female','male') for f in ('model','card')),'Output, two local models/cards and license review required')
@@ -136,6 +167,10 @@ def main():
         except ImportError:raise SystemExit('Piper not installed; use approved offline environment')
     voices={r:api.PiperVoice.load(str(m),use_cuda=False) for r,m in models.items()}
     def synth(role,txt,dest,scale):
+        if '[[' in txt:
+            raw=voices[role].phonemize(txt)
+            need(all(ch in voices[role].config.phoneme_id_map for block in re.findall(r'\[\[([^]]+)\]\]',txt) for ch in block), 'Override phoneme unavailable in voice')
+            need(bool(raw),'No phonemes after override')
         with wave.open(str(dest),'wb') as f:
             voices[role].synthesize_wav(txt,f,syn_config=api.SynthesisConfig(length_scale=scale))
     out.parent.mkdir(parents=True,exist_ok=True)
@@ -144,7 +179,10 @@ def main():
         entries=[]
         for u in units:
             with tempfile.TemporaryDirectory(dir=d) as tmp:
-                entries.append(render_one(u,stage/f"{u['id']}-v{u['source_version']}.mp3",synth,Path(tmp)))
+                entry=render_one(u,stage/f"{u['id']}-v{u['source_version']}.mp3",synth,Path(tmp))
+                if 'phonetic_overrides' in u:
+                    entry.update(phonetic_overrides=u['phonetic_overrides'],synthesis_turns_sha256=u['synthesis_turns_sha256'])
+                entries.append(entry)
                 print(f"{u['id']}: {entries[-1]['wpm']} wpm (preview, not reviewed)",flush=True)
         (stage/'manifest.json').write_text(json.dumps(dict(engine='Piper CPU',network_guard='linux_seccomp',telemetry_disabled=True,piper_version=importlib.metadata.version('piper-tts'),status='generated_preview_not_reviewed',voices=metadata,entries=entries),indent=2)+'\n')
         os.rename(stage,out)

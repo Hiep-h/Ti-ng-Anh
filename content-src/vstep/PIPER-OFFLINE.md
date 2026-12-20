@@ -46,3 +46,9 @@ Lệnh mẫu chỉ là hướng dẫn; flag licenses-reviewed chỉ dùng khi ch
 
 ### Kết quả lô 15
 84/84 MP3 Piper thật (14 legacy + 14 mỗi lô 10–14), 51,33 phút, tổng 24.661.494 bytes audio; Part 1: 140,16–152,83 WPM, Part 2: 145,50–153,77 WPM, Part 3: 147,99–163,51 WPM. Kiểm 84/84 khớp script/version/hash và decode PCM, mono 22.050 Hz, peak -3,69 đến -1,25 dBFS, 0 mẫu near-clipping, 0 file thiếu. Gói riêng `VSTEP-Lot15-Piper-audio-private.zip` có 6 manifest, report kỹ thuật, CSV review hàng theo ID/version, model cards và SHA256SUMS; không commit audio. Chưa có người nghe duyệt độc lập; all pending, chưa RLS/player/DB.
+
+
+## Lô 17: sửa phát âm đúng phạm vi, không sửa transcript
+Dùng `--select <ID...> --phonetic-overrides /private/overrides.json` với JSON map ID -> từ nguyên văn -> IPA raw của Piper; mỗi từ phải khớp chính xác một lần, chỉ dùng phoneme có trong model. Ví dụ map một unit có từ Qin sang tʃɪn. Renderer giữ script_sha256/words/version ban đầu và ghi phonetic_overrides, synthesis_turns_sha256 trong manifest. Kiểm lại WPM/hash/decode/peak/clipping; nghe lại thủ công trước khi duyệt. Audio revision là lịch sử riêng, không tăng source_version nếu transcript không đổi. Không tự nhập DB.
+
+Review Anti 13:35: 77 PASS, 7 FAIL. Parser tách nhãn vai nói đã biết ngay cả giữa dòng, thêm Clerk (nam), Customer (nữ), Waiter (nam); lời thoại gốc không đổi, số từ phát âm loại nhãn. Quét tất cả 84 script: chỉ 2 clip legacy đổi số từ. 5 clip còn lại override copier/Qin/ASEAN. Bàn giao 7 MP3 revision 2 tách riêng, không sửa 77 clip PASS.

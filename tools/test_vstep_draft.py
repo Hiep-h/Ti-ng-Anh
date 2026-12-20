@@ -34,6 +34,9 @@ class DraftTests(unittest.TestCase):
         self.assertEqual(validate(lot15),{'units':10,'questions':40,'by_skill':{'reading':4,'writing':6}})
         lot16=json.loads((ROOT/'content-src/vstep/lo16.public.json').read_text())
         self.assertEqual(validate(lot16),{'units':12,'questions':40,'by_skill':{'reading':4,'writing':8}})
+        self.assertEqual({u['id'] for u in lot16['units'] if u['version']==2},{'W1-L16-01','W1-L16-03','W1-L16-04'})
+        bad=copy.deepcopy(lot16);bad['units'][0]['version']=2
+        with self.assertRaises(ValueError):validate(bad)
         combined=lot16['units']+self.pub['units']+new['units']+lot12['units']+lot13['units']+lot14['units']+lot15['units']
         for field in ('id','family_id'):
             self.assertEqual(len({u[field] for u in combined}),len(combined))
