@@ -1291,8 +1291,8 @@ function takeDK(){const k=curDK;curDK=null;roomDK=k;return k;}
 const dkDoc=k=>'draft_'+String(k).replace(/[^\w-]/g,'_');
 async function getDraft(k){if(!k)return null;try{return await getDoc(dkDoc(k));}catch(e){return null;}}
 const _dT={};
-function putDraft(k,data,now){if(!k)return;clearTimeout(_dT[k]);const f=()=>{try{putDoc(dkDoc(k),Object.assign({t:Date.now()},data));}catch(e){}};if(now)f();else _dT[k]=setTimeout(f,800);}
-function dropDraft(k){if(!k)return;clearTimeout(_dT[k]);try{delDoc(dkDoc(k));delDoc(dkDoc(k)+'_aud');}catch(e){}if(roomDK===k)roomDK=null;}
+function putDraft(k,data,now){if(!k)return;dkIndexSet(k,true);clearTimeout(_dT[k]);const f=()=>{try{putDoc(dkDoc(k),Object.assign({t:Date.now()},data));}catch(e){}};if(now)f();else _dT[k]=setTimeout(f,800);}
+function dropDraft(k){if(!k)return;dkIndexSet(k,false);clearTimeout(_dT[k]);try{delDoc(dkDoc(k));delDoc(dkDoc(k)+'_aud');}catch(e){}if(roomDK===k)roomDK=null;}
 let roomTimer=null,roomClose=null;
 function closeRoom(){setTimeout(()=>{pendingSkill=false;try{renderToday()}catch(e){}},0);clearInterval(roomTimer);try{tts&&tts.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}if(roomClose)roomClose();roomClose=null;$('#room').classList.add('hidden');$('#room').innerHTML='';document.body.style.overflow='';}
 function openRoom(title){
@@ -3538,7 +3538,8 @@ function planOpts(){return{goal:$('#pl-goal').value,examDate:$('#pl-date').value
 function taskLabel(x){
   if(x.type==='vocab')return `Từ vựng ${x.level}: ${x.topic} (${Math.max(x.n||0,state.profiles?wpd(x.level):x.n||15)} từ)`;
   if(x.type==='grammar'){const g=gramFind(x.id);return g?`Ngữ pháp ${g[0]}: ${g[2]}`:x.id;}
-  if(x.type==='skill')return actLabel(x.act);
+  if(x.type==='skill')return x.source==='vle'?`Ngân hàng đề: ${x.title_vi||x.target_id}`:actLabel(x.act);
+  if(x.type==='drill')return `${x.drill_tab==='shadow'?'Nói nhại':'Nghe chép'} ${x.level||''}: ${x.title_vi||'chưa có bài'}`;
   return 'Hướng dẫn: '+x.text_vi;
 }
 function planOverviewHTML(){
@@ -3553,7 +3554,7 @@ function dayStudied(x){if(!x||!x.done)return false;return Object.keys(x.done).so
 function makePlanDay(pl,t,carryFrom){
   const D=P().daily;if(pl.cur>=pl.days.length)return D.days[t]={planDay:pl.cur,end:true,tasks:[],words:[],done:{}};
   const day=pl.days[pl.cur],d={planDay:pl.cur,title:day.title_vi,tasks:clone(day.tasks),words:[],gram:null,done:{},vw:{}};
-  if(carryFrom){const left=carryFrom.tasks.map((x,i)=>({x,i})).filter(o=>!carryFrom.done['t'+o.i]&&!o.x.carry&&['vocab','grammar','skill'].includes(o.x.type)&&!d.tasks.some(y=>JSON.stringify(y)===JSON.stringify(o.x))).slice(0,3);
+  if(carryFrom){const left=carryFrom.tasks.map((x,i)=>({x,i})).filter(o=>!carryFrom.done['t'+o.i]&&!o.x.carry&&['vocab','grammar','skill','drill'].includes(o.x.type)&&o.x.available!==false&&!d.tasks.some(y=>JSON.stringify(y)===JSON.stringify(o.x))).slice(0,3);
     left.forEach(o=>d.tasks.push(Object.assign(clone(o.x),{carry:true})));}
   const g=day.tasks.find(x=>x.type==='grammar');if(g)d.gram=g.id;
   return D.days[t]=d;
@@ -3602,10 +3603,16 @@ async function renderTodayPlan(){
   if(!due&&!d.done.srs)d.done.srs='none';
   const rows=[];
   if(prev)rows.push({k:'review',title:'Kiểm tra bài cũ',desc:`Từ mới và ngữ pháp của buổi ${prev[0].split('-').reverse().slice(0,2).join('/')}. Làm trước khi học bài mới.`,btn:'Làm bài kiểm tra',extra:d.done.review&&d.rvScore?`Kết quả: ${d.rvScore}`:''});
+  const dayK=Object.keys(P().daily.days).find(z=>P().daily.days[z]===d)||todayKey();
   d.tasks.forEach((x,i)=>{const k='t'+i;
-    const cy=x.carry?' (còn từ hôm trước)':'';if(x.type==='vocab'){const have=(d.vw&&d.vw[i]||[]).length;rows.push({k,title:taskLabel(x)+cy,desc:(have?`${have} từ đã chọn. Học bằng thẻ nhớ rồi luyện ngay.`:'Bấm để chọn từ (tự tạo bộ từ chủ đề này nếu chưa có).')+(x.min?` · ~${x.min} phút`:''),btn:'Học từ',btn2:have?'Luyện tập':null});}
+    const cy=x.carry?' (còn từ hôm trước)':'';
+    if(x.available===false){rows.push({k,title:taskLabel(x)+cy,desc:(x.missing_reason_vi||'Chưa có học liệu cho phần này.')+' Bấm Bỏ qua để tính là xong.',btn:'Bỏ qua'});return;}
+    const dr=taskDraft(x,{day:dayK,k})?' · đang làm dở':'';
+    if(x.type==='drill'){rows.push({k,title:taskLabel(x)+cy,desc:(x.drill_tab==='shadow'?'Nghe từng câu, nhại theo và ghi âm để tự nghe lại.':'Nghe từng câu rồi gõ lại, web chấm từng từ.')+(x.min?` · ~${x.min} phút`:''),btn:'Luyện'});return;}
+    if(x.type==='skill'&&x.source==='vle'){rows.push({k,title:taskLabel(x)+cy,desc:`Bài trong Ngân hàng đề, cần đăng nhập${x.min?` · ~${x.min} phút`:''}${dr}`,btn:dr?'Làm tiếp':'Làm bài'});return;}
+    if(x.type==='vocab'){const have=(d.vw&&d.vw[i]||[]).length;rows.push({k,title:taskLabel(x)+cy,desc:(have?`${have} từ đã chọn. Học bằng thẻ nhớ rồi luyện ngay.`:'Bấm để chọn từ (tự tạo bộ từ chủ đề này nếu chưa có).')+(x.min?` · ~${x.min} phút`:''),btn:'Học từ',btn2:have?'Luyện tập':null});}
     else if(x.type==='grammar'){const g=gramFind(x.id);rows.push({k,title:taskLabel(x)+cy,desc:(g?g[3]:'')+(x.min?` · ~${x.min} phút`:''),btn:'Học bài'});}
-    else if(x.type==='skill')rows.push({k,title:taskLabel(x)+cy,desc:`Bài luyện kỹ năng${x.min?` · ~${x.min} phút`:''}`,btn:'Làm bài'});
+    else if(x.type==='skill')rows.push({k,title:taskLabel(x)+cy,desc:`Bài luyện kỹ năng, AI soạn đề khi bạn bấm${x.min?` · ~${x.min} phút`:''}${dr}`,btn:dr?'Làm tiếp':'Làm bài'});
     else rows.push({k,title:'Hướng dẫn tự luyện',desc:x.text_vi+(x.min?` · ~${x.min} phút`:''),btn:'Đã làm'});
   });
   rows.push({k:'srs',title:`Ôn thẻ đến hạn (${due})`,desc:due?'Thẻ từ đến lịch ôn.':'Không có thẻ nào đến hạn hôm nay.',btn:due?'Ôn ngay':null});
@@ -3639,6 +3646,8 @@ async function planAct(k,d,prev,practice){
   if(k==='review'||k==='srs')return todayAct(k,d,prev);
   if(prev&&!d.done.review)return;
   const i=+k.slice(1),x=d.tasks[i];
+  if(x.available===false){d.done[k]=true;save();renderToday();return;}
+  if(x.type==='drill'||(x.type==='skill'&&x.source==='vle'))return openTask(x);
   if(x.type==='vocab'){
     let ws=await fillVocabTask(d,i);
     if(!ws.length){const el=workBox('Chuẩn bị từ mới');el.innerHTML=spin('Đang lấy bộ từ soạn sẵn…');
@@ -3847,6 +3856,7 @@ function vleStopTimer(){if(VLE.timer){clearInterval(VLE.timer);VLE.timer=null;}i
 async function vleList(){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải danh sách bài…');
   try{VLE.units=await vleRpc('vle_list_units',{p_admin:!!VLE.admin});}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
+  if(VLE.pendingStart){const ps=VLE.pendingStart;VLE.pendingStart=null;const u=VLE.units.find(z=>z.id===ps.id)||ps;return vleStart(u);}
   const all=VLE.units,topics=[...new Set(all.filter(u=>!VLE.skill||u.skill===VLE.skill).map(u=>u.topic))].sort();
   const parts=[...new Set(all.filter(u=>!VLE.skill||u.skill===VLE.skill).map(u=>u.part).filter(p=>p!=null))].sort();
   if(VLE.topic&&!topics.includes(VLE.topic))VLE.topic='';if(VLE.part&&!parts.includes(+VLE.part))VLE.part='';
@@ -3888,7 +3898,7 @@ const vleDraftKey=id=>'vle-ans-'+id;
 function vleRoomHead(a,extra){const u=a.unit;return `<div class="row" style="justify-content:space-between"><div><div class="crumb2 mute">${VLE_SK[a.skill]}${u.part?' · Phần '+u.part:''} · ${esc(u.topic||'')} · <span class="tag">Luyện tập, chưa hiệu chuẩn</span></div><h2 style="margin:4px 0 0">${esc(vleTitle(u))}</h2>${a.skill==='reading'?'<a class="vle-jump mute" href="#vle-q1">Đến câu hỏi ↓</a>':''}</div><div class="row"><span class="vle-clock" id="vle-clock" aria-live="off"></span>${extra||''}<button class="btn ghost sm" id="vle-out">Thoát (bài được giữ lại)</button></div></div>`;}
 function vleClock(a){const t0=new Date(a.started_at).getTime();const tick=()=>{const s=Math.max(0,Math.round((Date.now()-t0)/1000)),c=$('#vle-clock');if(c)c.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};tick();VLE.timer=setInterval(tick,1000);}
 function vleRoom(a){
-  vleStopTimer();VLE.cur=a;const box=$('#vle-body');
+  vleStopTimer();VLE.cur=a;const box=$('#vle-body');try{if(a.unit&&a.unit.id)localStorage.setItem('vle-unit-att-'+a.unit.id,a.attempt_id);}catch(e){}
   if(a.skill==='writing')return vleWriteRoom(a);
   if(a.skill==='speaking')return vleSpeakRoom(a);
   const u=a.unit,qs=u.questions||[];let ans={};try{ans=JSON.parse(localStorage.getItem(vleDraftKey(a.attempt_id))||'{}');}catch(e){}
@@ -3905,7 +3915,7 @@ function vleRoom(a){
   $('#vle-out').onclick=()=>{stopMedia();vleList();};
   const send=async()=>{const b=$('#vle-sub');b.disabled=true;$('#vle-msg').innerHTML=spin('Đang chấm…');
     const responses=qs.map(q=>({question_id:q.id,selected_index:ans[q.id]===undefined?null:ans[q.id]}));
-    try{await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:responses,p_hints:0});try{localStorage.removeItem(vleDraftKey(a.attempt_id));}catch(e){}vleStopTimer();vleReview(a.attempt_id,true);}
+    try{await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:responses,p_hints:0});try{localStorage.removeItem(vleDraftKey(a.attempt_id));}catch(e){}planMark('skill',a.unit&&a.unit.id);vleStopTimer();vleReview(a.attempt_id,true);}
     catch(e){b.disabled=false;$('#vle-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
   $('#vle-sub').onclick=()=>{const left=qs.length-Object.keys(ans).length;left?confirmBox(`Còn ${left} câu chưa chọn. Câu bỏ trống tính là sai. Nộp luôn?`,'Nộp bài',send):send();};
 }
@@ -3922,7 +3932,7 @@ function vleWriteRoom(a){
   const upd=()=>{const n=wc(ta.value);wcEl.textContent=n+' từ'+(u.target_words&&n<u.target_words?' · còn thiếu '+(u.target_words-n):'');try{localStorage.setItem(vleDraftKey(a.attempt_id),ta.value);}catch(e){}};ta.oninput=upd;upd();
   $('#vle-out').onclick=()=>{stopMedia();vleList();};
   const send=async()=>{const b=$('#vle-sub');b.disabled=true;$('#vle-msg').innerHTML=spin('Đang nộp…');
-    try{await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:[{question_id:u.id,response_text:ta.value}]});try{localStorage.removeItem(vleDraftKey(a.attempt_id));}catch(e){}vleStopTimer();await vleGrade(a.attempt_id);}
+    try{await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:[{question_id:u.id,response_text:ta.value}]});try{localStorage.removeItem(vleDraftKey(a.attempt_id));}catch(e){}planMark('skill',a.unit&&a.unit.id);vleStopTimer();await vleGrade(a.attempt_id);}
     catch(e){b.disabled=false;$('#vle-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
   $('#vle-sub').onclick=()=>{if(!ta.value.trim())return $('#vle-msg').innerHTML='<div class="note">Bài viết đang trống.</div>';const n=wc(ta.value);u.target_words&&n<u.target_words?confirmBox(`Bài mới có ${n}/${u.target_words} từ, thiếu từ sẽ bị trừ ở tiêu chí đáp ứng yêu cầu. Nộp luôn?`,'Nộp bài',send):send();};
 }
@@ -3976,7 +3986,7 @@ function vleSpeakRoom(a){
         if($('#vle-keep').checked){key=uid+'/'+a.attempt_id+'.wav';const{error}=await supa.storage.from('vle-audio').upload(key,blob,{contentType:'audio/wav',upsert:true});if(error)throw error;}
         else audio={mime:'audio/wav',data:await vleB64(blob)};}
       await vleRpc('vle_submit_attempt',{p_id:a.attempt_id,p_responses:[Object.assign({question_id:u.id,response_text:ta.value.trim()||null},key?{audio_object_key:key}:{})]});
-      freeUrl();stopMedia();await vleGrade(a.attempt_id,audio);}
+      planMark('skill',u.id);freeUrl();stopMedia();await vleGrade(a.attempt_id,audio);}
     catch(e){sub.disabled=false;rb.disabled=false;$('#vle-msg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
 }
 
@@ -4289,7 +4299,7 @@ function drDict(x){
   $('#dr-all').onclick=()=>drPlay(x,null,x.segments.join(' '));
   $('#dr-check').onclick=()=>{let ok=0,tot=0,err=0;x.segments.forEach((s,i)=>{const got=$('#dr-in-'+i).value;const d=drBest(s,(x.accept||{})[i],got);ok+=d.ok;tot+=d.total;err+=d.err;
       $('#dr-res-'+i).innerHTML=`<p class="dr-text">${d.out.map(([t,w,g])=>t==='ok'?esc(w):t==='miss'?`<span class="dr-miss" title="thiếu">${esc(w)}</span>`:t==='sub'?`<s class="dr-extra" title="bạn gõ">${esc(g)}</s> <span class="dr-miss" title="đúng là">${esc(w)}</span>`:`<s class="dr-extra" title="thừa">${esc(w)}</s>`).join(' ')}</p><p class="mute">Câu đúng: ${esc(s)}</p>`;});
-    const pct=Math.max(0,Math.round(100*(1-err/Math.max(1,tot))));state.drill=state.drill||{};const prev=state.drill[x.id];state.drill[x.id]={best:Math.max(pct,prev?prev.best:0),last:pct,t:Date.now()};save();
+    const pct=Math.max(0,Math.round(100*(1-err/Math.max(1,tot))));state.drill=state.drill||{};const prev=state.drill[x.id];planMark('drill',x.id);state.drill[x.id]={best:Math.max(pct,prev?prev.best:0),last:pct,t:Date.now()};save();
     $('#dr-sum').innerHTML=`<p>Điểm <b>${pct}%</b> · Đúng ${ok}/${tot} từ, ${err} lỗi (tính cả từ gõ thừa). <span class="mute">Từ gạch dưới đỏ là từ đúng bạn bỏ sót hoặc gõ sai; từ gạch ngang là từ bạn gõ thừa hoặc nhầm.</span></p>${(x.gloss||[]).length?`<p class="mute">Từ cần chú ý: ${x.gloss.map(g=>esc(g.w)+' – '+esc(g.vi)).join('; ')}</p>`:''}`;};
 }
 function drShadow(x){
@@ -4305,7 +4315,7 @@ function drShadow(x){
     if(VLE.rec&&b.textContent.startsWith('■')){const r=VLE.rec;VLE.rec=null;const blob=await r.stop();b.textContent='● Ghi lại';if(recs[i]){try{URL.revokeObjectURL(recs[i]);}catch(e){}}const u=recs[i]=URL.createObjectURL(blob);recorded++;$('#dr-pl-'+i).innerHTML=`<audio controls src="${u}"></audio>`;return;}
     if(VLE.rec)return;try{VLE.rec=await vleRecStart();b.textContent='■ Dừng';}catch(e){const deny=e&&(e.name==='NotAllowedError'||e.name==='PermissionDeniedError');$('#dr-pl-'+i).innerHTML=`<span class="mute">${deny?'Trình duyệt đang chặn micro. Bấm biểu tượng ổ khoá cạnh địa chỉ web → Quyền → Micro → Cho phép, rồi tải lại trang.':'Không mở được micro.'}</span>`;}});
   $('#dr-done').onclick=()=>{if(!recorded){if(!$('#dr-done-w'))$('#dr-done').insertAdjacentHTML('afterend','<span class="mute" id="dr-done-w" style="margin-left:8px">Ghi âm ít nhất một câu rồi tự nghe lại trước khi đánh dấu.</span>');return;}
-    state.drill=state.drill||{};state.drill[x.id]={practiced:true,n:((state.drill[x.id]||{}).n||0)+1,t:Date.now()};save();stopMedia();renderDrill();};
+    state.drill=state.drill||{};state.drill[x.id]={practiced:true,n:((state.drill[x.id]||{}).n||0)+1,t:Date.now()};planMark('drill',x.id);save();stopMedia();renderDrill();};
 }
 
 /* ---------- Lộ trình bằng quy tắc từ Curriculum Bank (không gọi AI) ---------- */
@@ -4317,6 +4327,20 @@ async function makePlanLocal(opts){
   let units=cur.units.filter(u=>LVN[u.level]>=lo&&LVN[u.level]<=Math.min(hi,4));
   const todo=units.filter(u=>!(state.gram[u.grammar_id]&&state.gram[u.grammar_id].done));if(todo.length)units=todo;
   const decks=await cntDeckMeta(),acts=SKILLACTS().map(a=>a[0]);
+  /* C06: chỉ xếp bài đang có. Ngữ pháp/bộ từ/nghe chép lấy từ manifest + học liệu tĩnh; bài kỹ năng ưu tiên Ngân hàng đề (nếu đã đăng nhập và có bài hiển thị) */
+  const gramIds=new Set((await cntEntries('grammar')).map(e=>e.id));
+  const drills={dict:[],shadow:[]};
+  try{for(const [k,b] of [['dict','dictation'],['shadow','shadowing']])for(const f of await cntList(b))drills[k].push(...(f.items||[]).filter(x=>cntOk(x.provenance)).map(x=>({id:x.id,level:x.level,title:x.title})));}catch(e){}
+  let vu=[];try{if(supa&&acct)vu=(await vleRpc('vle_list_units',{p_admin:false}))||[];}catch(e){vu=[];}
+  vu=vu.filter(u=>u.split==='practice'&&!u.attempts&&(u.skill!=='listening'||u.audio_status==='ready'));
+  const usedV=new Set(),usedD=new Set(),drDone=state.drill||{};
+  const pickDrill=(tab,level)=>{const L=drills[tab];const ok=x=>!usedD.has(x.id)&&!drDone[x.id];
+    const x=L.find(z=>z.level===level&&ok(z))||L.find(z=>ok(z)&&Math.abs((LVN[z.level]||0)-(LVN[level]||0))<=1)||L.find(z=>z.level===level&&!usedD.has(z.id));if(x)usedD.add(x.id);return x||null;};
+  const skillTask=(skill,level,min,quick)=>{
+    if(!quick){const u=vu.find(z=>z.skill===skill&&!usedV.has(z.id));
+      if(u){usedV.add(u.id);return {type:'skill',source:'vle',target_id:u.id,version:u.version,status:u.status,skill,title_vi:u.title||u.topic||u.id,act:'vle:'+u.id,available:true,min};}}
+    const act=quick&&acts.includes('quick:')?'quick:':actFor(skill,level);
+    return {type:'skill',source:'ai',target_id:act,act,available:true,min};};
   const weak=t?['read','listen','write','speak'].map(k=>[k,LVN[(t[k]||{}).level]||9]).sort((a,b)=>a[1]-b[1])[0][0]:null;
   const actFor=(skill,level)=>{const k={reading:'read',listening:'listen',writing:'write',speaking:'speak'}[skill];
     if(LVN[level]<=2){const b={reading:'basic:ar',listening:'basic:al',writing:'basic:aw',speaking:'basic:as'}[skill];if(acts.includes(b))return b;}
@@ -4325,19 +4349,60 @@ async function makePlanLocal(opts){
   for(let i=0;i<nDays;i++){
     const u=units[i%units.length],tasks=[];
     const vl=LVN[u.level]<LVN[lv]?lv:u.level,dc=decks.filter(d=>d.lvl===vl),ui=units.indexOf(u),dk=dc.length?dc[ui%dc.length]:null;
-    tasks.push({type:'vocab',level:dk?dk.lvl:vl,topic:dk?dk.topic:u.vocab_topic,n:wpd(vl),min:Math.round(mins*0.25)});
-    if(!units.slice(0,i).some(x=>x.grammar_id===u.grammar_id))tasks.push({type:'grammar',id:u.grammar_id,min:Math.round(mins*0.3)});
+    tasks.push(Object.assign({type:'vocab',level:dk?dk.lvl:vl,topic:dk?dk.topic:u.vocab_topic,n:wpd(vl),min:Math.round(mins*0.25),source:'content'},
+      dk?{target_id:dk.id,available:true}:{target_id:null,available:false,missing_reason_vi:`Chưa có bộ từ ${vl} soạn sẵn.`}));
+    if(!units.slice(0,i).some(x=>x.grammar_id===u.grammar_id))tasks.push(Object.assign({type:'grammar',id:u.grammar_id,target_id:u.grammar_id,min:Math.round(mins*0.3),source:'content'},
+      gramIds.has(u.grammar_id)?{available:true}:{available:false,missing_reason_vi:`Chưa tải được bài ngữ pháp ${u.grammar_id}.`}));
     const wk=Math.floor(i/(opts.dpw||5));
-    if((wk===1||wk===3)&&i%(opts.dpw||5)===(opts.dpw||5)-1)tasks.push({type:'skill',act:acts.includes('quick:')?'quick:':actFor('reading',u.level),min:Math.round(mins*0.35)});
-    else tasks.push({type:'skill',act:actFor(weak&&i%2?({read:'reading',listen:'listening',write:'writing',speak:'speaking'}[weak]):u.skill_focus,u.level),min:Math.round(mins*0.3)});
-    tasks.push({type:'tip',text_vi:i%2?`Nói nhại 1 đoạn trình độ ${u.dictation_level} (Thêm → Nghe chép & nhại), ghi âm và tự nghe lại.`:`Nghe chép 1 bài trình độ ${u.dictation_level} (Thêm → Nghe chép & nhại).`,min:Math.round(mins*0.15)});
+    if((wk===1||wk===3)&&i%(opts.dpw||5)===(opts.dpw||5)-1)tasks.push(skillTask('reading',u.level,Math.round(mins*0.35),true));
+    else tasks.push(skillTask(weak&&i%2?({read:'reading',listen:'listening',write:'writing',speak:'speaking'}[weak]):u.skill_focus,u.level,Math.round(mins*0.3)));
+    const tab=i%2?'shadow':'dict',dx=pickDrill(tab,u.dictation_level);
+    tasks.push(Object.assign({type:'drill',drill_tab:tab,level:dx?dx.level:u.dictation_level,min:Math.round(mins*0.15),source:'content'},
+      dx?{target_id:dx.id,title_vi:dx.title,available:true}:{target_id:null,available:false,missing_reason_vi:`Chưa có bài ${tab==='dict'?'nghe chép':'nói nhại'} ${u.dictation_level}.`}));
+    /* mỗi ngày tối đa 1 phần chưa có học liệu */
+    let miss=0;for(let j=tasks.length-1;j>=0;j--)if(tasks[j].available===false&&++miss>1)tasks.splice(j,1);
     days.push({title_vi:`${u.title}`,tasks});
   }
-  const summary=`Lộ trình xếp bằng quy tắc từ Curriculum Bank (không dùng AI): đi lần lượt ${units.length} đơn vị ngữ pháp ${NLV[lo]}–${NLV[Math.min(hi,4)]} chưa học, mỗi ngày từ vựng + ngữ pháp + một kỹ năng${weak?' (ưu tiên kỹ năng yếu theo bài test)':''} + nghe chép hoặc nói nhại; thi thử nhanh cuối tuần 2 và 4.`;
+  const summary=`Lộ trình xếp bằng quy tắc từ Curriculum Bank (không dùng AI): đi lần lượt ${units.length} đơn vị ngữ pháp ${NLV[lo]}–${NLV[Math.min(hi,4)]} chưa học, mỗi ngày từ vựng + ngữ pháp + một kỹ năng${weak?' (ưu tiên kỹ năng yếu theo bài test)':''} + nghe chép hoặc nói nhại; thi thử nhanh cuối tuần 2 và 4. Chỉ xếp bài đang có sẵn${usedV.size?`; ${usedV.size} bài kỹ năng lấy từ Ngân hàng đề`:''}. Bài kỹ năng không có trong ngân hàng thì AI soạn khi bạn bấm.`;
   const weeks=[1,2,3,4].map(w=>({week:w,focus_vi:days.slice((w-1)*(opts.dpw||5),w*(opts.dpw||5)).map(d=>d.title_vi).filter((v,i,a)=>a.indexOf(v)===i).slice(0,3).join('; ')}));
   if(opts.continue&&p.plan){p.plan.days.push(...days);p.plan.weeks=(p.plan.weeks||[]).concat(weeks);p.plan.summary=summary;}
   else p.plan={created:todayKey(),goal:opts.goal,target:tgt,examDate:opts.examDate||'',minutes:opts.minutes,dpw:opts.dpw,note:opts.note||'',summary,weeks,days,cur:0,lastKey:null,local:true};
   save();
+}
+/* ---------- C06: helper cho giao diện lộ trình (contract docs/qa/sprint2-contract-final.md mục 1) ---------- */
+/* Mở đúng bài của một task, kể cả #drill đúng tab, đúng bài và bài trong Ngân hàng đề */
+async function openTask(x){
+  if(!x||x.available===false)return;
+  if(x.type==='grammar')return openGram(x.target_id||x.id);
+  if(x.type==='vocab'){show('vocab');if(x.target_id){const d=await cntDeck(x.target_id);if(d){const r=await installDeck(d);renderVocab();openDeck(r.id);}}return;}
+  if(x.type==='drill'){show('drill');DR.tab=x.drill_tab==='shadow'?'shadow':'dict';let it=null;
+    for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing')){it=(f.items||[]).find(i=>i.id===x.target_id);if(it)break;}
+    if(it)(DR.tab==='dict'?drDict:drShadow)(it);else renderDrill();return;}
+  if(x.type==='skill'){
+    if(x.source==='vle'&&x.target_id){VLE.tab='do';VLE.pendingStart={id:x.target_id,version:x.version,status:x.status||'published'};show('vle');return;}
+    const [a,b]=String(x.act||'').split(':');if(a)runAct(a,b);}
+}
+/* Bài đang làm dở: bài Ngân hàng đề (đáp án lưu trên máy) hoặc bài kỹ năng AI của ngày đó (ctx = {day, k}) */
+function taskDraft(x,ctx){
+  try{
+    if(x&&x.type==='skill'&&x.source==='vle'&&x.target_id){const att=localStorage.getItem('vle-unit-att-'+x.target_id);return !!(att&&localStorage.getItem(vleDraftKey(att)));}
+    if(x&&x.type==='skill'&&ctx&&ctx.day&&ctx.k)return dkIndex().includes('plan:'+ctx.day+':'+ctx.k);
+  }catch(e){}
+  return false;
+}
+function dkIndex(){try{return JSON.parse(localStorage.getItem('dk-index')||'[]');}catch(e){return [];}}
+function dkIndexSet(k,on){try{const a=dkIndex().filter(z=>z!==k);if(on)a.push(k);localStorage.setItem('dk-index',JSON.stringify(a.slice(-200)));}catch(e){}}
+/* Số lỗi Ngân hàng đề đến hạn ôn; 0 khi chưa đăng nhập / mất mạng / lỗi; không throw; nhớ 60 giây */
+let _vleDue={n:0,t:0};
+async function vleDueCount(){
+  if(Date.now()-_vleDue.t<60000)return _vleDue.n;
+  let n=0;try{if(supa&&acct){const r=await vleRpc('vle_review_due');n=Array.isArray(r)?r.length:0;}}catch(e){n=0;}
+  _vleDue={n,t:Date.now()};return n;
+}
+/* Đánh dấu xong task trong lộ trình hôm nay khi làm xong bài ở màn khác (nghe chép, nói nhại, Ngân hàng đề) */
+function planMark(type,id){
+  try{const p=P();if(!p.plan||!id)return;const d=p.daily.days[todayKey()];if(!d||!d.tasks)return;
+    let hit=false;d.tasks.forEach((x,i)=>{if(x.type===type&&x.target_id===id&&!d.done['t'+i]){d.done['t'+i]=true;hit=true;}});if(hit)save();}catch(e){}
 }
 /* Từ mới cho lộ trình: ưu tiên bộ soạn sẵn; chỉ tạo bằng AI khi người học bấm */
 async function cntVocabFor(x){

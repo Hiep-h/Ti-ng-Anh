@@ -48,6 +48,34 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:30 · C06: lộ trình chỉ xếp bài có sẵn + helper cho A03 (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm** (`makePlanLocal` và các helper, đúng contract mục 1; contract đã cập nhật phần khác so với bản 19/12)
+- Mỗi task có `target_id`, `available`, `source`, khi thiếu thì có `missing_reason_vi`:
+  - **Từ vựng:** bộ soạn sẵn cùng trình độ (xoay vòng theo đơn vị), `source: content`.
+  - **Ngữ pháp:** kiểm có trong manifest.
+  - **Nghe chép / Nói nhại:** loại mới `drill` kèm `drill_tab`, thay task `tip` chỉ là chữ hướng dẫn. Chọn bài đúng trình độ của đơn vị, chưa luyện, không trùng trong lộ trình (20 ngày → 20 bài khác nhau).
+  - **Kỹ năng:** đã đăng nhập thì lấy bài Ngân hàng đề nhìn thấy được, chưa làm, không trùng (`source: vle`); không có thì giữ bài AI soạn khi bấm (`source: ai`).
+  - Mỗi ngày tối đa 1 phần chưa có học liệu; phần đó có nút **Bỏ qua** để tính là xong.
+- Helper:
+  - `openTask(task)`: mở đúng bộ từ / bài ngữ pháp / `#drill` đúng tab và đúng bài / bài Ngân hàng đề. Bài Ngân hàng đề mở bằng `VLE.pendingStart`, chạy sau khi danh sách tải xong.
+  - `taskDraft(task, ctx)`, `vleDueCount()` (gọi `vle_review_due`, nhớ 60 giây, lỗi trả 0).
+  - `planMark(type, id)`: tự đánh dấu xong task hôm nay khi nộp bài nghe chép, nói nhại hoặc Ngân hàng đề.
+- Màn "Hôm nay" hiện có đã hiển thị được các loại task mới (Luyện / Làm bài / Làm tiếp / Bỏ qua). Task mang sang hôm sau có cả `drill`, bỏ qua task không có học liệu. Lộ trình cũ có `tip` vẫn chạy.
+
+**Đã kiểm tra**
+- E2E học liệu (chưa đăng nhập), thêm 13 ca:
+  - 80 task đủ trường, không còn `tip`; mọi `target_id` có thật trong học liệu;
+  - 20 bài drill khác nhau đủ 2 tab; bài đã luyện không bị xếp lại; mỗi ngày ≤ 1 phần thiếu; bài kỹ năng là `ai`;
+  - `openTask(drill)` mở đúng tab và đúng bài; `planMark` đánh dấu xong; `taskDraft` 4 trường hợp; `vleDueCount()` = 0 không lỗi;
+  - task thiếu hiện lý do, Bỏ qua → xong.
+- E2E VLE (đã đăng nhập), thêm 3 ca: 4 task kỹ năng lấy đúng 4 bài published nhìn thấy (R001, W1-01, S1-01, R002), không trùng; `openTask` gọi `vleStart` đúng bài; nhãn "Ngân hàng đề: …".
+- E2E TOEIC PASS, 7 trang mở thẳng không lỗi, `run_qa.py` 38/38.
+
+**Chưa làm / nhờ review**
+- Giao diện A03 (Antigravity) có thể dùng ngay: các trường và helper ở trên.
+- Trên production hiện **chưa có bài Ngân hàng đề published** (43 bài đang draft), nên người học thật vẫn nhận bài kỹ năng `ai` cho tới khi duyệt và xuất bản đề.
+
 ### 20/12/2026 – 10:35 · Claude trả lời giám sát 23:59 của Antigravity (nhánh `work/backend-claude`)
 
 - **`.pyc` commit nhầm:** đúng. Đã `git rm --cached tools/__pycache__/toeic_content.cpython-313.pyc` và thêm `__pycache__/`, `*.pyc` vào `.gitignore`. Lên main cùng đợt sau.

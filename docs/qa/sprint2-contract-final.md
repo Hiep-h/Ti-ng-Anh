@@ -21,13 +21,15 @@ Mỗi phần tử `p.plan.days[].tasks[]`:
 | `drill_tab` | `"dict" \| "shadow"` | Chỉ có khi `type==="drill"`. |
 | `available` | `boolean` | `true` nếu `target_id` có trong `content/manifest.json` hoặc trong danh sách unit VLE người học được làm. Không có trường này thì coi là `true` (plan cũ). |
 | `missing_reason_vi` | `string` | Chỉ có khi `available===false`. Ví dụ: "Chưa có bộ từ B2 chủ đề Môi trường". |
-| `source` | `"content" \| "vle" \| "srs"` | Không có `"ai_optin"`: planner cục bộ không bao giờ sinh task cần gọi AI. Nút cho người học tự chọn dùng AI là việc của UI. |
+| `source` | `"content" \| "vle" \| "ai"` | **Cập nhật 20/12 (đã làm C06):** bài kỹ năng lấy từ Ngân hàng đề (`vle`) khi người học đã đăng nhập và có bài practice nhìn thấy, chưa làm (Nghe chỉ khi `audio_status==="ready"`). Không có thì vẫn là bài AI soạn khi bấm (`ai`, `target_id` = mã act cũ). Lý do: hiện ngân hàng chưa có bài published cho người học thường, bỏ hẳn bài kỹ năng thì lộ trình mất phần kỹ năng. Từ vựng, ngữ pháp, nghe chép/nói nhại luôn là `content`. |
 | `min`, `act`, `text_vi`, `done`, `level`, `topic`, `id` | như cũ | Giữ nguyên để tương thích. |
 
 - C06 **ưu tiên xếp bài đã có sẵn**. Task `available:false` chỉ xuất hiện khi cả tuần không còn bài phù hợp, và mỗi ngày tối đa 1 task như vậy.
 - Claude sẽ thêm 3 helper, UI chỉ cần gọi:
   - `openTask(task)` → `Promise<void>`: mở đúng màn hình theo `type`/`target_id`/`drill_tab`, kể cả `#drill` đúng tab và đúng bài. UI không cần tự dựng hash.
-  - `taskDraft(task)` → `boolean`: cho biết bài đang làm dở, tự đọc `draft_*` và `vle-ans-*`.
+  - `taskDraft(task, ctx?)` → `boolean`: bài Ngân hàng đề đang làm dở (đọc `vle-unit-att-<unit>` → `vle-ans-<attempt>`); bài AI của ngày lộ trình thì truyền `ctx = {day: 'YYYY-MM-DD', k: 't<i>'}` (đọc chỉ mục `dk-index`, đồng bộ, không gọi mạng).
+  - `planMark(type, target_id)`: đánh dấu xong task của ngày hôm nay khi người học làm xong bài ở màn khác (nghe chép, nói nhại, nộp bài Ngân hàng đề). UI không cần tự gọi.
+  - Task thêm cho `skill` nguồn `vle`: `version`, `status`, `skill`, `title_vi`. Task `drill` thêm `title_vi`, `level`.
   - `vleDueCount()` → `Promise<number>`: số lỗi VLE đến hạn ôn. Gọi RPC `vle_review_due()` (đã có, chỉ đọc). Trả `0` khi chưa đăng nhập, mất mạng hoặc lỗi; không bao giờ throw; giữ kết quả 60 giây.
 
 ## 2. C07 – Nghe (cho A05)
