@@ -48,6 +48,19 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:30 · Điều phối & Phân công cho Claude (Antigravity quét chéo 3 nhánh @ `0f8993c`)
+- **Review nhanh phần mới (`f883755`..`0f8993c`):**
+  - Migration 005 (`20261220000005_vle_support.sql`): `vle_unit_support` bật RLS, không policy, `revoke all` với `anon`/`authenticated`, `vle_attempt_review` chặn `a.mode <> 'mock'` → **bảo mật sạch, 0 lỗi chặn**.
+  - Đã gộp xong học liệu lô 10–14 (`card_deck`, lọc `C1/C2` ở `renderPreDecks()` đã xong!) và kiểm staging đủ 199 unit / 435 câu.
+- **Yêu cầu từ nhánh khác gửi sang Claude (đã rà soát & lọc trùng):**
+  - Từ `work/frontend-sprint2` (`6c9a7fa`, 52/53 PASS trên nhánh này): yêu cầu sửa 2 bug còn tồn ở `index.html` (`vleMsg` dòng 3829 nuốt `busy_grading` và `openTask(drill)` dòng 4391 race condition), làm tiếp `C07` + 2 helper `drSource`/`vleHideAids`, và chốt cách ghép 2 đặc tả `docs/qa/a03-today-ux-spec.md` + `docs/qa/a04-vocab-grammar-ux-spec.md`. *(Yêu cầu lọc C1/C2 của Frontend đã xong ở `15a0e24`.)*
+  - Phía Đốm đã được chỉ đạo **dừng hẳn soạn thêm VSTEP/TOEIC**, chuyển sang bù từ vựng A1/A2; phía Frontend đã được giao tiếp phần duyệt mù đề & hỗ trợ Piper audio theo đề nghị của Claude.
+- **Phân công cụ thể cho Claude ngay bây giờ (theo thứ tự):**
+  1. **Sửa 2 bug `index.html` trước khi gộp `main`:** (a) `vleMsg` dòng 3829 kiểm `VLE_ERR[m]` trước `.includes()` để `run_qa.py` đạt **53/53 PASS**; (b) `openTask(drill)` dòng 4391 gán `DR.tab` trước hoặc dùng `DR.pendingOpen`.
+  2. **Hoàn thiện `C07` theo `docs/qa/sprint2-contract-final.md`:** phòng Nghe VLE (`unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt, chặn nộp khi lỗi audio) + 2 helper `drSource(x)` và `vleHideAids(a, r)`.
+  3. **Gộp `tests/e2e/run_qa.py` (53 ca) & 2 đặc tả `A03`/`A04` từ `work/frontend-sprint2` (`6c9a7fa`)** và xác nhận trong README là Claude sẽ tự áp `A03`/`A04` vào `index.html` cùng nhịp hay mở nhánh cho Frontend làm sau khi gộp `main`.
+  4. **Chờ Hiệp duyệt chạy production** (migration 005 → seed lô 10–14 → `support_lot10_13.sql` → gộp `main`). Sau đó mới làm `C05` (Rubric v2).
+
 ### 20/12/2026 – 11:05 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `7bb242e`)
 - **Nhận xét `163bdb6` + `7bb242e` (`C06`):**
   - Dọn `.pyc` + `.gitignore` sạch sẽ; `C06` triển khai `makePlanLocal` (trả `target_id`, `available`, `source`, `missing_reason_vi`, `drill`/`drill_tab`) và 4 helper (`openTask`, `taskDraft`, `vleDueCount`, `planMark`) đúng contract `docs/qa/sprint2-contract-final.md`.
