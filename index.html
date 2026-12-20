@@ -583,6 +583,20 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
 .confirm>div{border-radius:16px;padding:22px;background:#fff}
 .msg.user{background:var(--ink);color:#fff}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* review 20/12 (Anti): nhãn không ngắt dòng, meta hero giữ cụm, seg rỗng ẩn, seg xuống dòng + chạm 44px trên mobile, khoá đăng nhập */
+.tag{white-space:nowrap}
+#h4-meta .mi{white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.seg:empty{display:none}
+.vle-part{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:18px 0 8px}
+.tcard .go.locked .ic{width:15px;height:15px;margin-right:5px;vertical-align:-2px}.tcard .go.locked small{font-weight:400;color:var(--mute)}
+.note-lock{display:flex;gap:10px;align-items:flex-start;margin-top:14px}.note-lock .ic{flex:none;width:18px;height:18px;margin-top:2px}
+@media (max-width:600px){
+  .seg{display:flex;flex-wrap:wrap;gap:6px;border:0;background:none;overflow:visible;-webkit-mask-image:none!important;mask-image:none!important}
+  .seg button{border:1px solid var(--rule)!important;border-radius:8px;min-height:44px;background:#fff}
+  .seg button.on{border-color:var(--ink)!important}
+}
+.rv-run{border:1px solid var(--line,#ddd);border-radius:12px;padding:14px;margin:10px 0;background:#fff}
 </style>
 </head>
 <body>
@@ -595,14 +609,14 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
     <button data-v="practice"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>Phòng học</span></button>
     <button data-v="vle"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg><span>Kho đề</span></button>
     <button data-v="progress"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg><span>Tiến độ</span></button>
-    <button data-v="today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>Hồ sơ</span></button>
+    <button data-v="today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></svg><span>Hôm nay</span></button>
     <button data-v="vocab" class="d-only"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M15 2v20"/><path d="M15 7h5"/><path d="M15 12h5"/><path d="M15 17h5"/></svg><span>Sổ tay</span></button>
   </nav>
   <div class="acts"><button class="gptbtn hidden" id="ai-btn" aria-label="AI tự động" title="AI tự động (key Gemini)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span class="lbl">AI</span></button><button class="gptbtn" id="gpt-btn" aria-label="Hỏi AI" title="ChatGPT"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span class="lbl">ChatGPT</span><span class="dot" id="gpt-dot"></span></button><button class="gptbtn hidden" id="acct-btn" aria-label="Tài khoản" title="Tài khoản"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg><span class="lbl">Đăng nhập</span><span class="dot" id="acct-dot"></span></button><button class="gptbtn" id="prof-btn" aria-label="Chọn người học" title="Chọn người học"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="lbl">Bạn</span></button></div>
   <div class="more-m" id="more-m" role="menu" aria-label="Tất cả mục" hidden>
     <div class="mm-h" role="presentation">Học mỗi ngày</div>
     <button data-v="home" role="menuitem">Trang chủ</button>
-    <button data-v="today" role="menuitem">Hồ sơ · Kế hoạch hôm nay</button>
+    <button data-v="today" role="menuitem">Hôm nay · Kế hoạch học</button>
     <button data-v="review" role="menuitem">Ôn tập & sổ lỗi sai</button>
     <button data-v="vocab" role="menuitem">Sổ tay từ vựng</button>
     <button data-v="grammar" role="menuitem">Ngữ pháp</button>
@@ -642,7 +656,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
   <div class="strip" id="h4-strip"></div>
   <div class="panes">
     <section><div class="line"><h2>Luyện theo kỹ năng</h2><button data-go="vle">Kho đề</button></div><div class="sheet" id="home-skills"></div></section>
-    <section><div class="line"><h2>Kế hoạch hôm nay</h2><button data-go="today">Mở hồ sơ</button></div><div class="sheet" id="home-plan"></div><p class="src" id="h4-src"></p></section>
+    <section><div class="line"><h2>Kế hoạch hôm nay</h2><button data-go="today">Xem chi tiết</button></div><div class="sheet" id="home-plan"></div><p class="src" id="h4-src"></p></section>
   </div>
   <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b></p>
 </div>
@@ -654,7 +668,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
     <p class="lead">Những gì đến hạn ôn và chỗ bạn hay sai, gom về một chỗ. Ôn theo lịch lặp lại ngắt quãng: đúng thì giãn lịch, sai thì ôn lại sớm.</p>
     <div class="ptabs4" role="tablist"><button data-v="today" role="tab">Hôm nay</button><button data-v="review" role="tab">Ôn tập & sổ lỗi sai</button></div>
   </div></div>
-  <div class="wrap"><ul class="rv" id="rv-q"></ul><ul class="rv" id="rv-list"></ul></div>
+  <div class="wrap"><ul class="rv" id="rv-q"></ul><ul class="rv" id="rv-srv"></ul><div id="rv-run" class="rv-run" style="display:none"></div><ul class="rv" id="rv-list"></ul></div>
 </div>
 
 <!-- ================= PRACTICE ================= -->
@@ -927,7 +941,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
       <tr><td>CN</td><td>2 tuần/lần thi thử đủ 4 kỹ năng</td></tr>
     </table></div></div>
     <div class="panel"><h2>Lịch sử</h2><div id="hist" class="tw"></div></div>
-    <div class="panel" id="pk"><h2>Chia sẻ học liệu</h2><p class="mute" style="margin-top:0">Xuất các bộ từ, bài ngữ pháp và đề bạn đã tạo thành một file. Người khác nhập file này vào web (bản trên Claude hay bản độc lập đều được) là có sẵn để học, không phải tạo lại. File không chứa điểm hay tiến độ của bạn.</p>
+    <div class="panel" id="pk"><h2>Chia sẻ học liệu</h2><p class="mute" style="margin-top:0">Xuất các bộ từ, bài ngữ pháp và đề bạn đã tạo thành một file. Người khác nhập file này vào web là có sẵn để học, không phải tạo lại. File không chứa điểm hay tiến độ của bạn.</p>
       <div class="check" id="pk-opts"></div>
       <div class="row" style="margin-top:10px"><button class="btn" id="pk-dl">Xuất gói học liệu</button><label class="btn ghost" style="cursor:pointer">Nhập gói học liệu<input type="file" id="pk-up" accept=".json,application/json" class="hidden"></label></div><div id="pk-msg"></div></div>
     <div class="panel"><h2>Sao lưu dữ liệu</h2><p class="mute" style="margin-top:0">Lưu toàn bộ tiến độ của bạn (điểm, thẻ nhớ, lịch sử, học liệu) vào một file để chuyển sang máy khác hoặc phòng khi mất dữ liệu. File này là của riêng bạn, đừng gửi cho người khác.</p>
@@ -971,7 +985,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const STANDALONE=true;
-const BUILD='1797779199';
+const BUILD='1797783382';
 /* bản web: có bản mới thì tự tải lại (điện thoại khó bấm Ctrl+F5) */
 let bootT=Date.now();
 function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)||BUILD.startsWith('__'))return;
@@ -984,8 +998,16 @@ function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)
     document.body.appendChild(b);$('#upd-go').onclick=()=>{try{save();}catch(e){}setTimeout(()=>location.reload(),600);};$('#upd-x').onclick=()=>b.remove();}).catch(()=>{});}catch(e){}}
 setTimeout(checkNewBuild,2500);addEventListener('visibilitychange',()=>{if(!document.hidden)checkNewBuild();});setInterval(checkNewBuild,10*60*1000);
 /* Tài khoản: điền URL và publishable/anon key của Supabase khi đưa web lên mạng. Để trống = chỉ lưu trên máy. */
-const SUPA_URL='https://cuhuatjgrskpafdebgpb.supabase.co';
-const SUPA_KEY='sb_publishable_05AXEKz3khpGPY4t_8XDzQ_oV3IYBV5';
+/* STAGING: mọi bản preview Cloudflare (<nhánh>.tu-hoc-tieng-anh.pages.dev, khác web chính) KHÔNG nối CSDL học viên thật.
+   Điền STAGING_SUPA khi có Supabase staging riêng; để trống = chỉ lưu trên máy (review giao diện, không ghi dữ liệu lên mạng). */
+const PROD_SUPA={url:'https://cuhuatjgrskpafdebgpb.supabase.co',key:'sb_publishable_05AXEKz3khpGPY4t_8XDzQ_oV3IYBV5'};
+const STAGING_SUPA={url:'',key:''};
+const IS_STAGING=/\.tu-hoc-tieng-anh\.pages\.dev$/i.test(location.hostname);
+const SUPA_URL=IS_STAGING?(STAGING_SUPA.url.includes('cuhuatjgrskpafdebgpb')?'':STAGING_SUPA.url):PROD_SUPA.url;
+const SUPA_KEY=IS_STAGING?(SUPA_URL?STAGING_SUPA.key:''):PROD_SUPA.key;
+if(IS_STAGING)addEventListener('DOMContentLoaded',()=>{const b=document.createElement('div');b.id='staging-bar';b.setAttribute('role','status');
+  b.style.cssText='position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:300;background:#A54836;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:2px 10px;border-radius:0 0 8px 8px;pointer-events:none;white-space:nowrap';
+  b.textContent='STAGING · '+(SUPA_URL?'CSDL thử nghiệm':'chỉ lưu trên máy');b.title='Bản review, không phải web chính. Không dùng dữ liệu học viên thật.';document.body.appendChild(b);});
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const round05=x=>Math.round(x*2)/2;
@@ -1008,7 +1030,7 @@ const IC={
 function tcard(o){
   return `<div class="tcard${o.feat?' feat':''}" style="--sk:var(--c-${o.c})"><div class="thumb">${IC[o.c]||''}<span class="lab">${esc(o.lab)}</span></div>
   <div class="body"><h3>${esc(o.title)}</h3><p>${esc(o.desc)}</p><div class="tags">${(o.tags||[]).map(t=>`<span class="tag ${t[1]||''}">${esc(t[0])}</span>`).join('')}</div>
-  ${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.go||'Xem & tải đề')}</a>`:`<button class="go" data-act="${esc(o.act)}">${esc(o.go||'Làm bài')}</button>`}</div></div>`;
+  ${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.go||'Xem & tải đề')}</a>`:`<button class="go${o.lock?' locked':''}" data-act="${esc(o.act)}">${o.lock?svgI('lock'):''}${esc(o.go||'Làm bài')}${o.lock?' <small>· cần đăng nhập</small>':''}</button>`}</div></div>`;
 }
 
 /* ---------- views ---------- */
@@ -1244,12 +1266,12 @@ async function acctInit(){
   $('#acct-btn').classList.remove('hidden');$('#acct-btn').onclick=openAcct;
   if(!window.supabase){syncSt('err');return;}
   try{supa=window.supabase.createClient(SUPA_URL,SUPA_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storage:window.localStorage}});
-    supa.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_OUT'&&acct){acct=null;db=null;acctChip();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}else if(ses&&ses.user&&!acct&&ev!=='INITIAL_SESSION'){useAcct(ses.user);}});
+    supa.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_OUT'&&acct){acct=null;db=null;acctChip();try{renderPractice();}catch(e){}VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}else if(ses&&ses.user&&!acct&&ev!=='INITIAL_SESSION'){useAcct(ses.user);}});
     const{data}=await supa.auth.getSession();if(data&&data.session)useAcct(data.session.user);}catch(e){supa=null;syncSt('err');}
   acctChip();
   if($('#v-vle').classList.contains('on'))renderVle();
 }
-function useAcct(u){acct=u;uid=u.id;setTimeout(srsFlush,3000);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}
+function useAcct(u){acct=u;try{renderPractice();}catch(e){}uid=u.id;setTimeout(srsFlush,3000);setTimeout(gramSrsFlush,3500);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();const rv=$('div#v-review');if(rv&&rv.classList.contains('on'))renderReview();}
 function acctName(){return acct?(acct.email||'').split('@')[0]:'';}
 function syncSt(st){syncState=st;const d=$('#acct-dot');if(d)d.className='dot '+({ok:'on',busy:'busy',wait:'busy',err:'err'}[st]||'');const m=document.querySelector('#ac-sync');if(m)m.innerHTML=syncText();}
 function syncText(){return {ok:'Đã lưu lên tài khoản.',busy:'Đang lưu…',wait:'Sắp lưu…',err:'Chưa lưu được lên mạng (mất mạng?). Dữ liệu vẫn còn trên máy, sẽ lưu lại khi bạn học tiếp.'}[syncState]||'Dữ liệu tự lưu lên tài khoản mỗi khi bạn học.';}
@@ -1262,12 +1284,10 @@ function openAcct(){
     if(acct){d.innerHTML=`<div style="max-width:400px"><div class="row" style="justify-content:space-between"><h2 style="margin:0;font-size:16px">Tài khoản</h2><button class="btn ghost sm" data-x>Đóng</button></div>
       <p>Đang đăng nhập: <b>${esc(acct.email||'')}</b></p><p class="mute" id="ac-sync">${syncText()}</p>
       <p class="mute">Mở web trên máy khác và đăng nhập email này là thấy đúng tiến độ. Hai người có thể dùng chung một tài khoản (chọn tên ở nút Bạn) hoặc mỗi người một tài khoản.</p>
-      <div class="row" style="margin:0 0 8px"><button class="btn sm ghost" id="ac-ai">⚙ Key Gemini của tôi ${myKey()?'(đã có ✓)':'(chưa có)'}</button></div>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="ac-api" ${lsGet('vstep-api')!==0?'checked':''}> <b>AI tự động bằng Gemini</b> <span class="mute">(không phải copy–dán; hết lượt miễn phí thì tự chuyển sang copy–dán)</span></label>
       <div class="row"><button class="btn ghost" id="ac-now">Lưu ngay</button><button class="btn ghost" id="ac-out">Đăng xuất</button></div></div>`;
       d.querySelector('[data-x]').onclick=()=>d.remove();
       d.querySelector('#ac-now').onclick=()=>{clearTimeout(saveT);pushRemote();};
-      d.querySelector('#ac-ai').onclick=()=>{d.remove();openAiSettings();};
       d.querySelector('#ac-api').onchange=e=>{lsSet('vstep-api',e.target.checked?1:0);lsSet('vstep-api-off-until',0);};
       d.querySelector('#ac-out').onclick=async()=>{if(saveT){clearTimeout(saveT);}await pushRemote().catch(()=>{});await supa.auth.signOut();try{localStorage.removeItem(LSK())}catch(e){}location.reload();};
       return;}
@@ -1277,13 +1297,12 @@ function openAcct(){
       <input id="ac-pw" type="password" placeholder="Mật khẩu (ít nhất 6 ký tự)" autocomplete="current-password" style="width:100%">
       <div class="row" style="margin-top:12px"><button class="btn" id="ac-in">Đăng nhập</button><button class="btn ghost" id="ac-up">Tạo tài khoản</button><button class="btn ghost sm" id="ac-fg">Quên mật khẩu</button></div>
       <div id="ac-msg" style="margin-top:8px"></div>
-      <p class="mute" style="margin-top:12px"><a href="#" id="ac-local">Dùng trên máy này, không cần tài khoản</a> · <a href="#" id="ac-aik">⚙ Dán key Gemini</a></p></div>`;
+      <p class="mute" style="margin-top:12px"><a href="#" id="ac-local">Dùng trên máy này, không cần tài khoản</a></p></div>`;
     const msg=(t,ok)=>d.querySelector('#ac-msg').innerHTML=`<div class="note" ${ok?'style="background:var(--okbg);color:var(--ok)"':''}>${t}</div>`;
     const cred=()=>({email:d.querySelector('#ac-em').value.trim(),password:d.querySelector('#ac-pw').value});
     const busy=(on)=>d.querySelectorAll('button').forEach(b=>b.disabled=on);
     d.querySelector('[data-x]').onclick=()=>d.remove();
     d.querySelector('#ac-local').onclick=e=>{e.preventDefault();lsSet('vstep-localonly',1);d.remove();};
-    d.querySelector('#ac-aik').onclick=e=>{e.preventDefault();openAiSettings();};
     const done=async u=>{useAcct(u);lsSet('vstep-localonly',0);d.remove();await loadState();};
     d.querySelector('#ac-in').onclick=async()=>{const c=cred();if(!c.email||!c.password)return msg('Nhập email và mật khẩu.');busy(true);
       const{data,error}=await supa.auth.signInWithPassword(c);busy(false);if(error)return msg(esc(AUTHVI(error.message)));done(data.user);};
@@ -1375,18 +1394,20 @@ const CAT={
   {id:'r4',lab:'Full',title:'Đề Reading đầy đủ',desc:'4 bài đọc tăng dần độ khó (B1 → C1), 40 câu, 60 phút như thi thật.',tags:[['B1→C1'],['40 câu','o'],['Giải thích','g']],n:4,min:60},
  ],
 };
+/* Bài ở Phòng học lấy từ Kho đề (chấm ở máy chủ) nên cần đăng nhập: khách thấy khoá ngay trên nút, không phải bấm rồi mới biết. */
 function renderPractice(){
-  const s=(id,icon,title,desc,arr,c,kind)=>`<div class="sec" id="${id}"><h2>${title}</h2><p>${desc}</p><div class="grid">${arr.map(o=>tcard({...o,c,act:kind+':'+o.id})).join('')}</div></div>`;
-  $('#practice-body').innerHTML=
-    `<div class="sec" id="s-basic"><h2>Nền tảng A1–A2</h2><p>Bài ngắn, từ dễ, nói chậm, dành cho người mới bắt đầu hoặc muốn lấy lại gốc. Đề theo mức A1 hoặc A2 đang chọn ở thanh độ khó (nếu đang chọn B1 trở lên thì dùng A2).</p><div class="grid">${CAT.basic.map(o=>tcard({...o,act:'basic:'+o.id})).join('')}</div></div>`+
+  const lock=!acct,tc=o=>tcard({...o,lock});
+  const s=(id,icon,title,desc,arr,c,kind)=>`<div class="sec" id="${id}"><h2>${title}</h2><p>${desc}</p><div class="grid">${arr.map(o=>tc({...o,c,act:kind+':'+o.id})).join('')}</div></div>`;
+  $('#practice-body').innerHTML=(lock?`<div class="panel note-lock">${svgI('lock')}<span>Bài luyện VSTEP ở đây lấy từ Kho đề đã duyệt, chấm ở máy chủ nên cần <b>đăng nhập</b>. Không cần đăng nhập: TOEIC, Sổ tay từ vựng, Ngữ pháp, Nghe chép & nhại, Test đầu vào.</span></div>`:'')+
+    `<div class="sec" id="s-basic"><h2>Nền tảng A1–A2</h2><p>Bài ngắn, từ dễ, nói chậm, dành cho người mới bắt đầu hoặc muốn lấy lại gốc. Đề theo mức A1 hoặc A2 đang chọn ở thanh độ khó (nếu đang chọn B1 trở lên thì dùng A2).</p><div class="grid">${CAT.basic.map(o=>tc({...o,act:'basic:'+o.id})).join('')}</div></div>`+
     s('s-speak','','Speaking','Thi trên máy khoảng 12 phút, 3 phần. Bấm mic để nói, web chuyển lời nói thành chữ để chấm theo 5 tiêu chí VSTEP.',CAT.speak,'speak','speak')+
     s('s-write','','Writing','60 phút: Task 1 thư (1/3 điểm) và Task 2 luận (2/3 điểm). Chấm theo 4 tiêu chí: hoàn thành yêu cầu, tổ chức bài, từ vựng, ngữ pháp.',CAT.write,'write','write')+
     s('s-listen','','Listening','35 câu, khoảng 40 phút, 3 phần. Nghe lại bao nhiêu lần cũng được, có chỉnh tốc độ; bật Chế độ thi nếu muốn nghe 1 lần như thật. Transcript mở sau khi nộp.',CAT.listen,'listen','listen')+
     s('s-read','','Reading','40 câu, 60 phút, 4 bài đọc. Kỹ năng: ý chính, chi tiết, từ vựng trong ngữ cảnh, quy chiếu, suy luận.',CAT.read,'read','read')+
     `<div class="sec" id="s-full"><h2>Thi thử</h2><p>Làm liền mạch để biết mình đang ở bậc nào.</p><div class="grid">
-      ${tcard({c:'mix',lab:'15 phút',title:'Thi thử nhanh',desc:'1 bài Đọc 10 câu + 4 bài Nghe Phần 1 (14 câu) lấy từ Kho đề đã duyệt.',tags:[['14 câu'],['Nhanh','o']],act:'quick:',go:'Bắt đầu'})}
-      ${tcard({c:'read',lab:'60 phút',title:'Reading đầy đủ',desc:'4 bài, 40 câu, tính giờ như thi thật.',tags:[['40 câu']],act:'read:r4',go:'Bắt đầu'})}
-      ${tcard({c:'listen',lab:'~35 phút',title:'Listening đầy đủ',desc:'Đủ 3 phần (8 + 12 + 15 câu).',tags:[['35 câu']],act:'listenfull:',go:'Bắt đầu'})}
+      ${tc({c:'mix',lab:'15 phút',title:'Thi thử nhanh',desc:'1 bài Đọc 10 câu + 4 bài Nghe Phần 1 (14 câu) lấy từ Kho đề đã duyệt.',tags:[['14 câu'],['Nhanh','o']],act:'quick:',go:'Bắt đầu'})}
+      ${tc({c:'read',lab:'60 phút',title:'Reading đầy đủ',desc:'4 bài, 40 câu, tính giờ như thi thật.',tags:[['40 câu']],act:'read:r4',go:'Bắt đầu'})}
+      ${tc({c:'listen',lab:'~35 phút',title:'Listening đầy đủ',desc:'Đủ 3 phần (8 + 12 + 15 câu).',tags:[['35 câu']],act:'listenfull:',go:'Bắt đầu'})}
     </div></div>`;
 }
 document.querySelectorAll('#lvlseg button').forEach(b=>b.onclick=()=>{LVL=b.dataset.l;document.querySelectorAll('#lvlseg button').forEach(x=>x.classList.toggle('on',x===b));});
@@ -2083,7 +2104,7 @@ function renderHome(){
 }
 
 /* =================== FRONTEND V4: tiêu đề trang, Trang chủ “Hôm nay”, phong cảnh theo chủ đề, Ôn tập =================== */
-function viewTitle(v){return({home:'Trang chủ',review:'Ôn tập',today:'Hồ sơ',practice:'Phòng học',vocab:'Sổ tay từ vựng',grammar:'Ngữ pháp',drill:'Nghe chép & nhại',tips:'Bí kíp',
+function viewTitle(v){return({home:'Trang chủ',review:'Ôn tập',today:'Hôm nay',practice:'Phòng học',vocab:'Sổ tay từ vựng',grammar:'Ngữ pháp',drill:'Nghe chép & nhại',tips:'Bí kíp',
   vle:'Kho đề VSTEP',bank:'Đề PDF',toeic:'TOEIC',progress:'Tiến độ',coach:'Cố vấn AI',gpt:'ChatGPT'})[v]||'';}
 /* khu vực màu (theo demo V4): xanh lá = học hằng ngày, đỏ gạch = phòng học, navy = kho đề & tiến độ (có cột trái) */
 function viewArea(v){return ['practice'].includes(v)?'read':['vle','bank','toeic','progress','vocab','grammar','drill','tips'].includes(v)?'bank':'home';}
@@ -2122,17 +2143,17 @@ const ICO={book:'<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0
   mic:'<path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>',
   chev:'<path d="m9 18 6-6-6-6"/>',cal:'<path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/>',
   chart:'<path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/>',note:'<path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/>',
-  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',check:'<path d="m5 12 5 5 9-10"/>'};
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',check:'<path d="m5 12 5 5 9-10"/>',lock:'<rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>'};
 const svgI=(k,c)=>`<svg class="ic ${c||''}" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
 /* Kế hoạch hôm nay ở trang chủ: chỉ ĐỌC dữ liệu lộ trình hằng ngày hiện có (không tạo ngày mới, không gọi AI/API). */
 function homeToday(){
   const D=dl(),d=D.days[todayKey()]||null,pl=P().plan,due=dueList().length,prev=prevDay(),rows=[];
   const dn=k=>!!(d&&d.done&&d.done[k]===true);
   if(prev)rows.push({t:'Kiểm tra bài cũ',m:'Từ và ngữ pháp buổi trước',done:dn('review')});
-  rows.push({t:'Ôn thẻ từ đến hạn',m:due?`${due} thẻ`:'Hôm nay không có thẻ đến hạn',done:dn('srs')||(!due&&!!d),go:'review'});
+  rows.push({t:'Ôn thẻ từ đến hạn',m:due?`${due} thẻ`:'Hôm nay không có thẻ đến hạn',done:dn('srs')||!due,go:'review'});
   let topic='',min=0,skill='';
   if(pl&&pl.days&&d&&d.tasks){d.tasks.forEach((x,i)=>{rows.push({t:taskLabel(x),m:x.min?`${x.min} phút`:'',done:dn('t'+i)});min+=+x.min||0;if(!topic&&x.type==='vocab'&&x.topic)topic=x.topic;if(!skill&&x.type==='skill')skill=taskLabel(x);});if(!topic)topic=d.title||'';}
-  else if(pl&&pl.days)rows.push({t:'Bài theo lộ trình cá nhân của bạn',m:'Mở Hồ sơ để xếp bài hôm nay'});
+  else if(pl&&pl.days)rows.push({t:'Bài theo lộ trình cá nhân của bạn',m:'Mở mục Hôm nay để xếp bài'});
   else{const lv=D.level,g=d&&d.gram?gramFind(d.gram):null,act=(d&&d.skill)||skillFor(lv,new Date());skill=actLabel(act);
     rows.push({t:`Từ mới ${lv}`,m:`${wpd(lv)} từ`,done:dn('words')});
     rows.push({t:g?`Ngữ pháp: ${g[2]}`:`Ngữ pháp ${lv}`,m:g?g[0]:'Bài tiếp theo ở trình độ của bạn',done:dn('gram')});
@@ -2150,7 +2171,7 @@ function renderHomeV4(){
   $('#h4-topic').textContent=g.vi;
   $('#h4-title').textContent=topic?topic.charAt(0).toUpperCase()+topic.slice(1):`Học ${lv} mỗi ngày`;
   const mins=min||((P().plan&&P().plan.minutes)||0);
-  $('#h4-meta').innerHTML=[svgI('book')+esc(skill?skill.split(':')[0]:'4 kỹ năng'),`<i>·</i>${plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:esc(lv)}`,`<i>·</i>${svgI('clock')}${mins?mins+' phút':'30–45 phút'}`,`<i>·</i>Đã xong ${done}/${rows.length}`].join(' ');
+  $('#h4-meta').innerHTML=[svgI('book')+esc(skill?skill.split(':')[0]:'4 kỹ năng'),`<i>·</i>${plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:esc(lv)}`,`<i>·</i>${svgI('clock')}${mins?mins+' phút':'30–45 phút'}`,`<i>·</i>Đã xong ${done}/${rows.length}`].map(x=>`<span class="mi">${x}</span>`).join(' ');
   $('#h4-go-t').textContent=d&&d.complete?'Xem lại bài hôm nay':done?'Tiếp tục học':'Bắt đầu học';
   const {q,e}=focusData(),weak=q.filter(x=>x.acc<.8).length+e.length,sk=HOME_SK.map(x=>state.last&&state.last[x[3]]).filter(x=>x!=null&&isFinite(+x));
   $('#h4-strip').innerHTML=[
@@ -2165,7 +2186,7 @@ function renderHomeV4(){
   $('#h4-src').textContent=plan?'Theo lộ trình cá nhân bạn đã tạo.':'Theo luồng học hằng ngày hiện có. Lộ trình tự động theo năng lực đang được xây.';
 }
 function renderReview(){
-  const box=$('#rv-list');if(!box||!state.profiles)return;renderSrsQueue();const due=dueList().length,{q,e,g}=focusData();
+  const box=$('#rv-list');if(!box||!state.profiles)return;renderSrsQueue();renderSrvReview();const due=dueList().length,{q,e,g}=focusData();
   const weak=q.filter(x=>x.acc<.8).length;
   const rows=[
     {t:'Thẻ từ đến hạn',v:due,m:due?'Ôn bằng thẻ nhớ: Quên, Khó, Nhớ, Dễ. Lịch giãn dần 1, 3, 7, 14, 30 ngày.':'Không có thẻ đến hạn. Học từ mới ở Lộ trình hoặc Từ vựng.',b:due?'Ôn ngay':'Mở Từ vựng',a:'vocab-due'},
@@ -2201,6 +2222,63 @@ async function renderSrsQueue(){
     if(v.length){show('vocab');setTimeout(()=>{const b=studyBox();b.innerHTML='<h2>Ôn ưu tiên hôm nay</h2><div id="v-rev"></div>';flash(v,$('#v-rev'),()=>{if(ne){VLE.tab='due';show('vle');}});},0);}
     else{VLE.tab='due';show('vle');}};
 }
+
+/* Lô 27: ôn ngữ pháp và lỗi bài đầu vào chấm ở MÁY CHỦ (migration 010). Máy chỉ gửi câu trả lời, máy chủ đọc khoá theo version bài.
+   Bài tự soát (viết lại, dịch, sắp xếp có thể có cách khác) không gửi: không giả đúng/sai. Không đăng nhập thì chỉ lưu tiến độ trên máy như cũ. */
+function gramSrsQueue(it,ver){
+  if(!it||!it.xid||!Number.isInteger(+ver)||+ver<1||it._resp==null||it._resp==='')return;
+  if(!['mcq','error','type'].includes(it.gt)&&!(it.gt==='order'&&!it.selfCheck))return;
+  (state.gSrsQ=state.gSrsQ||[]).push({event_id:vleIdem(),id:it.xid,version:+ver,response:it._resp,independent:true});
+  if(state.gSrsQ.length>500)state.gSrsQ.splice(0,state.gSrsQ.length-500);
+  save();clearTimeout(gramSrsQueue.t);gramSrsQueue.t=setTimeout(gramSrsFlush,2500);}
+async function gramSrsFlush(){
+  const q=state.gSrsQ||[];if(!q.length||!supa||!acct||gramSrsFlush.busy)return;gramSrsFlush.busy=true;
+  try{const part=q.slice(0,100);await vleRpc('vle_srs_grammar_review',{p_events:part});
+    state.gSrsQ=(state.gSrsQ||[]).filter(e=>!part.includes(e));save();if(state.gSrsQ.length)setTimeout(gramSrsFlush,500);}
+  catch(e){const m=String(e&&e.message||'');if(/srs_/.test(m)){state.gSrsQ=(state.gSrsQ||[]).slice(1);save();}}
+  finally{gramSrsFlush.busy=false;}}
+function srvBox(title){const w=$('#rv-run');w.style.display='block';
+  w.innerHTML=`<div class="row" style="justify-content:space-between"><h2 style="margin:0;font-size:16px">${esc(title)}</h2><button class="btn ghost sm" id="rv-x">Đóng</button></div><div id="rv-run-b" style="margin-top:12px"></div>`;
+  $('#rv-x').onclick=()=>{w.style.display='none';renderReview();};w.scrollIntoView({behavior:'smooth'});return $('#rv-run-b');}
+async function renderSrvReview(){
+  const host=$('#rv-srv');if(!host)return;if(!supa||!acct){host.innerHTML='';return;}
+  const today=SRS.day();let g=null,p=null;
+  try{await gramSrsFlush();const r=await vleRpc('vle_srs_my_states',{p_kind:'grammar'});g=(Array.isArray(r)?r:[]).filter(x=>!x.resolved&&x.due_date<=today);}catch(e){g=null;}
+  try{const r=await vleRpc('vle_placement_due');p=(Array.isArray(r)?r:[]).filter(x=>x.due_date<=today);}catch(e){p=null;}
+  const rows=[];
+  if(g)rows.push({t:'Ngữ pháp đến hạn ôn',v:g.length,m:g.length?'Câu ngữ pháp bạn từng làm sai hoặc đến lượt nhắc lại. Máy chủ chấm, đúng thì giãn lịch.':'Không có câu ngữ pháp nào đến hạn. Làm bài trong Ngữ pháp để có lịch ôn.',a:'g'});
+  if(p)rows.push({t:'Lỗi bài đầu vào',v:p.length,m:p.length?'Câu đã sai trong bài kiểm tra đầu vào, làm lại đến khi nhớ chắc.':'Không có câu đầu vào nào đến hạn ôn.',a:'p'});
+  host.innerHTML=rows.map(r=>`<li class="rv-r"><div class="rv-v${r.v?' on':''}">${r.v}</div><div class="rv-b"><b>${esc(r.t)}</b><small>${esc(r.m)}</small></div>${r.v?`<button class="btn sm" data-srv="${r.a}">Ôn ngay</button>`:''}</li>`).join('');
+  host.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>b.dataset.srv==='g'?srvGramRun(g):srvPlaceRun(p));}
+async function srvGramRun(list){
+  const box=srvBox('Ôn ngữ pháp đến hạn');box.innerHTML=spin('Đang mở bài…');const L={},items=[];
+  for(const st of list.slice(0,20)){const lid=String(st.id).replace(/-\d+$/,'');if(!(lid in L))L[lid]=await cntGram(lid);const B=L[lid];
+    if(!B||+B.version!==+st.version)continue;const e=(B.exercises||[]).find(x=>x.id===st.id),it=e&&gramItem(e);if(it){it._ver=B.version;items.push(it);}}
+  if(!items.length){box.innerHTML='<p class="mute">Các câu đến hạn thuộc phiên bản bài học cũ, không còn trong học liệu hiện tại.</p>';return;}
+  exQuiz(box,shuffle(items),{onItem:(it,ok,ovr)=>{if(!ovr)gramSrsQueue(it,it._ver);},onDone:(s,t)=>{setTimeout(gramSrsFlush,0);addHist('Ngữ pháp',`${s}/${t}`,'Ôn ngữ pháp đến hạn');return '';}});}
+async function srvPlaceRun(list){
+  const box=srvBox('Ôn lỗi bài đầu vào');box.innerHTML=spin('Đang tải câu hỏi…');let pub;
+  try{pub=await vlePlacePublic();}catch(e){box.innerHTML=`<p class="mute">${esc(vleMsg(e))}</p>`;return;}
+  const qs=list.filter(x=>x.assessment_id===pub.id&&+x.version===+pub.version).map(s=>({s,q:(pub.questions||[]).find(x=>x.id===s.id)})).filter(x=>x.q&&Array.isArray(x.q.choices));
+  if(!qs.length){box.innerHTML='<p class="mute">Các câu đến hạn thuộc bản đầu vào cũ, không còn trên máy. Tải lại trang để lấy bản mới.</p>';return;}
+  let i=0,score=0;
+  const draw=()=>{
+    if(i>=qs.length){box.innerHTML=`<div class="result"><div class="row"><span class="big">${score}/${qs.length}</span><span>${score===qs.length?'Đúng hết. Máy chủ sẽ nhắc lại sau vài ngày.':'Câu sai sẽ quay lại vào ngày mai.'}</span></div></div>`;addHist('Đầu vào',`${score}/${qs.length}`,'Ôn lỗi bài đầu vào');renderSrvReview();return;}
+    const {s,q}=qs[i],ps=q.passage_id&&(pub.passages||[]).find(x=>x.id===q.passage_id);
+    box.innerHTML=`<div class="row" style="justify-content:space-between"><span class="mute">Câu ${i+1}/${qs.length}</span><span class="tag">${esc(q.skill||'')} · ${esc(q.level||'')}</span></div>${ps?`<div class="en" style="margin:8px 0;white-space:pre-wrap">${esc(ps.text||'')}</div>`:''}<div class="q" style="border:0"><div class="qt" style="font-size:16px">${fmt(q.prompt||'')}</div><div style="margin-top:8px">${q.choices.map((o,j)=>`<label class="opt"><input type="radio" name="plr" value="${j}"><span>${esc(o)}</span></label>`).join('')}</div><div class="exp hidden pl-exp"></div></div><div class="row"><button class="btn pl-go">Kiểm tra</button></div>`;
+    let sel=-1;box.querySelectorAll('input[name=plr]').forEach(x=>x.onchange=()=>{sel=+x.value;box.querySelectorAll('.opt').forEach((o,j)=>o.classList.toggle('sel',j===sel));});
+    const go=box.querySelector('.pl-go'),ex=box.querySelector('.pl-exp');
+    go.onclick=async()=>{if(go.dataset.next){i++;return draw();}if(sel<0||go.disabled)return;go.disabled=true;
+      s._ev=s._ev||{};const ev=s._ev[sel]=s._ev[sel]||vleIdem();  /* bấm lại khi mất mạng: cùng mã sự kiện, máy chủ không tính hai lần */
+      try{const r=await vleRpc('vle_placement_review',{p_events:[{event_id:ev,assessment_id:s.assessment_id,version:+s.version,id:s.id,selected_index:sel}]}),x=Array.isArray(r)&&r[0];
+        if(!x)throw{message:'Không chấm được, thử lại.'};
+        const os=box.querySelectorAll('.opt');if(os[x.answer])os[x.answer].classList.add('ok');if(!x.correct&&os[sel])os[sel].classList.add('bad');
+        box.querySelectorAll('input[name=plr]').forEach(y=>y.disabled=true);if(x.correct)score++;
+        ex.innerHTML=(x.correct?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> ')+esc(x.explain_vi||'');ex.classList.remove('hidden');
+        go.textContent=i+1<qs.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;}
+      catch(e){ex.innerHTML=esc(vleMsg(e));ex.classList.remove('hidden');}
+      finally{go.disabled=false;}};};
+  draw();}
 
 const viNum=x=>{const n=+x;return isFinite(n)?n.toFixed(1).replace('.',','):String(x);};
 /* tờ bài Viết ở hero: bài Viết đã chấm gần nhất, chưa có thì bài mẫu (có nhãn "Ví dụ bài đã chấm") */
@@ -2763,7 +2841,7 @@ function renderBank(){
   renderGroup();renderMats();
   {const v=$('#pg-verify');if(v){v.checked=state.verifyGen!==false;v.onchange=e=>{state.verifyGen=e.target.checked;save();};}}
   const gs=(state.gens||[]).filter(g=>!genF||g.score===genF);
-  $('#gen-list').innerHTML=gs.length?gs.map(g=>`<div class="tcard" style="--sk:var(--c-${GC[g.score]||'mix'})"><div class="thumb">${IC[GC[g.score]]||IC.mix}<span class="lab">${GL[g.score]||''}</span></div><div class="body"><h3>${esc(g.label)}</h3><p>${g.n} câu · ${new Date(g.t).toLocaleDateString('vi-VN')} · ${g.runs?`đã làm ${g.runs} lần`:'<b>chưa làm</b>'}</p><div class="row" style="justify-content:space-between"><button class="go" data-gen="${g.id}">${g.runs?'Làm lại':'Làm bài'}</button><button class="go" style="color:var(--mute)" data-gdel="${g.id}">Xoá</button></div></div></div>`).join(''):'<p class="mute">Chưa có đề nào. Làm một bài ở mục Luyện đề hoặc bấm “Tạo” ở trên.</p>';
+  $('#gen-list').innerHTML=gs.length?gs.map(g=>`<div class="tcard" style="--sk:var(--c-${GC[g.score]||'mix'})"><div class="thumb">${IC[GC[g.score]]||IC.mix}<span class="lab">${GL[g.score]||''}</span></div><div class="body"><h3>${esc(g.label)}</h3><p>${g.n} câu · ${new Date(g.t).toLocaleDateString('vi-VN')} · ${g.runs?`đã làm ${g.runs} lần`:'<b>chưa làm</b>'}</p><div class="row" style="justify-content:space-between"><button class="go" data-gen="${g.id}">${g.runs?'Làm lại':'Làm bài'}</button><button class="go" style="color:var(--mute)" data-gdel="${g.id}">Xoá</button></div></div></div>`).join(''):'<p class="mute">Chưa có đề nào được lưu ở đây. Đề luyện mới nằm trong Kho đề.</p>';
   $('#gen-list').querySelectorAll('[data-gen]').forEach(b=>b.onclick=()=>openGen(b.dataset.gen));
   $('#gen-list').querySelectorAll('[data-gdel]').forEach(b=>b.onclick=()=>confirmBox('Xoá đề này?','Xoá',async()=>{const id=b.dataset.gdel;state.gens=state.gens.filter(g=>g.id!==id);save();await delDoc('gen_'+id);renderBank();}));
   const ex=state.exams||[];
@@ -3165,9 +3243,9 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       let ok;
-      if(it.t==='mcq'){if(sel<0)return;ok=sel===it.answer;const os=el.querySelectorAll('.opt');os[it.answer].classList.add('ok');if(!ok)os[sel].classList.add('bad');el.querySelectorAll('input').forEach(x=>x.disabled=true);}
+      if(it.t==='mcq'){if(sel<0)return;it._resp=sel;ok=sel===it.answer;const os=el.querySelectorAll('.opt');os[it.answer].classList.add('ok');if(!ok)os[sel].classList.add('bad');el.querySelectorAll('input').forEach(x=>x.disabled=true);}
       else if(it.t==='free'){const v=normA(inp.value);if(!v)return;ok=it.own?ownOK(inp.value,it.key):(it.alts||[it.answer]).some(a=>transOK(inp.value,a,it.key));inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
-      else{const v=normA(inp.value);if(!v)return;ok=[].concat(it.answer).map(normA).includes(v);inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
+      else{const v=normA(inp.value);if(!v)return;it._resp=inp.value;ok=[].concat(it.answer).map(normA).includes(v);inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> '+(it.t!=='mcq'?`Đáp án: <b>${esc([].concat(it.answer)[0])}</b>. `:''))+fmt(it.explain||'');ex.classList.remove('hidden');
       if(it.t==='free'){ex.innerHTML=it.own?((ok?'<b style="color:var(--ok)">Đạt.</b> Tự đọc lại xem ngữ pháp đã đúng chưa. ':'<b style="color:var(--red)">Chưa đạt.</b> Câu cần có từ đã cho và ít nhất 5 từ. ')+(it.answer?`Câu ví dụ: <b>${esc(it.answer)}</b> `:'')):(ok?'<b style="color:var(--ok)">Đạt.</b> ':'<b style="color:var(--red)">Chưa sát câu mẫu.</b> ')+`Câu mẫu: <b>${esc(it.answer)}</b> `+(ok?'':'Câu của bạn có thể vẫn đúng nếu diễn đạt khác. ')+fmt(it.explain||'');
@@ -3186,7 +3264,7 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       if(picked.length<toks.length)return;
-      const got=normA(picked.map(x=>x.t).join(' '));const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
+      it._resp=picked.map(x=>x.t).join(' ');const got=normA(it._resp);const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       build.style.borderColor=ok?'var(--ok)':'var(--red)';
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':`<b style="color:var(--red)">Chưa đúng.</b> Câu đúng: <b>${esc(toks.join(' '))}</b> `)+fmt(it.explain||'');ex.classList.remove('hidden');
@@ -3342,7 +3420,8 @@ function renderGrammar(){
   $('#g-list').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>openGram(b.dataset.g));
 }
 const GMODES=[['mix','Trộn tất cả'],['mcq','Trắc nghiệm'],['type','Điền dạng đúng'],['error','Tìm lỗi sai'],['order','Sắp xếp câu'],['rewrite','Viết lại câu'],['trans','Dịch sang tiếng Anh']];
-function gramItem(e){
+function gramItem(e){const it=gramItem0(e);if(it&&e&&e.id)it.xid=e.id;return it;}
+function gramItem0(e){
   const ex=e.explain_vi||'',ans=[].concat(e.answer||[]).filter(Boolean);
   if(e.type==='error'&&Array.isArray(e.options))return{t:'mcq',q:'Tìm phần SAI trong câu: '+e.q,options:e.options,answer:+e.answer,explain:(e.fix?'Sửa đúng: `'+e.fix+'`. ':'')+ex,review:e.q+(e.fix?' → '+e.fix:''),gt:'error'};
   if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,alts:ans,selfCheck:/self_check/.test(e.grading||''),q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
@@ -3396,7 +3475,7 @@ Return ONLY JSON: {"exercises":[{"type":"mcq|type|error|order|rewrite|trans","q"
       if(items.length<Math.min(n,mode==='mix'?n:6)){$('#g-msg').innerHTML=`<p class="mute">Kho mới có ${items.length} câu${mode==='mix'?'':' dạng này'}. Chọn ít câu hơn hoặc dạng khác, hoặc làm luôn số câu đang có.</p><button class="btn sm" id="g-anyway">Làm ${items.length} câu</button>`;
         if(!items.length){$('#g-anyway').remove();}else $('#g-anyway').onclick=()=>{$('#g-msg').innerHTML='';runEx(items);};return;}
       $('#g-msg').innerHTML='';runEx(items);};
-    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
+    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);if(B&&!ovr&&B.exercises.some(x=>x.id===it.xid))gramSrsQueue(it,B.version);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
   };
   if(L&&L.intro_vi)return draw();
   /* Zero AI: chỉ mở bài ngữ pháp soạn sẵn; chưa có thì báo thiếu, không sinh bài */
@@ -3568,7 +3647,7 @@ function installProfiles(){
 }
 function renderAll(){
   try{renderProfileChip();renderRoad();renderScore();renderVocab();renderBank();renderHome();renderPack();}catch(e){}
-  const on=document.querySelector('.view.on');if(on){const v=on.id.slice(2);if(v==='today')renderToday();if(v==='grammar')renderGrammar();}
+  const on=document.querySelector('.view.on');if(on){const v=on.id.slice(2);if(v==='today')renderToday();if(v==='grammar')renderGrammar();if(v==='review')renderReview();}
 }
 function renderProfileChip(){const b=$('#prof-btn');if(b&&state.profiles)b.querySelector('.lbl').textContent=P().name||'Bạn';}
 function openProfiles(){
@@ -3973,7 +4052,7 @@ async function renderPack(){
   const nd=(state.decks||[]).length,ng=(state.gens||[]).length,np=Object.values(state.pool||{}).reduce((a,x)=>a+(x||[]).length,0);
   el.innerHTML=`<label><input type="checkbox" data-o="decks" ${nd?'checked':'disabled'}><span>Bộ từ vựng (${nd} bộ)</span></label>
     <label><input type="checkbox" data-o="gram" checked><span>Bài ngữ pháp đã soạn (<span id="pk-gn">đang đếm…</span>)</span></label>
-    <label><input type="checkbox" data-o="gens" ${ng?'checked':'disabled'}><span>Đề trắc nghiệm AI đã tạo (${ng} đề)</span></label>
+    <label><input type="checkbox" data-o="gens" ${ng?'checked':'disabled'}><span>Đề trắc nghiệm đã tạo trước đây (${ng} đề)</span></label>
     <label><input type="checkbox" data-o="pool" ${np?'checked':'disabled'}><span>Đề Viết, Nói chưa dùng (${np} đề)</span></label>`;
   const g=await gramDocs();const n=Object.keys(g).length;$('#pk-gn').textContent=n+' bài';if(!n)el.querySelector('[data-o=gram]').disabled=true,el.querySelector('[data-o=gram]').checked=false;
 }
@@ -4330,9 +4409,9 @@ function vleSpark(series){
 }
 async function vleProg(){
   const box=$('#vle-body');box.innerHTML=spin('Đang tải tiến độ…');let p;
-  let m=null;try{[p,m]=await Promise.all([vleRpc('vle_progress'),vleRpc('vle_mastery').catch(()=>null)]);}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
+  let m=null,wk=null;try{[p,m,wk]=await Promise.all([vleRpc('vle_progress'),vleRpc('vle_mastery').catch(()=>null),vleRpc('vle_progress_week').catch(()=>null)]);}catch(e){box.innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;return;}
   const pf=p.profile||{},sk=p.skills||{};
-  let h=vleMasteryHTML(m)+`<div class="panel"><h2>Mục tiêu</h2><div class="row"><label class="mute">Bậc <select id="vp-lv"><option value="">Chưa chọn</option>${['B1','B2','C1'].map(l=>`<option ${pf.goal_level===l?'selected':''}>${l}</option>`).join('')}</select></label>
+  let h=vleWeekHTML(wk)+(wk?'<h2 class="vle-part">Đánh giá có chấm</h2>':'')+vleMasteryHTML(m)+`<div class="panel"><h2>Mục tiêu</h2><div class="row"><label class="mute">Bậc <select id="vp-lv"><option value="">Chưa chọn</option>${['B1','B2','C1'].map(l=>`<option ${pf.goal_level===l?'selected':''}>${l}</option>`).join('')}</select></label>
     <label class="mute">Ngày thi <input type="date" id="vp-date" value="${esc(pf.goal_date||'')}"></label><label class="mute">Phút/ngày <input type="number" id="vp-min" min="5" max="480" step="5" style="width:80px" value="${esc(pf.preferred_daily_minutes||'')}"></label><button class="btn sm" id="vp-save">Lưu</button><span id="vp-msg" class="mute" aria-live="polite"></span></div>
     ${pf.goal_date?`<p class="mute" style="margin-bottom:0">Còn ${Math.max(0,Math.ceil((new Date(pf.goal_date)-Date.now())/864e5))} ngày.</p>`:''}</div>`;
   h+=`<div class="vle-skills">${['reading','listening','writing','speaking'].map(s=>{const x=sk[s];return `<div class="panel vle-sk"><div class="mute">${VLE_SK[s]}</div>${x?`<div class="vle-big">${vleNum(x.last_score)}</div><div class="mute">${x.n} bài · ${x.n_first} lần đầu</div>${vleSpark(x.series)}${x.enough?'':'<div class="mute">Chưa đủ dữ liệu để đánh giá mạnh, yếu</div>'}`:'<div class="mute" style="margin-top:6px">Chưa làm bài nào</div>'}</div>`;}).join('')}</div>
@@ -4346,7 +4425,7 @@ async function vleProg(){
   if((p.recommend||[]).length)h+=`<div class="panel"><h2>Gợi ý bài tiếp theo</h2>${p.recommend.map(r=>`<div class="vle-row"><div><div class="vle-t">${esc(vleClip(r.title))}</div><div class="mute">${VLE_SK[r.skill]} · ${esc(r.topic)} · ${esc(r.reason)}</div></div><button class="btn sm" data-rec="${esc(r.id)}" data-v="${r.version}">Làm bài</button></div>`).join('')}</div>`;
   h+=`<div class="panel"><h2>Lịch sử</h2>${(p.history||[]).length?`<div class="tw"><table><tr><th>Ngày</th><th>Bài</th><th>Kết quả</th><th></th></tr>${p.history.map(x=>`<tr><td>${vleDate(x.submitted_at)}</td><td>${esc(vleClip(x.title))}<div class="mute">${VLE_SK[x.skill]} · ${x.is_retry?'làm lại':x.first_unassisted?'lần đầu':'lần sau'}</div></td><td>${x.raw_total?x.raw_correct+'/'+x.raw_total+' · ':''}${x.estimated_score!=null?vleNum(x.estimated_score):'<span class="mute">'+esc(VLE_GS[x.grading_status]||'')+'</span>'}</td><td><button class="btn ghost sm" data-att="${x.attempt_id}">Xem</button></td></tr>`).join('')}</table></div>`:'<p class="mute">Chưa có bài nào.</p>'}</div>`;
   h+=`<div class="panel"><h2>Dữ liệu của bạn</h2><p class="mute" style="margin-top:0">Xoá toàn bộ lịch sử làm bài, điểm, lỗi cần ôn và bản ghi âm của ngân hàng đề. Không xoá được khôi phục. Dữ liệu ở các phần khác của web không bị ảnh hưởng.</p><button class="btn ghost sm" id="vp-del">Xoá dữ liệu ngân hàng đề của tôi</button><span id="vp-dmsg" class="mute"></span></div>`;
-  box.innerHTML=h;const vmp=$('#vm-place');if(vmp)vmp.onclick=e=>{e.preventDefault();VLE.tab='place';vleTabs();};
+  box.innerHTML=h;const vwg=$('#vw-go');if(vwg)vwg.onclick=()=>show('today');const vmp=$('#vm-place');if(vmp)vmp.onclick=e=>{e.preventDefault();VLE.tab='place';vleTabs();};
   $('#vp-save').onclick=async()=>{const m=$('#vp-msg');try{await vleRpc('vle_update_profile',{p_goal_level:$('#vp-lv').value||null,p_goal_date:$('#vp-date').value||null,p_minutes:+$('#vp-min').value||null});m.textContent='Đã lưu.';}catch(e){m.textContent=/check/.test(e.message)?'Giá trị không hợp lệ (phút/ngày từ 1 đến 480).':vleMsg(e);}};
   const dd=$('#vp-due');if(dd)dd.onclick=()=>{VLE.tab='due';vleTabs();};
   box.querySelectorAll('[data-att]').forEach(b=>b.onclick=()=>{VLE.tab='do';vleTabs(false);vleReview(b.dataset.att);});
@@ -4508,11 +4587,12 @@ async function renderPreDecks(){
   if(!all.length){el.innerHTML='';return;}
   const lvs=['A1','A2','B1','B2','C1','C2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
   let lv=state.preLvl;if(!lvs.includes(lv)){const g=(P0.test&&P0.test.overall)||P0.daily.level||'B1';lv=lvs.includes(g)?g:lvs[0];}
-  const ds=all.filter(d=>d.lvl===lv);
+  const ds=all.filter(d=>d.lvl===lv),tn={},ti={};ds.forEach(d=>tn[d.topic]=(tn[d.topic]||0)+1);
+  const dname=d=>tn[d.topic]>1?`${d.topic} · bộ ${ti[d.topic]=(ti[d.topic]||0)+1}`:d.topic;
   el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">${all.length} bộ, ${all.reduce((a,d)=>a+(d.n||0),0)} từ. Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p>
     <div class="seg" role="group" aria-label="Chọn trình độ" style="margin-bottom:10px">${lvs.map(l=>`<button type="button" data-plv="${l}" class="${l===lv?'on':''}" aria-pressed="${l===lv}">${l} · ${all.filter(d=>d.lvl===l).length}</button>`).join('')}</div>
     <div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(dname(d))} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
   el.querySelectorAll('[data-plv]').forEach(b=>b.onclick=()=>{state.preLvl=b.dataset.plv;save();renderPreDecks();});
   el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Đang tải…';
     const d=await cntDeck(b.dataset.pre);if(!d){b.disabled=false;b.textContent='Lỗi mạng, bấm thử lại';return;}
@@ -4590,7 +4670,7 @@ async function renderDrill(){
   const items=[];for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing'))items.push(...(f.items||[]).filter(x=>cntOk(x.provenance)));
   if(seq!==DR.seq)return; /* đã có lần render mới hoặc đã mở một bài (openTask) trong lúc chờ tải: không vẽ danh sách đè lên */
   if(!items.length){box.innerHTML='<p class="mute">Chưa có bài. Học liệu chỉ có trên bản web có tên miền (tu-hoc-tieng-anh.pages.dev).</p>';return;}
-  const lvls=[...new Set(items.map(x=>x.level))],done=(state.drill||{});
+  const LVO=['A1','A2','B1','B2','C1','C2'],lvls=[...new Set(items.map(x=>x.level))].sort((a,b)=>(LVO.indexOf(a)+1||99)-(LVO.indexOf(b)+1||99)),done=(state.drill||{});
   const list=items.filter(x=>!DR.lv||x.level===DR.lv);
   box.innerHTML=`<div class="row vle-filt"><div class="seg" id="dr-lv">${[['','Tất cả']].concat(lvls.map(l=>[l,l])).map(([k,l])=>`<button data-k="${k}" class="${DR.lv===k?'on':''}">${l}</button>`).join('')}</div></div>
     <p class="mute">${DR.tab==='dict'?'Nghe từng câu rồi gõ lại. Web so từng từ, không cần AI. Giọng đọc là giọng máy của trình duyệt.':'Nghe từng câu, nhại theo đúng nhịp (nghỉ ở dấu |, nhấn từ in đậm), ghi âm rồi tự nghe lại để so. Web không chấm phát âm.'}</p>
@@ -4809,6 +4889,22 @@ function vlePlaceResult(r,pub,info){
     try{vlePlaceResult(await vlePlaceSubmit(info,a),pub,info);}catch(e){$('#pl-lmsg').innerHTML=`<div class="note">${esc(vleMsg(e))}</div>`;}};
 }
 
+/* ---------- Tiến độ luyện tập 7 ngày (Lô 27, RPC vle_progress_week) ----------
+   Số liệu do máy chủ tính từ bài đã nộp (ngày Việt Nam). Là HOẠT ĐỘNG luyện tập, không phải năng lực/bậc/dự báo đỗ.
+   Đọc/Nghe: chỉ lần nộp đầu của mỗi family, không gợi ý; thiếu dữ liệu thì không hiện %. Viết/Nói: chỉ đếm lượt, không điểm. */
+const VLE_WK_ACT={collect_fresh_practice:'làm thêm bài mới chưa làm',review_errors_then_fresh_practice:'ôn lỗi trước rồi làm bài mới',complete_two_distinct_tasks:'làm 2 đề khác nhau trong tuần',self_review_submitted_task:'tự soát bài đã nộp'};
+function vleWeekHTML(w){if(!w||!w.current)return '';const c=w.current,sk=c.skills||{},pl=c.plan||{};
+  const rl=k=>{const x=sk[k]||{};const pct=x.accuracy_pct!=null?`<b>${viNum(x.accuracy_pct)}%</b> (${x.correct}/${x.questions} câu)`:`<span class="mute">chưa đủ dữ liệu</span>`;
+    const need=k==='reading'?20:15;const d=x.delta_pp!=null?` <span class="mute">· ${x.delta_pp>=0?'+':''}${viNum(x.delta_pp)} điểm % so với 7 ngày trước</span>`:'';
+    return `<tr><td>${VLE_SKV[k]}</td><td>${x.submitted||0} lượt · ${x.distinct_families||0} đề</td><td>${pct}${d}${x.accuracy_pct==null?`<div class="mute" style="font-size:12px">Cần ≥2 đề làm lần đầu, không gợi ý, đủ ${need} câu</div>`:''}</td></tr>`;};
+  const os=k=>{const x=sk[k]||{};return `<tr><td>${VLE_SKV[k]}</td><td>${x.submitted||0} lượt · ${x.distinct_families||0} đề${k==='speaking'?` · ${x.recordings||0} ghi âm`:''}</td><td><span class="mute">Đã nộp · Chưa chấm</span></td></tr>`;};
+  const rec=(w.recommendations||[]).map(r=>`<li>${VLE_SKV[r.skill]}: ${esc(VLE_WK_ACT[r.action]||r.action)}</li>`).join('');
+  return `<h2 class="vle-part">Tiến độ luyện tập</h2><div class="panel vle-week"><h2 style="margin-top:0">7 ngày qua</h2>
+    <p style="margin-top:0">${c.active_days||0}/7 ngày có nộp bài · ${c.submissions||0} lượt nộp · Kế hoạch ${pl.assigned?`${pl.done}/${pl.assigned} việc (${viNum(pl.completion_pct)}%)`:'<span class="mute">chưa có dữ liệu</span>'}</p>
+    <div class="tw"><table><tr><th>Kỹ năng</th><th>Hoạt động</th><th>Kết quả luyện tập</th></tr>${rl('reading')}${rl('listening')}${os('writing')}${os('speaking')}</table></div>
+    ${rec?`<p style="margin-bottom:4px"><b>Nên làm tiếp</b></p><ul style="margin-top:0">${rec}</ul>`:''}
+    <p class="mute">Đây là hoạt động luyện tập, không phải điểm năng lực hay bậc VSTEP, không dự báo đỗ. Ngưỡng 70% chỉ để ưu tiên ôn. Viết/Nói không có điểm tự chấm.</p>
+    <button class="btn sm" id="vw-go">Học tiếp</button></div>`;}
 /* ---------- Hồ sơ năng lực (mastery) ---------- */
 function vleMasteryHTML(m){if(!m)return '';const sk=m.skills||{},pl=m.placement&&m.placement.skills;
   return `<div class="panel"><h2 style="margin-top:0">Hồ sơ năng lực</h2><div class="tw"><table><tr><th>Kỹ năng</th><th>Đúng (60 ngày, lần đầu)</th><th>Điểm luyện TB</th><th>Đầu vào</th></tr>${['reading','listening','writing','speaking'].map(k=>{const x=sk[k];

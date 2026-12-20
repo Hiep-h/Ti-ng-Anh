@@ -312,6 +312,17 @@ SUPABASE_MOCK_JS = r"""
         }
         if (fn === 'vle_mastery') return { data: { skills: { reading: { attempts: 3, correct: 20, total: 30, ratio: 0.667, score: 6.67, evidence: 'enough' } },
           weak_tags: [], due_reviews: 0, placement: null, readiness: { status: 'insufficient_evidence', forms: 0, skills: {}, pass_prediction: null }, not_cefr: true }, error: null };
+        if (fn === 'vle_progress_week') return { data: { today: '2026-12-20', window_days: 7, api_calls: 0, not_proficiency: true, pass_prediction: null,
+          current: { active_days: 5, submissions: 9, plan: { days: 1, assigned: 4, done: 2, completion_pct: 50.0 }, skills: {
+            reading: { submitted: 4, distinct_families: 3, independent_families: 2, correct: 14, questions: 20, accuracy_pct: 70.0, evidence: 'practice_accuracy', delta_pp: -30.0 },
+            listening: { submitted: 1, distinct_families: 1, independent_families: 1, correct: 9, questions: 12, accuracy_pct: null, evidence: 'insufficient_evidence', delta_pp: null },
+            writing: { submitted: 2, distinct_families: 2, self_checked: null, score: null, evidence: 'activity_only_not_proficiency' },
+            speaking: { submitted: 1, distinct_families: 1, recordings: 1, self_checked: null, score: null, evidence: 'activity_only_not_proficiency' } } },
+          previous: { skills: {} }, recommendations: [{ skill: 'listening', action: 'collect_fresh_practice' }, { skill: 'speaking', action: 'complete_two_distinct_tasks' }] }, error: null };
+        if (fn === 'vle_srs_grammar_review') return { data: (args.p_events || []).map(e => ({ event_id: e.event_id, accepted: true, correct: e.response === 1 })), error: null };
+        if (fn === 'vle_srs_my_states') return { data: args && args.p_kind === 'grammar' ? [{ kind: 'grammar', id: 'b1-ppps-01', version: 2, due_date: '2000-01-01', resolved: false }] : [], error: null };
+        if (fn === 'vle_placement_due') return { data: [{ assessment_id: 'placement-l22', version: 2, id: 'D22-01', due_date: '2000-01-01', skill: 'grammar', level: 'A1', tag: 'be' }], error: null };
+        if (fn === 'vle_placement_review') return { data: (args.p_events || []).map(e => ({ event_id: e.event_id, id: e.id, correct: e.selected_index === 0, answer: 0, explain_vi: 'My sister số ít.', accepted: true })), error: null };
         if (fn === 'vle_daily_get') return { data: V1.daily, error: null };
         if (fn === 'vle_daily_save') {
           if ((V1.daily ? V1.daily.revision : 0) !== args.p_expected) return { data: { stale: true, current: V1.daily }, error: null };
@@ -1416,6 +1427,45 @@ def _vstep_v1(self, browser: Any) -> None:
               and page.evaluate("window.__QA.aiCalls.length") == 0 and len(gem) == 0 and not perrs)
         self.record("VSTEP-V1", "Kế hoạch ngày lưu máy chủ (CAS), đánh dấu xong; Hồ sơ năng lực + readiness; 30 phương pháp; 0 AI",
                     ok, f"saves={saves}, tasks={tasks}, done={done}, learn={n_learn}, pageErrors={perrs[:2]}")
+        pl = prog.lower()  # tiêu đề phần viết hoa bằng CSS
+        wk_ok = ('tiến độ luyện tập' in pl and 'đánh giá có chấm' in pl and pl.index('tiến độ luyện tập') < pl.index('đánh giá có chấm')
+                 and '70,0%' in prog and '14/20' in prog and 'chưa đủ dữ liệu' in prog and prog.count('Đã nộp · Chưa chấm') == 2
+                 and '2/4 việc' in prog and 'không dự báo đỗ' in prog)
+        self.record("L27-PROGRESS", "Hồ sơ năng lực: Tiến độ luyện tập 7 ngày tách khỏi Đánh giá có chấm; R/L thiếu dữ liệu không hiện %, W/S không điểm; 0 AI",
+                    wk_ok and page.evaluate("window.__QA.aiCalls.length") == 0, f"week={'tiến độ luyện tập' in pl}, split={'đánh giá có chấm' in pl}, pct70={'70,0%' in prog}, na={'chưa đủ dữ liệu' in prog}, ws={prog.count('Đã nộp · Chưa chấm')}")
+    finally:
+        ctx.close()
+
+    # Lô 27: ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ; máy chỉ gửi câu trả lời, đáp án đầu vào chỉ hiện sau khi trả lời
+    ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+    try:
+        page.goto(f"{self.base_url}/index.html#review", wait_until="networkidle")
+        page.wait_for_timeout(600)
+        rows = page.locator('#rv-srv').inner_text()
+        page.locator('[data-srv="g"]').click()
+        page.wait_for_timeout(500)
+        page.locator('#rv-run-b input[name=exq]').nth(1).check()
+        page.locator('#rv-run-b .ex-go').click()
+        page.locator('#rv-run-b .ex-go').click()
+        page.wait_for_timeout(400)
+        gev = page.evaluate("(window.__QA.rpcLog||[]).filter(x=>x.fn==='vle_srs_grammar_review').flatMap(x=>x.args.p_events)")
+        page.locator('#rv-x').click()
+        page.wait_for_timeout(400)
+        page.locator('[data-srv="p"]').click()
+        page.wait_for_timeout(500)
+        before = page.locator('#rv-run-b').inner_text()
+        page.locator('#rv-run-b input[name=plr]').first.check()
+        page.locator('#rv-run-b .pl-go').click()
+        page.wait_for_timeout(300)
+        after = page.locator('#rv-run-b').inner_text()
+        pev = page.evaluate("(window.__QA.rpcLog||[]).filter(x=>x.fn==='vle_placement_review').flatMap(x=>x.args.p_events)")
+        ok = ('Ngữ pháp đến hạn ôn' in rows and 'Lỗi bài đầu vào' in rows
+              and len(gev) == 1 and gev[0]['id'] == 'b1-ppps-01' and gev[0]['version'] == 2 and gev[0]['response'] == 1 and 'answer' not in gev[0]
+              and 'My sister' in before and 'số ít' not in before and 'Đúng.' in after and 'số ít' in after
+              and len(pev) == 1 and pev[0]['selected_index'] == 0 and pev[0]['version'] == 2
+              and page.evaluate("window.__QA.aiCalls.length") == 0 and len(gem) == 0 and not perrs)
+        self.record("L27-SRS-SERVER", "Ôn ngữ pháp + lỗi bài đầu vào: máy chủ chấm theo version, máy chỉ gửi câu trả lời, giải thích chỉ hiện sau khi trả lời; 0 AI",
+                    ok, f"rows={'Ngữ pháp đến hạn ôn' in rows}/{'Lỗi bài đầu vào' in rows}, gev={gev}, pev={pev}, after={after[:80]!r}, pageErrors={perrs[:2]}")
     finally:
         ctx.close()
 

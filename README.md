@@ -167,6 +167,36 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 **Phân công không đổi:** Đốm ưu tiên phương pháp học/ôn tập, xử lý review học liệu và hoàn thiện audio; không nhận triển khai UI trong đợt này. Claude phụ trách frontend V4 + tích hợp lộ trình; Anti kiểm định. 
 
+## STAGING REVIEW — nhánh `review/web-staging` (chưa gộp main, chờ Hiệp duyệt)
+
+Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo [WEB-REVIEW.md](content-src/vstep/review/WEB-REVIEW.md). Ghi lỗi theo mẫu issue `[WEB-Rxx]` trong file đó, kèm commit bên dưới.
+
+| Mục | Giá trị |
+| --- | --- |
+| Preview theo nhánh (luôn là bản mới nhất) | https://review-web-staging.tu-hoc-tieng-anh.pages.dev |
+| Preview cố định của commit | xem bình luận Cloudflare trong PR #11 (mỗi commit một link) |
+| Commit đã deploy | `29b3fe5` (sửa 4 P1 + 5 P2 review Anti 22:22); trước đó `ff2ab85` |
+| Gốc | `main` @ `8375c1a` (VSTEP v1.0 + Zero AI, PR #10) |
+| Thêm so với main | Học liệu Lô 26 Anti đã duyệt (`893e1db`, duyệt `a93865c`): 26 thẻ từ (2.268 → 2.294), 2 set TOEIC 12 câu (265 → 277); WEB-REVIEW.md; tools/validate_vstep_model_addendum.py |
+| Backend | **Chưa có Supabase staging riêng.** Mọi bản preview `*.tu-hoc-tieng-anh.pages.dev` không nối CSDL production (index.html: `IS_STAGING`, `STAGING_SUPA` để trống, chặn cấu hình trỏ về `cuhuatjgrskpafdebgpb`), góc trên có nhãn STAGING. Dữ liệu chỉ lưu trong trình duyệt. Web chính `tu-hoc-tieng-anh.pages.dev` vẫn dùng CSDL thật như cũ. |
+| AI | Không gọi AI tự động (giữ từ PR #10). Khi chưa có backend staging thì nút "Yêu cầu AI chấm bài này" cũng không gửi được gì. |
+
+**Giới hạn hiện tại:** gói Supabase miễn phí đã đủ 2 dự án nên chưa tạo được CSDL staging. Khi chưa có, preview chỉ review được giao diện, mobile, học liệu tĩnh (từ vựng, ngữ pháp, TOEIC, dictation) và zero AI. Các phần cần máy chủ (Kho đề, Thi thử, Đầu vào, Kế hoạch VSTEP, SRS đồng bộ, RLS 2 tài khoản) chưa review được trên preview. Có CSDL staging thì điền `STAGING_SUPA` rồi nạp migration 001–008 + học liệu v1.0 + 12 bài mẫu Lô 26 (private) bằng tài khoản giả lập.
+
+### Nghiệm thu R01–R09 (cập nhật theo từng commit)
+
+| ID | Trạng thái @ `ff2ab85` | Ghi chú |
+|---|---|---|
+| R01 Zero AI | Claude: ĐẠT phần tĩnh; đã gỡ link key Gemini (`29b3fe5`) | E2E 65/65 (có 3 ca ZERO-AI). Mở preview ở 360/390/768/1280px: 0 request tới Supabase/functions/Gemini, 0 lỗi JS. Chờ Anti kiểm network; luồng W/S chờ backend staging. |
+| R02 Tách staging, RLS | Một phần | Preview không thể ghi production (đã kiểm). RLS 2 tài khoản chờ backend staging. |
+| R03 Mobile V4 | Chờ Anti retest `29b3fe5` | Đã sửa P1 thanh chọn bị cắt + P2 TOEIC Part, nhãn, nút 44px. 360/390/768px không tràn ngang. |
+| R04 Học hôm nay | Chờ Anti retest `29b3fe5` (phần khách) | Đã sửa lệch 0/5–1/5, tab Hôm nay, khoá Phòng học cho khách. Kế hoạch VSTEP lưu máy chủ chưa review được (không có CSDL staging, Hiệp bỏ qua). |
+| R05 Học liệu | Chờ Đốm + Anti | build/validate 0 lỗi, test_content PASS: 2.294 thẻ, 277 câu TOEIC. Bank 320 unit/140 audio nằm ở CSDL. |
+| R06 Thi thử | Chờ backend staging | |
+| R07 Mastery/SRS | Claude: ĐẠT phần máy chủ, chờ Anti review UI | Tiến độ 7 ngày (009) SQL 18/18; ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ (010) SQL 32/32, E2E L27-SRS-SERVER. Cả 009 và 010 đã chạy production (20/12). Preview không có CSDL nên chỉ kiểm được bằng SQL cục bộ + E2E giả lập. |
+| R08 Hiệu năng | Chờ Anti | |
+| R09 Báo lỗi học liệu | Chưa làm | Web chưa có nút báo lỗi theo task/card ID; cần Đốm chốt trường dữ liệu. |
+
 ## YÊU CẦU CHỐT CỦA HIỆP 20/12/2026 — Zero AI tự động (Claude ưu tiên P0)
 
 **Mệnh lệnh triển khai mới nhất, thay thế các mô tả AI mặc định trong README cũ:** mọi hoạt động học, làm đề, xếp lịch, sửa MCQ, tra từ, ôn lỗi, chấm/hiển thị kết quả khách quan, mở tài liệu và xem lịch sử phải dùng dữ liệu soạn sẵn + code. Không tự động gọi bất kỳ API AI/LLM nào (Gemini, Claude, ChatGPT, endpoint AI Edge, dịch vụ AI thay thế). Supabase Auth/DB/RPC/storage và tải file tĩnh vẫn cần để lưu học liệu/tiến độ; không nhầm với API AI. **Chỉ giữ AI tùy chọn chấm Writing/Speaking khi Hiệp chủ động yêu cầu từng bài sau nộp.** Không ẩn nút rồi coi như đã bỏ. Không xóa dữ liệu cũ. Phần này cần Claude triển khai trên nhánh frontend/backend riêng, Anti kiểm, Hiệp duyệt mới merge.
@@ -201,6 +231,40 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+### 20/12/2026 23:16 — Claude: gộp PR #11 (`review/web-staging`) vào main (Hiệp chọn "Gộp main ngay")
+- Squash-merge; đổi `const BUILD='1797783382'` để máy người học nhận bản mới. Web chính có: học liệu Lô 26–27, sửa 4 P1 + 5 P2 review V4, Tiến độ 7 ngày, ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ. Máy chủ (009, 010, 27 bài mẫu) đã chạy trước đó.
+- Kiểm trước khi gộp: E2E 67/67, SQL 32/32 + 18/18. Anti chưa retest các mục P1/P2 và giao diện ôn mới: review lại trên web chính.
+
+### 20/12/2026 — Claude: chạy 009 + 010 trên production, nạp 27 bài mẫu Lô 26–27, ôn ngữ pháp và lỗi đầu vào ở máy chủ (`review/web-staging`, chưa gộp main)
+- **Production (Hiệp duyệt "chạy migration 009… Làm hết đi"):** migration 009 `vle_progress_week` đã chạy; anon không gọi được, user chỉ gọi được `vle_progress_week`. Thử bằng tài khoản thật trong giao dịch rollback.
+- **27 bài mẫu Viết/Nói Lô 26–27** (private, `English-Learning-Private` nhánh `work/lot26-models` 3ce1e82, `work/lot27-models` d288e2c) đã nạp vào `vle_unit_support.model` trên production. 27 `prompt_sha256` khớp đề trên production, SHA256SUMS private khớp; không ghi đè hướng dẫn cũ. Tổng production: 63 bài mẫu. Không có nội dung bài mẫu trong repo này.
+- **Migration 010** `supabase/migrations/20261220000010_vle_srs_grammar_placement.sql` (đã chạy production):
+  - Ôn ngữ pháp: bảng khoá `vle_grammar_keys` (không cấp quyền client), 968 khoá sinh bằng `tools/gen_grammar_keys.py` từ `content/grammar` (mcq 384, type 336, error 240, order 8). Bài tự soát (viết lại, dịch, sắp xếp có thể có cách khác) không có khoá nên không tính đúng/sai. RPC `vle_srs_grammar_review(p_events)` chấm theo `exercise_id + version` bài học rồi đưa vào lịch SRS lô 23 (ledger chống gửi lại 2 lần).
+  - Lỗi bài đầu vào: trigger sau `vle_placement_results` đưa câu sai vào lịch `error` (`placement:<bài>#<câu>`, đúng version); nộp lại y hệt không nhân đôi; có bổ sung cho bài đã nộp (production lúc chạy: 0 bài). `vle_placement_due()` không trả đáp án; `vle_placement_review()` chỉ chấm câu đang có trong lịch của chính người học, trả đáp án + giải thích sau khi trả lời.
+  - Production: 968 khoá, md5 khớp bản cục bộ; quyền đúng (anon không gọi được gì, user không đọc bảng khoá/hàm nội bộ); thử bằng tài khoản thật trong giao dịch rollback.
+- **Giao diện:** trang Ôn tập có 2 dòng mới "Ngữ pháp đến hạn ôn" và "Lỗi bài đầu vào" (chỉ khi đăng nhập), nút Ôn ngay mở bài ngay trong trang. Bài ngữ pháp soạn sẵn tự gửi câu trả lời lên máy chủ (hàng đợi trên máy, gửi khi có mạng). Sửa thêm: mở thẳng `#review` trước đây ra danh sách trống.
+- **Kiểm:** SQL `supabase/tests/vle_srs_grammar_placement_test.sql` 32/32 PASS (Postgres 16 cục bộ); E2E 67/67 (thêm L27-SRS-SERVER); preview vẫn 0 request Supabase/AI ở 360/390/768/1280px.
+- **Chưa làm / cần review:** web chính (main) chưa có giao diện này cho tới khi Hiệp duyệt gộp PR #11 (máy chủ đã sẵn, web cũ không bị ảnh hưởng). Số tự soát W/S chưa lưu máy chủ. R09 chưa làm. Anti review UI 2 dòng ôn mới trên điện thoại.
+
+### 20/12/2026 — Claude: tích hợp Lô 27 vào `review/web-staging` (chưa gộp main, CHƯA chạy SQL production)
+- **Học liệu/công cụ** từ `0ff32c3` (Anti duyệt `f964252`): vá 2 P2 TOEIC `toeic-p7-b1-training-26` lên version 2 (ngày tăng dần, tag detail); `content-src/vstep/progress/` (README, policy), `tools/vstep_progress.py`, `tools/test_vstep_progress.py`, validator addendum mới. build/validate 0 lỗi, test_content + test_vstep_progress PASS.
+- **Tiến độ 7 ngày trên máy chủ:** `supabase/migrations/20261220000009_vle_progress.sql`, RPC `vle_progress_week()` theo auth.uid(), chỉ đọc. Ngày = `submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh'` (theo góp ý P2 của Anti, không tin ngày client). R/L: lần nộp sớm nhất của mỗi family trong toàn bộ lịch sử, `hints_used=0`, không làm lại; % chỉ khi ≥2 family và ≥20 câu Đọc / ≥15 câu Nghe; so 7 ngày trước theo điểm %. W/S: lượt nộp, số đề, ghi âm; `score` luôn null. Kế hoạch: việc `done`/tổng việc của `vle_daily_plans`. Cờ `api_calls 0`, `not_proficiency`, `pass_prediction null`. Không đụng readiness L25.
+- **Kiểm SQL:** `supabase/tests/vle_progress_test.sql` 18/18 PASS trên Postgres 16 cục bộ (stub Supabase + migration 001–009): anon/user khác bị chặn, retry + có gợi ý không tính, biên 00:05 và 23:55 giờ VN, đề đã retired vẫn tính lịch sử, 2 tài khoản tách riêng, chạy lại được.
+- **Giao diện:** Kho đề › Hồ sơ năng lực có 2 phần **Tiến độ luyện tập** (thẻ 7 ngày, gợi ý, nút Học tiếp mở Hôm nay) và **Đánh giá có chấm** (mastery + readiness cũ). Máy chủ chưa có migration 009 thì phần tiến độ tự ẩn. E2E 66/66 (thêm ca L27-PROGRESS).
+- **Chưa làm (cần Hiệp duyệt hoặc làm đợt sau):** chạy migration 009 trên production; SRS ngữ pháp có khoá version + ledger (mục 3 progress README); SRS lỗi bài đầu vào qua máy chủ (mục 4); nạp 27 bài mẫu W/S Lô 26–27 (private) vào CSDL; số "tự soát" W/S chưa lưu ở máy chủ nên hiện null, chưa gợi ý tự soát. Preview không có CSDL staging (Hiệp bỏ qua) nên phần này chỉ kiểm bằng SQL cục bộ + E2E giả lập.
+
+### 20/12/2026 — Claude: sửa 4 P1 + 5 P2 từ review bản live V4 của Antigravity (22:22) trên `review/web-staging` (`29b3fe5`, chưa gộp main)
+- P1 `[WEB-R03]` thanh Danh sách/Thẻ nhớ/Luyện tập và mọi thanh chọn (`.seg`) xuống dòng trên màn ≤600px, nút cao 44px, không còn bị cắt.
+- P1 `[WEB-R01]` bỏ link "⚙ Dán key Gemini" (modal Đăng nhập) và nút "Key Gemini của tôi" (modal Tài khoản).
+- P1 `[WEB-R04]` trang chủ tính mục "Ôn thẻ đến hạn" giống #today (không còn lệch 0/5 và 1/5); tab "Hồ sơ" đổi thành "Hôm nay" (icon lịch), menu và tiêu đề theo.
+- P1 `[WEB-R04]` Phòng học: khi chưa đăng nhập, nút hiện ổ khoá "· cần đăng nhập" và có ghi chú liệt kê phần dùng được không cần tài khoản.
+- P2: meta hero giữ cụm icon + chữ; TOEIC Part xuống dòng (không khuất P7); nhãn "Thử nghiệm" không ngắt; bỏ câu chữ "AI đã tạo", "bản trên Claude", "mục Luyện đề"; Nghe chép xếp A1 trước; bộ từ trùng chủ đề hiện "· bộ 1/2…"; ẩn thanh tab rỗng (dấu chấm ở #vle).
+- Kiểm: E2E 65/65; chụp lại #vocab, #toeic, #home, #practice, #vle ở 390px và 1280px; preview không gọi Supabase/AI. Anti retest các mục trên ở preview nhánh.
+
+### 20/12/2026 — Claude: dựng nhánh staging review/web-staging + Cloudflare Preview (chưa gộp main)
+- Nhánh `review/web-staging` từ main `8375c1a`, thêm học liệu Lô 26 đã Anti duyệt, preview không nối CSDL thật. Chi tiết, URL và bảng R01–R09 ở mục STAGING REVIEW phía trên. Kiểm: E2E 65/65, build/validate 0 lỗi, test_content PASS, Cloudflare Pages deploy thành công `ff2ab85`.
+- Chưa làm: Supabase staging riêng (hết chỗ gói miễn phí, chờ Hiệp chọn), 12 bài mẫu W/S Lô 26 (private, chỉ nạp vào CSDL), R09.
 
 ### 20/12/2026 — Claude: tích hợp VSTEP v1.0 vào frontend V4 (PR #10, ĐÃ lên production theo duyệt của Hiệp 21:47)
 

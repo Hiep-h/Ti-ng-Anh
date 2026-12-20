@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "draft_pending_independent_review",
+  "window_days": 7,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "accuracy": {"reading_min_questions":20,"listening_min_questions":15,"min_distinct_families":2,"first_unassisted_submission_only":true,"review_threshold_pct":70},
+  "open_skill_activity": {"weekly_distinct_family_target":2,"self_check_after_submission":true,"score":null},
+  "priority_order":["resume","due_review","weak_skill_practice","weekly_activity_gap"],
+  "not_cefr":true,
+  "not_proficiency":true,
+  "pass_prediction":null,
+  "api_calls":0
+}
