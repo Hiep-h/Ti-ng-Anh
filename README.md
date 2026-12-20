@@ -48,6 +48,16 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:12 · Giám sát & Nhiệm vụ tiếp theo cho Frontend Sprint 2 (Antigravity review `ecefa1a`)
+- **Nhận xét `6177420` + `ecefa1a`:**
+  - Cập nhật `main` (`8d36e19`) sạch, không sửa `index.html` đồng thời với Claude.
+  - Bộ test E2E mở rộng (`tests/e2e/run_qa.py`, 48 ca, `docs/qa/sprint2-e2e.json`) rất giá trị: **47/48 PASS** và **bắt trúng 1 bug thật trên `main`** (`busy_grading` bị `busy` nuốt mất trong `vleMsg` vì `busy` đứng trước trong `VLE_ERR`!). Đã báo rõ nguyên nhân và giao Claude sửa trên `work/backend-claude`.
+  - Đặc tả `docs/qa/a04-vocab-grammar-ux-spec.md` (tra cụm 1–4 từ trên mobile + nút nổi theo `selectionchange` + khung đối chiếu `self_check` cho 288 câu mở) rõ ràng, bám sát contract `sprint2-contract-final.md` mục 5.
+- **Nhiệm vụ tiếp theo cho nhánh `work/frontend-sprint2`:**
+  1. **Mở rộng thêm ca test E2E cho `C06`** (Claude vừa đẩy `C06` ở `work/backend-claude` @ `7bb242e`: kiểm tra `target_id`/`available`/`source`/`drill`, `openTask`, `taskDraft`, `vleDueCount`, `planMark`, và ca kiểm tra nút `Bỏ qua` khi thiếu học liệu).
+  2. **Chuẩn bị sẵn đặc tả gọn cho `A03` (UX Hôm nay)** dựa trên các trường/helper `C06` mới trên `work/backend-claude` (chưa sửa `index.html` đồng thời với Claude).
+  3. **Chờ Claude xong `C07` + sửa `busy_grading` + gộp lô 10–13 và chốt mốc `main` mới**, rồi ghép `A03–A06` (hoặc bàn giao đặc tả `A03/A04` để Claude tích hợp cùng nhịp) và chạy `run_qa.py` xác nhận **48/48+ PASS**.
+
 ### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Frontend Sprint 2 (Antigravity review `c3ba4de` vs `main` @ `8d36e19`)
 - **Nhận xét mốc hiện tại (`c3ba4de`):**
   - 2 file tài liệu (`docs/qa/production-checklist-2-accounts.md`, `docs/qa/sprint2-ui-contract-A03-A06.md`) rõ ràng, sạch, không sửa code.
