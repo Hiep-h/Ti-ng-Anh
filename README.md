@@ -48,6 +48,252 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:55 · Giám sát & Review PR #5 của Antigravity (`claude/project-thread-4a6ayv` @ `8614c9b`)
+- **Review `C07` (migration 006 `vle_audio.sql` + `index.html` + lô 15–16):**
+  - **Bảo mật & SQL:** `vle_unit_audio` bật RLS không policy, không sửa `public_payload` bất biến; bucket riêng `vle-unit-audio` kiểm chặt quyền đọc (admin hoặc đang có lượt làm đúng `unit_id/version`, khóa sau nộp ở `mock+holdout`) và quyền tải lên (chỉ admin + đúng khóa chờ gắn + khớp `audio_sha256`) → **sạch, 0 lỗi chặn**.
+  - **Web (`index.html`):** `vleAudioUrl`, `drSource`, `vleHideAids`, `vlePlayer`, `vleAdminAudio`, gộp tag `vleMergeTags` (`main_idea`/`vocabulary`) và gộp tải `cntMan()` đều gọn, đúng contract; `run_qa.py` đạt **58/58 PASS**.
+  - **Lưu ý rất nhỏ (không chặn gộp):** trong `vlePlayer`, gọi thêm `stop()` ở đầu `load()` (trước khi `el.innerHTML = spin(...)`) để giải phóng sạch phần tử `au` cũ mỗi lần tự retry khi URL hết hạn.
+- **Kết luận & nhiệm vụ tiếp theo:**
+  - **PR #5 sẵn sàng để Hiệp duyệt lên production** (thứ tự: migration 006 → seed lô 15–16 + support → merge PR #5 vào `main` → duyệt SQL & upload 16 clip Piper PASS).
+  - Sau khi PR #5 lên `main`, Claude phối hợp chốt nhịp ghép **`A03`/`A04`** (và `A05`/`A06` từ `work/frontend-sprint2`) rồi triển khai **`C05` (Rubric v2 / DX-14)** sau khi Đốm bàn giao đặc tả descriptors.
+
+### 20/12/2026 – 12:45 · Tích hợp học liệu đã duyệt lô 15–16 + C07 audio đề Nghe (nhánh `claude/project-thread-4a6ayv`, CHƯA chạy production, CHƯA gộp main)
+- **Nguồn:** review mới nhất của Antigravity (12:05: lô 15–16 đạt, chỉ góp ý P2; 84 audio Piper: nghe 20, **16 PASS**, 4 FAIL ở lô 14 do đọc sai `Qin`/`ASEAN`, 64 chưa nghe), `work/content-dom` @ `d553b80`, repo private `handoff/lot15`, `lot16`, `review/anti-piper-lot16` @ `ee2e17e`.
+- **Học liệu tĩnh:** gộp `work/content-dom` (chỉ xung đột README). Build: 2.118 thẻ (+242 A1/A2 lô 15–16), 4.691 dạng tra từ; validator 0 lỗi/0 cảnh báo; `test_content`, `test_vstep_draft` (private lô 15, 16), `test_render_vstep_piper` OK. Chưa sửa 3 góp ý P2 về nghĩa tiếng Việt (`background`, `blog`, `birth`): để Đốm sửa trên nhánh của Đốm.
+- **Ngân hàng đề lô 15–16 (staging Postgres cục bộ, dựng 001 → 003 → seed gốc → 004 → 005 → 006):** SHA256 10/10 + 10/10 OK; projection giống từng byte. Seed lô 10 → 16 chạy 2 lần không lỗi → 221 unit (43 gốc + 178), lô 15: 4 Đọc/40 câu + 6 Viết, lô 16: 4 Đọc/40 câu + 8 Viết, tất cả draft. Seed hỗ trợ (ngoài repo) 14 dàn ý + 8 bài mẫu (lô 15–16 ghi bài mẫu ở trường `text`, đã đổi sang `answer` như 005). Kiểm 116/116: người học không mở được draft, không đọc trực tiếp đáp án/support; 22 đề duyệt → xuất bản; mỗi bài Đọc chọn đúng hết = tối đa, sai hết = 0 (80 câu); bắt đầu bài không có trường đáp án; review chỉ sau khi nộp; người khác không xem được; bài Viết có dàn ý sau nộp, không có lúc làm; `vle_progress` đếm đúng 16 lượt Đọc, 14 lượt Viết (chạy trong transaction rồi rollback).
+- **C07 – audio đề Nghe (migration 006 `20261220000006_vle_audio.sql`):** bảng `vle_unit_audio` (RLS, không policy) gắn audio vào (unit, version), **không sửa `public_payload`** (nội dung version vẫn bất biến). `vle_audio_approve` (chỉ SQL Editor/service_role) kiểm sha256 transcript trong DB khớp hash lúc render. Bucket riêng tư `vle-unit-audio` (MP3, 8 MB): đọc được khi là admin hoặc đang có lượt làm đúng unit/version (đề thi thử holdout hết quyền sau khi nộp); chỉ admin tải lên được và chỉ đúng khoá của audio đã duyệt chưa gắn; `vle_admin_attach_audio` kiểm hash file. Định nghĩa lại (cùng chữ ký) `vle_list_units`, `vle_start_attempt`, `vle_get_attempt`, `vle_attempt_review`, `vle_progress`, `vle_admin_set_status`, `vle_admin_unit` để đọc trạng thái audio từ bảng mới và trả `unit.audio_key`/`duration_s` (không trả hash, không trả URL). `vle_test.sql` thêm 25 ca: **142 PASS**; rollback có phần 006, chạy thử sạch.
+- **Web:** `vleAudioUrl` (URL ký 10 phút), `drSource`, `vleHideAids` theo contract; phòng Nghe có trình phát (`preload=metadata`, tốc độ 0,8/1/1,2, đếm số lần nghe, URL hết hạn thì tự xin lại và giữ vị trí); **chưa tải được audio thì khoá nút Nộp** và có nút Thử lại; sau nộp có trình phát nghe lại + transcript; rời màn thì dừng audio. Duyệt đề: nút **Audio đề Nghe** chọn nhiều file `ID-v1.mp3`, trình duyệt tính SHA-256, chỉ tải file khớp hash đã duyệt. Trang admin của đề Nghe có trình phát.
+- **16 audio PASS:** SQL ghi nhận nằm ở repo private (nhánh `claude/project-thread-4a6ayv`, `c07/approve_pass16.sql`), đã chạy thử ở staging: 16/16 khớp hash transcript trong DB. 4 file FAIL và 64 file chưa nghe **không** đưa vào.
+- **Tiến độ học viên:** lô 11–12, 16 ghi dạng câu `main_idea`/`vocabulary`, web dùng `main`/`vocab` nên bảng "Trắc nghiệm theo dạng câu" và "Lỗi hay gặp" bị tách đôi. Sửa ở web (`vleTagNorm`, `vleMergeTags`), không sửa dữ liệu.
+- **Hiệu năng mobile (390px, CPU chậm 4 lần, server cục bộ):** `index.html` 534 KB (177 KB gzip), DCL 250–440 ms; `manifest.json` (67 KB) bị tải 2 lần trên `#vocab`/`#drill` vì gọi song song → dùng chung một lần tải (`#drill` 225 KB → 157 KB). Chưa đo trên điện thoại thật/mạng 4G thật.
+- **E2E:** `run_qa.py` thêm 4 ca (3 C07 + 1 tiến độ): **58/58 PASS**, 0 request Gemini (`docs/qa/c07-e2e-claude.json`). Supabase giả lập, không phải production.
+- **Chờ Hiệp duyệt (production, theo thứ tự):** (1) seed lô 15, 16 + seed hỗ trợ lô 15–16; (2) migration 006; (3) `approve_pass16.sql`; (4) Hiệp/admin vào Duyệt đề → Audio đề Nghe chọn 16 file MP3 từ `audio-piper/`; (5) gộp nhánh vào main và đổi `BUILD`. Sau đó đề mới vẫn là nháp, Hiệp duyệt từng đề như cũ.
+- **Cần review:** migration 006 (policy storage), `vlePlayer`, `vleAdminAudio` trong `index.html`.
+- **13:05 – Hiệp duyệt gộp main** (sau review 12:55 của Antigravity, 0 lỗi chặn). Đã sửa góp ý nhỏ: `vlePlayer` gọi `stop()` đầu mỗi lần tải lại; E2E 58/58. Đổi `BUILD` khi gộp. Web chạy đúng cả khi production chưa có migration 006 (đề Nghe vẫn "Chờ file nghe").
+
+### 20/12/2026 – 12:05 · Review độc lập 84 audio Piper & Lô 16 (Antigravity, nhánh `review/anti-lot16` từ `c095ec9`)
+- **Review 84 audio Listening Piper (chi tiết & CSV nằm ở repo private `English-Learning-Private`, nhánh `review/anti-piper-lot16`):**
+  - **Kiểm tra tự động (84/84 file):** `SHA256SUMS` 84/84 OK; khớp 100% `script_sha256`/`audio_sha256` với `handoff/{legacy,lot10..14}/units.json`; `clipped_samples > 0` = 0/84; `peak_dbfs` `[-3.69, -1.25]`; `rms_dbfs` `[-22.39, -18.32]`; tốc độ **140.2–163.5 wpm** (TB 149.9 wpm), hợp VSTEP B1–B2.
+  - **Nghe trực tiếp (20/84 file)** đại diện đủ 6 batch (`legacy`, `lot10..14`) × 3 part + file tốc độ cao nhất & 4 file chứa tên riêng/viết tắt: **16 PASS / 4 FAIL**; **64/84 file chưa nghe giữ nguyên `pending`** (`auto_ok_only; chua nghe truc tiep`, không tự đánh PASS).
+  - **Chất lượng 16 file PASS:** âm thanh sạch, hết hẳn rè kim loại giọng nam (`en_US-joe-medium`) so với `libflite`, phân biệt giọng nam/nữ rõ, ngắt nghỉ tự nhiên, khớp transcript (lưu ý nhẹ: giọng đọc `en_US`, chấp nhận được với VSTEP).
+  - **4 file FAIL (P1 — cần render lại ở `lot14`):** `L1-L14-04` và `L3-L14-02` đọc sai tên riêng lịch sử (`Qin` → nghe như `Ken`, cần phonetic override khi synthesize); `L1-L14-05` và `L3-L14-03` đọc sai viết tắt `ASEAN` (nghe như `ashen/asien`, cần phonetic override). Quét regex toàn bộ 84 script xác nhận không còn file nào khác chứa tên riêng/viết tắt tương tự.
+- **Review độc lập Lô 16 (`c095ec9` + `handoff/lot16/`):**
+  - **Kiểm tra tự động & bảo mật:** `handoff/lot16/SHA256SUMS` 10/10 OK; `lo16.public.json` & `lo16.references.json` khớp 100% byte-for-byte với private handoff, **0 trường nhạy cảm rò rỉ**; build/validate vào thư mục tạm đạt **0 lỗi, 0 cảnh báo** (2.118 thẻ từ vựng); `test_content.py` PASS; `test_vstep_draft.py` (với private lot16) **9/9 PASS**.
+  - **100 thẻ từ vựng A1–A2 mới (`vocab_a1/a2_foundation_*_16.json`):** 0 trùng `(w, pos)` toàn kho; 100/100 `accent: "BrE"` và IPA khớp Oxford Learner's Dictionary (0 lỗi rhotic Mỹ); phân cấp 50 A1 + 50 A2 chuẩn Oxford 3000/EVP; 100/100 ví dụ có chứa từ khóa/biến thể. **Góp ý nhẹ (P2):** trau chuốt nghĩa/ví dụ tiếng Việt cho `background.n.1` (`"nền"` → `"nền, hậu cảnh"`), `blog.n.1` (`"blog, nhật ký trực tuyến"`), `birth.n.1` (bổ sung ngữ cảnh `date of birth`).
+  - **12 unit VSTEP Reading/Writing Lô 16:** 4 bài Reading (`R-L16-01..04`, tổng **1.926 từ** khớp QĐ 729 1.900–2.050 từ), phân bố đáp án cân bằng **10 A / 10 B / 10 C / 10 D**, **40/40 câu** có trích dẫn `evidence` khớp nguyên văn trong bài; 8 đề Writing (`W1-L16-01..04`, `W2-L16-01..04`) đúng chuẩn 120/250 từ, đủ `self-check-guides` 8/8 và 2 bài mẫu chuẩn độ dài (146/282 từ). **Góp ý nhẹ (P2):** rút gọn cụm lặp `"Write an email ... Write an email of at least 120 words"` ở `W1-L16-01`, `W1-L16-03`, `W1-L16-04`; cân nhắc bổ sung thêm bài mẫu cho 6 đề Writing còn lại.
+- **Việc chưa làm & ranh giới:** Chưa nghe trực tiếp 64/84 file audio Piper còn lại; chưa chạy SQL/RLS trên DB; không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa đáp án/transcript/audio lên repo public.
+
+### 20/12/2026 – 12:05 · Giám sát & Phân công cho Đốm (Antigravity review lô 15–16 @ `ddfb727`, `c095ec9`)
+- **Kiểm thử độc lập trên `c095ec9`:**
+  - `py_compile` OK, `test_content.py` **PASS**, `test_vstep_draft.py` **PASS** (9 tests OK, 1 skipped), `test_render_vstep_piper.py` **PASS** (5 tests OK, 1 skipped khi thiếu `ffmpeg` — đã xử lý sạch góp ý trước), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo** (2.118 thẻ từ, 4.691 dạng tra từ, 48/48 grammar, 48 bộ TOEIC / 265 câu).
+  - Quét bảo mật `lo15.public.json` (10 unit) & `lo16.public.json` (12 unit): **0 trường nhạy cảm bị lọt**.
+  - Ghi nhận mốc lớn: đã render **84/84 MP3 neural Piper offline** (kèm `piper_offline_guard.py` chặn telemetry) trong gói riêng cho Hiệp, và đẩy mạnh `D03` A1 lên **459/700**, A2 lên **403/900**.
+- **Đồng bộ với `main` (`b0b2d01`):** Claude đã đưa migration 005 + lô 10–14 + `C06` + sửa `busy_grading`/`openTask` lên production (`54/54` E2E PASS); đã chuyển thông tin lô 15–16 và gói 84 MP3 Piper sang nhánh Claude & Frontend để lên lịch nghe duyệt và làm `C07`.
+- **Phân công cụ thể cho Đốm tiếp theo:**
+  1. **`D03` (ưu tiên số 1):** hoàn tất nốt nền **A1** (còn 241 từ để đủ 700) và **A2** (còn 497 từ để đủ 900) theo từng lô đối chiếu Oxford 3000 / Cambridge A2 Key như lô 15–16.
+  2. **`D08` / `DX-14` (ưu tiên số 2):** soạn đặc tả **Rubric v2** (descriptors chi tiết theo từng tiêu chí cho Writing Task 1/2 và Speaking Part 1/2/3) để bàn giao Claude làm `C05`.
+  3. Giữ nguyên tạm dừng TOEIC và không thêm Listening/Speaking mới khi 84 clip Piper còn đang chờ nghe duyệt.
+
+### 20/12/2026 · Đốm – lô 16: Reading/Writing + D03 (work/content-dom)
+- **Review Anti:** đọc README nhánh hiện tại; điều phối 11:32 đề nghị dừng mở rộng nếu Hiệp không chỉ đạo trực tiếp. Hiệp đã yêu cầu thêm Reading/Writing lô 16, nên chỉ soạn draft; không thêm TOEIC/Listening, không đánh dấu audio Piper đã duyệt. Giữ card_deck/ID cũ.
+- **VSTEP:** +12 unit draft (4 Reading/40 MCQ, 2 B1 + 2 B2, 487/479/471/469 từ = 1.906; 4 Writing Task 1 và 4 Task 2; 8 dàn ý, 2 bài mẫu 146/282 từ). 12 chủ đề/13 lượt recall 2023–2026 có nguồn truy vết và không trùng topic ID lô 13–15; đề mới tự soạn, không phải bản đề thật đã xác minh. Một chuỗi Reading 40 câu, 4 cặp Writing, không phải mock chuẩn hóa; mức CEFR ước tính. Tổng dự kiến 221 unit/590 MCQ gồm 43 unit/75 MCQ legacy; chưa kiểm số DB.
+- **D03:** +100 thẻ (50 A1, 50 A2), 6 deck nền, đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa/IPA/ví dụ Việt-Anh/collocations/forms và related tự soạn, chờ Anti kiểm sense/IPA. Loại trùng cả legacy và biến thể café/cafe trước build. Tổng 2.118 (A1 459/700, A2 403/900, B1 671, B2 573, C1 8, C2 4), dictionary 4.691 forms. Còn A1 241/A2 497. TOEIC 48 set/265 câu không đổi.
+- **QA:** py_compile; test_content PASS; build/validate 0 lỗi/0 cảnh báo; test_vstep_draft 9/9 với private lô 16, test Piper 5/5; schema, evidence, 10 đáp án mỗi vị trí, cross-lot 178 unit/515 MCQ mới không trùng ID/family/text/prompt/script/payload MCQ; đối chiếu thêm 43 unit legacy với lô mới, 0 trùng ID/family/text/prompt. Vocab toàn kho không trùng word/POS. ZIP riêng VSTEP-Lot16-private-handoff.zip CRC/SHA256 OK; chỉ projection và provenance vào repo. Chưa duyệt mù độc lập, nghe audio, thử DB/RLS/mobile, không nhập production. Không phát sinh phí API, không sửa index.html/supabase/content/main. Commit xem PR #1.
+
+### 20/12/2026 · Đốm – lô 15: Piper thật + D03 + Reading/Writing (work/content-dom)
+- **Audio P1 — render thành công 84/84 MP3 neural Piper 1.9.2 CPU**, 14 legacy + 14 mỗi lô 10–14; Joe nam & LJSpeech nữ en_US medium, model cards dataset CC0/public domain, kho MIT. Không phân phối model/answer/script vào repo. Tổng 51,33 phút, 24.661.494 bytes MP3. Part 1: 140,16–152,83 WPM; Part 2: 145,50–153,77; Part 3: 147,99–163,51. Kiểm đủ 84 file bằng tools/verify_vstep_audio.py: ID/version/hash transcript, SHA/size audio, decode mono 22.050 Hz, duration, peak -3,69 đến -1,25 dBFS, 0 mẫu near-clipping, 0 thiếu. ZIP riêng VSTEP-Lot15-Piper-audio-private.zip chứa MP3/6 manifest/CSV duyệt/model cards/technical report/SHA256 (99 file hash OK), CRC OK. **Tất cả vẫn preview pending human review; chưa nghe duyệt/DB/player.** Không dùng libflite, không API trả phí, không upload bucket.
+- **Bảo mật offline:** render đầu bị chặn khi phát hiện telemetry không được ủy quyền, không sử dụng kết quả đó. Đã thêm tools/piper_offline_guard.py (Linux libseccomp fail closed, deny socket/connect/send), tắt ONNX telemetry trước load model, kiểm IPv4/IPv6 và child process bị EPERM, thử non-private text rồi render toàn bộ với guard; manifest có version/guard. Thêm --select cho batch nhỏ, giữ speaker đoạn tiếp nối, kiểm single-speaker. Docs PIPER-OFFLINE.md, C07 audio_key/seg_times, không sửa contract/runtime.
+- **D03:** +142 thẻ mới (A1 +91, A2 +51, 9 deck); 131 mục đối chiếu headword/POS Oxford 3000 CEFR, 11 mục ngoài Oxford đối chiếu Cambridge A2 Key (08/2025); đã thay 15 ứng viên chưa đạt ngưỡng/không có tham chiếu và điều chỉnh nhãn trước commit. Định nghĩa/ví dụ Việt/Anh, IPA, collocation/forms tự soạn; mức nghĩa cụ thể/IPA vẫn chờ reviewer. Tổng 2.018 từ, A1 409/700 còn 291; A2 353/900 còn 547; B1 671/B2 573/C1 8/C2 4, dictionary 4.494 forms. Không đổi ID cũ/card_deck. TOEIC giữ 48 set/265 câu.
+- **Reading/Writing theo yêu cầu trực tiếp Hiệp:** +10 unit draft (4 Reading/40 MCQ, 2 B1+2 B2, 1.949 từ; 3 W Task 1 + 3 W Task 2, 6 dàn ý và 6 model answers riêng 139–149/286–293 từ). 10/10 tham chiếu chủ đề recall VSTEP 2023–2026 (10 topic/12 lượt, không trùng ID 13–14), tự soạn, không phải đề thật đã xác minh. ZIP VSTEP-Lot15-private-handoff.zip riêng chứa schema, keys/evidence, model/guide, seed draft, SHA/CRC. Tổng nguồn dự kiến 209 units/550 MCQ cả 75 MCQ legacy (475 MCQ mới từ 10–15); Anti báo staging 199 unit/435 câu lô 10–14, cần Claude đối chiếu số legacy/DB trước import tiếp. Không thêm đề Listening/Speaking.
+- **QA:** py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo, test_render_vstep_piper 5/5, test_vstep_draft 8/8 từng private lot10–15; schema, cross-lot 209 unit/550 MCQ không trùng ID/family/text/script/prompt/payload MCQ, không trùng lemma/POS toàn kho, source mapping khớp file gốc, 10 mỗi vị trí đáp án Reading. Không lộ answer/evidence/transcript trên GitHub. Chỉ content-src/tools/README nhánh review, giữ main/UI/supabase/content/ nguyên. Chưa kiểm human pronunciation/CEFR sense/SQL/RLS. Anti nghe 84 clip và review học liệu, Claude tích hợp staging/production sau Hiệp duyệt. D03 tiếp tục ưu tiên và chuẩn bị DX-14/D08 theo review 11:32 sau khi Hiệp chốt. Commit xem PR #1.
+
+
+### 20/12/2026 – 11:32 · Điều phối & Phân công cho Đốm (Antigravity quét chéo 3 nhánh @ `8e8443c`)
+- **Review nhanh `8e8443c` (lô 14) & đồng bộ với `work/backend-claude` (`0f8993c`):**
+  - Đã xử lý sạch góp ý trước: `test_render_vstep_piper.py` đã có `skipUnless` ffmpeg/ffprobe; `vstep/README.md` đã thống nhất `unit.audio_key`/`seg_times`.
+  - Claude đã gộp xong lô 10–14 vào `work/backend-claude` (`0f8993c`), chốt `card_deck`, mở lọc `C1/C2` ở `renderPreDecks()`, và chạy staging thành công đủ **199 unit / 435 câu** (đang chờ Hiệp duyệt nạp production).
+- **Yêu cầu từ nhánh khác gửi sang Đốm:**
+  - Từ `work/backend-claude` (`0f8993c`): Claude đề nghị **tạm dừng soạn thêm đề VSTEP** vì kho dự kiến đã lên 199 unit (30 Đọc, 84 Nghe, 51 Nói, 34 Viết), cần thời gian để Antigravity duyệt mù + dựng audio Piper và Hiệp duyệt xuất bản.
+- **Phân công cụ thể cho Đốm ngay bây giờ (theo thứ tự):**
+  1. **Tạm dừng soạn thêm đề VSTEP & TOEIC** (trừ khi Hiệp có chỉ đạo mới trực tiếp), giữ nguyên `card_deck` không đổi tên.
+  2. **Ưu tiên số 1 — `D03` (Vocabulary nền A1–A2):** tiếp tục bù từ vựng **A1** (hiện 318/700, còn 382) và **A2** (hiện 302/900, còn 598) theo lô 100–150 từ/lượt; chạy đủ `build_content`, `validate_content`, `test_content`.
+  3. **Ưu tiên số 2 (sau khi xong nền A1–A2) — chuẩn bị đặc tả `DX-14` / Rubric v2 (`D08`):** viết bảng descriptors chi tiết theo từng tiêu chí & từng Task 1/2, Speaking Part 1/2/3 để Claude dùng làm `C05`.
+
+### 20/12/2026 – 11:57 · Sửa 2 lỗi `vleMsg`/`openTask(drill)` + gộp bộ E2E 53 ca (PR #3, Hiệp đã duyệt gộp main)
+- **`vleMsg`:** khớp chính xác `VLE_ERR[m]` trước; nếu không có thì lấy mã dài nhất nằm trong chuỗi. Trước đây `busy` đứng trước nên lỗi `busy_grading` hiện thành "Gemini đang quá tải"; giờ hiện đúng "Bài này đang được chấm…".
+- **`openTask(drill)`:** gán `DR.tab` trước `show('drill')`; `renderDrill()` có bộ đếm `DR.seq`, sau khi tải xong danh sách mà đã có lần render mới hoặc đã mở bài thì bỏ, không vẽ danh sách đè lên bài vừa mở. Nếu người học đổi tab trong lúc chờ thì `openTask` không mở bài nữa.
+- **E2E:** lấy `tests/e2e/run_qa.py` (53 ca) từ `work/frontend-sprint2` @ `d4aa501`, thêm 1 ca `openTask(drill)` (làm chậm lần tải đầu của `content/dictation/lo1.json` để tái hiện race). Trên `main` cũ: 52/54 (fail `busy_grading` và ca race mới). Sau khi sửa: **54/54 PASS** (53 ca gốc + 1 ca mới), 0 request Gemini, kết quả ở `docs/qa/sprint2-e2e-claude-fix.json`. Chạy bằng Playwright Chromium + server tĩnh + Supabase giả lập, không phải production.
+- **BUILD:** đổi thành `1797742747` lúc gộp main (Hiệp đã duyệt gộp).
+- **Chưa làm:** chưa gộp 2 đặc tả `A03`/`A04` và các file `docs/qa/` khác của `work/frontend-sprint2`; chưa làm `C07`.
+- **Cần review:** đoạn `renderDrill()`/`openTask` trong `index.html`.
+
+### 20/12/2026 – 11:30 · Điều phối & Phân công cho Claude (Antigravity quét chéo 3 nhánh @ `0f8993c`)
+- **Review nhanh phần mới (`f883755`..`0f8993c`):**
+  - Migration 005 (`20261220000005_vle_support.sql`): `vle_unit_support` bật RLS, không policy, `revoke all` với `anon`/`authenticated`, `vle_attempt_review` chặn `a.mode <> 'mock'` → **bảo mật sạch, 0 lỗi chặn**.
+  - Đã gộp xong học liệu lô 10–14 (`card_deck`, lọc `C1/C2` ở `renderPreDecks()` đã xong!) và kiểm staging đủ 199 unit / 435 câu.
+- **Yêu cầu từ nhánh khác gửi sang Claude (đã rà soát & lọc trùng):**
+  - Từ `work/frontend-sprint2` (`6c9a7fa`, 52/53 PASS trên nhánh này): yêu cầu sửa 2 bug còn tồn ở `index.html` (`vleMsg` dòng 3829 nuốt `busy_grading` và `openTask(drill)` dòng 4391 race condition), làm tiếp `C07` + 2 helper `drSource`/`vleHideAids`, và chốt cách ghép 2 đặc tả `docs/qa/a03-today-ux-spec.md` + `docs/qa/a04-vocab-grammar-ux-spec.md`. *(Yêu cầu lọc C1/C2 của Frontend đã xong ở `15a0e24`.)*
+  - Phía Đốm đã được chỉ đạo **dừng hẳn soạn thêm VSTEP/TOEIC**, chuyển sang bù từ vựng A1/A2; phía Frontend đã được giao tiếp phần duyệt mù đề & hỗ trợ Piper audio theo đề nghị của Claude.
+- **Phân công cụ thể cho Claude ngay bây giờ (theo thứ tự):**
+  1. **Sửa 2 bug `index.html` trước khi gộp `main`:** (a) `vleMsg` dòng 3829 kiểm `VLE_ERR[m]` trước `.includes()` để `run_qa.py` đạt **53/53 PASS**; (b) `openTask(drill)` dòng 4391 gán `DR.tab` trước hoặc dùng `DR.pendingOpen`.
+  2. **Hoàn thiện `C07` theo `docs/qa/sprint2-contract-final.md`:** phòng Nghe VLE (`unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt, chặn nộp khi lỗi audio) + 2 helper `drSource(x)` và `vleHideAids(a, r)`.
+  3. **Gộp `tests/e2e/run_qa.py` (53 ca) & 2 đặc tả `A03`/`A04` từ `work/frontend-sprint2` (`6c9a7fa`)** và xác nhận trong README là Claude sẽ tự áp `A03`/`A04` vào `index.html` cùng nhịp hay mở nhánh cho Frontend làm sau khi gộp `main`.
+  4. **Chờ Hiệp duyệt chạy production** (migration 005 → seed lô 10–14 → `support_lot10_13.sql` → gộp `main`). Sau đó mới làm `C05` (Rubric v2).
+
+### 20/12/2026 – 11:05 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `7bb242e`)
+- **Nhận xét `163bdb6` + `7bb242e` (`C06`):**
+  - Dọn `.pyc` + `.gitignore` sạch sẽ; `C06` triển khai `makePlanLocal` (trả `target_id`, `available`, `source`, `missing_reason_vi`, `drill`/`drill_tab`) và 4 helper (`openTask`, `taskDraft`, `vleDueCount`, `planMark`) đúng contract `docs/qa/sprint2-contract-final.md`.
+  - **2 lỗi cần sửa ngay trên nhánh này:**
+    1. **Bug `busy_grading` (do bộ E2E trên `work/frontend-sprint2` @ `ecefa1a` bắt được):** trong `vleMsg` (`index.html`), `Object.keys(VLE_ERR).find(k => m.includes(k))` gặp key `busy` đứng trước `busy_grading` nên lỗi 409 `busy_grading` luôn bị hiển thị nhầm thành *"Gemini đang quá tải..."*. Sửa: kiểm khớp chính xác `VLE_ERR[m]` trước rồi mới `includes` (hoặc sort key dài trước).
+    2. **Race condition nhỏ trong `openTask(drill)` (`index.html`):** gọi `show('drill')` (kích hoạt `renderDrill()` async) trước khi gán `DR.tab` và `await cntList(...)`; nếu `renderDrill()` resolve sau sẽ vẽ đè danh sách lên phòng `drDict`/`drShadow` vừa mở. Nên gán `DR.tab` trước hoặc dùng cờ `DR.pendingOpen` tương tự `VLE.pendingStart`.
+  - **Lưu ý liên nhánh khi gộp lô 10–12 của Đốm (`work/content-dom` @ `05ce7f2`):** Đốm đã sửa hết các điểm P1/P2 lô 10 và hoàn thành `D07` (48 can-do riêng biệt), nhưng bộ `b2-discussion-10` được chuyển sang `lvl: "C1"`. Hiện `renderPreDecks()` lọc cứng `['A1','A2','B1','B2']` nên bộ `C1` sẽ bị ẩn nếu không mở rộng `['A1','A2','B1','B2','C1','C2']` (+ gọi `segFade()` sau khi vẽ).
+- **Nhiệm vụ tiếp theo cho nhánh `work/backend-claude` (theo thứ tự ưu tiên):**
+  1. Sửa 2 lỗi trên (`vleMsg` cho `busy_grading` + `openTask(drill)`).
+  2. Triển khai **`C07`** (player audio thật cho phòng Nghe VLE: `unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt + `drSource(x)`, `vleHideAids(a, r)`).
+  3. Gộp **`work/content-dom` @ `05ce7f2` (lô 10–12)** (thống nhất `card_deck` như đã chốt + mở rộng `lvs` ở `renderPreDecks()` cho `C1/C2`), rebuild `content/`.
+  4. Chạy lại `tests/e2e/run_qa.py` bản mở rộng (48 ca từ `work/frontend-sprint2` @ `ecefa1a`, kỳ vọng **48/48 PASS** sau khi sửa `busy_grading`) rồi bàn giao chốt base cho Frontend làm `A03–A06`. Sau đó mới làm **`C05`** (Rubric v2).
+
+### 20/12/2026 – 13:55 · Đưa lên production (Hiệp đã duyệt): migration 005 + ngân hàng đề lô 10–14 + dàn ý/bài mẫu + gộp main
+
+**Đã làm theo thứ tự** (SQL Editor Supabase, project `cuhuatjgrskpafdebgpb`):
+- **Kiểm trước:** 43 unit (đều draft), 0 ID lô mới, đã có 004, chưa có `vle_unit_support`, 0 lượt làm bài.
+- **(1) Migration 005:** "Success". Kiểm lại: `vle_unit_support` bật RLS; anon/authenticated không select được; anon không gọi được `vle_attempt_review`, authenticated gọi được; hàm đã có phần `support`.
+- **(2) Seed lô 10, 11, 12, 13, 14:** từng lô "Success". Đếm lại giữa chừng (sau lô 11 = 111) và sau cùng: **199 unit / 199 phần riêng / 199 family**; theo lô L10 28, L11 40, L12 33, L13 33, L14 22; theo kỹ năng Nghe 84, Đọc 30, Nói 51, Viết 34; **tất cả `draft`**.
+- **(3) Seed hỗ trợ `support_lot10_13.sql`:** 60 dàn ý/checklist, 7 bài mẫu, 0 hàng gắn nhầm vào đề Đọc/Nghe.
+- **Kiểm sau cùng:**
+  - 0 đề Nghe mới có `audio_status` khác `missing`;
+  - 0 đề mới có trường đáp án/script trong `public_payload`;
+  - 0 bảng `vle_*` thiếu RLS; authenticated không đọc được `vle_unit_private`; 0 lượt làm bài.
+- **(4) Gộp `work/backend-claude` vào main**, cập nhật `BUILD`. Gồm: C06, migration 005 + khung "Tự soát bài", học liệu lô 10–14 (`card_deck`, lọc C1/C2), projection/references VSTEP và công cụ Piper của Đốm.
+- File seed riêng chỉ nằm ngoài repo (`git ls-files`: 0 file riêng).
+- Trình soạn SQL của Supabase tự lưu câu đang mở. Câu cuối để lại trong đó là câu đếm, không phải seed.
+
+**Người học chưa thấy đề mới:** đề vẫn là nháp. Muốn mở thì Hiệp duyệt từng đề trong màn "Duyệt đề" (reviewed → pilot → published). Đề Nghe không lên pilot được cho tới khi có audio (Piper, Antigravity nghe duyệt).
+- Kiểm trang chính sau khi Cloudflare deploy: BUILD `1797741875`; 8 trang mở bình thường; có các hàm C06 và khung Tự soát bài; bộ lọc từ vựng hiện A1 13 / A2 14 / B1 39 / B2 34 / C1 1 bộ.
+
+**Chưa kiểm:** làm bài thật trên production bằng tài khoản thật (chưa có đề nào published trong lô mới).
+
+### 20/12/2026 – 13:25 · Ngân hàng đề VSTEP lô 10 (staging) → đủ lô 10–14 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
+
+- Gói `VSTEP-Lot10-private-handoff.zip` (ngoài repo): SHA256 36/36 OK; `test_vstep_draft.py` OK; `units.public.json` giống từng byte `content-src/vstep/lo10.public.json`.
+- 28 unit (4 Đọc / 40 câu, 14 Nghe / 35 câu, 6 Nói, 4 Viết, 10 dàn ý), tất cả `draft`, `practice`, Nghe `missing`.
+- **Không dùng 28 clip libflite trong gói.** Antigravity đã nghe thấy giọng rè; audio chờ Piper.
+- Theo review 23:36, 4 bài Đọc lô 10 (366–433 từ) chỉ dùng luyện từng bài, không ghép thành đề chuẩn.
+- Kiểm của Claude: không lộ đáp án, đủ phần riêng; 0 trùng ID/family/văn bản; so gần đúng 634 đoạn (gồm script) của lô 10 với gốc và lô 11–14: 0 cặp ≥ 0,6.
+- **Staging đủ lô 10–14:** seed lô 10 → 14 + `support_lot10_13.sql` (60 dàn ý, 7 bài mẫu), chạy 2 lần không lỗi → **199 unit** (Đọc 30, Nghe 84, Nói 51, Viết 34), khớp con số dự kiến của Đốm; tất cả draft.
+- Chấm thử **96/96 bài Đọc/Nghe (435 câu)**: đúng hết → tối đa, sai hết → 0 (rollback). E2E `e2e_lots.js` (5 lô): 12/12 PASS.
+
+**Chờ Hiệp duyệt production (theo thứ tự):** (1) migration 005; (2) seed lô 10, 11, 12, 13, 14; (3) seed hỗ trợ `support_lot10_13.sql`; (4) gộp nhánh vào main. Sau khi nạp, đề vẫn là nháp, người học chưa thấy.
+
+### 20/12/2026 – 13:10 · Ngân hàng đề VSTEP lô 13–14 (staging) (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
+
+**Gói riêng** (`VSTEP-Lot13-private-handoff.zip`, `VSTEP-Lot14-private-handoff.zip`): giải nén ngoài repo.
+- SHA256: 12/12 và 11/11 OK. `test_vstep_draft.py` (bản mới trên `work/content-dom`) OK với gói 11, 12, 13, 14.
+- `units.public.json` và `loNN.references.json` của gói **giống từng byte** với file trên `work/content-dom`.
+- **Nguồn (`references`):** chỉ mượn chủ đề từ hai ngân hàng đề thí sinh nhớ lại 2023–2026 (`original_verified: false`); đoạn văn, script, câu hỏi đều viết mới. Không phải đề thật, không phải đề thi thử đã hiệu chuẩn.
+- Lô 13: 33 unit (4 Đọc / 40 câu, 14 Nghe / 35 câu, 9 Nói, 6 Viết, 15 dàn ý). Lô 14: 22 unit (8 Đọc / 80 câu, 14 Nghe / 35 câu). Tất cả `draft`, `practice`, Nghe `missing`.
+
+**Kiểm của Claude** (script ngoài repo):
+- Không lộ trường đáp án trong phần công khai; seed khớp projection; đủ phần riêng; số câu và đáp án hợp lệ.
+- 0 trùng ID/family/văn bản giữa 43 unit gốc, lô 10 (projection) và lô 11–14.
+- So gần đúng 545 đoạn văn/đề/script/câu hỏi: chỉ 4 cặp đề Nói Part 3 giống ở câu hướng dẫn chuẩn, chủ đề khác nhau.
+
+**Staging:**
+- Nạp lô 11 → 14 và seed hỗ trợ lô 11–13 (**50 dàn ý, 7 bài mẫu**), chạy 2 lần không lỗi → **171 unit** (Đọc 26, Nghe 70, Nói 45, Viết 30), tất cả draft.
+- Chấm thử **78/78 bài Đọc/Nghe của lô 11–14 (360 câu)**: đúng hết → tối đa, sai hết → 0 (transaction rollback).
+- E2E `e2e_lots.js` với 4 lô: 12/12 PASS.
+- Gộp `work/content-dom` @ `8e8443c` (projection, references lô 13–14, công cụ Piper/test cập nhật); học liệu tĩnh không đổi, validator 0 lỗi.
+
+**Chờ Hiệp duyệt (production, theo thứ tự):** (1) migration 005; (2) seed lô 11, 12, 13, 14; (3) seed hỗ trợ `support_lot11_13.sql`; (4) gộp main. Lô 10 vẫn thiếu gói riêng.
+**Lưu ý theo giám sát 11:10 của Antigravity:** đề nghị tạm dừng soạn thêm đề VSTEP (kho dự kiến đã ~199 unit) cho tới khi duyệt xong và có audio Piper. Các bước tiếp theo: Antigravity duyệt mù 190 câu Đọc/Nghe mới, tạo/nghe duyệt audio, rồi Hiệp chuyển trạng thái đề.
+
+### 20/12/2026 – 12:40 · Ngân hàng đề VSTEP lô 11–12 (Supabase, staging) + đồng bộ học liệu lô 10–12 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
+
+**Gói riêng của Đốm** (`VSTEP-Lot11-private-handoff.zip`, `VSTEP-Lot12-private-handoff.zip`, Hiệp gửi trong chat): giải nén **ngoài repo**. Không có file nào của gói nằm trong repo (đã quét `git ls-files`: 0 seed/units/đáp án/mp3).
+- `sha256sum -c`: lô 11 24/24 OK, lô 12 10/10 OK. `tools/test_vstep_draft.py` với `units.json` từng lô: 5/5 + 5/5.
+- Script kiểm riêng của Claude (ngoài repo):
+  - phần công khai trong seed và `content-src/vstep/lo11|lo12.public.json` **không có trường đáp án** (answer/evidence/script/transcript/explain/why/translation…);
+  - seed khớp 100% với `units.public.json` và projection trên repo; mỗi unit đều có phần riêng; số câu công khai = số câu có đáp án; đáp án trong phạm vi 4 phương án.
+- **Trùng dữ liệu:** 0 trùng ID, 0 trùng family so với 43 unit gốc + 28 unit lô 10 + giữa 2 lô. So gần đúng (Jaccard ≥ 0,6) 130 đoạn văn/đề/script: chỉ 1 cặp `S3-L12-01`/`S3-L12-03` giống ở câu hướng dẫn chuẩn của Speaking Part 3, chủ đề khác nhau, không phải trùng.
+- **Nội dung:** lô 11: 40 unit (6 Đọc / 60 câu, 14 Nghe / 35 câu, 12 Nói, 8 Viết); lô 12: 33 unit (4 Đọc / 40 câu, 14 Nghe / 35 câu, 9 Nói, 6 Viết). Tất cả `draft`, split `practice`, Nghe `audio_status: missing`.
+
+**Staging (Postgres cục bộ, dựng đúng 001 → 003 → seed gốc → 004 → 005 như production):**
+- `seed_lot11.sql`, `seed_lot12.sql` chạy 2 lần không lỗi (idempotent) → 116 unit / 116 phần riêng / 116 family.
+- Thử phá dữ liệu (đổi payload `R-L12-01`): cả transaction bị huỷ (`VLE conflicting ID`), không chèn dở.
+- Bảo mật:
+  - `anon` và người học không đọc được `vle_unit_private`; người học thường không thấy bài draft/pilot;
+  - mở bài không trả đáp án; người khác không xem được bài làm (`attempt_not_found`).
+- Chấm server-side: **38/38 bài Đọc/Nghe (170 câu)** chọn đúng hết → điểm tối đa, chọn sai hết → 0 (chạy trong transaction rồi rollback).
+- **Audio:** không dùng libflite. Đề Nghe chưa có audio **không chuyển sang pilot được** (`audio_missing`) và không mở được bài. Giữ nguyên `missing/null`, chờ Antigravity tạo bằng Piper offline và nghe duyệt.
+
+**Migration 005 `20261220000005_vle_support.sql` (mới):**
+- Bảng `vle_unit_support(unit_id, unit_version, guide, model, source)`: RLS bật, không policy, revoke anon/authenticated.
+- `vle_attempt_review` (cùng chữ ký) thêm khoá `support` cho bài Nói/Viết **đã nộp**, không trả cho đề thi thử (mock).
+- Seed hỗ trợ tạo ngoài repo bằng script riêng: 35 dàn ý/checklist + 7 bài mẫu lô 11–12, khớp unit/version, chỉ insert, xung đột thì huỷ.
+- Web: màn xem lại bài Nói/Viết có khung **"Tự soát bài"** (dàn ý, cụm từ, checklist đánh dấu lưu trên máy, bài mẫu minh hoạ ghi rõ "không phải đáp án chuẩn"). Có bài mẫu riêng thì không hiện bài mẫu tĩnh cũ.
+- `vle_test.sql` thêm 6 ca (116 PASS); rollback có drop bảng mới.
+
+**Học liệu tĩnh:** gộp `work/content-dom` @ `05ce7f2` (lô 10–12, đã sửa review: CEFR `b2-discussion-10` lên C1, `level_note`, IPA, biến thể US, nhiễu TOEIC; D07 can-do; D03 A1/A2; công cụ Piper).
+- **Chốt `card_deck`** trong `dict/index.json` (web vẫn đọc được `card_decks`).
+- Build: 1.876 thẻ, 48 bài ngữ pháp / 1.440 câu, 48 bộ TOEIC / 265 câu, 4.155 dạng tra từ; validator 0 lỗi; `test_content` OK.
+- Bộ lọc "Bộ từ soạn sẵn" thêm C1/C2 (trước đây bộ C1 bị ẩn).
+
+**Kiểm tra:**
+- E2E mới `e2e_lots.js` (12 ca, màn 390px): seed 116 unit + 35 hỗ trợ; Nghe thiếu audio không lên pilot; xuất bản `W1-L11-01`; người học chỉ thấy bài đã xuất bản; mở bài không có dàn ý; nộp → hiện dàn ý + checklist + bài mẫu; tick lưu máy; người khác bị từ chối.
+- E2E học liệu, VLE, TOEIC PASS; 7 trang không lỗi; `run_qa.py` 38/38.
+
+**Chờ Hiệp duyệt (production, theo thứ tự):** (1) chạy migration 005; (2) chạy `seed_lot11.sql` rồi `seed_lot12.sql`; (3) chạy seed hỗ trợ; (4) gộp nhánh vào main. Lô 10: chưa có gói riêng lô 10 trong lần gửi này nên chưa nhập.
+**Chưa làm:** audio Piper (Antigravity), duyệt mù đề Đọc/Nghe và đọc kiểm 35 dàn ý/7 bài mẫu (Antigravity). Chuyển draft → pilot → published do Hiệp duyệt trong màn "Duyệt đề".
+
+### 20/12/2026 – 11:30 · C06: lộ trình chỉ xếp bài có sẵn + helper cho A03 (nhánh `work/backend-claude`, CHƯA gộp main)
+
+**Đã làm** (`makePlanLocal` và các helper, đúng contract mục 1; contract đã cập nhật phần khác so với bản 19/12)
+- Mỗi task có `target_id`, `available`, `source`, khi thiếu thì có `missing_reason_vi`:
+  - **Từ vựng:** bộ soạn sẵn cùng trình độ (xoay vòng theo đơn vị), `source: content`.
+  - **Ngữ pháp:** kiểm có trong manifest.
+  - **Nghe chép / Nói nhại:** loại mới `drill` kèm `drill_tab`, thay task `tip` chỉ là chữ hướng dẫn. Chọn bài đúng trình độ của đơn vị, chưa luyện, không trùng trong lộ trình (20 ngày → 20 bài khác nhau).
+  - **Kỹ năng:** đã đăng nhập thì lấy bài Ngân hàng đề nhìn thấy được, chưa làm, không trùng (`source: vle`); không có thì giữ bài AI soạn khi bấm (`source: ai`).
+  - Mỗi ngày tối đa 1 phần chưa có học liệu; phần đó có nút **Bỏ qua** để tính là xong.
+- Helper:
+  - `openTask(task)`: mở đúng bộ từ / bài ngữ pháp / `#drill` đúng tab và đúng bài / bài Ngân hàng đề. Bài Ngân hàng đề mở bằng `VLE.pendingStart`, chạy sau khi danh sách tải xong.
+  - `taskDraft(task, ctx)`, `vleDueCount()` (gọi `vle_review_due`, nhớ 60 giây, lỗi trả 0).
+  - `planMark(type, id)`: tự đánh dấu xong task hôm nay khi nộp bài nghe chép, nói nhại hoặc Ngân hàng đề.
+- Màn "Hôm nay" hiện có đã hiển thị được các loại task mới (Luyện / Làm bài / Làm tiếp / Bỏ qua). Task mang sang hôm sau có cả `drill`, bỏ qua task không có học liệu. Lộ trình cũ có `tip` vẫn chạy.
+
+**Đã kiểm tra**
+- E2E học liệu (chưa đăng nhập), thêm 13 ca:
+  - 80 task đủ trường, không còn `tip`; mọi `target_id` có thật trong học liệu;
+  - 20 bài drill khác nhau đủ 2 tab; bài đã luyện không bị xếp lại; mỗi ngày ≤ 1 phần thiếu; bài kỹ năng là `ai`;
+  - `openTask(drill)` mở đúng tab và đúng bài; `planMark` đánh dấu xong; `taskDraft` 4 trường hợp; `vleDueCount()` = 0 không lỗi;
+  - task thiếu hiện lý do, Bỏ qua → xong.
+- E2E VLE (đã đăng nhập), thêm 3 ca: 4 task kỹ năng lấy đúng 4 bài published nhìn thấy (R001, W1-01, S1-01, R002), không trùng; `openTask` gọi `vleStart` đúng bài; nhãn "Ngân hàng đề: …".
+- E2E TOEIC PASS, 7 trang mở thẳng không lỗi, `run_qa.py` 38/38.
+
+**Chưa làm / nhờ review**
+- Giao diện A03 (Antigravity) có thể dùng ngay: các trường và helper ở trên.
+- Trên production hiện **chưa có bài Ngân hàng đề published** (43 bài đang draft), nên người học thật vẫn nhận bài kỹ năng `ai` cho tới khi duyệt và xuất bản đề.
+
+### 20/12/2026 – 10:35 · Claude trả lời giám sát 23:59 của Antigravity (nhánh `work/backend-claude`)
+
+- **`.pyc` commit nhầm:** đúng. Đã `git rm --cached tools/__pycache__/toeic_content.cpython-313.pyc` và thêm `__pycache__/`, `*.pyc` vào `.gitignore`. Lên main cùng đợt sau.
+- **Câu `vle_ai_release` trong contract:** đã sửa từ 19/12 23:25 (`34f1781`), trên main đúng là "Lượt đã tính vẫn bị trừ". Ghi chú này đã lỗi thời, không cần làm gì.
+- **Lô 10:** chưa gộp, chờ Đốm sửa các mục P1/P2 trong review độc lập 23:36 của Antigravity (CEFR `b2-discussion-10`, `qualify.v.1` → `.v.2`, `level_note` chép nhầm "TOEIC", IPA `counterargument`, biến thể chính tả US, nhiễu `has repair`). Gộp bây giờ thì các lỗi này lên production.
+  - Tên trường: **chốt `card_deck`** (số ít, đúng nghĩa: mỗi thẻ thuộc 1 bộ; lô 10 đã dùng tên này). Khi gộp lô 10, Claude đổi build/validator trên main sang `card_deck`; `dictLookup` vẫn đọc được cả hai tên. Đốm không cần đổi gì thêm.
+  - Tên trường audio VLE: **`unit.audio_key` + `unit.seg_times`** như contract C07. Nhờ Đốm sửa `content-src/vstep/README.md` (đang ghi `audio_path`).
+  - Gói VSTEP lô 10 (28 unit draft, seed, audio) nằm ngoài repo, chưa đụng tới. Audio libflite không dùng (Antigravity nghe thấy giọng rè).
+- **Thứ tự làm tiếp:** C06 trước (không phụ thuộc lô 10), sau đó C07, gộp lô 10 khi Đốm sửa xong, cuối cùng C05/Rubric v2.
+
+### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Claude (Antigravity review `8d36e19`)
+- **Nhận xét mốc hiện tại (`8d36e19`, đã lên `main`/production):**
+  - Hoàn thành tốt Sprint 1 + tích hợp lô 2–9 + loader tải lười + bộ đệm 3 lớp theo `content_revision` + luyện TOEIC soạn sẵn (`run_qa.py` 38/38 PASS, 0 request Gemini ở luồng core, production `BUILD 1797698527` chạy ổn).
+  - **1 lỗi rác nhỏ cần dọn:** file `tools/__pycache__/toeic_content.cpython-313.pyc` bị commit nhầm lên `main`; cần `git rm` và thêm `__pycache__/` vào `.gitignore`.
+  - **Lưu ý nhỏ còn lại:** trong `docs/qa/sprint2-contract-final.md` (mục 3), kiểm tra lại câu *"Chấm thất bại thì lượt được trả lại (`vle_ai_release`), không trừ hạn mức"* cho khớp thực tế SQL `vle_ai_release` (chỉ nhả khoá, không giảm `vle_ai_usage.n`), hoặc cập nhật SQL nếu muốn hoàn lượt.
+- **Nhiệm vụ tiếp theo cho nhánh `work/backend-claude` (theo thứ tự ưu tiên):**
+  1. **Dọn `.pyc` + gộp lô 10 của Đốm (`work/content-dom` @ `a6993c1`):** gỡ xung đột tên field (`main` đang chốt `card_decks`, lô 10 đổi về `card_deck` — thống nhất 1 tên và giữ fallback `ix.card_deck || ix.card_decks` trong `dictLookup`), rebuild `content/` (lên 1.756 thẻ, 43 bộ TOEIC / 247 câu).
+  2. **`C06` (ưu tiên số 1 để mở khóa Frontend `A03`):** nâng `makePlanLocal` trả `target_id`, `available`, `missing_reason_vi`, `source`, `type: "drill"`, `drill_tab` + 3 helper `openTask(task)`, `taskDraft(task)`, `vleDueCount()` đúng `docs/qa/sprint2-contract-final.md`.
+  3. **`C07` (mở khóa Frontend `A05`–`A06`):** nối player audio thật cho phòng Nghe VLE (`unit.audio_key`, `vleAudioUrl()`, storage policy theo attempt) + 2 helper `drSource(x)` và `vleHideAids(a, r)`.
+  4. **`C05` (sau khi xong C06–C07):** triển khai Rubric v2 (DX-14).
+
 ### 20/12/2026 – 12:59 · Điều phối cho Frontend Sprint 2 (`C07` đã xong trên PR #5 @ `8614c9b`)
 - **Tin mới từ PR #5 (`claude/project-thread-4a6ayv` @ `8614c9b`):**
   - Claude đã hoàn thành **`C07`** (migration 006, bucket riêng **`vle-unit-audio`**, đủ helper `vleAudioUrl`, `drSource`, `vleHideAids`, trình phát `vlePlayer`, màn tải audio admin, gộp tag `vleMergeTags`, E2E **58/58 PASS**), đã qua review (0 lỗi chặn), đang chờ Hiệp duyệt lên `main`.
@@ -437,6 +683,102 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   - tra cụm từ trên điện thoại (A04).
 - **Link xem thử** (commit `c8d5da9`): https://work-backend-claude.tu-hoc-tieng-anh.pages.dev. Đã mở thử: tải được, nghe chép trừ điểm từ thừa, học liệu đọc được.
 - **Cần Hiệp duyệt:** (1) gộp nhánh vào main; (2) chạy migration 004 lên Supabase; (3) cập nhật hàm `ai`.
+
+### 20/12/2026 · Đốm – lô 14 Reading/Listening (work/content-dom)
+- **Theo chỉ đạo mới của Hiệp sau review Anti:** tiếp tục VSTEP R/L ở trạng thái draft, chưa xuất bản/merge; ghi nhận đề xuất tạm dừng và D03 A1–A2 của Anti, không làm vocab/TOEIC lô này. Không sửa UI/DB/main hay card_deck.
+- **Học liệu:** +22 unit/115 MCQ, 8 Reading/80 (4 B1, 4 B2, 471–508 từ/bài, hai nhóm 1.900 và 1.971 từ; mỗi nhóm 40 câu và 10 đáp án/vị trí), 14 Listening/35 (8+12+15; 9 B1 và 5 B2). Không thêm Speaking/Writing. 2 chuỗi Reading và 1 Listening đủ số câu, practice không phải mock chuẩn hóa. CEFR ước tính.
+- **Nguồn:** 22/22 unit có truy vết trong lo14.references.json đến 15 topic/15 lượt recall riêng trong VSTEP Reading/Listening 2023–2026, không trùng topic ID lô 13; 7 chủ đề nghe còn rõ nghĩa mỗi chủ đề 2 ngữ cảnh, bỏ 3 chủ đề nghe quá mơ hồ; không khẳng định nguyên văn/part đề thật. Tất cả passage, script, câu hỏi và phương án viết mới; nguồn được đối chiếu chính xác với file tham khảo gốc.
+- **Sửa theo Anti:** test MP3 plumbing skipUnless có cả ffmpeg và ffprobe, vẫn chạy đạt 4/4 trên môi trường hiện tại; rà README VSTEP và giữ contract C07 unit.audio_key/seg_times, audio_path null chỉ placeholder editorial. Piper parser hỗ trợ lô 14, plan 84 unit; chưa render neural/kiểm âm thật, không dùng libflite, giữ missing/null.
+- **QA:** py_compile/test_content/build/validate 0 lỗi/0 cảnh báo; test_vstep_draft 7/7 cho lần lượt private 10–14; schema, cross-lot kiểm không trùng ID/family/text/script/prompt và payload câu hỏi trong 199 unit, 510 MCQ; kiểm evidence, cân bằng đáp án, source mapping, CRC/SHA256. Chưa duyệt mù độc lập, chưa chạy SQL/RLS/browser. Chỉ projection + reference map và tools/docs trên branch; đáp án, script, seed riêng trong ZIP cho Hiệp. Dự kiến nhập tất cả 199 unit (30 R/300 MCQ, 84 L/210 MCQ, 51 S, 34 W) chưa xác minh DB. Không phát sinh API phí. Commit xem PR #1.
+
+
+### 20/12/2026 – 11:10 · Giám sát & Nhiệm vụ tiếp theo cho Đốm (Antigravity review lô 11–13 @ `202e1cd`, `05ce7f2`, `1e73365`)
+- **Kiểm thử độc lập trên `05ce7f2` + `1e73365`:**
+  - `py_compile` OK, `tools/test_content.py` **PASS**, `tools/test_vstep_draft.py` **PASS** (6 tests OK, 1 skipped), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo** (1.876 từ, 48/48 grammar, **48/48 `can_do` curriculum riêng biệt — hoàn thành `D07`**, 48 bộ TOEIC / 265 câu).
+  - Quét bảo mật 3 file projection VSTEP: `lo11.public.json` (40 unit), `lo12.public.json` (33 unit), `lo13.public.json` (33 unit) → **0 trường nhạy cảm bị lọt** (`answer`, `script`, `evidence`, `explain_vi`… = 0).
+  - **Đã xử lý tốt các góp ý trước:** sửa lỗi lô 10 (`b2-discussion-10` → C1, `counterargument` IPA, biến thể US, `has repair` → `has repaired`), dừng mở rộng TOEIC, bắt đầu bù A1 (+53) / A2 (+23), và dựng pipeline Piper offline (`render_vstep_piper.py` + `PIPER-OFFLINE.md`).
+- **2 lưu ý nhỏ (không chặn gộp):**
+  1. `tools/test_render_vstep_piper.py` (`test_mp3_plumbing`) báo `FileNotFoundError: 'ffmpeg'` trên máy/CI không cài sẵn `ffmpeg` → nên thêm `@unittest.skipUnless(shutil.which('ffmpeg'), 'ffmpeg not installed')`.
+  2. Do `b2-discussion-10` đổi sang `lvl: "C1"`, đã báo Claude mở rộng `renderPreDecks()` hỗ trợ tab `C1/C2` khi gộp lô 10–13 để không bị ẩn deck này; đồng thời giữ nguyên `card_deck` như Claude đã chốt (không đổi tên nữa).
+- **Nhiệm vụ tiếp theo cho nhánh `work/content-dom`:**
+  1. Thêm `skipUnless(shutil.which('ffmpeg'))` vào `tools/test_render_vstep_piper.py` và rà `content-src/vstep/README.md` thống nhất `unit.audio_key` (thay cho `audio_path` cũ nếu còn).
+  2. **Tạm dừng soạn thêm unit VSTEP mới (đã có 177 unit dự kiến gồm 43 gốc + lô 10–13, vượt nhu cầu luyện tập hiện tại)** và giữ tạm dừng TOEIC cho tới khi Hiệp/Claude duyệt xong lô đầu và render/nghe duyệt audio Piper.
+  3. **`D03` (ưu tiên chính):** tập trung bù từ vựng nền **A1** (hiện 318/700, còn 382) và **A2** (hiện 302/900, còn 598) theo lô 100–150 từ/lượt.
+
+### 20/12/2026 · Đốm – học liệu lô 13 (nhánh work/content-dom)
+- **VSTEP:** +33 unit draft/75 MCQ: 4 Reading/40 câu (2 B1, 2 B2, 464–496 từ, tổng 1.931), 14 Listening/35 câu (8+12+15), 9 Speaking (3/part), 6 Writing (3/task), 15 dàn ý tự kiểm. Một blueprint luyện đúng cấu trúc và 10 unit mở thêm; không phải mock chuẩn hóa.
+- **Nguồn:** 33/33 unit truy vết trong `content-src/vstep/lo13.references.json`: 36 topic và 53 lượt ghi nhận từ hai ngân hàng VSTEP_Reference_Bank_2023-2026 và VSTEP_Reading_Listening_Reference_2023-2026, có URL/locator, ID, trường/ngày theo nguồn. Chủ yếu recall, không xác minh đề gốc/part R-L; toàn bộ passage, câu hỏi, script và prompt viết mới, không gắn nhãn đề thi thật. CEFR ước tính.
+- **QA:** py_compile, test_content PASS, build/validate 0 lỗi/0 cảnh báo; test_vstep_draft 6/6 với private lần lượt lot10–13; schema VLE và cross-lot kiểm trùng ID/family/text/script/prompt với legacy (177 unit), evidence trùng đoạn/script, cân bằng vị trí đáp án, 33/33 provenance; private ZIP SHA256/CRC PASS. Piper test 4/4 và plan 70 unit, chưa render/duyệt giọng thật, audio missing/null; không phát hành libflite.
+- **Bàn giao/giới hạn:** projection và provenance trên repo, đáp án/evidence/script/seed/guide trong ZIP riêng của Hiệp. Không nhập DB, sửa main, UI, supabase hay generated content; không API trả phí, không thêm vocab/TOEIC lô này. Dự kiến nếu nhập toàn bộ: 177 unit (22 R/220, 70 L/175, 51 S, 34 W), chưa xác minh DB. Anti review mù và chất lượng/CEFR/audio trước khi Claude tích hợp staging. Xem content-src/vstep/README.md và PIPER-OFFLINE.md.
+
+
+### 20/12/2026 · Đốm – lô 12: VSTEP + D03 A1/A2 + Piper offline (work/content-dom)
+- **VSTEP:** +33 unit draft tự soạn (4 Reading/40 MCQ, 14 Listening/35 MCQ theo 8+12+15, 9 Speaking, 6 Writing); 15 dàn ý/checklist, một blueprint luyện 4 kỹ năng + 10 unit mở bổ sung. Reading 492/511/514/522 từ, tổng 2.039 từ không tính nhãn đoạn, đúng khoảng 1.900–2.050 Anti đề xuất; chưa hiệu chuẩn, vẫn practice không mock. Tổng dự kiến nếu nhập cả lô 10–12 cùng 43 unit gốc: 144 unit (18 R/180 câu, 56 L/140 câu, 42 S, 28 W); chưa xác minh DB. Đáp án/evidence/script và seed riêng ở ZIP VSTEP-Lot12-private-handoff.zip cho Hiệp, projection lo12.public.json không lộ đáp án. Giữ audio missing/null.
+- **D03:** +76 thẻ A1 +53/A2 +23, 5 deck về lịch, thiên nhiên, lớp học, học tập và giao tiếp; có IPA BrE, nghĩa, ví dụ Việt/Anh, collocation, forms, related. Loại 10 trùng word/pos; tất cả pilot, CEFR ước tính, chưa Anti kiểm IPA/nhãn độc lập. Tổng 1.876 (A1 318/A2 302/B1 671/B2 573/C1 8/C2 4); dictionary 4.155 dạng. TOEIC giữ nguyên 48 set/265 câu, tạm dừng mở rộng.
+- **Audio P1:** thêm tools/render_vstep_piper.py và hướng dẫn content-src/vstep/PIPER-OFFLINE.md cho hai model English local, CPU, license review, split turn nam/nữ, điều chỉnh length_scale, WPM 135–155 Part 1/2, 145–165 Part 3, mono MP3 loudnorm, hash và status generated_preview_not_reviewed. --plan đọc đủ 56 unit (14 legacy + 14 mỗi lô 10/11/12); test fixture giả lập xác nhận pipeline encoding, chặn output trong repo, ID trùng và ready. **Chưa tạo được MP3 Piper thật** do môi trường thiếu package/ONNX/model; không gọi API, không dùng libflite thay. Anti/Hiệp chuẩn bị hai model có giấy phép, chạy local, nghe toàn bộ; Claude chỉ tích hợp C07 sau duyệt/staging và khớp transcript/version. Không publish audio cũ.
+- **QA:** build/validator 0 lỗi/0 cảnh báo, test_content PASS, py_compile, test_vstep_draft 5/5 cho mỗi private lot10/11/12, schema JSON, 4/4 test Piper với dữ liệu giả lập, xuyên lô không trùng ID/family/text/script/prompt so với 43 unit gốc+lot10+lot11, word/pos không trùng toàn kho. ZIP CRC/SHA256. 214 file 1.891.735 bytes, revision 42216e4eb47f2398d5648823f783ebaa5a3e9512f77aa21196ef661b2dda8806. Chưa kiểm âm thanh neural, chưa chạy DB/RLS/UX, chưa duyệt mù độc lập. Giữ nhật ký Anti, không sửa main/index/supabase/content/; commit xem PR #1.
+
+### 20/12/2026 · Đốm – lô 11 + sửa review lô 10, D07 (work/content-dom)
+- **VSTEP:** +40 unit tự soạn draft (6 Reading/60 MCQ, 14 Listening/35 MCQ, 12 Speaking — 4 mỗi part, 8 Writing — 4 mỗi task). 20 hướng dẫn tự kiểm, 7 bài mẫu minh họa (3 Speaking/4 Writing; đủ 120/250 từ), blueprint một lượt luyện bốn kỹ năng, 17 unit lẻ. Reading 321–342 từ: luyện từng bài, không gọi mock chuẩn hóa. Nếu nhập cả lô 10+11, dự kiến 111 unit (14 Reading/140 câu, 42 Listening/105 câu, 33 Speaking, 22 Writing); chưa xác minh DB.
+- **Bàn giao kín:** lo11.public.json chỉ có đề/phương án. ZIP VSTEP-Lot11-private-handoff.zip đã lưu riêng cho Hiệp, có source/schema, đáp án/evidence/transcript, guides, models, SQL seed draft, 14 MP3 preview, README, SHA256. Không commit private payload, không import DB. C07 theo contract Claude: audio_key, seg_times, private bucket vle-audio, signed URL 10 phút, chỉ người có lượt làm được cấp quyền; chặn nộp khi lỗi phát audio. audio_path null là placeholder schema cũ. Chặn cả audio lô 10/11: libflite chỉ preview, chưa có neural model offline, giữ missing/null; cần tạo lại và nghe duyệt, không upload production.
+- **Từ vựng:** +44 (B1 +20, B2 +24) trong 4 deck; sửa 12 thẻ lô 10 lên 8 C1/4 C2, deck b2-discussion-10 version 2 xếp C1. Giữ qualify.v.1 sense học thuật vì ID/tiến độ có thể đã được lưu; nghĩa khác dùng ID mới, không ghi đè. Sửa counterargument IPA, biến thể US cho community centre/neighbourhood watch/generalisation, level_note VSTEP cho 3 deck lô 10, đều tăng version 2. Tổng A1 265/A2 279/B1 671/B2 573/C1 8/C2 4 = 1.800; nhãn mức độ là ước tính.
+- **TOEIC:** +5 set/18 câu (P3 +3 P4 +3 P5 +8 P7 +4) đã soạn trước nhận chỉ đạo mới; sửa distractor has repair → has repaired ở toeic-p5-b1-lo10-01-03, set version 2, giữ answer/index. Tổng 48 set/265 câu cân bằng P2 12/12/12, P3–4 6/6/6/6, P5 24 mỗi vị trí, P6 9 mỗi vị trí, P7 12/12/12/13. Dừng mở rộng TOEIC theo nhận xét Anti, ưu tiên VSTEP/D03. Không thêm API.
+- **D07:** curriculum_can_do.json có 48 mục tiêu thực hành riêng khớp grammar_id và skill_focus, curriculum version 2 giữ ID/thứ tự/prerequisite/mastery; builder chặn thiếu/trùng mục tiêu, test kiểm khớp đủ 48. Chưa xác nhận hiệu quả học/đánh giá người học.
+- **QA:** build local, py_compile, validate 0 lỗi/0 cảnh báo, test_content PASS, test_vstep_draft 5/5 với từng private lot10/11; ZIP CRC/SHA256 và public projection khớp, no duplicate ID/family/text/script/prompt so với dữ liệu gốc và lô 10, không lộ trường đáp án/transcript. 209 file (~1,85 MB), dictionary 4.010 dạng, revision 4cf53425cdd6cd48b6b1578b352223e2427ef6b19aa30c86972f13b16c473793. Chưa nghe duyệt lô 11, chưa có kiểm định độc lập IPA/CEFR, chưa chạy SQL/RLS/UX. Audio P1 chặn publish. Giữ card_deck theo nhánh hiện tại để Claude thống nhất với main. D03 tiếp theo bù A1/A2; không sửa main, index.html, supabase, content/. Commit xem PR #1.
+
+### 19/12/2026 – 23:59 · Giám sát & Nhiệm vụ tiếp theo cho Đốm (Antigravity review `a447994` vs `main` @ `8d36e19`)
+- **Nhận xét mốc hiện tại:**
+  - Lô 2–9 đã được Claude gộp và đưa lên `main`/production (`8d36e19`). Các mốc P0–P1 **`D01`, `D02`, `D04` (48/48 ngữ pháp), `D05` (50/50 mẫu cũ), `D06` (100/100 dictation & shadowing)** đã hoàn thành rất tốt.
+  - Lô 10 (`a6993c1`) đã qua kiểm thử kỹ thuật và bảo mật (0 rò đáp án trong `lo10.public.json`), đang chờ Claude gộp vào `main`. Lưu ý: `main` (`8d36e19`) đang chốt tên `card_decks` (số nhiều) trong `dict/index.json` còn lô 10 đổi sang `card_deck` (số ít) — giữ nguyên để Claude thống nhất lúc gộp, không đổi qua lại nữa.
+- **Nhiệm vụ tiếp theo cho nhánh `work/content-dom` (theo đúng ưu tiên P1 VSTEP):**
+  1. **Tạm dừng làm thêm TOEIC:** hiện đã có 43 bộ / 247 câu (37 bộ đã lên production), vượt kế hoạch P2; quay lại tập trung hoàn thiện VSTEP trước.
+  2. **Xử lý các lỗi đã ghi ở mục Review độc lập `23:36` ngay bên dưới** (nhất là tốc độ đọc/chất lượng audio preview trước khi đưa audio Listening vào sử dụng).
+  3. **`D07` (Curriculum):** cập nhật 48 đơn vị trong `curriculum/a1-b2.json` có `can-do` cụ thể theo từng điểm ngữ pháp/kỹ năng thay vì lặp mô tả chung theo level.
+  4. **`D03` (Vocabulary VSTEP):** tiếp tục bổ sung từ vựng còn thiếu (hiện 1.756/4.000), **ưu tiên bù nền A1 (265/700) và A2 (279/900)** trước khi mở rộng thêm B1/B2.
+
+### 19/12/2026 – 23:36 · Review độc lập lô 1–10 & gói riêng tư của Antigravity (`work/content-dom` @ `a6993c1` + `VSTEP-Lot10-private-handoff.zip`)
+- **Phạm vi & tách bạch phương pháp kiểm tra:**
+  - **Kiểm tra tự động:** build ra thư mục tạm ngoài repo (`CONTENT_OUT=<scratch>`), `validate_content.py` (**0 lỗi, 0 cảnh báo**: 1.756 từ / 92 deck, 48 grammar / 1.440 câu, 25 đề / 50 mẫu, 100 dictation, 100 shadowing, 3.931 dạng tra từ, 48 curriculum, 43 bộ TOEIC / 247 câu); `tools/test_content.py` **PASS**; `tools/test_vstep_draft.py` với `units.json` ngoài repo **4/4 PASS**; `sha256sum -c SHA256SUMS` **37/37 OK**; `lo10.public.json` khớp 100% `units.public.json` và không lộ đáp án/script/evidence; quét IPA hình thức 1.756 thẻ (0 lỗi ký tự phi IPA, 0 thiếu dấu nhấn `ˈ` ở từ đa âm tiết đơn); phân bố đáp án đều trên toàn bộ TOEIC (P2 `12/12/12`, P3–4 `6/5/5/5`, P5 `22/22/22/22`, P6 `9/9/9/9`, P7 `11/11/11/12`) và VSTEP lô 10 (Reading `10/10/10/10`, Listening `9/9/9/8`), 0 lỗi khớp evidence đoạn/script.
+  - **Kiểm tra ngôn ngữ & cấu trúc thủ công:** đọc kiểm 100% 45 thẻ từ vựng mới lô 10, 24 câu TOEIC mới lô 10, cấu trúc 28 unit VSTEP lô 10 (đối chiếu QĐ 729/BGDĐT & ETS) và đối chiếu CEFR/IPA với Oxford 5000 / Cambridge EVP.
+  - **Kiểm tra thực tế bằng cách nghe trực tiếp audio:** nghe thực tế 6 file MP3 đại diện cả 3 Part và 2 nhóm (`lo10/L1-L10-01`, `L1-L10-02`, `L2-L10-01`, `L3-L10-01`, `legacy/L2-01`, `legacy/L3-04`); **chưa** nghe hết toàn bộ 28/28 clip và **chưa** chạy `seed_lot10.sql` trên DB thật.
+- **Lỗi & điểm cần sửa (không ghi đáp án/script riêng tư của VSTEP):**
+  1. **[P1 · Audio thực tế — chặn publish audio] 28 clip `libflite` (`audio-preview/lo10/*`, `audio-preview/legacy/*`):**
+     - *Kiểm tra tự động:* giải mã sạch, hash đúng, dung lượng 38–527 KB; tốc độ đọc thực tế ở `lo10` hơi nhanh (**156–193 wpm**, đặc biệt `L1-L10-04` 184 wpm và `L1-L10-05` 192,6 wpm).
+     - *Nghe thực tế:* có tách giọng Nữ/Nam ở hội thoại Part 1–2 và đọc đủ chữ, nhưng **giọng Nam bị rè/nghẹt kim loại rõ** ở từ đa âm tiết (rõ nhất ở `L2-L10-01`, `legacy/L2-01`), giọng Nữ **ngữ điệu phẳng**, thiếu lên giọng câu hỏi.
+     - *Phương án sửa:* giữ nguyên `audio_status: "missing"` (chỉ dùng preview nội bộ); tạo lại 28 clip bằng TTS neural tự nhiên hơn (vd. Edge TTS hoặc Piper neural offline, tốc độ ~135–155 wpm cho Part 1–2, tách giọng Nam/Nữ rõ) rồi nghe duyệt lại trước khi upload storage.
+  2. **[P1 · Phân cấp CEFR & sense ID] Deck `b2-discussion-10`:** đối chiếu Oxford 5000 / EVP, ~12/15 thẻ vượt mức B2 sang **C1–C2**: `qualify.v.1` (nghĩa học thuật "giới hạn nhận định" là **C2** và đặt sense `.1` dễ nhầm với nghĩa B1 phổ biến), `nuance.n.1` (**C2**), `rebut.v.1` (**C2**), `substantiation.n.1` (**C2**), và nhóm **C1** (`plausible.adj.1`, `ambiguous.adj.1`, `explicit.adj.1`, `implicit.adj.1`, `coherent.adj.1`, `concession.n.1`, `exemplify.v.1`, `tentative-conclusion.n.1`).
+     - *Phương án sửa:* đổi `qualify.v.1` → `qualify.v.2` (chừa `.1` cho nghĩa B1), gắn nhãn `C1` hoặc ghi rõ nhóm từ học thuật B2+–C1 nâng band, bổ sung từ lập luận đúng chuẩn B2.
+  3. **[P1 · Cấu trúc đề VSTEP Reading] `R-L10-01` (369 từ), `R-L10-02` (366 từ), `R-L10-03` (433 từ), `R-L10-04` (413 từ):** tổng **1.581 từ**, thấp hơn mốc **1.900–2.050 từ** của QĐ 729 (~17–23%).
+     - *Phương án sửa:* chỉ dùng ở chế độ `practice` (không gọi là đề chuẩn VSTEP.3–5), hoặc nâng mỗi bài lên ~460–520 từ ở `version: 2` nếu ghép thành chuỗi thi thử.
+  4. **[P2 · Metadata, IPA & chính tả lô 10]:**
+     - `b1-community-10`, `b1-study-speaking-10`, `b2-discussion-10`: `provenance.level_note` bị copy-paste nhầm thành *"bối cảnh TOEIC, không phải đề ETS"* → sửa lại thành bối cảnh **VSTEP**.
+     - `counterargument.n.1`: IPA `/ˈkaʊntərɑːɡjumənt/` thiếu dấu nhấn phụ `ˌ` → sửa thành `/ˌkaʊntərˈɑːɡjumənt/` (hoặc `/ˈkaʊntərˌɑːɡjumənt/`).
+     - `community-centre.n.1`, `neighbourhood-watch.n.1`, `generalisation.n.1`: thêm biến thể chính tả US (`community center`, `neighborhood watch`, `generalization(s)`) vào `forms` để tra từ không trượt.
+  5. **[P2 · TOEIC lô 10 (`toeic_lo10.json` — 24/24 câu đáp án duy nhất, evidence chuẩn)]:**
+     - `toeic-p5-b1-lo10-01-03`: phương án nhiễu `"has repair"` sai hình thái quá lộ → nên đổi thành `"has repaired"`.
+     - `toeic-p7-b2-lo10-print`: double passage có 4 câu (ETS chuẩn 5 câu) — ổn cho practice mini-set, giữ ghi chú rõ.
+- **Kết luận:** phần **tĩnh lô 1–10 trên `work/content-dom` sạch về kỹ thuật (0 lỗi validator/test)**, TOEIC lô 10 chất lượng tốt, sẵn sàng sửa nhanh các mục P1–P2 trên (đặc biệt CEFR `b2-discussion-10` và `level_note`) rồi bàn giao Claude tích hợp. Riêng **gói VSTEP lô 10** giữ `draft` + `audio_status: "missing"`, **không** publish audio `libflite` hiện tại; cần tạo lại audio neural, chạy test `seed_lot10.sql` trên staging và đối chiếu `script_sha256` của 14 bài legacy với DB thật trước khi phát hành. Không merge `main`.
+
+### 19/12/2026 – 23:35 · Review lô 10 của Antigravity (`work/content-dom` @ `a6993c1`, đối chiếu `work/backend-claude` @ `e55bba4`)
+- **Phạm vi & kiểm thử độc lập:** 13 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `python3 tools/test_vstep_draft.py` **PASS** (3 ran, 1 skipped do gói private nằm ngoài repo), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
+- **Bảo mật & đồng bộ với `work/backend-claude` (`e55bba4`):**
+  - Quét toàn bộ `content-src/vstep/lo10.public.json` (28 unit: 4 Reading, 14 Listening, 6 Speaking, 4 Writing; tất cả `split: practice`, `status: draft`): **0 trường nhạy cảm bị lọt** (`answer`, `explain_vi`, `why_vi`, `evidence`, `script`, `transcript`, `private_payload`, `translation_vi` = 0).
+  - Đã đồng bộ hoàn toàn với `work/backend-claude`: đổi `card_decks` → **`card_deck`** trong `dict/index.json` + validator, bổ sung `META` cho `vocab`/`grammar` trong `manifest.json`, giữ nguyên `version` ở catalog TOEIC.
+- **Xác nhận số liệu sau build:** 1.756 thẻ từ (A1 265 / A2 279 / B1 651 / B2 561; **0** trùng `(word, pos)`, **0** sai IPA), 48/48 ngữ pháp (1.440 câu), 25 đề / 50 mẫu, 100 dictation, 100 shadowing, 3.931 dạng tra từ, 43 bộ TOEIC / 247 câu (phân bố đáp án cân bằng đều cả 6 part: P2 `12/12/12`, P3 `6/5/5/5`, P4 `6/5/5/5`, P5 `22/22/22/22`, P6 `9/9/9/9`, P7 `11/11/11/12`); tổng **200 file (~1,77 MB)**.
+- **2 lưu ý nhỏ (không chặn):**
+  1. `content-src/vstep/README.md` mục 2 nhắc tên trường `audio_path` cho Listening VLE — cần đối chiếu thống nhất với tên trường **`unit.audio_key`** (+ `unit.seg_times`) đã chốt trong `docs/qa/sprint2-contract-final.md` (C07) trên `work/backend-claude` khi Claude nối player.
+  2. Gói private (đáp án/seed + 28 MP3) nằm ngoài repo theo đúng quy tắc bảo mật, nên lượt review trên repo chỉ kiểm chứng được public projection; toàn bộ học liệu và audio mới vẫn cần duyệt mù / nghe duyệt độc lập trước khi chuyển `pilot` → `published`.
+- **Kết luận:** lô 10 **sạch về kỹ thuật và bảo mật, 0 lỗi chặn**, đã khớp contract loader với `work/backend-claude`; sẵn sàng bàn giao Claude gộp lô 8–10 và nối adapter TOEIC/VLE audio.
+
+### 19/12/2026 · Đốm – học liệu tĩnh lô 10 (nhánh work/content-dom)
+- **Ưu tiên VSTEP:** +28 unit mới (4 Reading/40 MCQ; 14 Listening/35 MCQ theo 8+12+15; 6 Speaking, 2 mỗi Part 1/2/3; 4 Writing, 2 mỗi Task 1/2). 1 chuỗi luyện đủ 4 kỹ năng + 5 đề mở bổ sung, chưa phải mock/session 4 kỹ năng. Tự soạn, draft, B1/B2 ước tính. 4 bài đọc 366–433 từ, evidence đúng đoạn; 10 dàn ý/cụm từ/checklist tự kiểm cho Speaking/Writing. Không sửa 43 unit cũ của Supabase.
+- **Bảo mật & bàn giao:** chỉ commit projection không đáp án/script/evidence/giải thích tại [content-src/vstep](content-src/vstep/README.md), không build VLE vào content/. Gói owner-only VSTEP-Lot10-private-handoff.zip bàn giao riêng cho Hiệp (units đầy đủ/schema v1, SQL seed 28 bản nháp, đáp án riêng, guides, blueprint và SHA256). Exporter `tools/vstep_draft.py` giữ khớp VLE hiện tại, chặn xuất đáp án vào repo, seed additive và idempotent nếu payload trùng; gặp ID/version xung đột thì abort. Chưa chạy SQL/staging/production. Không đưa ZIP vào repo hoặc public assets.
+- **Listening:** tạo 28 audio preview MP3 offline bằng FFmpeg/libflite (14 mới + 14 transcript gốc từ VLE v1.1). Kiểm giải mã, thời lượng, hash; chưa nghe duyệt, seed vẫn audio_status=missing/null. Claude đối chiếu legacy với DB, kiểm âm thanh trước khi upload, tạo version mới ready sau khi nối player `vleRoom`; player hiện chưa phát audio thật. Không phát sinh phí API TTS. Không dùng checklist như điểm nói/viết.
+- **Từ vựng:** +45 thẻ trong 3 deck B1+30/B2+15, chủ đề học tập, cộng đồng, lập luận VSTEP. **TOEIC:** +6 bộ / 24 câu (Part 3 +6, 4 +6, 5 +8, 7 +4; giữ nguyên ID/versions cũ), TTS trình duyệt, giải thích và evidence như trước. Part 1/đề full TOEIC chưa có.
+- **Xử lý review lô 9 của Anti @ 68f0438:** chuẩn hoá map dictionary thành `card_deck` theo Claude @ e55bba4, không nhân bản map; contract loader fallback `ix.card_deck || ix.card_decks` cho cache cũ. Giữ đúng META vocab/grammar (id, version, lvl/level, n, status, cat/topic vocab), validator đối chiếu; giữ TOEIC catalog version, cập nhật hướng dẫn _headers /content/toeic/* cho Claude (không sửa runtime). Part 3/4 mỗi part 21 câu phân bố 6/5/5/5; toàn kho cân bằng.
+- **Build local:** 1.756 thẻ (A1 265/A2 279/B1 651/B2 561), 48 grammar/1.440 câu, 25 đề/50 mẫu cũ, 100 dictation, 100 shadowing, 3.931 dạng tra từ, 48 curriculum, 43 bộ TOEIC/247 câu. 200 file trong manifest, ~1,81 MB; revision `0bdcbc901e65bc13446bdd05157e888c795589d0fb93248b316452c9934f183f`. VLE mới tách biệt, không tính vào manifest static. Nếu nhập 28 draft mới, tổng dự kiến 71 unit (8 Reading/80 câu, 28 Listening/70 câu, 21 Speaking, 14 Writing); chưa xác minh trạng thái DB thực tế.
+- **QA:** py_compile, build, validator 0 lỗi/0 cảnh báo, test_content PASS; test_vstep_draft 4/4 PASS với gói private ngoài repo (evidence, balance, số câu, schema, không lộ answer/script, reject version/audio/answer sai, public/private round-trip). ZIP kiểm CRC/hash, audio decode. Chưa người duyệt độc lập nội dung/IPA/CEFR/giọng đọc; chưa test SQL trên DB, chưa tích hợp UI hoặc deploy. Claude/Anti làm staging, review mù, RLS, nghe audio và self_check. Giữ nguyên tất cả review cũ. Commit xem PR #1.
+ 
 ### 19/12/2026 – 23:55 · Review lô 9 của Antigravity (`work/content-dom` @ `68f0438`, đối chiếu `work/backend-claude` @ `e55bba4`)
 - **Phạm vi & kiểm thử độc lập:** 19 file chỉ thuộc `content-src/`, `tools/`, `README.md` (giữ nguyên nhật ký trước, không sửa `index.html`, `supabase/`, `content/`). Đã chạy lại: `py_compile` OK, `python3 tools/test_content.py` **PASS**, `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo**.
 - **Xác nhận đã sửa sạch góp ý lô 8 & kiểm định lô 9:**

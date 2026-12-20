@@ -1,0 +1,470 @@
+{
+  "id": "a1-foundation-01-16",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "advice.n.1",
+      "w": "advice",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ədˈvaɪs/",
+      "accent": "BrE",
+      "vi": "lời khuyên",
+      "ex": "Ask your teacher for advice.",
+      "ex_vi": "Hãy hỏi giáo viên để được tư vấn.",
+      "col": [
+        "give advice",
+        "ask for advice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "suggestion",
+          "type": "liên quan",
+          "vi": "gợi ý"
+        }
+      ],
+      "forms": [],
+      "def": "helpful suggestions about what to do"
+    },
+    {
+      "id": "apartment.n.1",
+      "w": "apartment",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/əˈpɑːtmənt/",
+      "accent": "BrE",
+      "vi": "căn hộ",
+      "ex": "Our apartment has two bedrooms.",
+      "ex_vi": "Căn hộ của chúng tôi có hai phòng ngủ.",
+      "col": [
+        "rent an apartment",
+        "small apartment"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "flat",
+          "type": "liên quan",
+          "vi": "căn hộ"
+        }
+      ],
+      "forms": [
+        "apartments"
+      ],
+      "def": "a set of rooms for living in"
+    },
+    {
+      "id": "area.n.1",
+      "w": "area",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈeəriə/",
+      "accent": "BrE",
+      "vi": "khu vực",
+      "ex": "This area is quiet at night.",
+      "ex_vi": "Khu vực này yên tĩnh vào ban đêm.",
+      "col": [
+        "local area",
+        "quiet area"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "region",
+          "type": "liên quan",
+          "vi": "vùng"
+        }
+      ],
+      "forms": [
+        "areas"
+      ],
+      "def": "a part of a place"
+    },
+    {
+      "id": "art.n.1",
+      "w": "art",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ɑːt/",
+      "accent": "BrE",
+      "vi": "nghệ thuật",
+      "ex": "She teaches art at school.",
+      "ex_vi": "Cô ấy dạy nghệ thuật ở trường.",
+      "col": [
+        "modern art",
+        "art class"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "painting",
+          "type": "liên quan",
+          "vi": "tranh"
+        }
+      ],
+      "forms": [],
+      "def": "the activity of making paintings and other creative works"
+    },
+    {
+      "id": "band.n.1",
+      "w": "band",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/bænd/",
+      "accent": "BrE",
+      "vi": "ban nhạc",
+      "ex": "My brother plays in a band.",
+      "ex_vi": "Anh trai tôi chơi trong một ban nhạc.",
+      "col": [
+        "rock band",
+        "join a band"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "music",
+          "type": "liên quan",
+          "vi": "âm nhạc"
+        }
+      ],
+      "forms": [
+        "bands"
+      ],
+      "def": "a group of musicians"
+    },
+    {
+      "id": "bike.n.1",
+      "w": "bike",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/baɪk/",
+      "accent": "BrE",
+      "vi": "xe đạp",
+      "ex": "I go to school by bike.",
+      "ex_vi": "Tôi đi học bằng xe đạp.",
+      "col": [
+        "ride a bike",
+        "by bike"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "bicycle",
+          "type": "liên quan",
+          "vi": "xe đạp"
+        }
+      ],
+      "forms": [
+        "bikes"
+      ],
+      "def": "a vehicle with two wheels that you pedal"
+    },
+    {
+      "id": "blog.n.1",
+      "w": "blog",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/blɒɡ/",
+      "accent": "BrE",
+      "vi": "nhật ký trực tuyến",
+      "ex": "He writes a blog about films.",
+      "ex_vi": "Anh ấy viết blog về phim.",
+      "col": [
+        "write a blog",
+        "travel blog"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "post",
+          "type": "liên quan",
+          "vi": "bài đăng"
+        }
+      ],
+      "forms": [
+        "blogs"
+      ],
+      "def": "a website with regular personal or topical posts"
+    },
+    {
+      "id": "boot.n.1",
+      "w": "boot",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/buːt/",
+      "accent": "BrE",
+      "vi": "giày bốt",
+      "ex": "These boots are good for wet weather.",
+      "ex_vi": "Đôi bốt này thích hợp cho thời tiết ẩm ướt.",
+      "col": [
+        "walking boots",
+        "winter boots"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shoe",
+          "type": "liên quan",
+          "vi": "giày"
+        }
+      ],
+      "forms": [
+        "boots"
+      ],
+      "def": "a shoe that covers the ankle or leg"
+    },
+    {
+      "id": "boring.adj.1",
+      "w": "boring",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "accent": "BrE",
+      "vi": "nhàm chán",
+      "ex": "The film was boring.",
+      "ex_vi": "Bộ phim thật nhàm chán.",
+      "col": [
+        "boring lesson",
+        "boring film"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "interesting",
+          "type": "liên quan",
+          "vi": "thú vị"
+        }
+      ],
+      "forms": [],
+      "def": "not interesting"
+    },
+    {
+      "id": "build.v.1",
+      "w": "build",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/bɪld/",
+      "accent": "BrE",
+      "vi": "xây dựng",
+      "ex": "They want to build a new library.",
+      "ex_vi": "Họ muốn xây thư viện mới.",
+      "col": [
+        "build a house",
+        "build a school"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "building",
+          "type": "liên quan",
+          "vi": "tòa nhà"
+        }
+      ],
+      "forms": [
+        "builds",
+        "building",
+        "built"
+      ],
+      "def": "to make something by putting parts together"
+    },
+    {
+      "id": "butter.n.1",
+      "w": "butter",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈbʌtə/",
+      "accent": "BrE",
+      "vi": "bơ",
+      "ex": "Put some butter on the bread.",
+      "ex_vi": "Phết một ít bơ lên bánh mì.",
+      "col": [
+        "spread butter",
+        "bread and butter"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "milk",
+          "type": "liên quan",
+          "vi": "sữa"
+        }
+      ],
+      "forms": [],
+      "def": "a soft food made from cream"
+    },
+    {
+      "id": "newspaper.n.1",
+      "w": "newspaper",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈnjuːzpeɪpə/",
+      "accent": "BrE",
+      "vi": "báo giấy",
+      "ex": "He reads a newspaper on the bus.",
+      "ex_vi": "Anh ấy đọc báo trên xe buýt.",
+      "col": [
+        "daily newspaper",
+        "read a newspaper"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "news",
+          "type": "liên quan",
+          "vi": "tin tức"
+        }
+      ],
+      "forms": [
+        "newspapers"
+      ],
+      "def": "a publication carrying news and articles"
+    },
+    {
+      "id": "cake.n.1",
+      "w": "cake",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/keɪk/",
+      "accent": "BrE",
+      "vi": "bánh ngọt",
+      "ex": "We made a cake for Dad.",
+      "ex_vi": "Chúng tôi làm bánh cho bố.",
+      "col": [
+        "birthday cake",
+        "piece of cake"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "dessert",
+          "type": "liên quan",
+          "vi": "món tráng miệng"
+        }
+      ],
+      "forms": [
+        "cakes"
+      ],
+      "def": "a sweet baked food"
+    },
+    {
+      "id": "capital.n.1",
+      "w": "capital",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈkæpɪtl/",
+      "accent": "BrE",
+      "vi": "thủ đô",
+      "ex": "Hanoi is the capital of Vietnam.",
+      "ex_vi": "Hà Nội là thủ đô Việt Nam.",
+      "col": [
+        "capital city",
+        "national capital"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "city",
+          "type": "liên quan",
+          "vi": "thành phố"
+        }
+      ],
+      "forms": [
+        "capitals"
+      ],
+      "def": "the city where a country's government is based"
+    },
+    {
+      "id": "carrot.n.1",
+      "w": "carrot",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈkærət/",
+      "accent": "BrE",
+      "vi": "cà rốt",
+      "ex": "Add a carrot to the soup.",
+      "ex_vi": "Cho một củ cà rốt vào súp.",
+      "col": [
+        "raw carrot",
+        "carrot soup"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "vegetable",
+          "type": "liên quan",
+          "vi": "rau củ"
+        }
+      ],
+      "forms": [
+        "carrots"
+      ],
+      "def": "a long orange root vegetable"
+    },
+    {
+      "id": "centre.n.1",
+      "w": "centre",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsentə/",
+      "accent": "BrE",
+      "vi": "trung tâm",
+      "ex": "The museum is in the town centre.",
+      "ex_vi": "Bảo tàng nằm ở trung tâm thị trấn.",
+      "col": [
+        "city centre",
+        "town centre"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "middle",
+          "type": "liên quan",
+          "vi": "phần giữa"
+        }
+      ],
+      "forms": [
+        "centres",
+        "center",
+        "centers"
+      ],
+      "def": "the middle part of a place"
+    },
+    {
+      "id": "century.n.1",
+      "w": "century",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈsentʃəri/",
+      "accent": "BrE",
+      "vi": "thế kỷ",
+      "ex": "This house is over a century old.",
+      "ex_vi": "Ngôi nhà này đã hơn một thế kỷ.",
+      "col": [
+        "last century",
+        "twentieth century"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "decade",
+          "type": "liên quan",
+          "vi": "thập kỷ"
+        }
+      ],
+      "forms": [
+        "centuries"
+      ],
+      "def": "a period of one hundred years"
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Headword/POS đối chiếu Oxford 3000 by CEFR; nghĩa, IPA, ví dụ và collocation tự soạn, chờ review độc lập."
+  }
+}

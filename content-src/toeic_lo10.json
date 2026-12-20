@@ -1,0 +1,581 @@
+{
+  "sets": [
+    {
+      "id": "toeic-p3-b1-lo10-booking",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Hội thoại: đặt phòng tổ chức hội thảo",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "dialogue",
+          "title": "A booking enquiry",
+          "turns": [
+            {
+              "speaker": "Woman",
+              "text": "Hi, I'm organising a seminar for fourteen people next Friday. Is the Riverside Room available from two to four?"
+            },
+            {
+              "speaker": "Man",
+              "text": "It is, but that room only has twelve seats. The Hill Room can accommodate twenty and costs the same."
+            },
+            {
+              "speaker": "Woman",
+              "text": "That sounds good. Does it come with a projector?"
+            },
+            {
+              "speaker": "Man",
+              "text": "Yes. I'll send you the booking form. Please return it by Wednesday."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b1-lo10-booking-01",
+          "q": "What is the woman organising?",
+          "options": [
+            "A product delivery.",
+            "A concert.",
+            "A job interview.",
+            "A seminar."
+          ],
+          "answer": 3,
+          "explain_vi": "Cô tổ chức hội thảo 14 người.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "I'm organising a seminar for fourteen people next Friday."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-lo10-booking-02",
+          "q": "Why does the man suggest the Hill Room?",
+          "options": [
+            "It has enough seats.",
+            "It is available only in the morning.",
+            "It is closer to the train station.",
+            "It costs less than the other room."
+          ],
+          "answer": 0,
+          "explain_vi": "Riverside có 12 ghế, Hill có 20 ghế.",
+          "tag": "inference",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "that room only has twelve seats. The Hill Room can accommodate twenty"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b1-lo10-booking-03",
+          "q": "When must the woman return the form?",
+          "options": [
+            "By Monday morning.",
+            "By Friday afternoon.",
+            "By Wednesday.",
+            "Before two today."
+          ],
+          "answer": 2,
+          "explain_vi": "Hạn gửi biểu mẫu là thứ Tư.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "Please return it by Wednesday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p3-b2-lo10-training",
+      "version": 1,
+      "part": 3,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Hội thoại: điều chỉnh đào tạo",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "dialogue",
+          "title": "Training schedule",
+          "turns": [
+            {
+              "speaker": "Man",
+              "text": "The customer-service department has asked us to postpone Tuesday's training. Their new booking system is going live that morning, and they need everyone available."
+            },
+            {
+              "speaker": "Woman",
+              "text": "We can move their group to Thursday, but the instructor leaves at two. Could we divide the material into two shorter sessions?"
+            },
+            {
+              "speaker": "Man",
+              "text": "That's sensible. I'll keep the introductory session on Thursday and arrange the practical workshop the following week."
+            },
+            {
+              "speaker": "Woman",
+              "text": "Great. Please notify the participants once the instructor confirms."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p3-b2-lo10-training-01",
+          "q": "Why does customer service want to postpone training?",
+          "options": [
+            "The instructor is ill.",
+            "A new system is being launched.",
+            "No participants registered.",
+            "The training room is being renovated."
+          ],
+          "answer": 1,
+          "explain_vi": "Hệ thống đặt chỗ mới vận hành sáng thứ Ba.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "Their new booking system is going live that morning"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-lo10-training-02",
+          "q": "What does the woman suggest?",
+          "options": [
+            "Dividing training into two shorter sessions.",
+            "Cancelling the introductory material.",
+            "Moving everyone to an online course.",
+            "Hiring a new instructor immediately."
+          ],
+          "answer": 0,
+          "explain_vi": "Đề nghị chia thành hai buổi ngắn hơn.",
+          "tag": "suggestion",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "Could we divide the material into two shorter sessions?"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p3-b2-lo10-training-03",
+          "q": "What will happen before participants are notified?",
+          "options": [
+            "The new system will be removed.",
+            "The department will hire additional staff.",
+            "The workshop will be completed.",
+            "The instructor will confirm the arrangements."
+          ],
+          "answer": 3,
+          "explain_vi": "Thông báo sau khi giảng viên xác nhận.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "dialogue",
+              "quote": "Please notify the participants once the instructor confirms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b1-lo10-store",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B1",
+      "title": "Thông báo: thay đổi cửa hàng",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "talk",
+          "title": "A store announcement",
+          "turns": [
+            {
+              "speaker": "Announcer",
+              "text": "Thank you for shopping at Greenford Home Supplies. Please note that our kitchen department will close at four today while staff prepare a new display. The other departments will remain open until six. Customers who wish to collect kitchen orders after four should go to the customer service desk near the main entrance. We apologise for the inconvenience."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b1-lo10-store-01",
+          "q": "Why will the kitchen department close early?",
+          "options": [
+            "The entire shop is closing permanently.",
+            "A delivery has been cancelled.",
+            "Staff are preparing a new display.",
+            "The department is moving to another town."
+          ],
+          "answer": 2,
+          "explain_vi": "Nhân viên cần chuẩn bị khu trưng bày mới.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "while staff prepare a new display"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-lo10-store-02",
+          "q": "When do the other departments close?",
+          "options": [
+            "At six.",
+            "At three.",
+            "At five.",
+            "At four."
+          ],
+          "answer": 0,
+          "explain_vi": "Các bộ phận khác mở đến sáu.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "The other departments will remain open until six."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b1-lo10-store-03",
+          "q": "Where should customers collect kitchen orders after four?",
+          "options": [
+            "At the car park.",
+            "At the warehouse entrance.",
+            "At the kitchen display.",
+            "At the customer service desk."
+          ],
+          "answer": 3,
+          "explain_vi": "Nhận đơn tại quầy chăm sóc khách hàng gần cửa chính.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "go to the customer service desk near the main entrance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p4-b2-lo10-audit",
+      "version": 1,
+      "part": 4,
+      "skill": "listening",
+      "level": "B2",
+      "title": "Bài nói: kiểm tra kho",
+      "split": "practice",
+      "audio_mode": "tts",
+      "sources": [
+        {
+          "id": "talk",
+          "title": "Warehouse stock audit",
+          "turns": [
+            {
+              "speaker": "Announcer",
+              "text": "Our annual stock audit is scheduled for the final weekend of September. The warehouse will remain open to staff, but no customer orders will be dispatched on Saturday or Sunday. To minimise disruption, the sales team should inform customers whose deliveries are normally scheduled for weekends. Any stock discrepancies identified during the audit must be recorded before staff update the inventory system. A summary will be circulated on Monday afternoon, after the finance department has reviewed the figures."
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p4-b2-lo10-audit-01",
+          "q": "What is the announcement mainly about?",
+          "options": [
+            "Arrangements for a stock audit.",
+            "A new product range.",
+            "The relocation of the warehouse.",
+            "A change to customer payment methods."
+          ],
+          "answer": 0,
+          "explain_vi": "Thông báo kế hoạch kiểm kê cuối tuần.",
+          "tag": "purpose",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "Our annual stock audit is scheduled for the final weekend of September."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-lo10-audit-02",
+          "q": "What should the sales team do?",
+          "options": [
+            "Update inventory records immediately.",
+            "Deliver every order before Friday.",
+            "Close the warehouse to staff.",
+            "Notify customers affected by weekend dispatch changes."
+          ],
+          "answer": 3,
+          "explain_vi": "Báo khách thường nhận cuối tuần vì không xuất hàng hai ngày đó.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "the sales team should inform customers whose deliveries are normally scheduled for weekends"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p4-b2-lo10-audit-03",
+          "q": "When will the audit summary be circulated?",
+          "options": [
+            "On Saturday morning.",
+            "On Monday afternoon.",
+            "At the end of September next year.",
+            "Before the audit begins."
+          ],
+          "answer": 1,
+          "explain_vi": "Bản tổng hợp phát chiều thứ Hai sau rà soát của tài chính.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "talk",
+              "quote": "A summary will be circulated on Monday afternoon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-p5-b1-lo10-01",
+      "version": 2,
+      "part": 5,
+      "skill": "reading",
+      "level": "B1",
+      "title": "Hoàn thành câu: công sở và dịch vụ",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [],
+      "items": [
+        {
+          "id": "toeic-p5-b1-lo10-01-01",
+          "q": "Please _____ the form before you leave the information desk.",
+          "options": [
+            "signature",
+            "signed",
+            "sign",
+            "signing"
+          ],
+          "answer": 2,
+          "explain_vi": "Please + động từ nguyên mẫu, sign a form.",
+          "tag": "word_form"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-02",
+          "q": "There are no tables available, but we can put your name _____ the waiting list.",
+          "options": [
+            "on",
+            "under",
+            "by",
+            "at"
+          ],
+          "answer": 0,
+          "explain_vi": "Put one's name on a list = ghi tên vào danh sách.",
+          "tag": "preposition"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-03",
+          "q": "The technician _____ the computer when I arrived this morning.",
+          "options": [
+            "repairs",
+            "will repair",
+            "has repaired",
+            "was repairing"
+          ],
+          "answer": 3,
+          "explain_vi": "Quá khứ tiếp diễn cho hành động đang xảy ra khi sự kiện quá khứ đến.",
+          "tag": "tense"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-04",
+          "q": "The new office is much _____ than the previous one.",
+          "options": [
+            "large",
+            "larger",
+            "largest",
+            "largely"
+          ],
+          "answer": 1,
+          "explain_vi": "Much bổ nghĩa so sánh hơn, than xác nhận so sánh.",
+          "tag": "comparison"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-05",
+          "q": "The forms are available online _____ in printed format.",
+          "options": [
+            "because",
+            "and",
+            "unless",
+            "although"
+          ],
+          "answer": 1,
+          "explain_vi": "And nối hai cách cung cấp biểu mẫu.",
+          "tag": "conjunction"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-06",
+          "q": "Could you ask the receptionist _____ me when the parcel arrives?",
+          "options": [
+            "calling",
+            "call",
+            "called",
+            "to call"
+          ],
+          "answer": 3,
+          "explain_vi": "Ask someone to do something.",
+          "tag": "verb_pattern"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-07",
+          "q": "The hotel provides breakfast for all guests _____ charge.",
+          "options": [
+            "instead of",
+            "away from",
+            "free of",
+            "up to"
+          ],
+          "answer": 2,
+          "explain_vi": "Free of charge = miễn phí.",
+          "tag": "collocation"
+        },
+        {
+          "id": "toeic-p5-b1-lo10-01-08",
+          "q": "We need a location that is easily _____ by public transport.",
+          "options": [
+            "accessible",
+            "accessibly",
+            "access",
+            "accessibility"
+          ],
+          "answer": 0,
+          "explain_vi": "Is + trạng từ easily + tính từ accessible.",
+          "tag": "word_form"
+        }
+      ]
+    },
+    {
+      "id": "toeic-p7-b2-lo10-print",
+      "version": 1,
+      "part": 7,
+      "skill": "reading",
+      "level": "B2",
+      "title": "Email báo giá và xác nhận đặt hàng",
+      "split": "practice",
+      "audio_mode": null,
+      "sources": [
+        {
+          "id": "quote",
+          "title": "Paperline Printing – quotation",
+          "text": "Orders of 200 to 499 brochures cost £1.20 per copy. Orders of 500 or more cost £0.95 per copy. Artwork must be supplied as a PDF file. Standard production takes five working days after the artwork has been approved. Express production takes two working days for an additional £70 per order. Collection is free; delivery within the city costs £15."
+        },
+        {
+          "id": "email",
+          "title": "Email to Paperline Printing",
+          "text": "We originally requested 400 brochures, but 120 additional delegates have registered for next month's conference. Please revise the quotation for 520 copies. We have already prepared the PDF and would like standard production, as the event is still three weeks away. Our office assistant can collect the brochures in person. Please send a revised total before we confirm."
+        }
+      ],
+      "items": [
+        {
+          "id": "toeic-p7-b2-lo10-print-01",
+          "q": "Why has the required quantity increased?",
+          "options": [
+            "The brochure design has changed.",
+            "A delivery fee has been added.",
+            "The printer has lost part of the order.",
+            "More delegates have registered."
+          ],
+          "answer": 3,
+          "explain_vi": "Có thêm 120 đại biểu đăng ký.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "120 additional delegates have registered"
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo10-print-02",
+          "q": "What price per brochure applies to the revised order?",
+          "options": [
+            "£1.20",
+            "£0.95",
+            "£0.70",
+            "£1.50"
+          ],
+          "answer": 1,
+          "explain_vi": "520 bản đạt ngưỡng 500 bản, đơn giá £0.95.",
+          "tag": "cross_document",
+          "evidence": [
+            {
+              "source_id": "quote",
+              "quote": "Orders of 500 or more cost £0.95 per copy."
+            },
+            {
+              "source_id": "email",
+              "quote": "Please revise the quotation for 520 copies."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo10-print-03",
+          "q": "What is the revised total for production and collection, assuming no additional charges?",
+          "options": [
+            "£624",
+            "£509",
+            "£494",
+            "£564"
+          ],
+          "answer": 2,
+          "explain_vi": "520 × 0.95 = 494 bảng, nhận tại chỗ miễn phí và không chọn express.",
+          "tag": "calculation",
+          "evidence": [
+            {
+              "source_id": "quote",
+              "quote": "Orders of 500 or more cost £0.95 per copy."
+            },
+            {
+              "source_id": "quote",
+              "quote": "Collection is free"
+            },
+            {
+              "source_id": "email",
+              "quote": "Our office assistant can collect the brochures in person."
+            }
+          ]
+        },
+        {
+          "id": "toeic-p7-b2-lo10-print-04",
+          "q": "What does the customer indicate about production speed?",
+          "options": [
+            "The standard service is sufficient.",
+            "The printing should be postponed until after the event.",
+            "The artwork needs to be recreated.",
+            "Express service is required."
+          ],
+          "answer": 0,
+          "explain_vi": "Chọn standard vì sự kiện còn ba tuần.",
+          "tag": "detail",
+          "evidence": [
+            {
+              "source_id": "email",
+              "quote": "would like standard production, as the event is still three weeks away."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

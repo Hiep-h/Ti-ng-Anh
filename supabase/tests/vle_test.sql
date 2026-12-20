@@ -148,6 +148,19 @@ select pg_temp.ok(jsonb_array_length(:'as1'::jsonb->'feedback'->'errors') = 2, '
 select pg_temp.ok(:'as1'::jsonb->'feedback'->'errors'->1->>'cat' = 'other', 'unknown category normalised');
 select pg_temp.ok(t_err(format($$select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000b', %L, '{"criteria":[]}', 'x')$$, :'w1')) ~ 'attempt_not_found', 'service checks owner');
 reset role;
+-- 7b. Migration 005: dàn ý/checklist/bài mẫu chỉ trả sau khi nộp, qua vle_attempt_review; không đọc thẳng bảng
+reset role;
+insert into vle_unit_support(unit_id,unit_version,guide,model,source) values ('W1-01',1,'{"outline_vi":"Mở thư, trả lời 3 ý, kết thư","phrases":["I am writing to"],"checklist":["Đủ 3 ý"]}','{"level_estimate":"B1","answer":"Dear Tom, ..."}','test');
+select pg_temp.ok(t_err($$insert into vle_unit_support(unit_id,unit_version,guide) values ('W1-01',9,'{}')$$) ~ 'foreign key', 'support must reference an existing unit version');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(t_err('select count(*) from vle_unit_support') ~ 'permission denied', 'learner cannot read support table directly');
+select pg_temp.ok(vle_attempt_review(:'w1')->'support'->'guide'->>'outline_vi' = 'Mở thư, trả lời 3 ý, kết thư' and vle_attempt_review(:'w1')->'support'->'model'->>'answer' = 'Dear Tom, ...', 'submitted writing review includes guide + model');
+select pg_temp.ok(not (vle_get_attempt(:'w1')::text ~ 'outline_vi|level_estimate'), 'attempt payload never carries support');
+set role anon;
+select pg_temp.ok(t_err('select count(*) from vle_unit_support') ~ 'permission denied', 'anon cannot read support table');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok(t_err(format('select vle_attempt_review(%L)', :'w1')) ~ 'attempt_not_found', 'other user cannot get support via review');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
 -- 8. Nói không có ghi âm: không chấm phát âm → không có điểm tổng
 set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
 select (vle_start_attempt('S1-01',1,'practice','idem-a-0006')->>'attempt_id') as s1a \gset
@@ -239,4 +252,44 @@ select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-000
 select pg_temp.ok((select count(*) from vle_attempts where user_id='00000000-0000-0000-0000-00000000000b') = 4, 'B data kept');
 delete from auth.users where id='00000000-0000-0000-0000-00000000000b';
 select pg_temp.ok((select count(*) from vle_attempts) = 0, 'deleting account cascades learning data');
+-- 12. C07 audio đề Nghe (migration 006)
+insert into auth.users values ('00000000-0000-0000-0000-00000000000c','c@test');
+select encode(sha256(convert_to(private_payload->>'script','UTF8')),'hex') as l1sha from vle_unit_private where unit_id='L1-01' \gset
+select pg_temp.ok(not vle_audio_ready('L1-01',1), 'no audio before approval');
+select pg_temp.ok(t_err($$select vle_audio_approve('L1-01',1,repeat('0',64),repeat('a',64))$$) ~ 'script_hash_mismatch', 'approve rejects wrong transcript hash');
+select pg_temp.ok(t_err($$select vle_audio_approve('R001',1,repeat('0',64),repeat('a',64))$$) ~ 'not_listening', 'approve only listening');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000ad';
+select pg_temp.ok(t_err(format($$select vle_audio_approve('L1-01',1,%L,%L)$$, :'l1sha', repeat('a',64))) ~ 'permission denied', 'admin role cannot approve via API');
+reset role;
+select vle_audio_approve('L1-01',1,:'l1sha',repeat('a',64),9.5,'piper','test PASS');
+select pg_temp.ok((vle_audio_approve('L1-01',1,:'l1sha',repeat('a',64))->>'replayed')::boolean, 'approve idempotent');
+select pg_temp.ok(t_err(format($$select vle_audio_approve('L1-01',1,%L,%L)$$, :'l1sha', repeat('b',64))) ~ 'audio_already_approved', 'cannot swap approved audio');
+select pg_temp.ok(not vle_audio_ready('L1-01',1), 'approved but not uploaded is not ready');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(t_err('select count(*) from vle_unit_audio') ~ 'permission denied', 'user cannot read audio table');
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-unit-audio','units/L1-01/1.mp3')$$) ~ 'row-level security', 'user cannot upload unit audio');
+select pg_temp.ok(t_err($$select vle_admin_attach_audio('L1-01',1,repeat('a',64))$$) ~ 'admin_only', 'user cannot attach');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000ad';
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-unit-audio','units/L1-02/1.mp3')$$) ~ 'row-level security', 'admin cannot upload unapproved key');
+select pg_temp.ok(t_err($$select vle_admin_attach_audio('L1-01',1,repeat('a',64))$$) ~ 'audio_not_uploaded', 'attach needs uploaded file');
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-unit-audio','units/L1-01/1.mp3')$$) = 'NO_ERROR', 'admin uploads approved key');
+select pg_temp.ok(t_err($$select vle_admin_attach_audio('L1-01',1,repeat('b',64))$$) ~ 'audio_hash_mismatch', 'attach rejects other file hash');
+select pg_temp.ok(vle_admin_attach_audio('L1-01',1,repeat('a',64))->>'audio_key' = 'units/L1-01/1.mp3', 'attach ok');
+select pg_temp.ok(t_err($$insert into storage.objects(bucket_id,name) values ('vle-unit-audio','units/L1-01/1.mp3')$$) ~ 'row-level security', 'no re-upload after attach');
+select pg_temp.ok(vle_admin_unit('L1-01',1)->'public'->>'audio_key' = 'units/L1-01/1.mp3' and (vle_admin_unit('L1-01',1)->'audio'->>'attached_at') is not null, 'admin view shows audio');
+select pg_temp.ok(jsonb_array_length(vle_admin_audio_list()) = 1, 'admin audio list');
+select vle_admin_set_status('L1-01',1,'pilot','audio ok');
+select vle_admin_set_status('L1-01',1,'published','audio ok');
+reset role;
+select pg_temp.ok((select public_payload->>'audio_status' from vle_units where id='L1-01') is distinct from 'ready', 'public_payload not modified');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok((select count(*) from storage.objects where bucket_id='vle-unit-audio') = 0, 'no attempt: cannot read audio');
+select pg_temp.ok((select x->>'audio_status' from jsonb_array_elements(vle_list_units('listening')) x where x->>'id'='L1-01') = 'ready', 'list shows ready');
+select vle_start_attempt('L1-01',1,'practice','idem-a-aud-01') as la \gset
+select pg_temp.ok(:'la'::jsonb->'unit'->>'audio_key' = 'units/L1-01/1.mp3' and position('sha256' in :'la') = 0 and position('"script"' in :'la') = 0, 'start returns audio_key, no hash/script');
+select pg_temp.ok((select count(*) from storage.objects where bucket_id='vle-unit-audio') = 1, 'with attempt: can read audio');
+select pg_temp.ok(vle_get_attempt((:'la'::jsonb->>'attempt_id')::uuid)->'unit'->>'audio_key' = 'units/L1-01/1.mp3', 'resume returns audio_key');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select pg_temp.ok((select count(*) from storage.objects where bucket_id='vle-unit-audio') = 0, 'other user cannot read audio');
+reset role;
 select 'ALL VLE TESTS PASSED' as result;

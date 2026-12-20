@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L10-01",
+      "family_id": "R-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Community and transport",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "title": "A bicycle library in Moorbridge",
+      "text": "[1] When a community centre in Moorbridge started lending bicycles, its first goal was simple: to give residents a cheaper way to travel short distances. The town already had a bus service, but buses ran less frequently after six in the evening. People working late often paid for a taxi or walked home. The centre bought twelve second-hand bicycles with money from a local charity and invited residents to borrow one for up to three days.\n\n[2] The first month seemed successful. All the bicycles were borrowed almost every weekend. However, the staff soon noticed that most borrowers came from just two streets near the centre. Residents from the other side of town said that collecting a bicycle was inconvenient because they had to travel to the centre before starting their journey. A questionnaire also revealed that some people were worried about riding bicycles that they had not used before.\n\n[3] Rather than buying more bicycles immediately, the organiser changed the service. On Wednesday evenings, a volunteer took four bicycles to a small hall near the railway station. Residents could collect and return them there. The centre also began offering a fifteen-minute safety session, during which borrowers learned how to adjust the seat and check the brakes. These sessions were voluntary, but staff recommended them to anyone who had not cycled recently.\n\n[4] Six weeks later, the records showed a clear change. The total number of loans had risen only slightly, yet nearly half of the new borrowers lived outside the original two streets. Fewer bicycles were returned late. The safety sessions also helped staff discover small mechanical problems before they became serious, although the sessions took extra time to organise.\n\n[5] The organiser now wants to introduce a longer borrowing period for people who need transport to work regularly. Before doing so, she must ensure that occasional borrowers can still find a bicycle when they need one. She has asked residents to comment on two suggestions: reserving a fixed number of bicycles for short loans, or increasing the size of the collection. She believes the service should be judged by the range of people it reaches, not just by the number of times a bicycle leaves the centre.",
+      "questions": [
+        {
+          "id": "R-L10-01-Q01",
+          "qtype": "main",
+          "q": "What is the main purpose of the passage?",
+          "options": [
+            "To argue that residents should avoid all public transport.",
+            "To explain why the town stopped its bus service.",
+            "To describe how a bicycle lending service adapted to residents' needs.",
+            "To advertise a shop selling new bicycles."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q02",
+          "qtype": "detail",
+          "q": "Why did some residents pay for taxis after work?",
+          "options": [
+            "The railway station had closed permanently.",
+            "Buses were less frequent in the evening.",
+            "The centre charged high borrowing fees.",
+            "Bicycles were banned at night."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q03",
+          "qtype": "detail",
+          "q": "How was the original collection financed?",
+          "options": [
+            "Through the sale of railway tickets.",
+            "Through a loan from a bicycle factory.",
+            "With funding from a local charity.",
+            "With fees collected from commuters."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q04",
+          "qtype": "reference",
+          "q": "What does \"there\" in paragraph 3 refer to?",
+          "options": [
+            "The two original streets.",
+            "The hall near the railway station.",
+            "The local bicycle shop.",
+            "The community centre's main office."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q05",
+          "qtype": "detail",
+          "q": "What did the centre teach during the safety sessions?",
+          "options": [
+            "How to adjust a seat and inspect brakes.",
+            "How to repair railway equipment.",
+            "How to build a bicycle from spare parts.",
+            "How to apply for a driving licence."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q06",
+          "qtype": "vocab",
+          "q": "The word \"voluntary\" in paragraph 3 is closest in meaning to _____.",
+          "options": [
+            "required",
+            "unavailable",
+            "expensive",
+            "optional"
+          ]
+        },
+        {
+          "id": "R-L10-01-Q07",
+          "qtype": "inference",
+          "q": "Why did the organiser delay buying more bicycles?",
+          "options": [
+            "She was waiting for the buses to stop running.",
+            "She was planning to end the service.",
+            "She believed every resident already owned a bicycle.",
+            "She first wanted to improve access to the existing collection."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q08",
+          "qtype": "detail",
+          "q": "What change was observed after six weeks?",
+          "options": [
+            "Every borrower returned a bicycle late.",
+            "The safety sessions were cancelled.",
+            "All loans doubled in number.",
+            "More borrowers came from outside the original area."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q09",
+          "qtype": "inference",
+          "q": "What problem might longer loans create?",
+          "options": [
+            "The railway station might become overcrowded.",
+            "The charity would automatically withdraw all funding.",
+            "Too few bicycles might remain for occasional users.",
+            "Bicycles would no longer need safety checks."
+          ]
+        },
+        {
+          "id": "R-L10-01-Q10",
+          "qtype": "main",
+          "q": "Which measure of success does the organiser prefer?",
+          "options": [
+            "The total value of bicycles sold.",
+            "The number of bus tickets collected.",
+            "The diversity of people using the service.",
+            "The amount of time spent at the centre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L10-02",
+      "family_id": "R-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Education and technology",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "title": "A different approach to online feedback",
+      "text": "[1] At Eastmere College, students in a beginner photography course used to submit their work through a website every Friday. Their teacher usually returned comments by Monday. Although students received detailed advice, many made the same mistakes in later assignments. The teacher, Nina, wondered whether the problem was the quality of her comments or the way students used them. She asked the class to describe what they did after reading feedback.\n\n[2] Several students said they looked at their grade first and then read the comments quickly. A few saved the comments but rarely opened them again. Others wanted to improve their work but struggled to understand instructions such as \"improve the composition\". Nina realised that an instruction that seemed clear to an experienced photographer could mean very little to a beginner. She decided to experiment with a different method for the next four assignments.\n\n[3] Instead of giving a long list of corrections, Nina selected one important skill for each student to practise. For example, a student whose pictures looked crowded was asked to photograph the same object twice, once with a simple background and once with a busy one. Students uploaded the two images with a short explanation of what changed. Nina then asked them to find an example of the same technique in someone else's work, without copying that person's photograph.\n\n[4] Not every student welcomed the change. Some felt that the extra task increased their workload, and others worried that they no longer received enough information about their weaknesses. Nina therefore continued to give students a short overview of their work, while keeping the practical task focused on a single skill. She also reserved ten minutes in each lesson for students to discuss their attempts.\n\n[5] At the end of the trial, students completed a new photography project. Their grades had not increased dramatically, but they were better at identifying problems in their own pictures and explaining how to improve them. In interviews, several said they could finally connect technical vocabulary with something they had done themselves. Nina concluded that comments alone were not sufficient. Feedback was most useful when learners had an opportunity to act on it and see the results.",
+      "questions": [
+        {
+          "id": "R-L10-02-Q01",
+          "qtype": "main",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "A college replacing its photography course.",
+            "Students learning to repair cameras.",
+            "A teacher testing a more practical way to give feedback.",
+            "A new system for calculating examination fees."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q02",
+          "qtype": "detail",
+          "q": "What problem did Nina notice?",
+          "options": [
+            "The course attracted too many advanced photographers.",
+            "Students refused to upload any assignments.",
+            "Students repeated mistakes despite receiving advice.",
+            "The website was unavailable every Friday."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q03",
+          "qtype": "detail",
+          "q": "What did several students read first?",
+          "options": [
+            "The course timetable.",
+            "Their classmates' explanations.",
+            "The technical glossary.",
+            "Their grade."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q04",
+          "qtype": "inference",
+          "q": "Why was \"improve the composition\" difficult for some students?",
+          "options": [
+            "They did not know what the instruction meant in practice.",
+            "The website translated it into the wrong language.",
+            "The teacher had forbidden them to ask questions.",
+            "They had already mastered composition."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q05",
+          "qtype": "detail",
+          "q": "How many skills did Nina initially select per student?",
+          "options": [
+            "One.",
+            "Four.",
+            "Two.",
+            "Ten."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q06",
+          "qtype": "reference",
+          "q": "What does \"the two images\" in paragraph 3 refer to?",
+          "options": [
+            "Two examples taken by Nina before the lesson.",
+            "Photographs of one object with different backgrounds.",
+            "Photographs of the classroom website.",
+            "Two pictures copied from another student."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q07",
+          "qtype": "detail",
+          "q": "What concern did some students express?",
+          "options": [
+            "They wanted to copy each other's photographs.",
+            "They wanted the teacher to remove all grades.",
+            "They felt the extra task increased their workload.",
+            "They could not access a camera at any time."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q08",
+          "qtype": "vocab",
+          "q": "The word \"reserved\" in paragraph 4 is closest in meaning to _____.",
+          "options": [
+            "cancelled",
+            "borrowed",
+            "set aside",
+            "recorded"
+          ]
+        },
+        {
+          "id": "R-L10-02-Q09",
+          "qtype": "detail",
+          "q": "What improvement appeared at the end of the trial?",
+          "options": [
+            "Students no longer needed to practise.",
+            "Students could identify and explain problems in their own pictures.",
+            "Every student received the highest possible grade.",
+            "All assignments were submitted early."
+          ]
+        },
+        {
+          "id": "R-L10-02-Q10",
+          "qtype": "inference",
+          "q": "What does Nina's conclusion suggest about feedback?",
+          "options": [
+            "It is useful only when grades rise immediately.",
+            "It should be followed by a chance to practise and reflect.",
+            "It is unnecessary for beginners.",
+            "It should contain as many corrections as possible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L10-03",
+      "family_id": "R-L10-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Environment and business",
+      "target": "B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "title": "The returnable container experiment",
+      "text": "[1] A group of cafés in Linton recently collaborated on a scheme to reduce disposable packaging. Customers purchasing a takeaway meal could choose a durable container and pay a small refundable deposit. The container could then be returned to any participating café, regardless of where the meal had been purchased. The idea was to remove a common inconvenience of similar schemes: having to travel back to the original business to reclaim the deposit.\n\n[2] The organisers were careful not to present the new containers as automatically better for the environment. Producing a durable container requires more material than manufacturing a disposable one, and washing it consumes water and energy. The environmental benefit therefore depends on how frequently each container is reused. To assess whether the scheme was worthwhile, the organisers recorded the number of uses per container and the proportion that were eventually returned.\n\n[3] The first results were mixed. Customers welcomed the flexibility of the return system, but many containers accumulated at cafés near the railway station. Those businesses had to find extra storage space, while cafés in residential neighbourhoods sometimes ran out of clean containers. Individual deliveries to redistribute them would have created additional traffic, potentially undermining the environmental purpose of the scheme.\n\n[4] The group solved part of the problem by making use of an existing bakery delivery route. The bakery already supplied bread to most of the cafés three times a week. Its driver agreed to collect empty containers on the return journey, when the van was usually less full. The containers were then washed at a central facility and redistributed on the next scheduled delivery. This arrangement required investment in tracking labels, but it avoided the need for a dedicated vehicle.\n\n[5] A second issue was customer behaviour. Some people kept the containers at home because they considered the deposit too small to justify the effort of returning them. Raising the deposit might improve return rates, but the organisers feared it would discourage customers with limited budgets. They chose instead to introduce a reminder on receipts and give customers the option of donating the deposit to a local food project.\n\n[6] After six months, the average number of uses per container was higher than at the beginning, and fewer containers were missing. The organisers have not yet published a definitive environmental assessment, because they still need reliable data on washing and transport. Nevertheless, they regard the experiment as evidence that sharing an existing distribution network can make a return system more practical. Their next step is to test whether the scheme would remain effective if more businesses joined.",
+      "questions": [
+        {
+          "id": "R-L10-03-Q01",
+          "qtype": "main",
+          "q": "Which title best summarises the passage?",
+          "options": [
+            "Making a shared container-return scheme work in practice.",
+            "How a bakery began making plastic containers.",
+            "The financial failure of Linton's cafés.",
+            "Why all takeaway packaging must be banned immediately."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q02",
+          "qtype": "detail",
+          "q": "What distinguishes the return scheme from less flexible alternatives?",
+          "options": [
+            "Customers can return containers to any participating café.",
+            "The containers can be returned only on weekdays.",
+            "Customers must pay for a separate washing service.",
+            "Every café sells the same food."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q03",
+          "qtype": "inference",
+          "q": "Why did organisers record the number of uses per container?",
+          "options": [
+            "They wanted to prevent customers from washing containers.",
+            "They intended to increase the price after each use.",
+            "The government required a record of meal ingredients.",
+            "A container's environmental benefit depends on repeated use."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q04",
+          "qtype": "vocab",
+          "q": "The word \"accumulated\" in paragraph 3 is closest in meaning to _____.",
+          "options": [
+            "built up",
+            "broke apart",
+            "lost value",
+            "disappeared"
+          ]
+        },
+        {
+          "id": "R-L10-03-Q05",
+          "qtype": "detail",
+          "q": "What operational difficulty emerged initially?",
+          "options": [
+            "Containers could not be washed with water.",
+            "Drivers refused to deliver bread to the cafés.",
+            "Customers were prevented from returning containers at stations.",
+            "Some cafés had too many containers and others too few."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q06",
+          "qtype": "inference",
+          "q": "Why was the bakery route a useful solution?",
+          "options": [
+            "It used spare capacity on an existing journey.",
+            "The bakery had promised to manufacture new containers.",
+            "The cafés no longer had to wash containers.",
+            "The route served customers exclusively at weekends."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q07",
+          "qtype": "reference",
+          "q": "What does \"This arrangement\" in paragraph 4 refer to?",
+          "options": [
+            "Buying a separate vehicle for containers.",
+            "Charging every customer a higher deposit.",
+            "Selling bread in residential cafés.",
+            "Collecting, washing and redistributing containers using the bakery route."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q08",
+          "qtype": "inference",
+          "q": "Why did the organisers avoid raising the deposit?",
+          "options": [
+            "They were concerned about affordability for some customers.",
+            "They had already achieved a perfect return rate.",
+            "They could no longer account for deposits.",
+            "They wanted customers to keep every container permanently."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q09",
+          "qtype": "detail",
+          "q": "Why has a final environmental assessment not been published?",
+          "options": [
+            "The bakery route has been permanently cancelled.",
+            "Reliable data on washing and transport are still needed.",
+            "The cafés have lost all transaction records.",
+            "The containers were never reused."
+          ]
+        },
+        {
+          "id": "R-L10-03-Q10",
+          "qtype": "inference",
+          "q": "What is the author's attitude towards the scheme?",
+          "options": [
+            "Cautiously positive, while acknowledging unanswered questions.",
+            "Certain that it eliminates all environmental costs.",
+            "Indifferent to how the system operates.",
+            "Completely opposed to any form of reusable packaging."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L10-04",
+      "family_id": "R-L10-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Society and employment",
+      "target": "B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "title": "Rethinking a four-day work schedule",
+      "text": "[1] When Harland Design introduced a four-day working week, the directors did not intend to shorten the company's opening hours. Their customers still expected help from Monday to Friday. Instead, employees were divided into groups with different days off. Salaries remained unchanged, and each group was asked to maintain its previous level of service. The directors wanted to see whether better organisation could compensate for reduced working time.\n\n[2] Before the trial, managers reviewed the time spent on routine activities. They discovered that several teams held separate meetings to discuss the same orders. Information was copied from one spreadsheet into another, partly because departments were unsure which version was current. The company introduced a shared order record and limited regular meetings to twenty minutes. Longer meetings could still be arranged when a complex decision was required.\n\n[3] Initially, the number of orders completed each week remained stable. Staff reported having more time for activities outside work, although some found the revised schedule difficult to manage when their colleagues were absent. On Fridays, for example, a designer might need an answer from a colleague who was taking that day off. To reduce such delays, teams agreed to leave short notes explaining the status of ongoing projects before their day off began.\n\n[4] After three months, the directors examined more than the number of completed orders. Customer surveys showed that response times had improved slightly, but a larger proportion of projects required minor revisions after delivery. This suggested that teams were occasionally completing tasks before checking enough details. Managers responded by protecting a short review period at the end of each project, rather than asking employees to work longer hours.\n\n[5] One department, however, did not experience the same benefits. Its busiest periods varied according to unexpected orders, and the number of trained specialists available on certain days was limited. The department was allowed to return temporarily to its former schedule while two more employees received training. The directors argued that applying a single arrangement to every team would have ignored important differences in the work they performed.\n\n[6] The company has decided to extend the trial for another six months. Its directors emphasise that an improvement in employee satisfaction is valuable, but it cannot compensate indefinitely for poor service or declining quality. Equally, a stable number of completed orders does not prove that the system is successful. They intend to examine workload, errors, response times and staff satisfaction together before making a permanent decision.",
+      "questions": [
+        {
+          "id": "R-L10-04-Q01",
+          "qtype": "main",
+          "q": "What is the focus of the passage?",
+          "options": [
+            "How employees demanded an immediate salary increase.",
+            "How a company evaluated and adjusted a shorter working week.",
+            "Why all companies must adopt identical schedules.",
+            "Why design companies should close every Friday."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q02",
+          "qtype": "detail",
+          "q": "How did the company keep its normal customer opening hours?",
+          "options": [
+            "It required all employees to work unpaid on Fridays.",
+            "It hired enough people to replace all staff.",
+            "It gave different groups different days off.",
+            "It closed its customer service department."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q03",
+          "qtype": "detail",
+          "q": "What inefficiency did managers identify before the trial?",
+          "options": [
+            "Staff were unable to answer telephone calls.",
+            "Teams discussed the same orders in separate meetings.",
+            "The office had no spreadsheet software.",
+            "Customers refused to provide written orders."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q04",
+          "qtype": "inference",
+          "q": "Why did teams leave brief notes before taking days off?",
+          "options": [
+            "To demonstrate that their salaries had decreased.",
+            "To avoid sharing information about ongoing work.",
+            "To replace customer surveys entirely.",
+            "To help colleagues continue projects without waiting for answers."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q05",
+          "qtype": "vocab",
+          "q": "The word \"stable\" in paragraph 3 is closest in meaning to _____.",
+          "options": [
+            "unpredictable",
+            "unchanged",
+            "unacceptable",
+            "unknown"
+          ]
+        },
+        {
+          "id": "R-L10-04-Q06",
+          "qtype": "detail",
+          "q": "What negative change did the directors find after three months?",
+          "options": [
+            "All employees reported lower satisfaction.",
+            "The company lost its shared order records.",
+            "More projects needed small corrections after delivery.",
+            "Customer response times became substantially worse."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q07",
+          "qtype": "inference",
+          "q": "What was the purpose of protecting a review period?",
+          "options": [
+            "To ensure that every meeting lasted an hour.",
+            "To improve quality without lengthening the working week.",
+            "To replace the new ordering system.",
+            "To prevent staff from contacting clients."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q08",
+          "qtype": "detail",
+          "q": "Why was one department allowed to use its former schedule temporarily?",
+          "options": [
+            "Its members wanted lower salaries.",
+            "It had completed all projects in advance.",
+            "It did not serve any customers.",
+            "It had limited specialist coverage on some days."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q09",
+          "qtype": "reference",
+          "q": "What does \"a single arrangement\" in paragraph 5 refer to?",
+          "options": [
+            "An individual training session.",
+            "A meeting about one particular order.",
+            "A shared spreadsheet for customer records.",
+            "The same four-day scheduling policy for every team."
+          ]
+        },
+        {
+          "id": "R-L10-04-Q10",
+          "qtype": "inference",
+          "q": "What will the directors use to decide whether to keep the policy?",
+          "options": [
+            "A combination of service, quality, workload and satisfaction measures.",
+            "Only the workers' preferred days off.",
+            "The cost of buying new office equipment.",
+            "Only the number of orders completed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-01",
+      "family_id": "L1-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Campus",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-01-Q01",
+          "qtype": "detail",
+          "q": "When will the language centre open on Friday?",
+          "options": [
+            "At ten.",
+            "At nine.",
+            "At eight thirty.",
+            "At nine thirty."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-02",
+      "family_id": "L1-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Shopping",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-02-Q01",
+          "qtype": "detail",
+          "q": "What must the woman bring to exchange the shoes?",
+          "options": [
+            "Both pairs of shoes.",
+            "Her order confirmation.",
+            "A delivery label.",
+            "A new bank card."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-03",
+      "family_id": "L1-L10-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Public transport",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-03-Q01",
+          "qtype": "detail",
+          "q": "Where should passengers to Bellford go?",
+          "options": [
+            "To the ticket office.",
+            "Outside the main entrance.",
+            "To the station café.",
+            "To platform seven."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-04",
+      "family_id": "L1-L10-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Food",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-04-Q01",
+          "qtype": "detail",
+          "q": "What does the woman order to drink?",
+          "options": [
+            "Orange juice.",
+            "Water.",
+            "Coffee.",
+            "Tea."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-05",
+      "family_id": "L1-L10-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Events",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-05-Q01",
+          "qtype": "detail",
+          "q": "What should visitors do before arriving?",
+          "options": [
+            "Contact the town mayor.",
+            "Buy a ticket at the hall.",
+            "Bring a book to sell.",
+            "Reserve a time slot online."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-06",
+      "family_id": "L1-L10-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Work",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-06-Q01",
+          "qtype": "detail",
+          "q": "What is the man doing at the moment?",
+          "options": [
+            "Meeting his manager.",
+            "Printing a report.",
+            "Checking the figures.",
+            "Sending an email."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-07",
+      "family_id": "L1-L10-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Travel",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-07-Q01",
+          "qtype": "purpose",
+          "q": "Why should guests inform reception by eight?",
+          "options": [
+            "To request a packed breakfast.",
+            "To book evening entertainment.",
+            "To cancel their rooms.",
+            "To pay for their luggage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L10-08",
+      "family_id": "L1-L10-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Library",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L10-08-Q01",
+          "qtype": "detail",
+          "q": "Where is the reserved book?",
+          "options": [
+            "In the return box.",
+            "In the gardening section.",
+            "Behind the information desk.",
+            "At another library."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L10-01",
+      "family_id": "L2-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Education and study",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L10-01-Q01",
+          "qtype": "main",
+          "q": "What are they mainly discussing?",
+          "options": [
+            "Buying food for a party.",
+            "Applying for an energy project.",
+            "Planning a student presentation.",
+            "Finding a new flat."
+          ]
+        },
+        {
+          "id": "L2-L10-01-Q02",
+          "qtype": "detail",
+          "q": "What topic is Daniel considering now?",
+          "options": [
+            "The cost of university textbooks.",
+            "Public transport schedules.",
+            "Renewable energy production.",
+            "Food waste in student accommodation."
+          ]
+        },
+        {
+          "id": "L2-L10-01-Q03",
+          "qtype": "inference",
+          "q": "Why does Daniel prefer a questionnaire to interviews?",
+          "options": [
+            "He has limited time to collect information.",
+            "His flatmates have refused to help.",
+            "He does not know any students.",
+            "The teacher has prohibited interviews."
+          ]
+        },
+        {
+          "id": "L2-L10-01-Q04",
+          "qtype": "detail",
+          "q": "What does the teacher require?",
+          "options": [
+            "An essay of at least 500 words.",
+            "A video of every interview.",
+            "A practical recommendation.",
+            "A list of all energy sources."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L10-02",
+      "family_id": "L2-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Employment",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L10-02-Q01",
+          "qtype": "purpose",
+          "q": "Why is the man calling?",
+          "options": [
+            "To change his college timetable.",
+            "To book a meeting room.",
+            "To complain about a receptionist.",
+            "To ask about an advertised job."
+          ]
+        },
+        {
+          "id": "L2-L10-02-Q02",
+          "qtype": "detail",
+          "q": "Which days would the man work?",
+          "options": [
+            "Tuesday and Thursday only.",
+            "Saturday and Sunday.",
+            "Monday, Wednesday and Friday.",
+            "Every weekday."
+          ]
+        },
+        {
+          "id": "L2-L10-02-Q03",
+          "qtype": "detail",
+          "q": "What should the man email with his CV?",
+          "options": [
+            "A software training certificate.",
+            "A paragraph explaining his interest.",
+            "A list of customers he has served.",
+            "A copy of his college timetable."
+          ]
+        },
+        {
+          "id": "L2-L10-02-Q04",
+          "qtype": "inference",
+          "q": "Why is prior experience with the booking system unnecessary?",
+          "options": [
+            "The job involves only telephone calls.",
+            "The centre does not use any software.",
+            "Another worker will make all bookings.",
+            "Training will be provided."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L10-03",
+      "family_id": "L2-L10-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Community environment",
+      "target": "B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L10-03-Q01",
+          "qtype": "main",
+          "q": "What is the conversation mainly about?",
+          "options": [
+            "Replacing the neighbourhood market.",
+            "Choosing arrangements for an item exchange event.",
+            "Buying furniture for the hall.",
+            "Hiring staff for a new shop."
+          ]
+        },
+        {
+          "id": "L2-L10-03-Q02",
+          "qtype": "detail",
+          "q": "Why is the hall unsuitable on the first Saturday?",
+          "options": [
+            "It is already booked.",
+            "It is too expensive.",
+            "It has no covered space.",
+            "Residents cannot find it."
+          ]
+        },
+        {
+          "id": "L2-L10-03-Q03",
+          "qtype": "inference",
+          "q": "What is the woman's concern about the covered market?",
+          "options": [
+            "Visitors do not know its location.",
+            "The available period may be insufficient.",
+            "The owner requires a large deposit.",
+            "There is no space for donated items."
+          ]
+        },
+        {
+          "id": "L2-L10-03-Q04",
+          "qtype": "next_action",
+          "q": "What will they do before confirming the date?",
+          "options": [
+            "Ask residents about their preferences.",
+            "Buy safety equipment from a shop.",
+            "Cancel the exchange event.",
+            "Reserve a dedicated vehicle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L10-01",
+      "family_id": "L3-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Education",
+      "target": "B1 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L10-01-Q01",
+          "qtype": "main",
+          "q": "What is the speaker mainly describing?",
+          "options": [
+            "A programme for teaching public speaking.",
+            "A project helping students organise their study time.",
+            "An advertisement for a weekend job.",
+            "A change to the college examination system."
+          ]
+        },
+        {
+          "id": "L3-L10-01-Q02",
+          "qtype": "detail",
+          "q": "What did students bring to planning sessions?",
+          "options": [
+            "Their parents' contact details.",
+            "Their examination certificates.",
+            "A list of transport prices.",
+            "Their course deadlines."
+          ]
+        },
+        {
+          "id": "L3-L10-01-Q03",
+          "qtype": "detail",
+          "q": "Why were students asked to leave some time free?",
+          "options": [
+            "They needed to attend a compulsory lecture.",
+            "The college closed every Wednesday.",
+            "Tasks could take longer than expected.",
+            "They were expected to travel home."
+          ]
+        },
+        {
+          "id": "L3-L10-01-Q04",
+          "qtype": "inference",
+          "q": "Why does the speaker avoid claiming that grades improved?",
+          "options": [
+            "The project reduced lecture attendance.",
+            "Students refused to take examinations.",
+            "Examination results are not yet available.",
+            "No student submitted a planning record."
+          ]
+        },
+        {
+          "id": "L3-L10-01-Q05",
+          "qtype": "detail",
+          "q": "What is planned for next semester?",
+          "options": [
+            "A compulsory Saturday examination.",
+            "A reduction in independent work.",
+            "An evening planning option.",
+            "A change to all lecture times."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L10-02",
+      "family_id": "L3-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Environment",
+      "target": "B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L10-02-Q01",
+          "qtype": "main",
+          "q": "What is the speaker's main message?",
+          "options": [
+            "All beaches should charge admission fees.",
+            "Understanding behaviour can help improve waste management.",
+            "Tourism is the only cause of coastal pollution.",
+            "Recycling bins should be removed from car parks."
+          ]
+        },
+        {
+          "id": "L3-L10-02-Q02",
+          "qtype": "detail",
+          "q": "What did staff say about the less busy bins?",
+          "options": [
+            "They were usually almost empty.",
+            "They were damaged by the weather.",
+            "They had to be emptied every hour.",
+            "They were located inside shops."
+          ]
+        },
+        {
+          "id": "L3-L10-02-Q03",
+          "qtype": "detail",
+          "q": "What difficulty did visitors have with recycling?",
+          "options": [
+            "They had to pay to recycle.",
+            "The signs were difficult to read.",
+            "The bins were locked at weekends.",
+            "There were no recyclable materials."
+          ]
+        },
+        {
+          "id": "L3-L10-02-Q04",
+          "qtype": "inference",
+          "q": "Why were the results described as encouraging rather than conclusive?",
+          "options": [
+            "Weather and visitor numbers might have differed.",
+            "The council had not moved any bins.",
+            "All the businesses refused to cooperate.",
+            "The beach was permanently closed."
+          ]
+        },
+        {
+          "id": "L3-L10-02-Q05",
+          "qtype": "detail",
+          "q": "What does the council intend to do next?",
+          "options": [
+            "Build a new beach car park.",
+            "Remove all rubbish bins.",
+            "End the observational study immediately.",
+            "Monitor litter during the next tourist season."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L10-03",
+      "family_id": "L3-L10-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Business and society",
+      "target": "B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L10-03-Q01",
+          "qtype": "purpose",
+          "q": "Why did the shops introduce a common platform?",
+          "options": [
+            "To create identical prices across the town.",
+            "To make local shopping more convenient.",
+            "To close their physical shops.",
+            "To replace the local delivery company."
+          ]
+        },
+        {
+          "id": "L3-L10-03-Q02",
+          "qtype": "detail",
+          "q": "What did the shop owners agree to share?",
+          "options": [
+            "The cost of maintaining the website.",
+            "Responsibility for setting identical prices.",
+            "Control of each other's stock.",
+            "All income from physical shops."
+          ]
+        },
+        {
+          "id": "L3-L10-03-Q03",
+          "qtype": "detail",
+          "q": "What unexpected problem occurred?",
+          "options": [
+            "Some items listed online had already been sold.",
+            "Customers could not access any websites.",
+            "The delivery company stopped working.",
+            "All shops received the same orders."
+          ]
+        },
+        {
+          "id": "L3-L10-03-Q04",
+          "qtype": "detail",
+          "q": "How did the owners respond to the problem?",
+          "options": [
+            "They bought a new accounting system for every shop.",
+            "They removed the delivery option.",
+            "They stopped accepting online orders.",
+            "They required shops to confirm orders promptly."
+          ]
+        },
+        {
+          "id": "L3-L10-03-Q05",
+          "qtype": "inference",
+          "q": "Why are the owners cautious about adding more shops?",
+          "options": [
+            "They intend to sell all their shops.",
+            "No delivery service is available.",
+            "A bigger network may need more staff to coordinate it.",
+            "They believe the platform cannot attract customers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S1-L10-01",
+      "family_id": "S1-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Shopping and weekend activities",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Shopping\n1. Where do you usually buy things you need?\n2. What do you consider before buying something expensive?\n3. Do you prefer shopping online or in person? Why?\nTopic 2: Weekends\n1. What do you normally do at weekends?\n2. Who do you like to spend your free time with?\n3. How would you spend a weekend if you had no homework?"
+    },
+    {
+      "id": "S1-L10-02",
+      "family_id": "S1-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Music and living area",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Music\n1. What kind of music do you listen to?\n2. When do you usually listen to music?\n3. Has your taste in music changed since you were younger?\nTopic 2: Your neighbourhood\n1. What do you like about the place where you live?\n2. Is there anything you would improve there?\n3. Would you like to live in another area in the future? Why?"
+    },
+    {
+      "id": "S2-L10-01",
+      "family_id": "S2-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Community volunteering",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Your student club has one Saturday to help the local community. Choose the best activity from the three options, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "organising a book exchange",
+        "cleaning a public park",
+        "helping older residents use smartphones"
+      ]
+    },
+    {
+      "id": "S2-L10-02",
+      "family_id": "S2-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Learning and technology",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Your group wants to improve its English speaking skills over one month. Choose the most suitable option, explain your choice and discuss why the other options are less suitable.",
+      "options": [
+        "joining a weekly conversation club",
+        "recording a daily two-minute video",
+        "having an online lesson with a tutor twice a week"
+      ]
+    },
+    {
+      "id": "S3-L10-01",
+      "family_id": "S3-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Reading habits",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Reading regularly can benefit young adults. Develop the topic using these ideas or your own.",
+      "ideas": [
+        "building knowledge",
+        "improving concentration",
+        "reducing stress"
+      ],
+      "follow_up": [
+        "Why might some young people find it difficult to read regularly?",
+        "How can schools encourage students to read outside class?",
+        "Do digital books offer the same benefits as printed books?"
+      ]
+    },
+    {
+      "id": "S3-L10-02",
+      "family_id": "S3-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Public transport",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Improving public transport can make cities more liveable. Develop the topic using these ideas or your own.",
+      "ideas": [
+        "reducing traffic congestion",
+        "making travel more affordable",
+        "improving access to services"
+      ],
+      "follow_up": [
+        "What might discourage people from using public transport?",
+        "Should cities make buses cheaper for students?",
+        "How could technology improve public transport?"
+      ]
+    },
+    {
+      "id": "W1-L10-01",
+      "family_id": "W1-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "University events",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "You registered for a university workshop but cannot attend on the scheduled date. Write an email of at least 120 words to the workshop organiser. Cover all three points.",
+      "requirements": [
+        "explain why you cannot attend",
+        "ask whether you can join another session",
+        "request information about preparation or materials"
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L10-02",
+      "family_id": "W1-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Travel and accommodation",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "You recently stayed at a hotel and left a personal item in your room. Write an email of at least 120 words to hotel reception. Cover all three points.",
+      "requirements": [
+        "describe the item and where you may have left it",
+        "give relevant details of your stay using fictional information",
+        "ask what arrangements can be made to return the item"
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W2-L10-01",
+      "family_id": "W2-L10-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Education and technology",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Some people believe university courses should include more online learning, while others think face-to-face classes are more effective. Discuss both views and give your own opinion. Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L10-02",
+      "family_id": "W2-L10-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Environment and consumer behaviour",
+      "target": "B1–B2 practice; CEFR estimated, uncalibrated",
+      "origin": "original_practice",
+      "prompt": "Many people replace electronic devices even when the devices still work. What are the reasons for this behaviour, and what could individuals and businesses do to reduce unnecessary electronic waste? Write an essay of at least 250 words and support your ideas with relevant examples.",
+      "target_words": 250
+    }
+  ]
+}

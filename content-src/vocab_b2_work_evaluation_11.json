@@ -1,0 +1,329 @@
+{
+  "id": "b2-work-evaluation-11",
+  "version": 1,
+  "lvl": "B2",
+  "cat": "topic",
+  "topic": "Work & careers",
+  "cards": [
+    {
+      "id": "sustained-attention.n.1",
+      "w": "sustained attention",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/səˌsteɪnd əˈtenʃn/",
+      "accent": "BrE",
+      "vi": "sự tập trung kéo dài",
+      "def": "concentration maintained over a period of time",
+      "ex": "Complex calculations require sustained attention.",
+      "ex_vi": "Các phép tính phức tạp đòi hỏi sự tập trung kéo dài.",
+      "col": [
+        "require sustained attention",
+        "maintain sustained attention"
+      ],
+      "fam": "sustain (v), attentive (adj)",
+      "rel": [
+        {
+          "w": "concentration",
+          "type": "liên quan",
+          "vi": "sự tập trung"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "rotating-duty.n.1",
+      "w": "rotating duty",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/rəʊˈteɪtɪŋ djuːti/",
+      "accent": "BrE",
+      "vi": "nhiệm vụ luân phiên",
+      "def": "a responsibility shared in turn by different people",
+      "ex": "Reception cover is a rotating duty among staff.",
+      "ex_vi": "Trực quầy lễ tân là nhiệm vụ luân phiên của nhân viên.",
+      "col": [
+        "assign rotating duty",
+        "rotating duty schedule"
+      ],
+      "fam": "rotate (v), rotation (n)",
+      "rel": [
+        {
+          "w": "shift",
+          "type": "liên quan",
+          "vi": "ca làm"
+        }
+      ],
+      "forms": [
+        "rotating duties"
+      ]
+    },
+    {
+      "id": "workload-distribution.n.1",
+      "w": "workload distribution",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈwɜːkləʊd dɪstrɪˈbjuːʃn/",
+      "accent": "BrE",
+      "vi": "sự phân bổ khối lượng công việc",
+      "def": "the way tasks are divided among workers",
+      "ex": "The team reviewed workload distribution before hiring.",
+      "ex_vi": "Đội xem xét phân bổ công việc trước khi tuyển dụng.",
+      "col": [
+        "fair workload distribution",
+        "improve workload distribution"
+      ],
+      "fam": "distribute (v), distribution (n)",
+      "rel": [
+        {
+          "w": "allocation",
+          "type": "liên quan",
+          "vi": "sự phân bổ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "performance-indicator.n.1",
+      "w": "performance indicator",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/pəˈfɔːməns ɪndɪkeɪtə/",
+      "accent": "BrE",
+      "vi": "chỉ số hiệu suất",
+      "def": "a measure used to track how well something performs",
+      "ex": "Customer satisfaction is one performance indicator.",
+      "ex_vi": "Mức hài lòng của khách là một chỉ số hiệu suất.",
+      "col": [
+        "key performance indicator",
+        "monitor performance indicators"
+      ],
+      "fam": "perform (v), indicate (v)",
+      "rel": [
+        {
+          "w": "metric",
+          "type": "liên quan",
+          "vi": "chỉ số đo"
+        }
+      ],
+      "forms": [
+        "performance indicators"
+      ]
+    },
+    {
+      "id": "underlying-purpose.n.1",
+      "w": "underlying purpose",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌʌndəˈlaɪɪŋ pɜːpəs/",
+      "accent": "BrE",
+      "vi": "mục đích cốt lõi",
+      "def": "the fundamental reason for an action or policy",
+      "ex": "We discussed the underlying purpose of the new rule.",
+      "ex_vi": "Chúng tôi thảo luận mục đích cốt lõi của quy định mới.",
+      "col": [
+        "understand the underlying purpose",
+        "explain the underlying purpose"
+      ],
+      "fam": "underlie (v), purpose (n)",
+      "rel": [
+        {
+          "w": "rationale",
+          "type": "liên quan",
+          "vi": "cơ sở lý giải"
+        }
+      ],
+      "forms": [
+        "underlying purposes"
+      ]
+    },
+    {
+      "id": "implement-a-policy.phr.1",
+      "w": "implement a policy",
+      "pos": "phr",
+      "lvl": "B2",
+      "ipa": "/ˈɪmplɪment ə ˈpɒləsi/",
+      "accent": "BrE",
+      "vi": "triển khai chính sách",
+      "def": "put an agreed policy into practice",
+      "ex": "The department will implement a policy on flexible hours.",
+      "ex_vi": "Phòng ban sẽ triển khai chính sách giờ làm linh hoạt.",
+      "col": [
+        "implement a policy effectively",
+        "implement a new policy"
+      ],
+      "fam": "implement (v), implementation (n)",
+      "rel": [
+        {
+          "w": "enforce",
+          "type": "liên quan",
+          "vi": "thi hành"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "operating-cost.n.1",
+      "w": "operating cost",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈɒpəreɪtɪŋ kɒst/",
+      "accent": "BrE",
+      "vi": "chi phí vận hành",
+      "def": "money required to keep an operation running",
+      "ex": "The new system reduced operating costs over six months.",
+      "ex_vi": "Hệ thống mới giảm chi phí vận hành trong sáu tháng.",
+      "col": [
+        "reduce operating costs",
+        "estimate operating costs"
+      ],
+      "fam": "operate (v), operation (n)",
+      "rel": [
+        {
+          "w": "overhead",
+          "type": "liên quan",
+          "vi": "chi phí chung"
+        }
+      ],
+      "forms": [
+        "operating costs"
+      ]
+    },
+    {
+      "id": "project-milestone.n.1",
+      "w": "project milestone",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈprɒdʒekt maɪlstəʊn/",
+      "accent": "BrE",
+      "vi": "cột mốc dự án",
+      "def": "an important stage in a project's progress",
+      "ex": "The prototype was our first project milestone.",
+      "ex_vi": "Mẫu thử là cột mốc đầu tiên của dự án.",
+      "col": [
+        "reach a project milestone",
+        "set project milestones"
+      ],
+      "fam": "project (n), milestone (n)",
+      "rel": [
+        {
+          "w": "deliverable",
+          "type": "liên quan",
+          "vi": "sản phẩm bàn giao"
+        }
+      ],
+      "forms": [
+        "project milestones"
+      ]
+    },
+    {
+      "id": "provisional-schedule.n.1",
+      "w": "provisional schedule",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/prəˈvɪʒənl ʃedjuːl/",
+      "accent": "BrE",
+      "vi": "lịch trình tạm thời",
+      "def": "a schedule that may be changed later",
+      "ex": "The provisional schedule depends on supplier confirmation.",
+      "ex_vi": "Lịch trình tạm thời phụ thuộc xác nhận của nhà cung cấp.",
+      "col": [
+        "publish a provisional schedule",
+        "revise a provisional schedule"
+      ],
+      "fam": "provisional (adj), provisionally (adv)",
+      "rel": [
+        {
+          "w": "draft",
+          "type": "liên quan",
+          "vi": "bản nháp"
+        }
+      ],
+      "forms": [
+        "provisional schedules"
+      ]
+    },
+    {
+      "id": "unforeseen-expense.n.1",
+      "w": "unforeseen expense",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˌʌnfɔːˈsiːn ɪkˈspens/",
+      "accent": "BrE",
+      "vi": "chi phí ngoài dự kiến",
+      "def": "a cost that was not expected",
+      "ex": "The reserve fund covered an unforeseen expense.",
+      "ex_vi": "Quỹ dự phòng chi trả khoản chi phí bất ngờ.",
+      "col": [
+        "cover an unforeseen expense",
+        "allow for unforeseen expenses"
+      ],
+      "fam": "foresee (v), expense (n)",
+      "rel": [
+        {
+          "w": "contingency",
+          "type": "liên quan",
+          "vi": "dự phòng"
+        }
+      ],
+      "forms": [
+        "unforeseen expenses"
+      ]
+    },
+    {
+      "id": "job-rotation.n.1",
+      "w": "job rotation",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/dʒɒb rəʊˈteɪʃn/",
+      "accent": "BrE",
+      "vi": "luân chuyển công việc",
+      "def": "a system in which employees move between different jobs",
+      "ex": "Job rotation helps staff understand other departments.",
+      "ex_vi": "Luân chuyển công việc giúp nhân viên hiểu các phòng ban khác.",
+      "col": [
+        "introduce job rotation",
+        "job rotation scheme"
+      ],
+      "fam": "rotate (v), rotation (n)",
+      "rel": [
+        {
+          "w": "cross-training",
+          "type": "liên quan",
+          "vi": "đào tạo chéo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "client-retention.n.1",
+      "w": "client retention",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/ˈklaɪənt rɪˈtenʃn/",
+      "accent": "BrE",
+      "vi": "giữ chân khách hàng",
+      "def": "the ability to keep existing clients",
+      "ex": "Reliable service contributes to client retention.",
+      "ex_vi": "Dịch vụ đáng tin cậy góp phần giữ chân khách hàng.",
+      "col": [
+        "improve client retention",
+        "client retention rate"
+      ],
+      "fam": "retain (v), retention (n)",
+      "rel": [
+        {
+          "w": "loyalty",
+          "type": "liên quan",
+          "vi": "sự trung thành"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+  }
+}

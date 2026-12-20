@@ -125,6 +125,11 @@ SUPABASE_MOCK_JS = r"""
       attempts: 0, last_score: null, in_progress: null, audio_status: 'missing',
     },
     {
+      id: 'L1-A1', version: 1, skill: 'listening', part: 1, topic: 'Campus',
+      title: 'Library Notice (audio)', status: 'published', n_questions: 1,
+      attempts: 0, last_score: null, in_progress: null, audio_status: 'ready',
+    },
+    {
       id: 'W1-01', version: 1, skill: 'writing', part: 1, topic: 'Education',
       title: 'Email about a course', status: 'published', n_questions: 1,
       attempts: 0, last_score: null, in_progress: null, audio_status: null,
@@ -144,6 +149,13 @@ SUPABASE_MOCK_JS = r"""
       questions: [
         { id: 'q1', q: 'Who can access the archive with a visitor card?', options: ['Recent graduates', 'Only staff', 'High school students', 'Tourists'] },
         { id: 'q2', q: 'What is required for recent graduates?', options: ['A fee', 'A visitor card', 'A thesis', 'A laptop'] },
+      ],
+    },
+    'L1-A1': {
+      id: 'L1-A1', version: 1, skill: 'listening', part: 1, topic: 'Campus',
+      title: 'Library Notice (audio)', audio_status: 'ready', audio_key: 'units/L1-A1/1.mp3',
+      questions: [
+        { id: 'L1-A1-1', q: 'When does the library close today?', options: ['At 5 pm', 'At 6 pm', 'At 8 pm', 'At 9 pm'] },
       ],
     },
     'W1-01': {
@@ -201,7 +213,14 @@ SUPABASE_MOCK_JS = r"""
       storage: {
         from: () => ({
           upload: async () => ({ data: { path: 'ok' }, error: null }),
-          createSignedUrl: async () => ({ data: { signedUrl: 'data:audio/wav;base64,UklGRg==' }, error: null }),
+          createSignedUrl: async (path, exp) => {
+            window.__QA.signCalls = (window.__QA.signCalls || []).concat([{ path, exp }]);
+            if (String(path).startsWith('units/')) {
+              if (window.__QA.signFail) return { data: null, error: { message: 'Object not found' } };
+              return { data: { signedUrl: window.__QA.unitAudio || 'data:audio/wav;base64,UklGRg==' }, error: null };
+            }
+            return { data: { signedUrl: 'data:audio/wav;base64,UklGRg==' }, error: null };
+          },
           list: async () => ({ data: [], error: null }),
           remove: async () => ({ data: [], error: null }),
         }),
@@ -282,7 +301,7 @@ SUPABASE_MOCK_JS = r"""
           const a = store.attempts[args.p_id];
           if (!a) return { data: null, error: { message: 'Not found' } };
           const locked = !!window.__QA.forceLocked;
-          if (a.skill === 'reading') {
+          if (a.skill === 'reading' || a.skill === 'listening') {
             const ansMap = Object.fromEntries((a.responses || []).map(r => [r.question_id, r.selected_index]));
             const qs = a.unit.questions.map((q, idx) => ({
               ...q,
@@ -300,6 +319,7 @@ SUPABASE_MOCK_JS = r"""
                 raw_correct: correct, raw_total: qs.length,
                 estimated_score: (correct / qs.length) * 10, duration_ms: 15000,
                 unit: a.unit, questions: locked ? null : qs,
+                script: a.skill === 'listening' && !locked ? 'The library closes at six today.' : undefined,
               },
               error: null,
             };
@@ -404,6 +424,9 @@ class QARunner:
                 self.test_a02_nav_and_keyboard(browser)
                 self.test_a02_mic_audio_popup(browser)
                 self.test_s2_contract_and_toeic_cache(browser)
+                self.test_s2_open_task_drill_race(browser)
+                self.test_c07_listening_audio(browser)
+                self.test_progress_qtype_merge(browser)
             finally:
                 browser.close()
 
@@ -1055,6 +1078,120 @@ class QARunner:
             )
         finally:
             ctx.close()
+
+    def test_s2_open_task_drill_race(self, browser: Any) -> None:
+        # openTask(drill): danh sách #drill tải chậm không được vẽ đè lên bài vừa mở
+        first = json.loads((REPO_ROOT / "content" / "dictation" / "lo1.json").read_text(encoding="utf-8"))
+        target = (first.get("items") or [{}])[0].get("id", "")
+        ctx, page, gem, perrs, cerrs = self.new_page(browser)
+        try:
+            page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+            # Làm chậm lần tải đầu (của renderDrill() gọi từ show) để nó về sau lần tải của openTask
+            page.evaluate("""() => {
+              window.__drFetch = 0;
+              const of = window.fetch.bind(window);
+              window.fetch = (u, o) => {
+                if (String(u).includes('content/dictation/lo1.json') && ++window.__drFetch === 1)
+                  return new Promise(r => setTimeout(r, 800)).then(() => of(u, o));
+                return of(u, o);
+              };
+            }""")
+            page.evaluate(f"openTask({{type:'drill', drill_tab:'dict', target_id:{json.dumps(target)}, available:true}})")
+            page.wait_for_timeout(2000)
+            res = page.evaluate("""() => ({
+              opened: !!document.querySelector('#dr-body #dr-check'),
+              list: document.querySelectorAll('#dr-body [data-dr]').length,
+              tab: DR.tab,
+              fetches: window.__drFetch,
+            })""")
+            self.record(
+                "S2-c06-planner", "openTask(drill) mở đúng bài, danh sách tải chậm không vẽ đè",
+                bool(target) and res["opened"] and res["list"] == 0 and res["tab"] == "dict" and not perrs,
+                f"target={target}, fetches={res['fetches']}, {res}, pageErrors={len(perrs)}",
+            )
+        finally:
+            ctx.close()
+
+
+
+def _silent_wav_data_url(seconds: float = 1.0, rate: int = 8000) -> str:
+    import base64, struct
+    n = int(seconds * rate)
+    data = b"\x00\x00" * n
+    hdr = b"RIFF" + struct.pack("<I", 36 + len(data)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, rate, rate * 2, 2, 16) + b"data" + struct.pack("<I", len(data))
+    return "data:audio/wav;base64," + base64.b64encode(hdr + data).decode()
+
+
+def _c07_listening_audio(self, browser: Any) -> None:
+    """C07: phòng Nghe VLE lấy URL có chữ ký 10 phút qua vleAudioUrl, khoá nộp khi chưa tải được audio, phát lại sau nộp."""
+    wav = _silent_wav_data_url()
+    # 1. Không ký được URL: báo lỗi, khoá nộp; bấm Thử lại sau khi hết lỗi thì mở khoá
+    ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+    try:
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.evaluate(f"window.__QA.signFail = true; window.__QA.unitAudio = '{wav}';")
+        page.locator('[data-start="L1-A1"]').click()
+        page.wait_for_timeout(300)
+        err_txt = "Không tải được audio" in page.locator("#vle-aud").inner_text()
+        sub_locked = page.locator("#vle-sub").is_disabled()
+        page.evaluate("window.__QA.signFail = false")
+        page.locator("[data-aretry]").click()
+        page.wait_for_function("document.querySelector('#vle-sub') && !document.querySelector('#vle-sub').disabled", timeout=4000)
+        sign = page.evaluate("window.__QA.signCalls.filter(c => c.path.startsWith('units/')).pop()")
+        has_audio = page.locator("#vle-aud audio").count() == 1
+        preload = page.locator("#vle-aud audio").get_attribute("preload")
+        no_script = page.locator("#vle-body").inner_text().find("closes at six") < 0
+        self.record(
+            "C07-audio", "Nghe VLE: lỗi URL khoá nộp, Thử lại tải được audio (URL ký 600 giây, preload=metadata, chưa lộ transcript)",
+            err_txt and sub_locked and has_audio and sign["path"] == "units/L1-A1/1.mp3" and sign["exp"] == 600 and preload == "metadata" and no_script and not perrs,
+            f"err={err_txt}, lockedBefore={sub_locked}, audio={has_audio}, sign={sign}, preload={preload}, noScript={no_script}, pageErrors={len(perrs)}",
+        )
+        # 2. Đổi tốc độ, rời màn thì dừng audio
+        page.locator('[data-rate="0.8"]').click()
+        rate = page.evaluate("document.querySelector('#vle-aud audio').playbackRate")
+        # 3. Nộp bài → review có trình phát nghe lại + transcript
+        page.locator('input[name="vq-L1-A1-1"]').nth(1).check()
+        page.locator("#vle-sub").click()
+        page.wait_for_timeout(500)
+        body = page.locator("#vle-body").text_content()
+        review_audio = page.locator("#vle-aud audio").count() == 1 or page.locator("#vle-aud").count() == 1
+        self.record(
+            "C07-audio", "Sau khi nộp: điểm, transcript và trình phát nghe lại",
+            abs(rate - 0.8) < 1e-6 and ("1/1" in body or "0/1" in body) and "closes at six" in body and review_audio and not perrs,
+            f"rate={rate}, transcript={'closes at six' in body}, reviewAudio={review_audio}, pageErrors={len(perrs)}",
+        )
+        page.evaluate("location.hash = '#home'")
+        page.wait_for_timeout(200)
+        left = page.evaluate("[...document.querySelectorAll('audio')].every(a => a.paused)")
+        overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth")
+        self.record("C07-audio", "Rời màn Nghe thì dừng audio; 390px không tràn ngang", left and not overflow, f"paused={left}, overflow={overflow}")
+    finally:
+        ctx.close()
+
+
+QARunner.test_c07_listening_audio = _c07_listening_audio
+
+
+def _progress_qtype_merge(self, browser: Any) -> None:
+    """Tiến độ: dạng câu main_idea/vocabulary (lô 11–12, 16) gộp với main/vocab, không tách đôi."""
+    ctx, page, gem, perrs, cerrs = self.new_page(browser)
+    try:
+        page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+        r = page.evaluate("""() => {
+          const q = vleMergeTags([{tag:'reading:main',correct:2,total:3},{tag:'reading:main_idea',correct:1,total:3},{tag:'reading:vocabulary',correct:0,total:1}], ['correct','total']);
+          const e = vleMergeTags([{tag:'reading:vocab',count:2,due:1},{tag:'reading:vocabulary',count:3,due:0}], ['count','due']);
+          return {q, e, name: vleTagName(vleTagNorm('reading:main_idea'))};
+        }""")
+        main = next((x for x in r["q"] if x["tag"] == "reading:main"), {})
+        ok = len(r["q"]) == 2 and main.get("correct") == 3 and main.get("total") == 6 and main.get("enough") is True \
+            and len(r["e"]) == 1 and r["e"][0]["count"] == 5 and r["e"][0]["due"] == 1 and "Ý chính" in r["name"]
+        self.record("PROG-qtype", "Tiến độ gộp main_idea→main, vocabulary→vocab (dạng câu và sổ lỗi)", ok and not perrs, str(r))
+    finally:
+        ctx.close()
+
+
+QARunner.test_progress_qtype_merge = _progress_qtype_merge
 
 
 def main() -> int:

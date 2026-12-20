@@ -1,0 +1,1377 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L12-01",
+      "family_id": "R-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Community learning",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A workshop that changed its timetable",
+      "text": "[1] A community centre in a suburban neighbourhood began offering free computer classes for adults who had little experience with digital services. The courses were particularly useful for people who needed to complete forms online or communicate with relatives living abroad. At first, the classes took place on Tuesday mornings. The director expected this timetable to suit most participants, because the centre was usually quiet at that time and the computer room was available. However, registration figures were considerably lower than expected. Some of the people who had expressed interest when the project was announced never applied for a place. The centre decided to ask them why.\n\n[2] The responses revealed that the main difficulty was not a lack of interest in learning. Many potential participants looked after children or worked in shops during the morning. Others could attend only if someone was available to accompany them on public transport. The director initially considered moving the entire course to Saturday, but the survey showed that some existing learners would then be unable to continue. Instead, she arranged a second weekly session on Thursday evenings. Both sessions covered the same material, allowing learners to change groups if their circumstances changed. They did not have to explain their reasons to the teacher.\n\n[3] Another problem appeared during the first few weeks. Learners who had rarely used a keyboard needed more time to complete tasks than those who had some previous experience. When the tutor demonstrated a new skill to the whole class, some participants became anxious about holding up the group. To address this, the centre recruited four volunteers from a nearby college. Each volunteer helped a small number of learners during practical exercises, while the tutor introduced the main topics. Participants could also request printed instructions to take home. The volunteers were advised to let learners operate the computers themselves, even if completing a task took longer.\n\n[4] Six months after adding the evening class, the centre reviewed attendance and collected feedback. More people were completing the course than before, but the changes had increased the amount of work required from staff. The director therefore asked a local business to sponsor the additional electricity and cleaning costs. The business agreed to contribute for one year. In return, the centre offered a short presentation explaining the programme's aims, without sharing participants' personal details. The director knew that a permanent solution would still be needed when the sponsorship ended.\n\n[5] The centre now plans to introduce a separate course on using online public services safely. It will consult learners before deciding on the format, rather than simply choosing the most convenient time for its own staff. The experience has shown that making a course free does not automatically make it accessible. Time, confidence, transport and individual support may all influence whether someone is able to take part. The director hopes other organisations will consider these factors when developing similar projects, while recognising that each neighbourhood has its own particular needs.",
+      "questions": [
+        {
+          "id": "R-L12-01-Q01",
+          "qtype": "main_idea",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How a community centre adapted a learning programme to participants' needs.",
+            "Why college students need more examination practice.",
+            "Why computer classes should replace paper forms.",
+            "How businesses arrange their cleaning services."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q02",
+          "qtype": "detail",
+          "q": "Why was Tuesday morning originally selected?",
+          "options": [
+            "Most adults requested that time.",
+            "The business sponsor chose the time.",
+            "The computer room was available then.",
+            "The volunteers could attend only then."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q03",
+          "qtype": "detail",
+          "q": "What prevented many interested adults from enrolling?",
+          "options": [
+            "They needed a college qualification.",
+            "A requirement to buy a computer.",
+            "The course was too expensive.",
+            "Work or family responsibilities."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q04",
+          "qtype": "inference",
+          "q": "Why did the director add an evening session instead of replacing Tuesday's class?",
+          "options": [
+            "To require everyone to travel together.",
+            "To teach entirely different content.",
+            "To avoid excluding existing learners.",
+            "To reduce the number of learners."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q05",
+          "qtype": "detail",
+          "q": "What could participants do if their schedules changed?",
+          "options": [
+            "Attend the college instead.",
+            "Move between the two sessions.",
+            "Ask for a private course at home.",
+            "Replace lessons with examinations."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q06",
+          "qtype": "vocabulary",
+          "q": "What is the closest meaning of \"holding up\" in paragraph 3?",
+          "options": [
+            "Supporting.",
+            "Delaying.",
+            "Observing.",
+            "Arranging."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q07",
+          "qtype": "detail",
+          "q": "What were the volunteers told to do?",
+          "options": [
+            "Teach the main topics instead of the tutor.",
+            "Remove printed instructions from the room.",
+            "Type all answers for the learners.",
+            "Let learners carry out the tasks themselves."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q08",
+          "qtype": "detail",
+          "q": "What did the sponsor agree to contribute towards?",
+          "options": [
+            "College tuition fees.",
+            "Extra electricity and cleaning costs.",
+            "The purchase of a new building.",
+            "Transport for every learner."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q09",
+          "qtype": "reference",
+          "q": "In paragraph 4, \"the sponsorship\" refers to:",
+          "options": [
+            "The centre's free computer lessons.",
+            "The tutor's printed instructions.",
+            "The business's financial contribution.",
+            "The college's volunteer training."
+          ]
+        },
+        {
+          "id": "R-L12-01-Q10",
+          "qtype": "inference",
+          "q": "What principle will guide the centre's next course?",
+          "options": [
+            "Avoid providing extra help to learners.",
+            "Offer lessons only when staff prefer them.",
+            "Consult intended users before setting the arrangements.",
+            "Require participants to attend every morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L12-02",
+      "family_id": "R-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Environment",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "The hidden cost of returning online orders",
+      "text": "[1] Online retailers frequently advertise free returns as a way of reducing the risk consumers associate with purchasing unfamiliar products. The policy is particularly attractive when buying clothing, since shoppers cannot try items on before paying for them. Some customers order the same item in several sizes and send back whichever ones do not fit. From the consumer's perspective this behaviour seems perfectly reasonable: the service is offered by the retailer and returning a product involves little effort. Yet the absence of a direct fee does not mean that the return has no cost. Someone must collect the parcel, examine its contents and decide what to do with the goods.\n\n[2] A small clothing company recently investigated the causes of its high return rate. Staff initially assumed that customers were dissatisfied with product quality. However, after examining a sample of returned orders and interviewing buyers, the company discovered that many returns resulted from uncertain measurements. The size descriptions were consistent across the website, but the actual dimensions of garments varied according to their design. A loose jacket and a close-fitting shirt might both be labelled medium, although customers would need different information to decide whether they fitted. Staff realised that providing more accurate descriptions could prevent some unwanted orders before they were placed.\n\n[3] The company began publishing the measurements of individual garments rather than relying solely on a general size chart. It also added photographs showing the same product on people of different heights and body shapes, with their permission. Writing and checking these descriptions took longer than the previous process. For this reason, the company introduced the changes gradually, starting with the products that were returned most frequently. It kept its existing returns policy during the trial, so that customers would not be discouraged from buying products they had not seen in person.\n\n[4] After three months, the return rate for the selected products had fallen. The company was pleased, although it could not rule out other possible explanations for the improvement. During the same period, it had introduced a new range of summer clothes, and buying patterns often changed with the seasons. To obtain more reliable evidence, the staff decided to compare similar products introduced at the same time, some with the improved descriptions and some with the original ones. They also planned to record customer complaints, since fewer returns might otherwise conceal difficulties with the service.\n\n[5] The project illustrates a wider challenge in sustainable retail. A retailer may be tempted to impose charges or restrict returns in order to reduce waste. Such measures can be justified in some circumstances, but they may also disadvantage customers who have genuine difficulty assessing products online. Improving the information available before purchase addresses a different part of the problem. It does not eliminate the need for a fair returns process, nor does it remove every environmental impact of delivery. Nevertheless, it can reduce unnecessary journeys and handling without transferring the entire burden of decision-making to the customer. Retailers must examine the causes of returns rather than treating all returned orders as evidence of irresponsible behaviour.",
+      "questions": [
+        {
+          "id": "R-L12-02-Q01",
+          "qtype": "main_idea",
+          "q": "Which title best reflects the author's argument?",
+          "options": [
+            "The advantages of buying all clothing in physical shops.",
+            "Reducing avoidable returns through better product information.",
+            "Why shoppers should be charged for every delivery.",
+            "How retailers set prices for summer clothing."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q02",
+          "qtype": "detail",
+          "q": "Why do many shoppers value free returns for clothing?",
+          "options": [
+            "They can inspect products at the warehouse.",
+            "They know that all sizes are identical.",
+            "They always receive a replacement at no cost.",
+            "They cannot try the items on before paying."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q03",
+          "qtype": "inference",
+          "q": "What does the author imply about a return with no fee?",
+          "options": [
+            "It still requires resources to process.",
+            "It is always cheaper than delivery.",
+            "It prevents further transport emissions.",
+            "It is usually handled by the customer alone."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q04",
+          "qtype": "detail",
+          "q": "What was the retailer's initial explanation for returns?",
+          "options": [
+            "Confusion about delivery addresses.",
+            "An absence of seasonal products.",
+            "Errors in photographs of models.",
+            "Dissatisfaction with product quality."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q05",
+          "qtype": "detail",
+          "q": "What problem did the investigation identify?",
+          "options": [
+            "Staff used different currencies when listing prices.",
+            "The website advertised clothing that did not exist.",
+            "Garments with the same size label could have different dimensions.",
+            "Most customers preferred summer clothing."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q06",
+          "qtype": "reference",
+          "q": "What does \"these descriptions\" in paragraph 3 refer to?",
+          "options": [
+            "The company's seasonal sales figures.",
+            "The existing rules for making a return.",
+            "The more detailed information about individual garments.",
+            "The buyers' interview responses."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q07",
+          "qtype": "detail",
+          "q": "Why did the company begin with frequently returned products?",
+          "options": [
+            "Preparing the new information required extra work.",
+            "All other items had already sold out.",
+            "Customers refused to see measurements for other items.",
+            "Photographs of other products were forbidden."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q08",
+          "qtype": "inference",
+          "q": "Why was the initial fall in returns not conclusive evidence?",
+          "options": [
+            "No customers bought the selected products.",
+            "Seasonal changes could also have influenced buying behaviour.",
+            "The retailer had introduced a returns charge.",
+            "The original figures came from a different company."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q09",
+          "qtype": "detail",
+          "q": "What additional information did the retailer plan to collect?",
+          "options": [
+            "Photographs of parcel trucks.",
+            "Drivers' home addresses.",
+            "Competitors' manufacturing costs.",
+            "Customer complaints."
+          ]
+        },
+        {
+          "id": "R-L12-02-Q10",
+          "qtype": "vocabulary",
+          "q": "What does \"burden\" in the final paragraph most nearly mean?",
+          "options": [
+            "Discount or reward.",
+            "Permission or agreement.",
+            "Responsibility or difficulty.",
+            "Product or material."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L12-03",
+      "family_id": "R-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Education",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "What a student newspaper can teach",
+      "text": "[1] When a university announced that its student newspaper would move from print to an online format, several members of the editorial team were disappointed. They had enjoyed distributing copies around campus and seeing students reading their articles in the cafeteria. The university had supported printing costs for many years, but rising expenses meant that fewer copies could be produced each month. Publishing online appeared to be a practical alternative. The editor, a second-year student named Maya, hoped the move would attract readers who had never picked up the newspaper. She also wanted to retain the sense of teamwork that the printed edition had encouraged.\n\n[2] At first, the team simply posted articles on a website in the same form as they had appeared on paper. Very few readers visited regularly. The editors asked students what they expected from an online newspaper and learned that many wanted short updates about upcoming events, as well as longer articles about issues affecting university life. The team therefore introduced a weekly events section alongside its usual reports and interviews. One editor became responsible for checking that links and dates were correct. Readers could suggest events, but each suggestion had to be checked before it appeared on the website.\n\n[3] Maya recognised that the online newspaper could be a valuable learning opportunity for students from different departments. Instead of recruiting only experienced writers, she invited anyone interested in contributing to attend a training session. Participants learnt how to distinguish a fact from an opinion, prepare questions for an interview and acknowledge the sources of information they used. Less confident writers could work with a partner on their first article. The team also recruited students who enjoyed photography or graphic design. Their work helped the newspaper present complicated information in a more understandable format.\n\n[4] The next challenge was deciding which stories to cover. Some students wanted the newspaper to focus mainly on entertainment, while others argued that it should investigate problems such as overcrowded classrooms and limited access to study spaces. Maya did not want the publication to concentrate on only one type of story. She introduced a planning meeting at which volunteers could propose topics and explain why they mattered to readers. The editors considered whether they had enough time and evidence to report a story fairly before accepting it. If an article included criticism of a university department, the department was given an opportunity to respond.\n\n[5] At the end of the academic year, the editorial team surveyed readers again. The online edition was attracting a wider range of students, including some who spent little time on campus. Although the paper copies were no longer available, the team arranged occasional meetings where writers and readers discussed ideas together. Maya believed that these meetings helped preserve the newspaper's community spirit. She concluded that the most valuable result of the transition was not simply the money saved on printing. Students had learnt to communicate clearly, evaluate information and work with people whose interests differed from their own. The newspaper had become a place to practise skills that could be useful long after graduation.",
+      "questions": [
+        {
+          "id": "R-L12-03-Q01",
+          "qtype": "main_idea",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How universities choose courses in graphic design.",
+            "How an online student newspaper developed and helped students learn.",
+            "The financial difficulties of printing academic textbooks.",
+            "The relationship between campus events and student attendance."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q02",
+          "qtype": "detail",
+          "q": "Why did the university move away from print?",
+          "options": [
+            "The editorial team refused to write articles.",
+            "Students had stopped reading altogether.",
+            "The university had closed the cafeteria.",
+            "Printing expenses had risen."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q03",
+          "qtype": "detail",
+          "q": "What did readers request in addition to longer reports?",
+          "options": [
+            "More printed copies of the same articles.",
+            "Short updates about upcoming events.",
+            "Daily examinations for students.",
+            "Advertisements for external companies."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q04",
+          "qtype": "detail",
+          "q": "What happened before a reader's event suggestion appeared?",
+          "options": [
+            "It was voted on by every student.",
+            "It was published as a printed leaflet.",
+            "It was checked by the team.",
+            "It was sent to all departments."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q05",
+          "qtype": "inference",
+          "q": "Why did Maya invite students without writing experience?",
+          "options": [
+            "To produce only photographs instead of reports.",
+            "To make contribution a broader learning opportunity.",
+            "To avoid having to check new articles.",
+            "To replace all existing editors."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q06",
+          "qtype": "detail",
+          "q": "What support was available to less confident writers?",
+          "options": [
+            "They could submit articles anonymously without review.",
+            "They could write with a partner.",
+            "They could avoid attending training entirely.",
+            "They could choose a shorter academic year."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q07",
+          "qtype": "vocabulary",
+          "q": "In paragraph 3, \"acknowledge\" most nearly means:",
+          "options": [
+            "Give credit to.",
+            "Search secretly.",
+            "Remove from.",
+            "Disagree with."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q08",
+          "qtype": "detail",
+          "q": "What opportunity was offered to a criticised department?",
+          "options": [
+            "To respond to the criticism.",
+            "To demand payment for publication.",
+            "To cancel other students' articles.",
+            "To select all the newspaper's topics."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q09",
+          "qtype": "reference",
+          "q": "What do \"these meetings\" in paragraph 5 refer to?",
+          "options": [
+            "Weekly editorial planning meetings in paragraph 4.",
+            "Training sessions for photographers.",
+            "Occasional discussions between writers and readers.",
+            "Meetings about printing expenses."
+          ]
+        },
+        {
+          "id": "R-L12-03-Q10",
+          "qtype": "inference",
+          "q": "What did Maya value most about the change?",
+          "options": [
+            "The elimination of all editorial costs.",
+            "The ability to publish unchecked suggestions.",
+            "The skills and collaboration students developed.",
+            "The opportunity to avoid meeting readers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L12-04",
+      "family_id": "R-L12-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Science and society",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Measuring noise in a busy neighbourhood",
+      "text": "[1] Residents of a district near a railway station often complained to the local council about noise. The complaints described a variety of disturbances, including passing traffic, construction work and deliveries made early in the morning. Council officers had a limited number of professional recording devices, so they could not monitor every street continuously. A group of university researchers proposed involving residents in the collection of noise measurements. The aim was not to replace professional assessments but to identify locations and periods that deserved closer investigation. People who volunteered would use inexpensive sound meters lent by the university, rather than relying on the microphone settings of their own phones.\n\n[2] Before collecting measurements, volunteers attended a short workshop. Researchers explained how to position the devices and record the time and location of each observation. They also warned that a measurement taken immediately beside a passing vehicle would not be directly comparable with one taken several metres away. Participants were asked to follow the same basic procedure and note unusual events, such as road repairs taking place nearby. The observations did not contain recordings of conversations; the devices stored numerical measurements only. This restriction was intended to reduce concerns about privacy while still providing useful information.\n\n[3] The first set of results showed that several streets were particularly noisy around lunchtime. Surprisingly, those streets were not the ones that had generated the largest number of complaints. The researchers suggested that this difference might reflect the fact that many residents were away from home during the day. Conversely, relatively moderate noise late at night could seem more disruptive when people were trying to sleep. The council therefore decided to examine both measurements and residents' descriptions of disturbance. Neither type of information was sufficient on its own to explain the impact of noise on everyday life.\n\n[4] Another limitation emerged when the team mapped the locations of observations. Volunteers tended to collect measurements close to their homes, meaning that some streets were represented much more frequently than others. Rather than treating areas with few observations as quiet, the researchers marked them as having insufficient data. They then invited additional volunteers from underrepresented areas and arranged a series of measurements at deliberately chosen locations. This second stage made the picture more balanced, although the resulting map still represented selected periods rather than every hour of the year.\n\n[5] The council used the findings to guide a more detailed professional investigation of delivery schedules and traffic near residential buildings. It also published a summary explaining what the volunteer project could and could not demonstrate. The researchers welcomed this decision, since an attractive map can easily suggest greater certainty than the evidence supports. They argued that involving citizens in research is worthwhile when the methods are clear and limitations are acknowledged. Participants can help broaden the range of observations, and they gain insight into how evidence is collected and interpreted. However, the value of the project depends less on the number of people involved than on whether their contributions are gathered consistently and used for appropriate purposes. Community participation and careful professional assessment should therefore be regarded as complementary rather than competing approaches.",
+      "questions": [
+        {
+          "id": "R-L12-04-Q01",
+          "qtype": "main_idea",
+          "q": "What is the central message of the passage?",
+          "options": [
+            "Citizen observations can guide professional research if limitations are recognised.",
+            "Professional noise surveys should always be replaced by volunteer reports.",
+            "Citizens should record private conversations to assess noise.",
+            "Noise complaints provide no useful information at all."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q02",
+          "qtype": "detail",
+          "q": "Why were university sound meters lent to volunteers?",
+          "options": [
+            "To let residents keep the devices permanently.",
+            "To record detailed conversations on every street.",
+            "To prevent professional researchers from collecting data.",
+            "To avoid variation caused by personal phone microphone settings."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q03",
+          "qtype": "detail",
+          "q": "What was explained in the workshop?",
+          "options": [
+            "How to calculate electricity bills.",
+            "How to identify the names of people speaking.",
+            "How to construct railway stations.",
+            "How to position meters and record time and location."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q04",
+          "qtype": "inference",
+          "q": "Why did devices store only numerical measurements?",
+          "options": [
+            "To address privacy concerns.",
+            "To identify individual vehicle drivers.",
+            "To make volunteer schedules identical.",
+            "To increase the number of complaints."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q05",
+          "qtype": "detail",
+          "q": "What surprised researchers about the lunchtime measurements?",
+          "options": [
+            "Residents made more complaints at lunchtime than at night.",
+            "The loudest streets did not attract the most complaints.",
+            "Every street recorded exactly the same level.",
+            "The railway station was closed during lunch."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q06",
+          "qtype": "inference",
+          "q": "Why did the council consider complaints as well as measured levels?",
+          "options": [
+            "Complaints made the equipment more accurate.",
+            "Measurements always identified individual residents.",
+            "All residents were at home throughout the day.",
+            "Perceived disruption depends partly on circumstances."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q07",
+          "qtype": "reference",
+          "q": "What does \"them\" in paragraph 4 refer to?",
+          "options": [
+            "Areas with few observations.",
+            "Volunteers living near the station.",
+            "The locations chosen in the workshop.",
+            "Professional recording devices."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q08",
+          "qtype": "detail",
+          "q": "How did the researchers address unequal coverage?",
+          "options": [
+            "Recruited volunteers in underrepresented areas and selected locations.",
+            "Repeated observations only on the busiest road.",
+            "Removed all measurements collected near homes.",
+            "Assumed unmeasured streets were quiet."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q09",
+          "qtype": "vocabulary",
+          "q": "What does \"complementary\" in paragraph 5 mean?",
+          "options": [
+            "Providing useful support to each other.",
+            "Preventing each other from succeeding.",
+            "Identical in every respect.",
+            "Unrelated to each other."
+          ]
+        },
+        {
+          "id": "R-L12-04-Q10",
+          "qtype": "inference",
+          "q": "Why did the researchers welcome the published summary of limitations?",
+          "options": [
+            "The map had been produced without any measurements.",
+            "Professional investigation had become unnecessary.",
+            "The council wanted to discourage public participation.",
+            "A visual presentation may overstate certainty if not explained."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-01",
+      "family_id": "L1-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Swimming pool",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-01-Q01",
+          "qtype": "detail",
+          "q": "When will the usual evening lesson take place?",
+          "options": [
+            "Next week.",
+            "Tomorrow.",
+            "This afternoon.",
+            "This morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-02",
+      "family_id": "L1-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Bookshop order",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-02-Q01",
+          "qtype": "detail",
+          "q": "What will the woman do?",
+          "options": [
+            "Cancel the order.",
+            "Ask for a different guide.",
+            "Buy the older edition now.",
+            "Wait for the new edition."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-03",
+      "family_id": "L1-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Airport bus",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-03-Q01",
+          "qtype": "detail",
+          "q": "Where should passengers wait?",
+          "options": [
+            "Outside the hotel.",
+            "Inside the airport.",
+            "Opposite the pharmacy.",
+            "Next to the road workers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-04",
+      "family_id": "L1-L12-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Cafe reservation",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-04-Q01",
+          "qtype": "detail",
+          "q": "Where will the man sit?",
+          "options": [
+            "By the window.",
+            "Outside.",
+            "At the counter.",
+            "At the entrance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-05",
+      "family_id": "L1-L12-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Campus notice",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-05-Q01",
+          "qtype": "detail",
+          "q": "What has changed?",
+          "options": [
+            "The starting time.",
+            "The required worksheet.",
+            "The room.",
+            "The teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-06",
+      "family_id": "L1-L12-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Clothing exchange",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-06-Q01",
+          "qtype": "detail",
+          "q": "What will the woman receive?",
+          "options": [
+            "A blue shirt.",
+            "A larger black jacket.",
+            "A smaller black jacket.",
+            "A larger blue jacket."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-07",
+      "family_id": "L1-L12-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Office message",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-07-Q01",
+          "qtype": "detail",
+          "q": "How will participants meet?",
+          "options": [
+            "Online.",
+            "By visiting another office.",
+            "Through separate interviews.",
+            "In the conference room."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L12-08",
+      "family_id": "L1-L12-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Repair enquiry",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L12-08-Q01",
+          "qtype": "inference",
+          "q": "Why will the man wait?",
+          "options": [
+            "He has not paid for the brakes.",
+            "He wants the light to be replaced too.",
+            "He needs a different bicycle.",
+            "The shop is closed today."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L12-01",
+      "family_id": "L2-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "A weekend course",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L12-01-Q01",
+          "qtype": "detail",
+          "q": "Who is the course intended for?",
+          "options": [
+            "Beginners.",
+            "Restaurant managers only.",
+            "Experienced professional chefs.",
+            "Children under six."
+          ]
+        },
+        {
+          "id": "L2-L12-01-Q02",
+          "qtype": "detail",
+          "q": "How long is each lesson?",
+          "options": [
+            "One hour.",
+            "Two hours.",
+            "Four hours.",
+            "Three hours."
+          ]
+        },
+        {
+          "id": "L2-L12-01-Q03",
+          "qtype": "detail",
+          "q": "What does the woman need to bring?",
+          "options": [
+            "An apron.",
+            "Cooking equipment.",
+            "All ingredients.",
+            "A recipe book."
+          ]
+        },
+        {
+          "id": "L2-L12-01-Q04",
+          "qtype": "detail",
+          "q": "When does online registration close?",
+          "options": [
+            "Thursday morning.",
+            "Friday evening.",
+            "Saturday morning.",
+            "Wednesday evening."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L12-02",
+      "family_id": "L2-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "A group project",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L12-02-Q01",
+          "qtype": "detail",
+          "q": "What has changed about the presentation?",
+          "options": [
+            "Its date.",
+            "Its subject.",
+            "Its tutor.",
+            "Its permitted length."
+          ]
+        },
+        {
+          "id": "L2-L12-02-Q02",
+          "qtype": "detail",
+          "q": "What should receive most attention?",
+          "options": [
+            "The tutor's message.",
+            "The background introduction.",
+            "Results and recommendations.",
+            "The design of the library."
+          ]
+        },
+        {
+          "id": "L2-L12-02-Q03",
+          "qtype": "detail",
+          "q": "When will the students meet?",
+          "options": [
+            "Friday at ten.",
+            "Friday at half past three.",
+            "Monday at three.",
+            "Thursday evening."
+          ]
+        },
+        {
+          "id": "L2-L12-02-Q04",
+          "qtype": "detail",
+          "q": "What does the woman want checked?",
+          "options": [
+            "The length of the lecture.",
+            "The figures on slide four.",
+            "The number of discussion rooms.",
+            "The classroom's opening time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L12-03",
+      "family_id": "L2-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Delivery complaint",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L12-03-Q01",
+          "qtype": "detail",
+          "q": "What problem does the woman report?",
+          "options": [
+            "A missing computer.",
+            "An unpaid delivery fee.",
+            "A desk delivered to another address.",
+            "A damaged drawer."
+          ]
+        },
+        {
+          "id": "L2-L12-03-Q02",
+          "qtype": "inference",
+          "q": "Why does she prefer a repair to replacing the desk?",
+          "options": [
+            "Moving her equipment again would be inconvenient.",
+            "She prefers to visit the warehouse herself.",
+            "She wants to buy a larger desk.",
+            "A full replacement would cost an extra fee."
+          ]
+        },
+        {
+          "id": "L2-L12-03-Q03",
+          "qtype": "detail",
+          "q": "Which visit time will the man request?",
+          "options": [
+            "Wednesday morning.",
+            "Tuesday after four.",
+            "Tuesday between one and two.",
+            "Monday at three."
+          ]
+        },
+        {
+          "id": "L2-L12-03-Q04",
+          "qtype": "detail",
+          "q": "Why is a photograph requested?",
+          "options": [
+            "To confirm the woman's identity.",
+            "To advertise the office furniture.",
+            "To identify the correct spare part.",
+            "To record the receptionist's working hours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L12-01",
+      "family_id": "L3-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "An outdoor learning day",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L12-01-Q01",
+          "qtype": "detail",
+          "q": "What will participants notice during the first walk?",
+          "options": [
+            "Differences in leaf shapes.",
+            "The scientific names of all insects.",
+            "The depth of the lake.",
+            "The opening hours of the visitor centre."
+          ]
+        },
+        {
+          "id": "L3-L12-01-Q02",
+          "qtype": "detail",
+          "q": "What equipment has been provided?",
+          "options": [
+            "Cameras and umbrellas.",
+            "Notebooks and pencils.",
+            "Lunch boxes.",
+            "Mobile phones."
+          ]
+        },
+        {
+          "id": "L3-L12-01-Q03",
+          "qtype": "detail",
+          "q": "What should participants avoid doing?",
+          "options": [
+            "Looking at trees.",
+            "Collecting plants and insects.",
+            "Writing their observations.",
+            "Walking with their groups."
+          ]
+        },
+        {
+          "id": "L3-L12-01-Q04",
+          "qtype": "detail",
+          "q": "Why has the lunch location changed?",
+          "options": [
+            "There is no food near the woodland.",
+            "The visitor centre is closed.",
+            "The lake has no trees.",
+            "The path to the lake is muddy."
+          ]
+        },
+        {
+          "id": "L3-L12-01-Q05",
+          "qtype": "detail",
+          "q": "When should participants choose their afternoon activity?",
+          "options": [
+            "Before leaving in the morning.",
+            "After the birdwatching activity.",
+            "At the end of the day.",
+            "During the lunch break."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L12-02",
+      "family_id": "L3-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Saving water in shared buildings",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L12-02-Q01",
+          "qtype": "detail",
+          "q": "What were residents first asked to do?",
+          "options": [
+            "Record their neighbours' water bills.",
+            "Report minor water faults.",
+            "Repair all taps themselves.",
+            "Install new fittings."
+          ]
+        },
+        {
+          "id": "L3-L12-02-Q02",
+          "qtype": "detail",
+          "q": "Why had some tenants failed to report leaks before?",
+          "options": [
+            "They had no access to water.",
+            "They already had reference numbers.",
+            "They thought small leaks were unimportant.",
+            "They had been charged for all reports."
+          ]
+        },
+        {
+          "id": "L3-L12-02-Q03",
+          "qtype": "detail",
+          "q": "How can residents track a report?",
+          "options": [
+            "By contacting every tenant.",
+            "Through a new electricity meter.",
+            "By measuring water pressure.",
+            "Using its reference number."
+          ]
+        },
+        {
+          "id": "L3-L12-02-Q04",
+          "qtype": "inference",
+          "q": "Why were not all fittings replaced?",
+          "options": [
+            "New devices were not allowed in bathrooms.",
+            "Many existing devices were already efficient.",
+            "The association had stopped employing maintenance staff.",
+            "No residents agreed to use the devices."
+          ]
+        },
+        {
+          "id": "L3-L12-02-Q05",
+          "qtype": "inference",
+          "q": "Why must consumption figures be interpreted carefully?",
+          "options": [
+            "Maintenance reports contain no dates.",
+            "All buildings have exactly the same number of residents.",
+            "Other factors such as occupancy and weather affect water use.",
+            "The meters record only electricity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L12-03",
+      "family_id": "L3-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Learning from customer feedback",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L12-03-Q01",
+          "qtype": "main_idea",
+          "q": "What is the talk mainly about?",
+          "options": [
+            "How to manufacture bicycles cheaply.",
+            "How to increase the length of every rental.",
+            "Using customer feedback to identify and address problems.",
+            "Why online reviews should be removed."
+          ]
+        },
+        {
+          "id": "L3-L12-03-Q02",
+          "qtype": "detail",
+          "q": "Why did responding to every suggestion create difficulty?",
+          "options": [
+            "All customers asked for the same service.",
+            "The company did not rent bicycles.",
+            "Staff could not receive online reviews.",
+            "Different customers wanted conflicting changes."
+          ]
+        },
+        {
+          "id": "L3-L12-03-Q03",
+          "qtype": "detail",
+          "q": "Which issue would receive immediate attention even if reported once?",
+          "options": [
+            "A damaged bicycle.",
+            "A suggestion about quieter hours.",
+            "A request for a longer rental.",
+            "An unclear booking time."
+          ]
+        },
+        {
+          "id": "L3-L12-03-Q04",
+          "qtype": "detail",
+          "q": "What was changed first to clarify bookings?",
+          "options": [
+            "The confirmation message and reminder.",
+            "The opening days.",
+            "The price of bicycles.",
+            "The location of the shop."
+          ]
+        },
+        {
+          "id": "L3-L12-03-Q05",
+          "qtype": "detail",
+          "q": "What is the company now testing?",
+          "options": [
+            "Free rentals during every busy period.",
+            "A ban on customer reviews.",
+            "Flexible reservations during quiet periods.",
+            "A new bicycle manufacturing process."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S1-L12-01",
+      "family_id": "S1-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Sleep and routines and Clothes",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Sleep and routines\n1. What time do you usually go to bed?\n2. How do you organise your mornings?\n3. What habit would you like to change?\nTopic 2: Clothes\n1. What clothes do you usually wear to class?\n2. Do you prefer buying clothes online or in shops?\n3. What do you consider when choosing clothes?"
+    },
+    {
+      "id": "S1-L12-02",
+      "family_id": "S1-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Languages and Public places",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Languages\n1. Which languages have you studied?\n2. What is your favourite way to practise English?\n3. How do you remember new words?\nTopic 2: Public places\n1. What public place do you often visit?\n2. What do you usually do there?\n3. How could that place be improved?"
+    },
+    {
+      "id": "S1-L12-03",
+      "family_id": "S1-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Photographs and Future plans",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Photographs\n1. When do you usually take photographs?\n2. Do you prefer photos of people or places?\n3. How do you store important photographs?\nTopic 2: Future plans\n1. What are you planning to do next year?\n2. What skill would you like to develop?\n3. Who could help you achieve your goal?"
+    },
+    {
+      "id": "S2-L12-01",
+      "family_id": "S2-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Student club event",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your club wants to welcome new members with an affordable event. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "a campus treasure hunt",
+        "a picnic in a public park",
+        "an online quiz competition"
+      ]
+    },
+    {
+      "id": "S2-L12-02",
+      "family_id": "S2-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Improving English",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your friend has three free evenings each week to improve English. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "joining a conversation club",
+        "working through a grammar workbook",
+        "watching English-language documentaries"
+      ]
+    },
+    {
+      "id": "S2-L12-03",
+      "family_id": "S2-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Community information",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "A neighbourhood wants to share announcements with residents of different ages. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "a printed monthly newsletter",
+        "a messaging group",
+        "a noticeboard near the market"
+      ]
+    },
+    {
+      "id": "S3-L12-01",
+      "family_id": "S3-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Learning through projects",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Group projects can develop useful life skills. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "communication",
+        "planning",
+        "problem-solving"
+      ],
+      "follow_up": [
+        "What problems can occur in group projects?",
+        "How should teachers assess individual contributions?"
+      ]
+    },
+    {
+      "id": "S3-L12-02",
+      "family_id": "S3-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Public libraries",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Public libraries continue to play an important role in modern society. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "access to information",
+        "quiet study spaces",
+        "community activities"
+      ],
+      "follow_up": [
+        "How can libraries attract young people?",
+        "Should library services be free? Why?"
+      ]
+    },
+    {
+      "id": "S3-L12-03",
+      "family_id": "S3-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Responsible tourism",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Tourists can help protect the places they visit. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "respecting local customs",
+        "reducing waste",
+        "supporting local businesses"
+      ],
+      "follow_up": [
+        "What can local authorities do to manage visitor numbers?",
+        "How can tourism businesses encourage responsible behaviour?"
+      ]
+    },
+    {
+      "id": "W1-L12-01",
+      "family_id": "W1-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Course enquiry",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You would like to take a weekend photography course. Write an email of at least 120 words.",
+      "requirements": [
+        "Explain your reason for joining.",
+        "Ask about equipment and lesson times.",
+        "Ask how to register."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L12-02",
+      "family_id": "W1-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Apology",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You promised to help an English-speaking friend move house, but you cannot attend on the agreed day. Write an email of at least 120 words.",
+      "requirements": [
+        "Apologise and explain why.",
+        "Offer an alternative time or kind of help.",
+        "Ask what your friend still needs."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L12-03",
+      "family_id": "W1-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Service feedback",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You recently used a community centre and found some facilities difficult to access. Write an email of at least 120 words.",
+      "requirements": [
+        "Describe your visit and the problem.",
+        "Explain its effect on visitors.",
+        "Suggest a practical improvement."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W2-L12-01",
+      "family_id": "W2-L12-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Practical skills",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some people believe secondary schools should teach more practical life skills rather than adding more academic subjects. To what extent do you agree or disagree? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L12-02",
+      "family_id": "W2-L12-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Online shopping",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Online shopping is becoming more common in many countries. Discuss its advantages and disadvantages for consumers and local shops. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L12-03",
+      "family_id": "W2-L12-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Public space",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Many towns have public spaces that are rarely used by residents. What might cause this problem, and how can local authorities improve the situation? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    }
+  ]
+}

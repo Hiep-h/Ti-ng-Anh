@@ -4,3 +4,7 @@ units.json
 units.private.json
 reference/
 .env
+
+# Python cache
+__pycache__/
+*.pyc
