@@ -583,6 +583,18 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
 .confirm>div{border-radius:16px;padding:22px;background:#fff}
 .msg.user{background:var(--ink);color:#fff}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* review 20/12 (Anti): nhãn không ngắt dòng, meta hero giữ cụm, seg rỗng ẩn, seg xuống dòng + chạm 44px trên mobile, khoá đăng nhập */
+.tag{white-space:nowrap}
+#h4-meta .mi{white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.seg:empty{display:none}
+.tcard .go.locked .ic{width:15px;height:15px;margin-right:5px;vertical-align:-2px}.tcard .go.locked small{font-weight:400;color:var(--mute)}
+.note-lock{display:flex;gap:10px;align-items:flex-start;margin-top:14px}.note-lock .ic{flex:none;width:18px;height:18px;margin-top:2px}
+@media (max-width:600px){
+  .seg{display:flex;flex-wrap:wrap;gap:6px;border:0;background:none;overflow:visible;-webkit-mask-image:none!important;mask-image:none!important}
+  .seg button{border:1px solid var(--rule)!important;border-radius:8px;min-height:44px;background:#fff}
+  .seg button.on{border-color:var(--ink)!important}
+}
 </style>
 </head>
 <body>
@@ -595,14 +607,14 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
     <button data-v="practice"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>Phòng học</span></button>
     <button data-v="vle"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg><span>Kho đề</span></button>
     <button data-v="progress"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg><span>Tiến độ</span></button>
-    <button data-v="today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>Hồ sơ</span></button>
+    <button data-v="today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></svg><span>Hôm nay</span></button>
     <button data-v="vocab" class="d-only"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M15 2v20"/><path d="M15 7h5"/><path d="M15 12h5"/><path d="M15 17h5"/></svg><span>Sổ tay</span></button>
   </nav>
   <div class="acts"><button class="gptbtn hidden" id="ai-btn" aria-label="AI tự động" title="AI tự động (key Gemini)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span class="lbl">AI</span></button><button class="gptbtn" id="gpt-btn" aria-label="Hỏi AI" title="ChatGPT"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span class="lbl">ChatGPT</span><span class="dot" id="gpt-dot"></span></button><button class="gptbtn hidden" id="acct-btn" aria-label="Tài khoản" title="Tài khoản"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg><span class="lbl">Đăng nhập</span><span class="dot" id="acct-dot"></span></button><button class="gptbtn" id="prof-btn" aria-label="Chọn người học" title="Chọn người học"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="lbl">Bạn</span></button></div>
   <div class="more-m" id="more-m" role="menu" aria-label="Tất cả mục" hidden>
     <div class="mm-h" role="presentation">Học mỗi ngày</div>
     <button data-v="home" role="menuitem">Trang chủ</button>
-    <button data-v="today" role="menuitem">Hồ sơ · Kế hoạch hôm nay</button>
+    <button data-v="today" role="menuitem">Hôm nay · Kế hoạch học</button>
     <button data-v="review" role="menuitem">Ôn tập & sổ lỗi sai</button>
     <button data-v="vocab" role="menuitem">Sổ tay từ vựng</button>
     <button data-v="grammar" role="menuitem">Ngữ pháp</button>
@@ -642,7 +654,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
   <div class="strip" id="h4-strip"></div>
   <div class="panes">
     <section><div class="line"><h2>Luyện theo kỹ năng</h2><button data-go="vle">Kho đề</button></div><div class="sheet" id="home-skills"></div></section>
-    <section><div class="line"><h2>Kế hoạch hôm nay</h2><button data-go="today">Mở hồ sơ</button></div><div class="sheet" id="home-plan"></div><p class="src" id="h4-src"></p></section>
+    <section><div class="line"><h2>Kế hoạch hôm nay</h2><button data-go="today">Xem chi tiết</button></div><div class="sheet" id="home-plan"></div><p class="src" id="h4-src"></p></section>
   </div>
   <p class="hero-stats">Bài đã làm <b id="st-n">0</b> · Thẻ từ cần ôn <b id="st-due">0</b></p>
 </div>
@@ -927,7 +939,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
       <tr><td>CN</td><td>2 tuần/lần thi thử đủ 4 kỹ năng</td></tr>
     </table></div></div>
     <div class="panel"><h2>Lịch sử</h2><div id="hist" class="tw"></div></div>
-    <div class="panel" id="pk"><h2>Chia sẻ học liệu</h2><p class="mute" style="margin-top:0">Xuất các bộ từ, bài ngữ pháp và đề bạn đã tạo thành một file. Người khác nhập file này vào web (bản trên Claude hay bản độc lập đều được) là có sẵn để học, không phải tạo lại. File không chứa điểm hay tiến độ của bạn.</p>
+    <div class="panel" id="pk"><h2>Chia sẻ học liệu</h2><p class="mute" style="margin-top:0">Xuất các bộ từ, bài ngữ pháp và đề bạn đã tạo thành một file. Người khác nhập file này vào web là có sẵn để học, không phải tạo lại. File không chứa điểm hay tiến độ của bạn.</p>
       <div class="check" id="pk-opts"></div>
       <div class="row" style="margin-top:10px"><button class="btn" id="pk-dl">Xuất gói học liệu</button><label class="btn ghost" style="cursor:pointer">Nhập gói học liệu<input type="file" id="pk-up" accept=".json,application/json" class="hidden"></label></div><div id="pk-msg"></div></div>
     <div class="panel"><h2>Sao lưu dữ liệu</h2><p class="mute" style="margin-top:0">Lưu toàn bộ tiến độ của bạn (điểm, thẻ nhớ, lịch sử, học liệu) vào một file để chuyển sang máy khác hoặc phòng khi mất dữ liệu. File này là của riêng bạn, đừng gửi cho người khác.</p>
@@ -1016,7 +1028,7 @@ const IC={
 function tcard(o){
   return `<div class="tcard${o.feat?' feat':''}" style="--sk:var(--c-${o.c})"><div class="thumb">${IC[o.c]||''}<span class="lab">${esc(o.lab)}</span></div>
   <div class="body"><h3>${esc(o.title)}</h3><p>${esc(o.desc)}</p><div class="tags">${(o.tags||[]).map(t=>`<span class="tag ${t[1]||''}">${esc(t[0])}</span>`).join('')}</div>
-  ${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.go||'Xem & tải đề')}</a>`:`<button class="go" data-act="${esc(o.act)}">${esc(o.go||'Làm bài')}</button>`}</div></div>`;
+  ${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.go||'Xem & tải đề')}</a>`:`<button class="go${o.lock?' locked':''}" data-act="${esc(o.act)}">${o.lock?svgI('lock'):''}${esc(o.go||'Làm bài')}${o.lock?' <small>· cần đăng nhập</small>':''}</button>`}</div></div>`;
 }
 
 /* ---------- views ---------- */
@@ -1252,12 +1264,12 @@ async function acctInit(){
   $('#acct-btn').classList.remove('hidden');$('#acct-btn').onclick=openAcct;
   if(!window.supabase){syncSt('err');return;}
   try{supa=window.supabase.createClient(SUPA_URL,SUPA_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storage:window.localStorage}});
-    supa.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_OUT'&&acct){acct=null;db=null;acctChip();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}else if(ses&&ses.user&&!acct&&ev!=='INITIAL_SESSION'){useAcct(ses.user);}});
+    supa.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_OUT'&&acct){acct=null;db=null;acctChip();try{renderPractice();}catch(e){}VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}else if(ses&&ses.user&&!acct&&ev!=='INITIAL_SESSION'){useAcct(ses.user);}});
     const{data}=await supa.auth.getSession();if(data&&data.session)useAcct(data.session.user);}catch(e){supa=null;syncSt('err');}
   acctChip();
   if($('#v-vle').classList.contains('on'))renderVle();
 }
-function useAcct(u){acct=u;uid=u.id;setTimeout(srsFlush,3000);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}
+function useAcct(u){acct=u;try{renderPractice();}catch(e){}uid=u.id;setTimeout(srsFlush,3000);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}
 function acctName(){return acct?(acct.email||'').split('@')[0]:'';}
 function syncSt(st){syncState=st;const d=$('#acct-dot');if(d)d.className='dot '+({ok:'on',busy:'busy',wait:'busy',err:'err'}[st]||'');const m=document.querySelector('#ac-sync');if(m)m.innerHTML=syncText();}
 function syncText(){return {ok:'Đã lưu lên tài khoản.',busy:'Đang lưu…',wait:'Sắp lưu…',err:'Chưa lưu được lên mạng (mất mạng?). Dữ liệu vẫn còn trên máy, sẽ lưu lại khi bạn học tiếp.'}[syncState]||'Dữ liệu tự lưu lên tài khoản mỗi khi bạn học.';}
@@ -1270,12 +1282,10 @@ function openAcct(){
     if(acct){d.innerHTML=`<div style="max-width:400px"><div class="row" style="justify-content:space-between"><h2 style="margin:0;font-size:16px">Tài khoản</h2><button class="btn ghost sm" data-x>Đóng</button></div>
       <p>Đang đăng nhập: <b>${esc(acct.email||'')}</b></p><p class="mute" id="ac-sync">${syncText()}</p>
       <p class="mute">Mở web trên máy khác và đăng nhập email này là thấy đúng tiến độ. Hai người có thể dùng chung một tài khoản (chọn tên ở nút Bạn) hoặc mỗi người một tài khoản.</p>
-      <div class="row" style="margin:0 0 8px"><button class="btn sm ghost" id="ac-ai">⚙ Key Gemini của tôi ${myKey()?'(đã có ✓)':'(chưa có)'}</button></div>
       <label style="display:block;margin:0 0 10px"><input type="checkbox" id="ac-api" ${lsGet('vstep-api')!==0?'checked':''}> <b>AI tự động bằng Gemini</b> <span class="mute">(không phải copy–dán; hết lượt miễn phí thì tự chuyển sang copy–dán)</span></label>
       <div class="row"><button class="btn ghost" id="ac-now">Lưu ngay</button><button class="btn ghost" id="ac-out">Đăng xuất</button></div></div>`;
       d.querySelector('[data-x]').onclick=()=>d.remove();
       d.querySelector('#ac-now').onclick=()=>{clearTimeout(saveT);pushRemote();};
-      d.querySelector('#ac-ai').onclick=()=>{d.remove();openAiSettings();};
       d.querySelector('#ac-api').onchange=e=>{lsSet('vstep-api',e.target.checked?1:0);lsSet('vstep-api-off-until',0);};
       d.querySelector('#ac-out').onclick=async()=>{if(saveT){clearTimeout(saveT);}await pushRemote().catch(()=>{});await supa.auth.signOut();try{localStorage.removeItem(LSK())}catch(e){}location.reload();};
       return;}
@@ -1285,13 +1295,12 @@ function openAcct(){
       <input id="ac-pw" type="password" placeholder="Mật khẩu (ít nhất 6 ký tự)" autocomplete="current-password" style="width:100%">
       <div class="row" style="margin-top:12px"><button class="btn" id="ac-in">Đăng nhập</button><button class="btn ghost" id="ac-up">Tạo tài khoản</button><button class="btn ghost sm" id="ac-fg">Quên mật khẩu</button></div>
       <div id="ac-msg" style="margin-top:8px"></div>
-      <p class="mute" style="margin-top:12px"><a href="#" id="ac-local">Dùng trên máy này, không cần tài khoản</a> · <a href="#" id="ac-aik">⚙ Dán key Gemini</a></p></div>`;
+      <p class="mute" style="margin-top:12px"><a href="#" id="ac-local">Dùng trên máy này, không cần tài khoản</a></p></div>`;
     const msg=(t,ok)=>d.querySelector('#ac-msg').innerHTML=`<div class="note" ${ok?'style="background:var(--okbg);color:var(--ok)"':''}>${t}</div>`;
     const cred=()=>({email:d.querySelector('#ac-em').value.trim(),password:d.querySelector('#ac-pw').value});
     const busy=(on)=>d.querySelectorAll('button').forEach(b=>b.disabled=on);
     d.querySelector('[data-x]').onclick=()=>d.remove();
     d.querySelector('#ac-local').onclick=e=>{e.preventDefault();lsSet('vstep-localonly',1);d.remove();};
-    d.querySelector('#ac-aik').onclick=e=>{e.preventDefault();openAiSettings();};
     const done=async u=>{useAcct(u);lsSet('vstep-localonly',0);d.remove();await loadState();};
     d.querySelector('#ac-in').onclick=async()=>{const c=cred();if(!c.email||!c.password)return msg('Nhập email và mật khẩu.');busy(true);
       const{data,error}=await supa.auth.signInWithPassword(c);busy(false);if(error)return msg(esc(AUTHVI(error.message)));done(data.user);};
@@ -1383,18 +1392,20 @@ const CAT={
   {id:'r4',lab:'Full',title:'Đề Reading đầy đủ',desc:'4 bài đọc tăng dần độ khó (B1 → C1), 40 câu, 60 phút như thi thật.',tags:[['B1→C1'],['40 câu','o'],['Giải thích','g']],n:4,min:60},
  ],
 };
+/* Bài ở Phòng học lấy từ Kho đề (chấm ở máy chủ) nên cần đăng nhập: khách thấy khoá ngay trên nút, không phải bấm rồi mới biết. */
 function renderPractice(){
-  const s=(id,icon,title,desc,arr,c,kind)=>`<div class="sec" id="${id}"><h2>${title}</h2><p>${desc}</p><div class="grid">${arr.map(o=>tcard({...o,c,act:kind+':'+o.id})).join('')}</div></div>`;
-  $('#practice-body').innerHTML=
-    `<div class="sec" id="s-basic"><h2>Nền tảng A1–A2</h2><p>Bài ngắn, từ dễ, nói chậm, dành cho người mới bắt đầu hoặc muốn lấy lại gốc. Đề theo mức A1 hoặc A2 đang chọn ở thanh độ khó (nếu đang chọn B1 trở lên thì dùng A2).</p><div class="grid">${CAT.basic.map(o=>tcard({...o,act:'basic:'+o.id})).join('')}</div></div>`+
+  const lock=!acct,tc=o=>tcard({...o,lock});
+  const s=(id,icon,title,desc,arr,c,kind)=>`<div class="sec" id="${id}"><h2>${title}</h2><p>${desc}</p><div class="grid">${arr.map(o=>tc({...o,c,act:kind+':'+o.id})).join('')}</div></div>`;
+  $('#practice-body').innerHTML=(lock?`<div class="panel note-lock">${svgI('lock')}<span>Bài luyện VSTEP ở đây lấy từ Kho đề đã duyệt, chấm ở máy chủ nên cần <b>đăng nhập</b>. Không cần đăng nhập: TOEIC, Sổ tay từ vựng, Ngữ pháp, Nghe chép & nhại, Test đầu vào.</span></div>`:'')+
+    `<div class="sec" id="s-basic"><h2>Nền tảng A1–A2</h2><p>Bài ngắn, từ dễ, nói chậm, dành cho người mới bắt đầu hoặc muốn lấy lại gốc. Đề theo mức A1 hoặc A2 đang chọn ở thanh độ khó (nếu đang chọn B1 trở lên thì dùng A2).</p><div class="grid">${CAT.basic.map(o=>tc({...o,act:'basic:'+o.id})).join('')}</div></div>`+
     s('s-speak','','Speaking','Thi trên máy khoảng 12 phút, 3 phần. Bấm mic để nói, web chuyển lời nói thành chữ để chấm theo 5 tiêu chí VSTEP.',CAT.speak,'speak','speak')+
     s('s-write','','Writing','60 phút: Task 1 thư (1/3 điểm) và Task 2 luận (2/3 điểm). Chấm theo 4 tiêu chí: hoàn thành yêu cầu, tổ chức bài, từ vựng, ngữ pháp.',CAT.write,'write','write')+
     s('s-listen','','Listening','35 câu, khoảng 40 phút, 3 phần. Nghe lại bao nhiêu lần cũng được, có chỉnh tốc độ; bật Chế độ thi nếu muốn nghe 1 lần như thật. Transcript mở sau khi nộp.',CAT.listen,'listen','listen')+
     s('s-read','','Reading','40 câu, 60 phút, 4 bài đọc. Kỹ năng: ý chính, chi tiết, từ vựng trong ngữ cảnh, quy chiếu, suy luận.',CAT.read,'read','read')+
     `<div class="sec" id="s-full"><h2>Thi thử</h2><p>Làm liền mạch để biết mình đang ở bậc nào.</p><div class="grid">
-      ${tcard({c:'mix',lab:'15 phút',title:'Thi thử nhanh',desc:'1 bài Đọc 10 câu + 4 bài Nghe Phần 1 (14 câu) lấy từ Kho đề đã duyệt.',tags:[['14 câu'],['Nhanh','o']],act:'quick:',go:'Bắt đầu'})}
-      ${tcard({c:'read',lab:'60 phút',title:'Reading đầy đủ',desc:'4 bài, 40 câu, tính giờ như thi thật.',tags:[['40 câu']],act:'read:r4',go:'Bắt đầu'})}
-      ${tcard({c:'listen',lab:'~35 phút',title:'Listening đầy đủ',desc:'Đủ 3 phần (8 + 12 + 15 câu).',tags:[['35 câu']],act:'listenfull:',go:'Bắt đầu'})}
+      ${tc({c:'mix',lab:'15 phút',title:'Thi thử nhanh',desc:'1 bài Đọc 10 câu + 4 bài Nghe Phần 1 (14 câu) lấy từ Kho đề đã duyệt.',tags:[['14 câu'],['Nhanh','o']],act:'quick:',go:'Bắt đầu'})}
+      ${tc({c:'read',lab:'60 phút',title:'Reading đầy đủ',desc:'4 bài, 40 câu, tính giờ như thi thật.',tags:[['40 câu']],act:'read:r4',go:'Bắt đầu'})}
+      ${tc({c:'listen',lab:'~35 phút',title:'Listening đầy đủ',desc:'Đủ 3 phần (8 + 12 + 15 câu).',tags:[['35 câu']],act:'listenfull:',go:'Bắt đầu'})}
     </div></div>`;
 }
 document.querySelectorAll('#lvlseg button').forEach(b=>b.onclick=()=>{LVL=b.dataset.l;document.querySelectorAll('#lvlseg button').forEach(x=>x.classList.toggle('on',x===b));});
@@ -2091,7 +2102,7 @@ function renderHome(){
 }
 
 /* =================== FRONTEND V4: tiêu đề trang, Trang chủ “Hôm nay”, phong cảnh theo chủ đề, Ôn tập =================== */
-function viewTitle(v){return({home:'Trang chủ',review:'Ôn tập',today:'Hồ sơ',practice:'Phòng học',vocab:'Sổ tay từ vựng',grammar:'Ngữ pháp',drill:'Nghe chép & nhại',tips:'Bí kíp',
+function viewTitle(v){return({home:'Trang chủ',review:'Ôn tập',today:'Hôm nay',practice:'Phòng học',vocab:'Sổ tay từ vựng',grammar:'Ngữ pháp',drill:'Nghe chép & nhại',tips:'Bí kíp',
   vle:'Kho đề VSTEP',bank:'Đề PDF',toeic:'TOEIC',progress:'Tiến độ',coach:'Cố vấn AI',gpt:'ChatGPT'})[v]||'';}
 /* khu vực màu (theo demo V4): xanh lá = học hằng ngày, đỏ gạch = phòng học, navy = kho đề & tiến độ (có cột trái) */
 function viewArea(v){return ['practice'].includes(v)?'read':['vle','bank','toeic','progress','vocab','grammar','drill','tips'].includes(v)?'bank':'home';}
@@ -2130,17 +2141,17 @@ const ICO={book:'<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0
   mic:'<path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>',
   chev:'<path d="m9 18 6-6-6-6"/>',cal:'<path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/>',
   chart:'<path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/>',note:'<path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/>',
-  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',check:'<path d="m5 12 5 5 9-10"/>'};
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',check:'<path d="m5 12 5 5 9-10"/>',lock:'<rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>'};
 const svgI=(k,c)=>`<svg class="ic ${c||''}" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
 /* Kế hoạch hôm nay ở trang chủ: chỉ ĐỌC dữ liệu lộ trình hằng ngày hiện có (không tạo ngày mới, không gọi AI/API). */
 function homeToday(){
   const D=dl(),d=D.days[todayKey()]||null,pl=P().plan,due=dueList().length,prev=prevDay(),rows=[];
   const dn=k=>!!(d&&d.done&&d.done[k]===true);
   if(prev)rows.push({t:'Kiểm tra bài cũ',m:'Từ và ngữ pháp buổi trước',done:dn('review')});
-  rows.push({t:'Ôn thẻ từ đến hạn',m:due?`${due} thẻ`:'Hôm nay không có thẻ đến hạn',done:dn('srs')||(!due&&!!d),go:'review'});
+  rows.push({t:'Ôn thẻ từ đến hạn',m:due?`${due} thẻ`:'Hôm nay không có thẻ đến hạn',done:dn('srs')||!due,go:'review'});
   let topic='',min=0,skill='';
   if(pl&&pl.days&&d&&d.tasks){d.tasks.forEach((x,i)=>{rows.push({t:taskLabel(x),m:x.min?`${x.min} phút`:'',done:dn('t'+i)});min+=+x.min||0;if(!topic&&x.type==='vocab'&&x.topic)topic=x.topic;if(!skill&&x.type==='skill')skill=taskLabel(x);});if(!topic)topic=d.title||'';}
-  else if(pl&&pl.days)rows.push({t:'Bài theo lộ trình cá nhân của bạn',m:'Mở Hồ sơ để xếp bài hôm nay'});
+  else if(pl&&pl.days)rows.push({t:'Bài theo lộ trình cá nhân của bạn',m:'Mở mục Hôm nay để xếp bài'});
   else{const lv=D.level,g=d&&d.gram?gramFind(d.gram):null,act=(d&&d.skill)||skillFor(lv,new Date());skill=actLabel(act);
     rows.push({t:`Từ mới ${lv}`,m:`${wpd(lv)} từ`,done:dn('words')});
     rows.push({t:g?`Ngữ pháp: ${g[2]}`:`Ngữ pháp ${lv}`,m:g?g[0]:'Bài tiếp theo ở trình độ của bạn',done:dn('gram')});
@@ -2158,7 +2169,7 @@ function renderHomeV4(){
   $('#h4-topic').textContent=g.vi;
   $('#h4-title').textContent=topic?topic.charAt(0).toUpperCase()+topic.slice(1):`Học ${lv} mỗi ngày`;
   const mins=min||((P().plan&&P().plan.minutes)||0);
-  $('#h4-meta').innerHTML=[svgI('book')+esc(skill?skill.split(':')[0]:'4 kỹ năng'),`<i>·</i>${plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:esc(lv)}`,`<i>·</i>${svgI('clock')}${mins?mins+' phút':'30–45 phút'}`,`<i>·</i>Đã xong ${done}/${rows.length}`].join(' ');
+  $('#h4-meta').innerHTML=[svgI('book')+esc(skill?skill.split(':')[0]:'4 kỹ năng'),`<i>·</i>${plan&&d&&d.planDay!=null&&P().plan?`Ngày ${d.planDay+1}/${P().plan.days.length}`:esc(lv)}`,`<i>·</i>${svgI('clock')}${mins?mins+' phút':'30–45 phút'}`,`<i>·</i>Đã xong ${done}/${rows.length}`].map(x=>`<span class="mi">${x}</span>`).join(' ');
   $('#h4-go-t').textContent=d&&d.complete?'Xem lại bài hôm nay':done?'Tiếp tục học':'Bắt đầu học';
   const {q,e}=focusData(),weak=q.filter(x=>x.acc<.8).length+e.length,sk=HOME_SK.map(x=>state.last&&state.last[x[3]]).filter(x=>x!=null&&isFinite(+x));
   $('#h4-strip').innerHTML=[
@@ -2771,7 +2782,7 @@ function renderBank(){
   renderGroup();renderMats();
   {const v=$('#pg-verify');if(v){v.checked=state.verifyGen!==false;v.onchange=e=>{state.verifyGen=e.target.checked;save();};}}
   const gs=(state.gens||[]).filter(g=>!genF||g.score===genF);
-  $('#gen-list').innerHTML=gs.length?gs.map(g=>`<div class="tcard" style="--sk:var(--c-${GC[g.score]||'mix'})"><div class="thumb">${IC[GC[g.score]]||IC.mix}<span class="lab">${GL[g.score]||''}</span></div><div class="body"><h3>${esc(g.label)}</h3><p>${g.n} câu · ${new Date(g.t).toLocaleDateString('vi-VN')} · ${g.runs?`đã làm ${g.runs} lần`:'<b>chưa làm</b>'}</p><div class="row" style="justify-content:space-between"><button class="go" data-gen="${g.id}">${g.runs?'Làm lại':'Làm bài'}</button><button class="go" style="color:var(--mute)" data-gdel="${g.id}">Xoá</button></div></div></div>`).join(''):'<p class="mute">Chưa có đề nào. Làm một bài ở mục Luyện đề hoặc bấm “Tạo” ở trên.</p>';
+  $('#gen-list').innerHTML=gs.length?gs.map(g=>`<div class="tcard" style="--sk:var(--c-${GC[g.score]||'mix'})"><div class="thumb">${IC[GC[g.score]]||IC.mix}<span class="lab">${GL[g.score]||''}</span></div><div class="body"><h3>${esc(g.label)}</h3><p>${g.n} câu · ${new Date(g.t).toLocaleDateString('vi-VN')} · ${g.runs?`đã làm ${g.runs} lần`:'<b>chưa làm</b>'}</p><div class="row" style="justify-content:space-between"><button class="go" data-gen="${g.id}">${g.runs?'Làm lại':'Làm bài'}</button><button class="go" style="color:var(--mute)" data-gdel="${g.id}">Xoá</button></div></div></div>`).join(''):'<p class="mute">Chưa có đề nào được lưu ở đây. Đề luyện mới nằm trong Kho đề.</p>';
   $('#gen-list').querySelectorAll('[data-gen]').forEach(b=>b.onclick=()=>openGen(b.dataset.gen));
   $('#gen-list').querySelectorAll('[data-gdel]').forEach(b=>b.onclick=()=>confirmBox('Xoá đề này?','Xoá',async()=>{const id=b.dataset.gdel;state.gens=state.gens.filter(g=>g.id!==id);save();await delDoc('gen_'+id);renderBank();}));
   const ex=state.exams||[];
@@ -3981,7 +3992,7 @@ async function renderPack(){
   const nd=(state.decks||[]).length,ng=(state.gens||[]).length,np=Object.values(state.pool||{}).reduce((a,x)=>a+(x||[]).length,0);
   el.innerHTML=`<label><input type="checkbox" data-o="decks" ${nd?'checked':'disabled'}><span>Bộ từ vựng (${nd} bộ)</span></label>
     <label><input type="checkbox" data-o="gram" checked><span>Bài ngữ pháp đã soạn (<span id="pk-gn">đang đếm…</span>)</span></label>
-    <label><input type="checkbox" data-o="gens" ${ng?'checked':'disabled'}><span>Đề trắc nghiệm AI đã tạo (${ng} đề)</span></label>
+    <label><input type="checkbox" data-o="gens" ${ng?'checked':'disabled'}><span>Đề trắc nghiệm đã tạo trước đây (${ng} đề)</span></label>
     <label><input type="checkbox" data-o="pool" ${np?'checked':'disabled'}><span>Đề Viết, Nói chưa dùng (${np} đề)</span></label>`;
   const g=await gramDocs();const n=Object.keys(g).length;$('#pk-gn').textContent=n+' bài';if(!n)el.querySelector('[data-o=gram]').disabled=true,el.querySelector('[data-o=gram]').checked=false;
 }
@@ -4516,11 +4527,12 @@ async function renderPreDecks(){
   if(!all.length){el.innerHTML='';return;}
   const lvs=['A1','A2','B1','B2','C1','C2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
   let lv=state.preLvl;if(!lvs.includes(lv)){const g=(P0.test&&P0.test.overall)||P0.daily.level||'B1';lv=lvs.includes(g)?g:lvs[0];}
-  const ds=all.filter(d=>d.lvl===lv);
+  const ds=all.filter(d=>d.lvl===lv),tn={},ti={};ds.forEach(d=>tn[d.topic]=(tn[d.topic]||0)+1);
+  const dname=d=>tn[d.topic]>1?`${d.topic} · bộ ${ti[d.topic]=(ti[d.topic]||0)+1}`:d.topic;
   el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">${all.length} bộ, ${all.reduce((a,d)=>a+(d.n||0),0)} từ. Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p>
     <div class="seg" role="group" aria-label="Chọn trình độ" style="margin-bottom:10px">${lvs.map(l=>`<button type="button" data-plv="${l}" class="${l===lv?'on':''}" aria-pressed="${l===lv}">${l} · ${all.filter(d=>d.lvl===l).length}</button>`).join('')}</div>
     <div class="grid">${ds.map(d=>{const mine=state.decks.find(x=>x.id==='c-'+d.id);
-    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(d.topic)} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
+    return `<div class="tcard" style="--sk:var(--c-vocab)"><div class="thumb">${IC.vocab}<span class="lab">${esc(d.lvl)} · ${esc(CATS[d.cat]||d.cat)}</span></div><div class="body"><h3>${esc(dname(d))} ${cntTag({status:d.status})}</h3><p>${d.n} từ${mine?' · đã thêm':''}</p><button class="go" data-pre="${esc(d.id)}">${mine?(mine.cv!==d.version?'Cập nhật và học':'Học bộ này'):'Thêm và học'}</button></div></div>`;}).join('')}</div>`;
   el.querySelectorAll('[data-plv]').forEach(b=>b.onclick=()=>{state.preLvl=b.dataset.plv;save();renderPreDecks();});
   el.querySelectorAll('[data-pre]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Đang tải…';
     const d=await cntDeck(b.dataset.pre);if(!d){b.disabled=false;b.textContent='Lỗi mạng, bấm thử lại';return;}
@@ -4598,7 +4610,7 @@ async function renderDrill(){
   const items=[];for(const f of await cntList(DR.tab==='dict'?'dictation':'shadowing'))items.push(...(f.items||[]).filter(x=>cntOk(x.provenance)));
   if(seq!==DR.seq)return; /* đã có lần render mới hoặc đã mở một bài (openTask) trong lúc chờ tải: không vẽ danh sách đè lên */
   if(!items.length){box.innerHTML='<p class="mute">Chưa có bài. Học liệu chỉ có trên bản web có tên miền (tu-hoc-tieng-anh.pages.dev).</p>';return;}
-  const lvls=[...new Set(items.map(x=>x.level))],done=(state.drill||{});
+  const LVO=['A1','A2','B1','B2','C1','C2'],lvls=[...new Set(items.map(x=>x.level))].sort((a,b)=>(LVO.indexOf(a)+1||99)-(LVO.indexOf(b)+1||99)),done=(state.drill||{});
   const list=items.filter(x=>!DR.lv||x.level===DR.lv);
   box.innerHTML=`<div class="row vle-filt"><div class="seg" id="dr-lv">${[['','Tất cả']].concat(lvls.map(l=>[l,l])).map(([k,l])=>`<button data-k="${k}" class="${DR.lv===k?'on':''}">${l}</button>`).join('')}</div></div>
     <p class="mute">${DR.tab==='dict'?'Nghe từng câu rồi gõ lại. Web so từng từ, không cần AI. Giọng đọc là giọng máy của trình duyệt.':'Nghe từng câu, nhại theo đúng nhịp (nghỉ ở dấu |, nhấn từ in đậm), ghi âm rồi tự nghe lại để so. Web không chấm phát âm.'}</p>
