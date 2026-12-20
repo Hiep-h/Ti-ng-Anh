@@ -69,6 +69,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - **E2E:** `run_qa.py` thêm 4 ca (3 C07 + 1 tiến độ): **58/58 PASS**, 0 request Gemini (`docs/qa/c07-e2e-claude.json`). Supabase giả lập, không phải production.
 - **Chờ Hiệp duyệt (production, theo thứ tự):** (1) seed lô 15, 16 + seed hỗ trợ lô 15–16; (2) migration 006; (3) `approve_pass16.sql`; (4) Hiệp/admin vào Duyệt đề → Audio đề Nghe chọn 16 file MP3 từ `audio-piper/`; (5) gộp nhánh vào main và đổi `BUILD`. Sau đó đề mới vẫn là nháp, Hiệp duyệt từng đề như cũ.
 - **Cần review:** migration 006 (policy storage), `vlePlayer`, `vleAdminAudio` trong `index.html`.
+- **13:05 – Hiệp duyệt gộp main** (sau review 12:55 của Antigravity, 0 lỗi chặn). Đã sửa góp ý nhỏ: `vlePlayer` gọi `stop()` đầu mỗi lần tải lại; E2E 58/58. Đổi `BUILD` khi gộp. Web chạy đúng cả khi production chưa có migration 006 (đề Nghe vẫn "Chờ file nghe").
 
 ### 20/12/2026 – 12:05 · Review độc lập 84 audio Piper & Lô 16 (Antigravity, nhánh `review/anti-lot16` từ `c095ec9`)
 - **Review 84 audio Listening Piper (chi tiết & CSV nằm ở repo private `English-Learning-Private`, nhánh `review/anti-piper-lot16`):**

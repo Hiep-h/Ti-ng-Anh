@@ -755,7 +755,7 @@ select,input:not([type=checkbox]):not([type=radio]){max-width:100%}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const STANDALONE=true;
-const BUILD='1797742747';
+const BUILD='1797745646';
 /* bản web: có bản mới thì tự tải lại (điện thoại khó bấm Ctrl+F5) */
 let bootT=Date.now();
 function checkNewBuild(){try{if(!STANDALONE||!/^https?:/.test(location.protocol)||BUILD.startsWith('__'))return;
@@ -3847,7 +3847,7 @@ function vlePlayer(el,a,onState){
   let au=null,fails=0,plays=0,rate=1;
   const stop=()=>{if(au){try{au.pause();au.removeAttribute('src');au.load();}catch(e){}au=null;}};registerMediaCleanup(stop);
   const bad=()=>{stop();onState&&onState(false);el.innerHTML=`<div class="note">Không tải được audio, thử lại.</div><button class="btn ghost sm" data-aretry>Thử lại</button>`;el.querySelector('[data-aretry]').onclick=()=>{fails=0;load(0);};};
-  const load=async pos=>{if(!el.isConnected)return;el.innerHTML=spin('Đang tải audio…');const url=await vleAudioUrl(a);if(!el.isConnected)return;
+  const load=async pos=>{if(!el.isConnected)return;stop();el.innerHTML=spin('Đang tải audio…');const url=await vleAudioUrl(a);if(!el.isConnected)return;
     if(!url)return bad();
     el.innerHTML=`<audio controls preload="metadata" controlslist="nodownload" style="width:100%"></audio><div class="row" style="margin-top:6px"><div class="seg" role="group" aria-label="Tốc độ phát">${[0.8,1,1.2].map(r=>`<button data-rate="${r}" class="${r===rate?'on':''}">${r}×</button>`).join('')}</div><span class="mute" data-plays aria-live="polite">${plays?'Đã nghe '+plays+' lần':''}</span></div>`;
     au=el.querySelector('audio');
