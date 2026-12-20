@@ -1,0 +1,416 @@
+{
+  "id": "a2-foundation-02-17",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "awful.adj.1",
+      "w": "awful",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈɔːfl/",
+      "accent": "BrE",
+      "vi": "tồi tệ",
+      "def": "very bad or unpleasant",
+      "ex": "The weather was awful yesterday.",
+      "ex_vi": "Thời tiết hôm qua rất tệ.",
+      "col": [
+        "awful weather",
+        "awful smell"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "terrible",
+          "type": "liên quan",
+          "vi": "kinh khủng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "badly.adv.1",
+      "w": "badly",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈbædli/",
+      "accent": "BrE",
+      "vi": "tệ",
+      "def": "in a poor or unsuccessful way",
+      "ex": "He played badly in the match.",
+      "ex_vi": "Anh ấy chơi tệ trong trận đấu.",
+      "col": [
+        "do badly",
+        "play badly"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "well",
+          "type": "liên quan",
+          "vi": "tốt"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "baseball.n.1",
+      "w": "baseball",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbeɪsbɔːl/",
+      "accent": "BrE",
+      "vi": "bóng chày",
+      "def": "a sport played with a bat and ball",
+      "ex": "They play baseball after school.",
+      "ex_vi": "Họ chơi bóng chày sau giờ học.",
+      "col": [
+        "play baseball",
+        "baseball team"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sport",
+          "type": "liên quan",
+          "vi": "thể thao"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "behaviour.n.1",
+      "w": "behaviour",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bɪˈheɪvjə/",
+      "accent": "BrE",
+      "vi": "hành vi",
+      "def": "the way someone acts",
+      "ex": "The teacher praised his good behaviour.",
+      "ex_vi": "Giáo viên khen hành vi tốt của em.",
+      "col": [
+        "good behaviour",
+        "change behaviour"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "behave",
+          "type": "liên quan",
+          "vi": "cư xử"
+        }
+      ],
+      "forms": [
+        "behavior",
+        "behaviors",
+        "behaviours"
+      ]
+    },
+    {
+      "id": "benefit.n.1",
+      "w": "benefit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbenɪfɪt/",
+      "accent": "BrE",
+      "vi": "lợi ích",
+      "def": "a good result or useful effect",
+      "ex": "There are many benefits to teamwork.",
+      "ex_vi": "Làm việc nhóm có nhiều lợi ích.",
+      "col": [
+        "main benefit",
+        "health benefit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "advantage",
+          "type": "liên quan",
+          "vi": "lợi thế"
+        }
+      ],
+      "forms": [
+        "benefits"
+      ]
+    },
+    {
+      "id": "bit.n.1",
+      "w": "bit",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/bɪt/",
+      "accent": "BrE",
+      "vi": "một chút, mẩu nhỏ",
+      "def": "a small piece or amount",
+      "ex": "Add a bit of sugar.",
+      "ex_vi": "Thêm một chút đường.",
+      "col": [
+        "a bit of",
+        "small bit"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "piece",
+          "type": "liên quan",
+          "vi": "mẩu"
+        }
+      ],
+      "forms": [
+        "bits"
+      ]
+    },
+    {
+      "id": "blow.v.1",
+      "w": "blow",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/bləʊ/",
+      "accent": "BrE",
+      "vi": "thổi",
+      "def": "to move air or be moved by wind",
+      "ex": "The wind can blow hard at night.",
+      "ex_vi": "Gió có thể thổi mạnh vào ban đêm.",
+      "col": [
+        "wind blows",
+        "blow out"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "wind",
+          "type": "liên quan",
+          "vi": "gió"
+        }
+      ],
+      "forms": [
+        "blows",
+        "blew",
+        "blown",
+        "blowing"
+      ]
+    },
+    {
+      "id": "bottom.n.1",
+      "w": "bottom",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈbɒtəm/",
+      "accent": "BrE",
+      "vi": "đáy, phần dưới cùng",
+      "def": "the lowest part of something",
+      "ex": "The keys are at the bottom of the bag.",
+      "ex_vi": "Chìa khóa ở đáy túi.",
+      "col": [
+        "at the bottom",
+        "bottom of the bag"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "top",
+          "type": "liên quan",
+          "vi": "phần trên cùng"
+        }
+      ],
+      "forms": [
+        "bottoms"
+      ]
+    },
+    {
+      "id": "brilliant.adj.1",
+      "w": "brilliant",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈbrɪliənt/",
+      "accent": "BrE",
+      "vi": "xuất sắc, tuyệt vời",
+      "def": "extremely good",
+      "ex": "That is a brilliant idea.",
+      "ex_vi": "Đó là một ý tưởng tuyệt vời.",
+      "col": [
+        "brilliant idea",
+        "brilliant performance"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "excellent",
+          "type": "liên quan",
+          "vi": "xuất sắc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "burn.v.1",
+      "w": "burn",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/bɜːn/",
+      "accent": "BrE",
+      "vi": "cháy, đốt",
+      "def": "to be damaged or destroyed by fire or heat",
+      "ex": "The bread burned in the oven.",
+      "ex_vi": "Bánh mì bị cháy trong lò.",
+      "col": [
+        "burn food",
+        "burn slowly"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fire",
+          "type": "liên quan",
+          "vi": "lửa"
+        }
+      ],
+      "forms": [
+        "burns",
+        "burned",
+        "burnt",
+        "burning"
+      ]
+    },
+    {
+      "id": "camping.n.1",
+      "w": "camping",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkæmpɪŋ/",
+      "accent": "BrE",
+      "vi": "cắm trại",
+      "def": "the activity of staying in a tent outdoors",
+      "ex": "We went camping last weekend.",
+      "ex_vi": "Chúng tôi đi cắm trại cuối tuần trước.",
+      "col": [
+        "go camping",
+        "camping trip"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "tent",
+          "type": "liên quan",
+          "vi": "lều"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "care.n.1",
+      "w": "care",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/keə/",
+      "accent": "BrE",
+      "vi": "sự chăm sóc",
+      "def": "attention given to someone or something that needs help",
+      "ex": "The plants need regular care.",
+      "ex_vi": "Cây cần được chăm sóc thường xuyên.",
+      "col": [
+        "take care",
+        "medical care"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "support",
+          "type": "liên quan",
+          "vi": "hỗ trợ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "carefully.adv.1",
+      "w": "carefully",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈkeəfəli/",
+      "accent": "BrE",
+      "vi": "cẩn thận",
+      "def": "with close attention",
+      "ex": "Read the question carefully.",
+      "ex_vi": "Hãy đọc kỹ câu hỏi.",
+      "col": [
+        "listen carefully",
+        "check carefully"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "careless",
+          "type": "liên quan",
+          "vi": "bất cẩn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "case.n.1",
+      "w": "case",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/keɪs/",
+      "accent": "BrE",
+      "vi": "trường hợp",
+      "def": "a particular situation or example",
+      "ex": "In this case, we need more time.",
+      "ex_vi": "Trong trường hợp này, chúng ta cần thêm thời gian.",
+      "col": [
+        "in this case",
+        "special case"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "situation",
+          "type": "liên quan",
+          "vi": "tình huống"
+        }
+      ],
+      "forms": [
+        "cases"
+      ]
+    },
+    {
+      "id": "cause.v.1",
+      "w": "cause",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kɔːz/",
+      "accent": "BrE",
+      "vi": "gây ra",
+      "def": "to make something happen",
+      "ex": "The storm caused delays.",
+      "ex_vi": "Cơn bão gây ra sự chậm trễ.",
+      "col": [
+        "cause trouble",
+        "cause delays"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "result",
+          "type": "liên quan",
+          "vi": "kết quả"
+        }
+      ],
+      "forms": [
+        "causes",
+        "caused",
+        "causing"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa, IPA, ví dụ, collocations tự soạn; nghĩa và IPA chờ duyệt độc lập."
+  }
+}

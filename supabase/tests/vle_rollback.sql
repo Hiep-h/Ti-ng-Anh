@@ -1,6 +1,13 @@
 -- ROLLBACK VSTEP Learning Engine (001 + 003). XOÁ TOÀN BỘ dữ liệu vle_*: chỉ chạy ở staging, hoặc khi chủ dự án đồng ý và đã sao lưu.
 -- Không đụng bảng cũ của web (docs, groups, group_members, shared). File ghi âm trong bucket vle-audio phải xoá trong Storage trước.
 begin;
+drop function if exists public.vle_band_summary(jsonb,text[],integer,integer), public.vle_placement_info(),  -- 008
+  public.vle_placement_submit(integer,jsonb,text,uuid[]), public.vle_form_minutes(text), public.vle_form_check(text,text[]),
+  public.vle_form_list(), public.vle_form_start(text,text[],text), public.vle_form_session_json(uuid), public.vle_form_get(uuid),
+  public.vle_form_attempt(uuid,text,integer), public.vle_form_report(uuid), public.vle_form_finish(uuid), public.vle_readiness(),
+  public.vle_daily_get(), public.vle_daily_save(integer,integer,jsonb), public.vle_daily_step(integer,text,text,uuid),
+  public.vle_daily_json(public.vle_daily_plans), public.vle_mastery();
+drop table if exists public.vle_daily_plans, public.vle_form_sessions, public.vle_forms, public.vle_placement_results, public.vle_placement_keys;
 drop policy if exists vle_audio_owner_select on storage.objects;
 drop policy if exists vle_audio_owner_insert on storage.objects;
 drop policy if exists vle_audio_owner_delete on storage.objects;

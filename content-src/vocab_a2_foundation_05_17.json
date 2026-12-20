@@ -1,0 +1,410 @@
+{
+  "id": "a2-foundation-05-17",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "daily.adj.1",
+      "w": "daily",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈdeɪli/",
+      "accent": "BrE",
+      "vi": "hằng ngày",
+      "def": "happening every day",
+      "ex": "Walking is part of my daily routine.",
+      "ex_vi": "Đi bộ là một phần thói quen hằng ngày của tôi.",
+      "col": [
+        "daily routine",
+        "daily practice"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "weekly",
+          "type": "liên quan",
+          "vi": "hằng tuần"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "danger.n.1",
+      "w": "danger",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdeɪndʒə/",
+      "accent": "BrE",
+      "vi": "nguy hiểm",
+      "def": "the possibility of harm",
+      "ex": "The sign warns people of danger.",
+      "ex_vi": "Biển báo cảnh báo nguy hiểm.",
+      "col": [
+        "in danger",
+        "avoid danger"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "safety",
+          "type": "liên quan",
+          "vi": "an toàn"
+        }
+      ],
+      "forms": [
+        "dangers"
+      ]
+    },
+    {
+      "id": "dark.n.1",
+      "w": "dark",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɑːk/",
+      "accent": "BrE",
+      "vi": "bóng tối",
+      "def": "the absence of light",
+      "ex": "I cannot see in the dark.",
+      "ex_vi": "Tôi không nhìn thấy trong bóng tối.",
+      "col": [
+        "in the dark",
+        "after dark"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "light",
+          "type": "liên quan",
+          "vi": "ánh sáng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "dead.adj.1",
+      "w": "dead",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ded/",
+      "accent": "BrE",
+      "vi": "đã chết",
+      "def": "no longer living",
+      "ex": "The tree is dead.",
+      "ex_vi": "Cây đã chết.",
+      "col": [
+        "dead tree",
+        "dead leaves"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "alive",
+          "type": "liên quan",
+          "vi": "còn sống"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "deal.v.1",
+      "w": "deal",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/diːl/",
+      "accent": "BrE",
+      "vi": "xử lý",
+      "def": "to take action about a problem or situation",
+      "ex": "We need to deal with this problem.",
+      "ex_vi": "Chúng ta cần xử lý vấn đề này.",
+      "col": [
+        "deal with a problem",
+        "deal with complaints"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "handle",
+          "type": "liên quan",
+          "vi": "xử lý"
+        }
+      ],
+      "forms": [
+        "deals",
+        "dealt",
+        "dealing"
+      ]
+    },
+    {
+      "id": "decision.n.1",
+      "w": "decision",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈsɪʒn/",
+      "accent": "BrE",
+      "vi": "quyết định",
+      "def": "a choice made after thinking",
+      "ex": "It was a difficult decision.",
+      "ex_vi": "Đó là một quyết định khó khăn.",
+      "col": [
+        "make a decision",
+        "final decision"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "decide",
+          "type": "liên quan",
+          "vi": "quyết định"
+        }
+      ],
+      "forms": [
+        "decisions"
+      ]
+    },
+    {
+      "id": "deep.adj.1",
+      "w": "deep",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/diːp/",
+      "accent": "BrE",
+      "vi": "sâu",
+      "def": "going far down from the surface",
+      "ex": "The lake is very deep.",
+      "ex_vi": "Hồ rất sâu.",
+      "col": [
+        "deep water",
+        "deep hole"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "shallow",
+          "type": "liên quan",
+          "vi": "nông"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "definitely.adv.1",
+      "w": "definitely",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈdefɪnətli/",
+      "accent": "BrE",
+      "vi": "chắc chắn",
+      "def": "without any doubt",
+      "ex": "I will definitely be there.",
+      "ex_vi": "Tôi chắc chắn sẽ có mặt.",
+      "col": [
+        "definitely true",
+        "definitely possible"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "certainly",
+          "type": "liên quan",
+          "vi": "chắc chắn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "desert.n.1",
+      "w": "desert",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdezət/",
+      "accent": "BrE",
+      "vi": "sa mạc",
+      "def": "a large dry area with little rain",
+      "ex": "They crossed the desert by bus.",
+      "ex_vi": "Họ băng qua sa mạc bằng xe buýt.",
+      "col": [
+        "hot desert",
+        "desert area"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sand",
+          "type": "liên quan",
+          "vi": "cát"
+        }
+      ],
+      "forms": [
+        "deserts"
+      ]
+    },
+    {
+      "id": "designer.n.1",
+      "w": "designer",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈzaɪnə/",
+      "accent": "BrE",
+      "vi": "nhà thiết kế",
+      "def": "someone who creates the design of things",
+      "ex": "He works as a furniture designer.",
+      "ex_vi": "Anh ấy làm nhà thiết kế nội thất.",
+      "col": [
+        "fashion designer",
+        "graphic designer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "design",
+          "type": "liên quan",
+          "vi": "thiết kế"
+        }
+      ],
+      "forms": [
+        "designers"
+      ]
+    },
+    {
+      "id": "detective.n.1",
+      "w": "detective",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/dɪˈtektɪv/",
+      "accent": "BrE",
+      "vi": "thám tử",
+      "def": "someone whose job is to investigate crimes",
+      "ex": "The detective asked several questions.",
+      "ex_vi": "Thám tử đặt vài câu hỏi.",
+      "col": [
+        "police detective",
+        "private detective"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "police",
+          "type": "liên quan",
+          "vi": "cảnh sát"
+        }
+      ],
+      "forms": [
+        "detectives"
+      ]
+    },
+    {
+      "id": "develop.v.1",
+      "w": "develop",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/dɪˈveləp/",
+      "accent": "BrE",
+      "vi": "phát triển",
+      "def": "to grow or improve over time",
+      "ex": "She wants to develop her speaking skills.",
+      "ex_vi": "Cô ấy muốn phát triển kỹ năng nói.",
+      "col": [
+        "develop skills",
+        "develop a plan"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "improve",
+          "type": "liên quan",
+          "vi": "cải thiện"
+        }
+      ],
+      "forms": [
+        "develops",
+        "developed",
+        "developing"
+      ]
+    },
+    {
+      "id": "diary.n.1",
+      "w": "diary",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈdaɪəri/",
+      "accent": "BrE",
+      "vi": "nhật ký",
+      "def": "a book where someone writes about their daily experiences",
+      "ex": "I write in my diary before bed.",
+      "ex_vi": "Tôi viết nhật ký trước khi ngủ.",
+      "col": [
+        "keep a diary",
+        "write a diary"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "journal",
+          "type": "liên quan",
+          "vi": "nhật ký"
+        }
+      ],
+      "forms": [
+        "diaries"
+      ]
+    },
+    {
+      "id": "differently.adv.1",
+      "w": "differently",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈdɪfrəntli/",
+      "accent": "BrE",
+      "vi": "khác cách",
+      "def": "in a way that is not the same",
+      "ex": "We solved the problem differently.",
+      "ex_vi": "Chúng tôi giải quyết vấn đề theo cách khác.",
+      "col": [
+        "think differently",
+        "do things differently"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "different",
+          "type": "liên quan",
+          "vi": "khác nhau"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "direct.adj.1",
+      "w": "direct",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/dəˈrekt/",
+      "accent": "BrE",
+      "vi": "trực tiếp",
+      "def": "without going through another place or person",
+      "ex": "Is there a direct train to the city?",
+      "ex_vi": "Có tàu đi thẳng đến thành phố không?",
+      "col": [
+        "direct flight",
+        "direct train"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "indirect",
+          "type": "liên quan",
+          "vi": "gián tiếp"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa, IPA, ví dụ, collocations tự soạn; nghĩa và IPA chờ duyệt độc lập."
+  }
+}

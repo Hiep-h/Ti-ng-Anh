@@ -10,7 +10,7 @@ import tempfile
 import unittest
 import wave
 from pathlib import Path
-from render_vstep_piper import split_turns, word_count, load_units, render_one, ROOT, RATE, outside
+from render_vstep_piper import split_turns, word_count, apply_overrides, load_units, render_one, ROOT, RATE, outside
 from verify_vstep_audio import inspect_mp3
 
 class PiperTests(unittest.TestCase):
@@ -34,6 +34,21 @@ for family in (socket.AF_INET, socket.AF_INET6):
         code=("from piper_offline_guard import deny_network\nimport subprocess,sys\ndeny_network()\n"
               + f"subprocess.run([sys.executable, '-c', {child!r}],check=True)")
         subprocess.run([sys.executable, '-c', code],cwd=ROOT/'tools',check=True)
+    def test_inline_speaker_labels(self):
+        x=split_turns('Customer: May I exchange this? Clerk: Yes, please bring the receipt.')
+        self.assertEqual(x,[('female','May I exchange this?'),('male','Yes, please bring the receipt.')])
+        y=split_turns('Waiter: The fish is sold out. Customer: I will have soup.')
+        self.assertEqual(y,[('male','The fish is sold out.'),('female','I will have soup.')])
+        self.assertEqual(word_count(y),9)
+        self.assertEqual(split_turns('Man: First line.\nContinuation.'),[('male','First line.'),('male','Continuation.')])
+    def test_phonetic_override(self):
+        u=dict(id='L1-L14-04',turns=[('male','The Qin-period exhibition.')],words=4,script_sha256='original')
+        apply_overrides([u],{'L1-L14-04':{'Qin':'tʃɪn'}})
+        self.assertEqual(u['turns'][0][1],'The [[tʃɪn]]-period exhibition.')
+        self.assertEqual((u['words'],u['script_sha256']),(4,'original'))
+        self.assertEqual(len(u['synthesis_turns_sha256']),64)
+        with self.assertRaises(ValueError):apply_overrides([u],{'L1-L14-04':{'Qin':'tʃɪn'}})
+        with self.assertRaises(ValueError):apply_overrides([u],{'unknown':{'Qin':'tʃɪn'}})
     def test_reject_repo(self):
         with self.assertRaises(ValueError):outside(ROOT/'content')
     def test_duplicate_and_state(self):

@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "id": "placement-l22",
+  "version": 2,
+  "status": "draft_review_required",
+  "scope": "low_stakes_screening_not_cefr",
+  "estimated_minutes": 35,
+  "passages": [
+    {
+      "id": "D22-R-A1",
+      "level": "A1",
+      "text": "Lily goes to the little shop near her house on Sundays. It opens at 10 a.m. on Sunday and at 8 a.m. on weekdays. She walks there with her brother. Today she buys bread and milk."
+    },
+    {
+      "id": "D22-R-A2",
+      "level": "A2",
+      "text": "Ben wants to improve his English. His local centre offers morning and afternoon classes. He chooses the afternoon class because he works in the morning. At the first lesson, the teacher gives him a form. She asks him to fill in the form at home and bring it next week. He can borrow a textbook from the centre, so he does not need to buy one."
+    },
+    {
+      "id": "D22-R-B1",
+      "level": "B1",
+      "text": "A community workshop began offering free bicycle repairs on Saturday mornings. At first, volunteers concentrated on fixing as many bicycles as possible. Residents supplied old parts, and the council lent the group basic tools. In the first month the number of repairs increased steadily.\nIn the second month, volunteers began recording the reasons for each repair. They noticed that several recurring problems could have been prevented by simple maintenance. Instead of increasing the number of repairs indefinitely, the organisers introduced short lessons on checking tyres and brakes. They still repaired bicycles, but they also taught people how to prevent damage. They hope the project will become more useful over time rather than simply busier."
+    },
+    {
+      "id": "D22-R-B2",
+      "level": "B2",
+      "text": "When a public library extends its opening hours, measuring success seems straightforward: count the number of people entering the building. Yet an increase in visits does not necessarily indicate an improvement in the service. A visitor who leaves without finding useful material counts just as much as someone who completes an important piece of work. Conversely, people who use the library's online resources may benefit without ever entering the building.\nSome managers therefore supplement entrance figures with brief surveys and interviews. These methods have their own limitations. Frequent visitors may be more willing to respond, while occasional users may be overlooked. Nevertheless, combining sources of evidence helps managers interpret the figures in context. The aim is not to identify a single perfect measure, but to build a picture of how well the service meets different needs. Decisions about opening hours should then reflect both patterns of use and the experiences behind them."
+    }
+  ],
+  "questions": [
+    {
+      "id": "D22-01",
+      "skill": "grammar",
+      "level": "A1",
+      "tag": "be",
+      "prompt": "My sister _____ a nurse.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-02",
+      "skill": "grammar",
+      "level": "A1",
+      "tag": "present_simple",
+      "prompt": "Tom _____ to school by bus every day.",
+      "choices": [
+        "go",
+        "goes",
+        "going",
+        "is go"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-03",
+      "skill": "grammar",
+      "level": "A1",
+      "tag": "preposition",
+      "prompt": "The keys are _____ the table, next to my bag.",
+      "choices": [
+        "on",
+        "at",
+        "to",
+        "from"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-04",
+      "skill": "grammar",
+      "level": "A2",
+      "tag": "past_simple",
+      "prompt": "We _____ the museum last Saturday.",
+      "choices": [
+        "visit",
+        "have visited",
+        "visited",
+        "are visiting"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-05",
+      "skill": "grammar",
+      "level": "A2",
+      "tag": "comparative",
+      "prompt": "This bag is _____ than mine.",
+      "choices": [
+        "heavy",
+        "heaviest",
+        "more heavy",
+        "heavier"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-06",
+      "skill": "grammar",
+      "level": "A2",
+      "tag": "countability",
+      "prompt": "There isn't _____ milk left.",
+      "choices": [
+        "many",
+        "a few",
+        "several",
+        "much"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-07",
+      "skill": "grammar",
+      "level": "B1",
+      "tag": "present_perfect",
+      "prompt": "I _____ this flat since 2022.",
+      "choices": [
+        "have rented",
+        "rented",
+        "rent",
+        "am renting"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-08",
+      "skill": "grammar",
+      "level": "B1",
+      "tag": "conditional",
+      "prompt": "If I had more free time, I _____ a language course.",
+      "choices": [
+        "would take",
+        "will take",
+        "take",
+        "had taken"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-09",
+      "skill": "grammar",
+      "level": "B1",
+      "tag": "relative_clause",
+      "prompt": "The woman _____ repaired my bike lives nearby.",
+      "choices": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-10",
+      "skill": "grammar",
+      "level": "B2",
+      "tag": "third_conditional",
+      "prompt": "If they had checked the timetable, they _____ the last train.",
+      "choices": [
+        "would not miss",
+        "did not miss",
+        "would not have missed",
+        "will not miss"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-11",
+      "skill": "grammar",
+      "level": "B2",
+      "tag": "modal_perfect",
+      "prompt": "The lights are off and his car is gone. He _____ already.",
+      "choices": [
+        "must leave",
+        "must have left",
+        "should leave",
+        "would leave"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-12",
+      "skill": "grammar",
+      "level": "B2",
+      "tag": "reported_question",
+      "prompt": "She asked me where _____ the previous evening.",
+      "choices": [
+        "had I been",
+        "was I",
+        "I had been",
+        "I am"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-13",
+      "skill": "vocabulary",
+      "level": "A1",
+      "tag": "meaning",
+      "prompt": "Which word means a place where you can borrow books?",
+      "choices": [
+        "station",
+        "bank",
+        "hospital",
+        "library"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-14",
+      "skill": "vocabulary",
+      "level": "A1",
+      "tag": "daily_life",
+      "prompt": "I am very _____ after running. I need some water.",
+      "choices": [
+        "hungry",
+        "cold",
+        "busy",
+        "thirsty"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-15",
+      "skill": "vocabulary",
+      "level": "A1",
+      "tag": "daily_life",
+      "prompt": "We usually eat breakfast in the _____.",
+      "choices": [
+        "afternoon",
+        "morning",
+        "evening",
+        "midnight"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-16",
+      "skill": "vocabulary",
+      "level": "A2",
+      "tag": "collocation",
+      "prompt": "Please _____ a message if I do not answer the phone.",
+      "choices": [
+        "do",
+        "take",
+        "leave",
+        "put"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-17",
+      "skill": "vocabulary",
+      "level": "A2",
+      "tag": "word_choice",
+      "prompt": "The train was late, so we had to _____ for twenty minutes.",
+      "choices": [
+        "spend",
+        "wait",
+        "expect",
+        "hold"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-18",
+      "skill": "vocabulary",
+      "level": "A2",
+      "tag": "travel",
+      "prompt": "You need a _____ to travel to another country by plane.",
+      "choices": [
+        "receipt",
+        "passport",
+        "menu",
+        "diary"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-19",
+      "skill": "vocabulary",
+      "level": "B1",
+      "tag": "collocation",
+      "prompt": "We need to _____ a decision before Friday.",
+      "choices": [
+        "do",
+        "have",
+        "set",
+        "make"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-20",
+      "skill": "vocabulary",
+      "level": "B1",
+      "tag": "context",
+      "prompt": "The road is closed for repairs. Drivers should use an _____ route.",
+      "choices": [
+        "original",
+        "accurate",
+        "alternative",
+        "annual"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-21",
+      "skill": "vocabulary",
+      "level": "B1",
+      "tag": "word_form",
+      "prompt": "The new timetable will _____ students who work in the evening.",
+      "choices": [
+        "beneficial",
+        "beneficially",
+        "benefit",
+        "beneficiary"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-22",
+      "skill": "vocabulary",
+      "level": "B2",
+      "tag": "context",
+      "prompt": "The figures are _____ because the survey excluded many rural areas.",
+      "choices": [
+        "unavoidable",
+        "unlimited",
+        "unrepresentative",
+        "unrelated"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-23",
+      "skill": "vocabulary",
+      "level": "B2",
+      "tag": "collocation",
+      "prompt": "The committee will _____ the proposal by comparing its costs and benefits.",
+      "choices": [
+        "evaluate",
+        "announce",
+        "implement",
+        "withdraw"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-24",
+      "skill": "vocabulary",
+      "level": "B2",
+      "tag": "nuance",
+      "prompt": "The measure may _____ the problem temporarily, but it will not solve its cause.",
+      "choices": [
+        "intensify",
+        "predict",
+        "alleviate",
+        "establish"
+      ],
+      "passage_id": null
+    },
+    {
+      "id": "D22-25",
+      "skill": "reading",
+      "level": "A1",
+      "tag": "detail",
+      "prompt": "When does the shop open on Sunday?",
+      "choices": [
+        "10 a.m.",
+        "8 a.m.",
+        "9 a.m.",
+        "11 a.m."
+      ],
+      "passage_id": "D22-R-A1"
+    },
+    {
+      "id": "D22-26",
+      "skill": "reading",
+      "level": "A1",
+      "tag": "detail",
+      "prompt": "What does Lily buy?",
+      "choices": [
+        "bread and milk",
+        "bread and eggs",
+        "milk and apples",
+        "apples and eggs"
+      ],
+      "passage_id": "D22-R-A1"
+    },
+    {
+      "id": "D22-27",
+      "skill": "reading",
+      "level": "A1",
+      "tag": "main_idea",
+      "prompt": "What is the passage mainly about?",
+      "choices": [
+        "Lily's school timetable",
+        "A new bus route",
+        "A birthday party",
+        "Lily's Sunday visit to a shop"
+      ],
+      "passage_id": "D22-R-A1"
+    },
+    {
+      "id": "D22-28",
+      "skill": "reading",
+      "level": "A2",
+      "tag": "detail",
+      "prompt": "Why did Ben choose the afternoon class?",
+      "choices": [
+        "It was cheaper.",
+        "He works in the morning.",
+        "His friend teaches it.",
+        "The evening class was full."
+      ],
+      "passage_id": "D22-R-A2"
+    },
+    {
+      "id": "D22-29",
+      "skill": "reading",
+      "level": "A2",
+      "tag": "reference",
+      "prompt": "What does “it” in “bring it next week” refer to?",
+      "choices": [
+        "the form",
+        "the class",
+        "the office",
+        "the fee"
+      ],
+      "passage_id": "D22-R-A2"
+    },
+    {
+      "id": "D22-30",
+      "skill": "reading",
+      "level": "A2",
+      "tag": "inference",
+      "prompt": "What should Ben do before the next class?",
+      "choices": [
+        "Pay for a new textbook.",
+        "Change his work hours.",
+        "Call the teacher.",
+        "Complete the form."
+      ],
+      "passage_id": "D22-R-A2"
+    },
+    {
+      "id": "D22-31",
+      "skill": "reading",
+      "level": "B1",
+      "tag": "detail",
+      "prompt": "What changed in the second month of the project?",
+      "choices": [
+        "The council stopped lending equipment to the workshop.",
+        "Volunteers began recording the reasons for repairs.",
+        "The workshop introduced a charge for bicycle repairs.",
+        "Residents began bringing spare parts instead of bicycles."
+      ],
+      "passage_id": "D22-R-B1"
+    },
+    {
+      "id": "D22-32",
+      "skill": "reading",
+      "level": "B1",
+      "tag": "inference",
+      "prompt": "Why did the organisers change their approach?",
+      "choices": [
+        "They wanted to encourage residents to buy new bicycles.",
+        "They hoped to reduce the number of volunteers needed.",
+        "They planned to teach residents how to sell spare tools.",
+        "They wanted to understand recurring problems."
+      ],
+      "passage_id": "D22-R-B1"
+    },
+    {
+      "id": "D22-33",
+      "skill": "reading",
+      "level": "B1",
+      "tag": "vocabulary",
+      "prompt": "“Recurring” in the passage most nearly means _____.",
+      "choices": [
+        "happening by chance",
+        "happening repeatedly",
+        "costing more",
+        "ending suddenly"
+      ],
+      "passage_id": "D22-R-B1"
+    },
+    {
+      "id": "D22-34",
+      "skill": "reading",
+      "level": "B2",
+      "tag": "main_idea",
+      "prompt": "What is the author's main argument?",
+      "choices": [
+        "Libraries should replace visitor surveys with entrance counters.",
+        "Longer opening hours are the best measure of learning.",
+        "A mixture of evaluation methods gives a fuller picture.",
+        "Smaller libraries should rely on feedback from frequent users."
+      ],
+      "passage_id": "D22-R-B2"
+    },
+    {
+      "id": "D22-35",
+      "skill": "reading",
+      "level": "B2",
+      "tag": "inference",
+      "prompt": "Why might entrance counts alone be misleading?",
+      "choices": [
+        "They do not show whether visitors achieved their aims.",
+        "They exclude people who visit the library for work.",
+        "They depend on readers registering for a paid service.",
+        "They record visits during a limited part of the day."
+      ],
+      "passage_id": "D22-R-B2"
+    },
+    {
+      "id": "D22-36",
+      "skill": "reading",
+      "level": "B2",
+      "tag": "purpose",
+      "prompt": "Why does the author mention people who use the library's online resources?",
+      "choices": [
+        "To argue that physical libraries have become unnecessary.",
+        "To suggest that online users should pay more.",
+        "To explain how to install tracking software.",
+        "To show that some benefits occur outside the building."
+      ],
+      "passage_id": "D22-R-B2"
+    }
+  ],
+  "listening_refs": [
+    {
+      "id": "L1-L19-01",
+      "version": 1,
+      "level": "B1",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    },
+    {
+      "id": "L1-L19-02",
+      "version": 1,
+      "level": "B1",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    },
+    {
+      "id": "L2-L19-01",
+      "version": 1,
+      "level": "B1",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    },
+    {
+      "id": "L1-L19-17",
+      "version": 1,
+      "level": "B2",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    },
+    {
+      "id": "L1-L19-18",
+      "version": 1,
+      "level": "B2",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    },
+    {
+      "id": "L2-L19-07",
+      "version": 1,
+      "level": "B2",
+      "requires_audio_ready": true,
+      "requires_approved": true
+    }
+  ],
+  "open_tasks": [
+    {
+      "id": "D22-W-A2",
+      "skill": "writing",
+      "level": "A2",
+      "prompt": "Write 50–70 words to a friend about your plan for the weekend. Include where, when and why.",
+      "self_check": [
+        "nêu nơi",
+        "nêu thời gian",
+        "nêu lý do"
+      ]
+    },
+    {
+      "id": "D22-W-B1",
+      "skill": "writing",
+      "level": "B1",
+      "prompt": "Write an email of at least 120 words to a course coordinator asking about the schedule, materials and registration.",
+      "self_check": [
+        "đủ ba ý",
+        "register phù hợp",
+        "bố cục rõ"
+      ]
+    },
+    {
+      "id": "D22-S-A2",
+      "skill": "speaking",
+      "level": "A2",
+      "prompt": "Talk for 30–60 seconds about your daily routine and a favourite activity.",
+      "self_check": [
+        "nêu thói quen",
+        "nêu hoạt động",
+        "nói rõ ý"
+      ]
+    },
+    {
+      "id": "D22-S-B1",
+      "skill": "speaking",
+      "level": "B1",
+      "prompt": "Choose a place for a class outing: a park, a museum or a sports centre. Give reasons and compare the other options.",
+      "self_check": [
+        "chọn một",
+        "giải thích",
+        "so sánh hai lựa chọn"
+      ]
+    }
+  ]
+}

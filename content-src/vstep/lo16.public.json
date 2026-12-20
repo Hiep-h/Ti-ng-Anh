@@ -509,7 +509,7 @@
     {
       "id": "W1-L16-01",
       "family_id": "W1-L16-01",
-      "version": 1,
+      "version": 2,
       "status": "draft",
       "split": "practice",
       "skill": "writing",
@@ -517,7 +517,7 @@
       "topic": "Bookshop job",
       "target": "B1–B2 practice; CEFR estimated",
       "origin": "original_practice",
-      "prompt": "Your friend has started working at a bookshop and is finding the first week difficult. Write an email to your friend. Write an email of at least 120 words.",
+      "prompt": "Your friend has started working at a bookshop and is finding the first week difficult. Write an email of at least 120 words to your friend.",
       "target_words": 120,
       "requirements": [
         "Explain how to learn where different kinds of books are kept.",
@@ -547,7 +547,7 @@
     {
       "id": "W1-L16-03",
       "family_id": "W1-L16-03",
-      "version": 1,
+      "version": 2,
       "status": "draft",
       "split": "practice",
       "skill": "writing",
@@ -555,7 +555,7 @@
       "topic": "Product complaint",
       "target": "B1–B2 practice; CEFR estimated",
       "origin": "original_practice",
-      "prompt": "You ordered a desk lamp online, but it arrived damaged and cannot be used. Write an email to the seller. Write an email of at least 120 words.",
+      "prompt": "You ordered a desk lamp online, but it arrived damaged and cannot be used. Write an email of at least 120 words to the seller.",
       "target_words": 120,
       "requirements": [
         "Give details of the order and describe the damage.",
@@ -566,7 +566,7 @@
     {
       "id": "W1-L16-04",
       "family_id": "W1-L16-04",
-      "version": 1,
+      "version": 2,
       "status": "draft",
       "split": "practice",
       "skill": "writing",
@@ -574,7 +574,7 @@
       "topic": "Music lessons",
       "target": "B1–B2 practice; CEFR estimated",
       "origin": "original_practice",
-      "prompt": "Your cousin wants to learn a musical instrument but cannot decide whether to take individual lessons or join a group. Write an email giving advice. Write an email of at least 120 words.",
+      "prompt": "Your cousin wants to learn a musical instrument but cannot decide whether to take individual lessons or join a group. Write an email of at least 120 words giving advice.",
       "target_words": 120,
       "requirements": [
         "Compare the two kinds of lessons.",

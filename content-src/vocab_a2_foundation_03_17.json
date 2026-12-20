@@ -1,0 +1,408 @@
+{
+  "id": "a2-foundation-03-17",
+  "version": 1,
+  "lvl": "A2",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "celebrity.n.1",
+      "w": "celebrity",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/səˈlebrəti/",
+      "accent": "BrE",
+      "vi": "người nổi tiếng",
+      "def": "a person known by many people",
+      "ex": "A celebrity visited our school.",
+      "ex_vi": "Một người nổi tiếng đến thăm trường.",
+      "col": [
+        "famous celebrity",
+        "local celebrity"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "fame",
+          "type": "liên quan",
+          "vi": "danh tiếng"
+        }
+      ],
+      "forms": [
+        "celebrities"
+      ]
+    },
+    {
+      "id": "certain.adj.1",
+      "w": "certain",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/ˈsɜːtn/",
+      "accent": "BrE",
+      "vi": "chắc chắn",
+      "def": "sure that something is true",
+      "ex": "Are you certain about the date?",
+      "ex_vi": "Bạn có chắc về ngày đó không?",
+      "col": [
+        "certain about",
+        "quite certain"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "sure",
+          "type": "liên quan",
+          "vi": "chắc chắn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "certainly.adv.1",
+      "w": "certainly",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈsɜːtnli/",
+      "accent": "BrE",
+      "vi": "chắc chắn",
+      "def": "without doubt",
+      "ex": "I will certainly ask her.",
+      "ex_vi": "Tôi chắc chắn sẽ hỏi cô ấy.",
+      "col": [
+        "certainly true",
+        "certainly possible"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "definitely",
+          "type": "liên quan",
+          "vi": "chắc chắn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "chat.v.1",
+      "w": "chat",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/tʃæt/",
+      "accent": "BrE",
+      "vi": "trò chuyện",
+      "def": "to talk in a friendly informal way",
+      "ex": "We chatted after class.",
+      "ex_vi": "Chúng tôi trò chuyện sau giờ học.",
+      "col": [
+        "chat with",
+        "chat online"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "conversation",
+          "type": "liên quan",
+          "vi": "cuộc trò chuyện"
+        }
+      ],
+      "forms": [
+        "chats",
+        "chatted",
+        "chatting"
+      ]
+    },
+    {
+      "id": "chip.n.1",
+      "w": "chip",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/tʃɪp/",
+      "accent": "BrE",
+      "vi": "miếng khoai tây chiên",
+      "def": "a piece of potato fried in oil (British English)",
+      "ex": "He ordered fish and chips.",
+      "ex_vi": "Anh ấy gọi món cá và khoai tây chiên.",
+      "col": [
+        "fish and chips",
+        "hot chips"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "potato",
+          "type": "liên quan",
+          "vi": "khoai tây"
+        }
+      ],
+      "forms": [
+        "chips"
+      ]
+    },
+    {
+      "id": "church.n.1",
+      "w": "church",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/tʃɜːtʃ/",
+      "accent": "BrE",
+      "vi": "nhà thờ",
+      "def": "a building used for Christian worship",
+      "ex": "There is an old church in the village.",
+      "ex_vi": "Có một nhà thờ cũ trong làng.",
+      "col": [
+        "old church",
+        "church building"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "village",
+          "type": "liên quan",
+          "vi": "làng"
+        }
+      ],
+      "forms": [
+        "churches"
+      ]
+    },
+    {
+      "id": "clear.adj.1",
+      "w": "clear",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/klɪə/",
+      "accent": "BrE",
+      "vi": "rõ ràng",
+      "def": "easy to understand",
+      "ex": "Her explanation was clear.",
+      "ex_vi": "Lời giải thích của cô ấy rõ ràng.",
+      "col": [
+        "clear instructions",
+        "clear answer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "confusing",
+          "type": "liên quan",
+          "vi": "khó hiểu"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "clearly.adv.1",
+      "w": "clearly",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/ˈklɪəli/",
+      "accent": "BrE",
+      "vi": "rõ ràng",
+      "def": "in a way that is easy to understand",
+      "ex": "Please speak clearly.",
+      "ex_vi": "Hãy nói rõ ràng.",
+      "col": [
+        "speak clearly",
+        "explain clearly"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clear",
+          "type": "liên quan",
+          "vi": "rõ ràng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "closed.adj.1",
+      "w": "closed",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/kləʊzd/",
+      "accent": "BrE",
+      "vi": "đóng cửa",
+      "def": "not open",
+      "ex": "The shop is closed on Sundays.",
+      "ex_vi": "Cửa hàng đóng cửa vào Chủ nhật.",
+      "col": [
+        "closed shop",
+        "remain closed"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "open",
+          "type": "liên quan",
+          "vi": "mở"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "clothing.n.1",
+      "w": "clothing",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/ˈkləʊðɪŋ/",
+      "accent": "BrE",
+      "vi": "quần áo",
+      "def": "things worn on the body",
+      "ex": "Bring warm clothing for the trip.",
+      "ex_vi": "Hãy mang quần áo ấm cho chuyến đi.",
+      "col": [
+        "warm clothing",
+        "protective clothing"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "clothes",
+          "type": "liên quan",
+          "vi": "quần áo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "coach.n.1",
+      "w": "coach",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kəʊtʃ/",
+      "accent": "BrE",
+      "vi": "huấn luyện viên",
+      "def": "someone who trains a person or team in sport",
+      "ex": "Our coach showed us a new exercise.",
+      "ex_vi": "Huấn luyện viên chỉ cho chúng tôi bài tập mới.",
+      "col": [
+        "football coach",
+        "team coach"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "trainer",
+          "type": "liên quan",
+          "vi": "huấn luyện viên"
+        }
+      ],
+      "forms": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "code.n.1",
+      "w": "code",
+      "pos": "n",
+      "lvl": "A2",
+      "ipa": "/kəʊd/",
+      "accent": "BrE",
+      "vi": "mã",
+      "def": "a set of letters or numbers used to identify something or allow access",
+      "ex": "Enter the code on the screen.",
+      "ex_vi": "Nhập mã trên màn hình.",
+      "col": [
+        "access code",
+        "postal code"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "password",
+          "type": "liên quan",
+          "vi": "mật khẩu"
+        }
+      ],
+      "forms": [
+        "codes"
+      ]
+    },
+    {
+      "id": "completely.adv.1",
+      "w": "completely",
+      "pos": "adv",
+      "lvl": "A2",
+      "ipa": "/kəmˈpliːtli/",
+      "accent": "BrE",
+      "vi": "hoàn toàn",
+      "def": "in every way",
+      "ex": "I completely agree with you.",
+      "ex_vi": "Tôi hoàn toàn đồng ý với bạn.",
+      "col": [
+        "completely different",
+        "completely agree"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "totally",
+          "type": "liên quan",
+          "vi": "hoàn toàn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "connected.adj.1",
+      "w": "connected",
+      "pos": "adj",
+      "lvl": "A2",
+      "ipa": "/kəˈnektɪd/",
+      "accent": "BrE",
+      "vi": "được kết nối",
+      "def": "joined or linked to something",
+      "ex": "The computer is connected to the printer.",
+      "ex_vi": "Máy tính được kết nối với máy in.",
+      "col": [
+        "connected to",
+        "closely connected"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "link",
+          "type": "liên quan",
+          "vi": "kết nối"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "consider.v.1",
+      "w": "consider",
+      "pos": "v",
+      "lvl": "A2",
+      "ipa": "/kənˈsɪdə/",
+      "accent": "BrE",
+      "vi": "cân nhắc",
+      "def": "to think carefully about something",
+      "ex": "We considered several options.",
+      "ex_vi": "Chúng tôi cân nhắc vài lựa chọn.",
+      "col": [
+        "consider options",
+        "consider changing"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "think",
+          "type": "liên quan",
+          "vi": "suy nghĩ"
+        }
+      ],
+      "forms": [
+        "considers",
+        "considered",
+        "considering"
+      ]
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa, IPA, ví dụ, collocations tự soạn; nghĩa và IPA chờ duyệt độc lập."
+  }
+}

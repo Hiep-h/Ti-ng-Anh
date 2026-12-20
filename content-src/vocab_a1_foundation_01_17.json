@@ -1,0 +1,398 @@
+{
+  "id": "a1-foundation-01-17",
+  "version": 1,
+  "lvl": "A1",
+  "cat": "topic",
+  "topic": "Daily life & routines",
+  "cards": [
+    {
+      "id": "about.prep.1",
+      "w": "about",
+      "pos": "prep",
+      "lvl": "A1",
+      "ipa": "/əˈbaʊt/",
+      "accent": "BrE",
+      "vi": "về",
+      "def": "on the subject of something",
+      "ex": "We talked about school.",
+      "ex_vi": "Chúng tôi nói về trường học.",
+      "col": [
+        "talk about",
+        "learn about"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "topic",
+          "type": "liên quan",
+          "vi": "chủ đề"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "above.prep.1",
+      "w": "above",
+      "pos": "prep",
+      "lvl": "A1",
+      "ipa": "/əˈbʌv/",
+      "accent": "BrE",
+      "vi": "ở phía trên",
+      "def": "at a higher position than something",
+      "ex": "The clock is above the door.",
+      "ex_vi": "Đồng hồ ở phía trên cửa.",
+      "col": [
+        "above the door",
+        "above the table"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "below",
+          "type": "liên quan",
+          "vi": "ở dưới"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "across.prep.1",
+      "w": "across",
+      "pos": "prep",
+      "lvl": "A1",
+      "ipa": "/əˈkrɒs/",
+      "accent": "BrE",
+      "vi": "qua, ngang qua",
+      "def": "from one side to the other",
+      "ex": "She walked across the road.",
+      "ex_vi": "Cô ấy đi qua đường.",
+      "col": [
+        "across the road",
+        "across the bridge"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "cross",
+          "type": "liên quan",
+          "vi": "băng qua"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "action.n.1",
+      "w": "action",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈækʃn/",
+      "accent": "BrE",
+      "vi": "hành động",
+      "def": "something that someone does",
+      "ex": "His quick action helped us.",
+      "ex_vi": "Hành động nhanh của anh ấy đã giúp chúng tôi.",
+      "col": [
+        "take action",
+        "quick action"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "act",
+          "type": "liên quan",
+          "vi": "hành động"
+        }
+      ],
+      "forms": [
+        "actions"
+      ]
+    },
+    {
+      "id": "add.v.1",
+      "w": "add",
+      "pos": "v",
+      "lvl": "A1",
+      "ipa": "/æd/",
+      "accent": "BrE",
+      "vi": "thêm",
+      "def": "to put something with something else",
+      "ex": "Add some milk to the tea.",
+      "ex_vi": "Thêm một ít sữa vào trà.",
+      "col": [
+        "add milk",
+        "add to"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mix",
+          "type": "liên quan",
+          "vi": "trộn"
+        }
+      ],
+      "forms": [
+        "adds",
+        "added",
+        "adding"
+      ]
+    },
+    {
+      "id": "after.prep.1",
+      "w": "after",
+      "pos": "prep",
+      "lvl": "A1",
+      "ipa": "/ˈɑːftə/",
+      "accent": "BrE",
+      "vi": "sau",
+      "def": "later than a particular time or event",
+      "ex": "We went home after lunch.",
+      "ex_vi": "Chúng tôi về nhà sau bữa trưa.",
+      "col": [
+        "after class",
+        "after lunch"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "before",
+          "type": "liên quan",
+          "vi": "trước"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "again.adv.1",
+      "w": "again",
+      "pos": "adv",
+      "lvl": "A1",
+      "ipa": "/əˈɡen/",
+      "accent": "BrE",
+      "vi": "lại, một lần nữa",
+      "def": "one more time",
+      "ex": "Please say that again.",
+      "ex_vi": "Hãy nói lại điều đó.",
+      "col": [
+        "try again",
+        "start again"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "repeat",
+          "type": "liên quan",
+          "vi": "lặp lại"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "ago.adv.1",
+      "w": "ago",
+      "pos": "adv",
+      "lvl": "A1",
+      "ipa": "/əˈɡəʊ/",
+      "accent": "BrE",
+      "vi": "trước đây",
+      "def": "before the present time",
+      "ex": "I saw her two days ago.",
+      "ex_vi": "Tôi gặp cô ấy hai ngày trước.",
+      "col": [
+        "a week ago",
+        "years ago"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "past",
+          "type": "liên quan",
+          "vi": "quá khứ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "also.adv.1",
+      "w": "also",
+      "pos": "adv",
+      "lvl": "A1",
+      "ipa": "/ˈɔːlsəʊ/",
+      "accent": "BrE",
+      "vi": "cũng",
+      "def": "in addition",
+      "ex": "She also speaks French.",
+      "ex_vi": "Cô ấy cũng nói tiếng Pháp.",
+      "col": [
+        "also include",
+        "also need"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "too",
+          "type": "liên quan",
+          "vi": "cũng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "amazing.adj.1",
+      "w": "amazing",
+      "pos": "adj",
+      "lvl": "A1",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "accent": "BrE",
+      "vi": "tuyệt vời",
+      "def": "very surprising or impressive",
+      "ex": "The view is amazing.",
+      "ex_vi": "Quang cảnh thật tuyệt vời.",
+      "col": [
+        "amazing view",
+        "amazing experience"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "wonderful",
+          "type": "liên quan",
+          "vi": "tuyệt vời"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "answer.n.1",
+      "w": "answer",
+      "pos": "n",
+      "lvl": "A1",
+      "ipa": "/ˈɑːnsə/",
+      "accent": "BrE",
+      "vi": "câu trả lời",
+      "def": "a reply to a question",
+      "ex": "I know the answer.",
+      "ex_vi": "Tôi biết câu trả lời.",
+      "col": [
+        "correct answer",
+        "give an answer"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "question",
+          "type": "liên quan",
+          "vi": "câu hỏi"
+        }
+      ],
+      "forms": [
+        "answers"
+      ]
+    },
+    {
+      "id": "anyone.pron.1",
+      "w": "anyone",
+      "pos": "pron",
+      "lvl": "A1",
+      "ipa": "/ˈeniwʌn/",
+      "accent": "BrE",
+      "vi": "bất kỳ ai",
+      "def": "any person",
+      "ex": "Does anyone know the answer?",
+      "ex_vi": "Có ai biết câu trả lời không?",
+      "col": [
+        "anyone else",
+        "anyone here"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "someone",
+          "type": "liên quan",
+          "vi": "ai đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "anything.pron.1",
+      "w": "anything",
+      "pos": "pron",
+      "lvl": "A1",
+      "ipa": "/ˈeniθɪŋ/",
+      "accent": "BrE",
+      "vi": "bất cứ điều gì",
+      "def": "any thing at all",
+      "ex": "Do you need anything?",
+      "ex_vi": "Bạn có cần gì không?",
+      "col": [
+        "anything else",
+        "anything new"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "something",
+          "type": "liên quan",
+          "vi": "một điều gì đó"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "around.prep.1",
+      "w": "around",
+      "pos": "prep",
+      "lvl": "A1",
+      "ipa": "/əˈraʊnd/",
+      "accent": "BrE",
+      "vi": "quanh",
+      "def": "on all sides of something",
+      "ex": "There are trees around the house.",
+      "ex_vi": "Có cây quanh nhà.",
+      "col": [
+        "around the house",
+        "around the world"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "near",
+          "type": "liên quan",
+          "vi": "gần"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "away.adv.1",
+      "w": "away",
+      "pos": "adv",
+      "lvl": "A1",
+      "ipa": "/əˈweɪ/",
+      "accent": "BrE",
+      "vi": "đi xa",
+      "def": "at or towards another place",
+      "ex": "The bird flew away.",
+      "ex_vi": "Con chim bay đi.",
+      "col": [
+        "go away",
+        "far away"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "here",
+          "type": "liên quan",
+          "vi": "ở đây"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Đối chiếu headword/POS Oxford 3000 by CEFR; định nghĩa, IPA, ví dụ, collocations tự soạn; nghĩa và IPA chờ duyệt độc lập."
+  }
+}

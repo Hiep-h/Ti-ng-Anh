@@ -150,14 +150,26 @@
    },
    {
     "path": "vocab/a1-foundation-01-16.json",
-    "sha256": "f8ffad59ffb5613f079d43f79be9d99e43a6c15229cf50d289d9fd6d62072ec1",
-    "bytes": 6809,
+    "sha256": "260c2fd33a43a06151edcedec1894880a7d8bfd0c0efc57fafb1406598d6ab9f",
+    "bytes": 6815,
     "id": "a1-foundation-01-16",
-    "version": 1,
+    "version": 2,
     "lvl": "A1",
     "cat": "topic",
     "topic": "Daily life & routines",
     "n": 17,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-foundation-01-17.json",
+    "sha256": "b844a1b34fcd0a0e6f383befe44ebe15786145efde05b3fdc98b6c53797245a1",
+    "bytes": 5765,
+    "id": "a1-foundation-01-17",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
     "status": "pilot"
    },
    {
@@ -173,6 +185,18 @@
     "status": "pilot"
    },
    {
+    "path": "vocab/a1-foundation-02-17.json",
+    "sha256": "c8427ec2fb77aba001365f9184d2c091875d98cfb8327956c9c0d97a63a2f1f3",
+    "bytes": 6165,
+    "id": "a1-foundation-02-17",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
     "path": "vocab/a1-foundation-03-16.json",
     "sha256": "95fc1e7eecf37feda576ca47fe934630a673d8dfc9e5186eec6a797cd3859cde",
     "bytes": 6476,
@@ -182,6 +206,42 @@
     "cat": "topic",
     "topic": "Daily life & routines",
     "n": 16,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-foundation-03-17.json",
+    "sha256": "676af22b79f27f81fbe1a0c0d521bfcaa239dcfb1bfa52c677649d721cbb9224",
+    "bytes": 6219,
+    "id": "a1-foundation-03-17",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-foundation-04-17.json",
+    "sha256": "a10a9cfa83a7bb244f958bcac3f7ac0a8535ecd6853ba866d66fb7ea46b1ec0a",
+    "bytes": 5924,
+    "id": "a1-foundation-04-17",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a1-foundation-05-17.json",
+    "sha256": "c85ea04560577b4e9b6a5518d24c8beccfc7d2c1a2ab374e7a7f9b43652734cb",
+    "bytes": 5930,
+    "id": "a1-foundation-05-17",
+    "version": 1,
+    "lvl": "A1",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
     "status": "pilot"
    },
    {
@@ -353,15 +413,39 @@
     "status": "pilot"
    },
    {
-    "path": "vocab/a2-foundation-02-16.json",
-    "sha256": "cd35e2a4a69ef505093c27d7950b1ad40b66325609447f91269818ef567529ef",
-    "bytes": 6936,
-    "id": "a2-foundation-02-16",
+    "path": "vocab/a2-foundation-01-17.json",
+    "sha256": "d27fd26402f64f5b2430aeaac10cba440a7127fc5b537d33664d669f606d5ad7",
+    "bytes": 6292,
+    "id": "a2-foundation-01-17",
     "version": 1,
     "lvl": "A2",
     "cat": "topic",
     "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-foundation-02-16.json",
+    "sha256": "ac7f76eed0116d74db227c0476610f56e631a8acaeeaf6e386c22f55fe0a0e7c",
+    "bytes": 7051,
+    "id": "a2-foundation-02-16",
+    "version": 2,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
     "n": 17,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-foundation-02-17.json",
+    "sha256": "adb287f1ca07753e3d5a1ca52c4cc3f53bc24fba0e1b58d5596bcf0908ad0224",
+    "bytes": 6162,
+    "id": "a2-foundation-02-17",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
     "status": "pilot"
    },
    {
@@ -374,6 +458,42 @@
     "cat": "topic",
     "topic": "Daily life & routines",
     "n": 16,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-foundation-03-17.json",
+    "sha256": "b558f14bcfa0a5d99a47d33d7994da9fcbaa2bbee6420eb14615cbad07777542",
+    "bytes": 6293,
+    "id": "a2-foundation-03-17",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-foundation-04-17.json",
+    "sha256": "09ea9f876702bfdb1aeb02203fbe1a8f4cfc678e9042badb56ed869a894c160c",
+    "bytes": 6304,
+    "id": "a2-foundation-04-17",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
+    "status": "pilot"
+   },
+   {
+    "path": "vocab/a2-foundation-05-17.json",
+    "sha256": "29ea5a1a3edabf6e662bb41c56ca2ebba68e07aa5d22b44e570c49e5ab4eaeb0",
+    "bytes": 6236,
+    "id": "a2-foundation-05-17",
+    "version": 1,
+    "lvl": "A2",
+    "cat": "topic",
+    "topic": "Daily life & routines",
+    "n": 15,
     "status": "pilot"
    },
    {
@@ -1963,8 +2083,8 @@
   "dictionary": [
    {
     "path": "dict/index.json",
-    "sha256": "43058478306e549ba759449f09254605633aeb6c716d21eba8f589563c8855a6",
-    "bytes": 214636
+    "sha256": "bbd0e6ead986003fc6e19102c7bdb3aa8d0e0af7122d4c826ba3424f8704f872",
+    "bytes": 227385
    }
   ],
   "curriculum": [
@@ -2554,25 +2674,25 @@
   ]
  },
  "counts": {
-  "vocab_cards": 2118,
+  "vocab_cards": 2268,
   "grammar_lessons": 48,
   "grammar_exercises": 1440,
   "model_prompts": 25,
   "model_answers": 50,
   "dictation": 100,
   "shadowing": 100,
-  "dictionary_forms": 4691,
+  "dictionary_forms": 4946,
   "curriculum_units": 48,
   "toeic_sets": 48,
   "toeic_questions": 265
  },
  "vocab_by_level": {
-  "A1": 459,
-  "A2": 403,
+  "A1": 534,
+  "A2": 478,
   "B1": 671,
   "B2": 573,
   "C1": 8,
   "C2": 4
  },
- "content_revision": "d70eeaefd9b29f93fc34732b5a6216dde34c33343e9c432d0ef3b3dc5e7a0bf1"
+ "content_revision": "b0067d70788b9a3229bdfb142da8fa5029c895621aa37d0e4b645fb0b2f642ec"
 }

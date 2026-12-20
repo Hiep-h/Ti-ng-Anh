@@ -1,6 +1,6 @@
 {
   "id": "a1-foundation-01-16",
-  "version": 1,
+  "version": 2,
   "lvl": "A1",
   "cat": "topic",
   "topic": "Daily life & routines",
@@ -170,7 +170,7 @@
       "lvl": "A1",
       "ipa": "/blɒɡ/",
       "accent": "BrE",
-      "vi": "nhật ký trực tuyến",
+      "vi": "blog, nhật ký trực tuyến",
       "ex": "He writes a blog about films.",
       "ex_vi": "Anh ấy viết blog về phim.",
       "col": [
