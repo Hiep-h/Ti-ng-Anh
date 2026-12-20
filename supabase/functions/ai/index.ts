@@ -1,8 +1,9 @@
 // Supabase Edge Function "ai": web gọi vào đây, hàm này gọi Gemini bằng key bí mật.
 // Cần secret GEMINI_API_KEY. Tuỳ chọn GEMINI_MODELS (danh sách model, cách nhau dấu phẩy).
-// Hai chế độ:
-//  - { prompt, images?, schema? }  → trả { text, model } như trước.
-//  - { vle_attempt, audio? }        → chấm bài Viết/Nói của ngân hàng đề VLE theo rubric v1 và lưu kết quả
+// ZERO AI TỰ ĐỘNG (yêu cầu chốt của Hiệp 20/12/2026): chỉ còn MỘT chế độ.
+//  - { action: "grade_ws", vle_attempt, audio? } → chấm bài Viết/Nói khi người học bấm "Yêu cầu AI chấm bài này".
+//  Chế độ cũ { prompt, images?, schema? } (soạn đề, chấm kiểu cũ, đọc tài liệu) đã bị gỡ: trả 410, không gọi Gemini.
+//  Chế độ chấm: chấm bài Viết/Nói của ngân hàng đề VLE theo rubric v1 và lưu kết quả
 //    bằng service role (SUPABASE_SERVICE_ROLE_KEY có sẵn trong Edge Function, không bao giờ gửi về trình duyệt).
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -134,7 +135,6 @@ async function sha256(s: string) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 const ASSESS_CAP = Number(Deno.env.get("VLE_ASSESS_DAILY_CAP") || 20);   // lượt chấm Viết/Nói mỗi người mỗi ngày
-const GENERAL_CAP = Number(Deno.env.get("AI_GENERAL_DAILY_CAP") || 150); // lượt AI khác (soạn đề, chấm kiểu cũ) dùng key chung
 
 function b64(buf: ArrayBuffer) {
   const bytes = new Uint8Array(buf); let s = "";
@@ -149,6 +149,7 @@ async function vleAssess(userId: string, attemptId: string, audio: { mime?: stri
   const ctx = cx.body;
   if (!ctx) return json({ error: "notfound" }, 404);
   if (!["submitted", "graded"].includes(ctx.status)) return json({ error: "not_submitted" }, 409);
+  if (!["writing", "speaking"].includes(ctx.skill)) return json({ error: "not_ws" }, 403); // Đọc/Nghe chấm bằng máy chủ, không AI
   if (ctx.n_assessments >= 5) return json({ error: "too_many" }, 429);
   const speaking = ctx.skill === "speaking";
   let audioPart: { mime: string; data: string } | null = null;
@@ -205,27 +206,11 @@ Deno.serve(async (req) => {
   const key = Deno.env.get("GEMINI_API_KEY");
   if (!key) return json({ error: "nokey" }, 500);
 
-  let body: { prompt?: string; images?: { mime?: string; data?: string }[]; schema?: unknown; vle_attempt?: string; audio?: { mime?: string; data?: string } };
+  let body: { action?: string; vle_attempt?: string; audio?: { mime?: string; data?: string } };
   try { body = await req.json(); } catch { return json({ error: "bad" }, 400); }
 
-  if (body.vle_attempt) {
-    if (!user?.id) return json({ error: "auth" }, 401);
-    return await vleAssess(user.id, String(body.vle_attempt), body.audio, key, t0);
-  }
-
-  const prompt = String(body.prompt || "").slice(0, 80000);
-  if (!prompt) return json({ error: "bad" }, 400);
-  // DX-12: hạn mức mỗi ngày cho key chung (bảng chưa có thì bỏ qua để không chặn nhầm)
-  if (user?.id) {
-    const q = await rpc("vle_ai_quota", { p_user: user.id, p_kind: "general", p_cap: GENERAL_CAP });
-    if (q.ok && q.body && q.body.ok === false) return json({ error: "daily_cap", cap: GENERAL_CAP }, 429);
-  }
-  // Ảnh trang tài liệu (base64 JPEG/PNG) hoặc ghi âm bài nói (WAV), tối đa 20 tệp
-  const images = (Array.isArray(body.images) ? body.images : [])
-    .filter((i) => i && typeof i.data === "string" && /^(image\/(jpeg|png|webp)|audio\/(wav|mpeg|mp3|ogg|flac|aac))$/.test(String(i.mime)))
-    .slice(0, 20);
-  const parts: unknown[] = [{ text: prompt }, ...images.map((i) => ({ inline_data: { mime_type: i.mime, data: i.data } }))];
-  const g = await gemini(key, parts, body.schema, t0);
-  if ("error" in g) return json(g.detail ? { error: g.error, detail: g.detail } : { error: g.error }, errStatus(g.error));
-  return json({ text: g.text, model: g.model, finish: g.finish });
+  // Chỉ nhận đúng một hành động: chấm Viết/Nói theo yêu cầu rõ ràng của người học. Mọi prompt tự do đều bị từ chối.
+  if (body.action !== "grade_ws" || !body.vle_attempt) return json({ error: "gone", detail: "generic_ai_removed" }, 410);
+  if (!user?.id) return json({ error: "auth" }, 401);
+  return await vleAssess(user.id, String(body.vle_attempt), body.audio, key, t0);
 });
