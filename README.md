@@ -202,6 +202,15 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 — Đốm: Lô 27, mẫu W2/S2–3 + tiến độ không AI + 2 bản vá P2 L26 (chờ Anti)
+- **Review L26:** Anti đã duyệt 0 P0/P1. Sửa 2 góp ý P2 ở TOEIC Part 7 training-26: option ngày tăng dần (đáp án đổi index, nội dung giữ nguyên), câu 03 đổi tag detail. Tăng set version 1→2, giữ lịch sử v1. Không thêm câu TOEIC mới trong đợt này.
+- **Private 15 mẫu mới:** [L27 model addendum](https://github.com/Hiep-h/English-Learning-Private/tree/work/lot27-models/handoff/lot27) commit `d288e2c4ce1125343cdc99c8cda2fc8a59958907`. 5 Writing T2 (283–305 từ), 5 Speaking Part 2 (so sánh 3 phương án), 5 Speaking Part 3 (main response + 2 follow-up). Đúng prompt/id/version; không trùng 48 mẫu V1+L26; nâng dự kiến lên 63/120 sau Anti duyệt (57 còn thiếu). Tự soạn B1–B2 ước tính, không phải band được chấm. Không copy private vào web tĩnh.
+- **Tiến độ không AI:** [progress README](content-src/vstep/progress/README.md), policy và `tools/vstep_progress.py`: cửa sổ 7 ngày + 7 ngày trước, số ngày nộp bài/plan completion; R/L chỉ lần đầu của family không gợi ý, được server xác minh, đủ mẫu và lịch sử; ngưỡng 70% chỉ ưu tiên ôn, không suy band; W/S đếm task + tự soát + ghi âm, điểm null; giữ độc lập readiness L25. Gợi ý bài mới/ôn lỗi/tự soát sau resume/due trong budget, không tự gọi AI.
+- **Claude:** tích hợp L26 đã duyệt + L27 khi Anti PASS, port tiến độ lên RPC auth.uid và UI Hồ sơ, không gộp với readiness; triển khai SRS grammar có khóa version và ledger và SRS lỗi đầu vào qua server, không tin client; giữ R-L10-03 v2 production đã duyệt, không sửa snapshot v1.0, kiểm release trên commit nguồn ghim; staging/preview DB riêng; giữ Zero AI ngoài click chấm W/S. Chi tiết yêu cầu và nghiệm thu ở progress README.
+- **Anti:** review 15 bài mẫu, 2 patch TOEIC, test 18 ca progress; nghiệm thu R01–R09 bằng hai tài khoản thử, xem timestamp/history/không nhân đôi, mobile, bảo mật, zero AI network đã đăng nhập, SRS đầu vào/grammar. Không cấp điểm W/S tự soát. Chờ độc lập review; chưa đưa L27 vào production.
+- **Kiểm kỹ thuật Đốm:** 18 file private source ghim khớp hash (15 unit/model + 3 fixture), model validator PASS 5W/10S và L26 7W/5S, reject trùng addendum. py_compile OK; 9 suites / 108 tests PASS, không skip, build/validate 0 lỗi/0 cảnh báo. 2.294 từ, 50 TOEIC set/277 câu. Main, index.html, supabase, content/ và release v1.0 giữ nguyên. Chưa chạy E2E runtime hay nghe lại audio trong đợt này.
+
+
 ### 20/12/2026 – 21:46 · Review độc lập Lô 26 (`893e1db` + private `work/lot26-models` `3ce1e82` & `work/vstep-v1.0` `be48022`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
 - **Kiểm thử tự động & xác minh hash:**
   - Private `handoff/lot26/SHA256SUMS`: **2/2 OK** (`model-answers.json`, `README.md`).

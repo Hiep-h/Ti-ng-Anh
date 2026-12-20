@@ -125,7 +125,7 @@
     },
     {
       "id": "toeic-p7-b1-training-26",
-      "version": 1,
+      "version": 2,
       "part": 7,
       "skill": "reading",
       "level": "B1",
@@ -170,10 +170,10 @@
           "options": [
             "5 May",
             "6 May",
-            "8 May",
-            "7 May"
+            "7 May",
+            "8 May"
           ],
-          "answer": 3,
+          "answer": 2,
           "explain_vi": "Thông báo ghi email tài liệu ngày 7 May.",
           "tag": "detail",
           "evidence": [
@@ -194,7 +194,7 @@
           ],
           "answer": 0,
           "explain_vi": "Daniel không đăng ký được vì tài khoản chưa hoạt động.",
-          "tag": "cross_document",
+          "tag": "detail",
           "evidence": [
             {
               "source_id": "email26",
