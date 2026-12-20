@@ -32,9 +32,9 @@ def validate(root=ROOT):
             require(u['id'] not in us, f"duplicate bank {u['id']}")
             us[u['id']]=u
     grammar={u['id']:u for u in (read(p) for p in src.glob('gram_*.json')) if 'id' in u}
-    manifest=read(root/'content/manifest.json')
-    decks={x['id']:x for x in manifest['banks']['vocab']}
-    drill_levels={f"{bank}:{u['level']}" for bank in ('dictation','shadowing') for e in manifest['banks'][bank] for u in read(root/'content'/e['path'])['items']}
+    decks={x['id']:x for x in (read(f) for f in src.glob('vocab_*.json'))}
+    # The legacy .py deck is a special input in build_content.py; current links use JSON only.
+    drill_levels={f"{bank}:{u['level']}" for f in src.glob('dictation_shadow_*.json') for bank in ('dictation','shadowing') for u in read(f).get(bank, [])}
     rows=lessons['lessons']
     ids={x['id']:x for x in rows}
     require(len(rows)==len(ids)==30,'30 unique lessons required')

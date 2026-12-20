@@ -193,8 +193,8 @@
       "timing"
     ],
     "speaking": [
-      "task_fulfillment",
-      "discourse",
+      "task_coverage",
+      "discourse_management",
       "grammar",
       "vocabulary",
       "pronunciation",

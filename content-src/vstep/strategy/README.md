@@ -5,8 +5,8 @@
 
 - `lessons.json`: mỗi lesson có prerequisite IDs, objective, estimated_minutes, steps, worked_example, formative_check, common_errors, apply và practice_links. Các ví dụ và tự kiểm công khai là tài liệu dạy; không phải đề thi kín, không làm evidence tăng mastery hoặc dự báo CEFR. UI có thể che lời giải cho tới lúc chọn đáp án, nhưng không coi file JSON là bảo mật. Đáp án VLE thật vẫn ở private/server.
 - `policy.json`: format tham khảo, thứ tự level, ngân sách 15/30/45/60 phút, vòng học 7 ngày, review/mastery/planner, lỗi cần chữa, mode eligibility và nguồn.
-- `tools/vstep_strategy.py`: kiểm catalogue + link ID/version từ source và manifest đã build; hàm thuần next_review và mastery là reference cho Claude port sang JS/server, không chạy production, không thay thế quy tắc RLS.
-- `tools/test_vstep_strategy.py`: 8 test catalogue, SRS ngày, hard/again/easy/cap, thiếu bằng chứng, trùng family, score invalid. Chạy sau build nội bộ.
+- `tools/vstep_strategy.py`: kiểm catalogue + link ID/version trực tiếp từ content-src (không phụ thuộc content/ đã build); hàm thuần next_review và mastery là reference cho Claude port sang JS/server, không chạy production, không thay thế quy tắc RLS.
+- `tools/test_vstep_strategy.py`: 8 test catalogue, SRS ngày, hard/again/easy/cap, thiếu bằng chứng, trùng family, score invalid. Chạy được ngay trên clean checkout; không cần build.
 - Tất cả draft chờ Anti/Hiệp kiểm định; các lesson không tự xuất vào manifest hiện hành. Claude cần thêm adapter/schema mới sau review, giữ nguyên contract legacy. Không thêm API.
 
 ## Cách học và chữa lỗi
@@ -44,3 +44,5 @@ python3 tools/test_vstep_strategy.py
 ```
 Anti review tiếng Việt, tính đúng ví dụ, phương án tự kiểm, sự phù hợp A1–B2, prerequisite, link/tag và chiến thuật. Claude kiểm adapter, gating draft/audio/locked, idempotency, cập nhật lịch đúng timezone, cả hai user riêng, mobile V4 và số request API = 0 cho daily planner/SRS. Chỉ merge/publish sau Hiệp duyệt.
 Nguồn tham khảo và ranh giới: URL trong policy.json, ULIS format và Dunlosky et al. 2013 (review practice testing/distributed practice); nội dung diễn giải và ví dụ nguyên bản. Không khẳng định bằng chứng nghiên cứu xác nhận chính xác các mốc 1/3/7/14/30 hoặc threshold .8; cần pilot theo người học.
+
+Tag Speaking: discourse_management khớp rubric v2; task_coverage chỉ là tag dạy học (không phải tiêu chí chấm Speaking), không map thành điểm. Claude chuẩn hóa discourse cũ khi đọc, không xóa lịch sử.
