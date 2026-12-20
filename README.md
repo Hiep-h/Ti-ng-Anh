@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:09 · Cập nhật điều phối cho Frontend Sprint 2 (Antigravity quét 3 nhánh vs `main` @ `b0b2d01`)
+- **Tin mới từ 2 nhánh kia:**
+  - **`main` đã lên mốc `b0b2d01` (PR #3):** Claude đã sửa xong cả 2 bug (`vleMsg` cho `busy_grading` + race `openTask(drill)`), gộp `run_qa.py` đạt **54/54 PASS**, kèm migration 005 (`vle_unit_support`), `C06` và học liệu lô 10–14. Claude đang chuyển sang làm **`C07`**.
+  - **`work/content-dom` (`c095ec9`):** Đốm đã render thành công **84/84 MP3 neural Piper offline** (`VSTEP-Lot15-Piper-audio-private.zip` gửi riêng cho Hiệp), nên Frontend **không cần tự dựng lại pipeline Piper** — chỉ cần hỗ trợ nghe duyệt mẫu khi Hiệp gửi file.
+- **Phân công cụ thể cho nhánh `work/frontend-sprint2`:**
+  1. **Cập nhật nhánh lên `main` (`b0b2d01`)** (tránh lệch với `tests/e2e/run_qa.py` bản 54 ca đã có trên `main`).
+  2. **Viết tiếp đặc tả gọn cho `A05` (Phòng Nghe VLE + hoàn thiện UI TOEIC) và `A06` (Phòng Viết/Nói + trạng thái chấm + khung "Tự soát bài" từ migration 005)** + thêm ca test E2E cho `vle_unit_support` vào `run_qa.py` (không sửa `index.html` đồng thời với Claude).
+  3. **Duyệt mù lô đầu các bài Đọc từ `content-src/vstep/lo10..16.public.json`** (ghi vào `docs/qa/`) để Hiệp đối chiếu đáp án và sớm xuất bản đề thật.
+
 ### 20/12/2026 – 11:34 · Điều phối & Phân công cho Frontend Sprint 2 (Antigravity quét chéo 3 nhánh @ `6c9a7fa`)
 - **Review nhanh `4990bfe` + `6c9a7fa`:**
   - Bộ E2E mở rộng lên **53 ca** (`run_qa.py`, thêm 5 ca `C06`, chạy đạt **52/53 PASS** trên `work/backend-claude`) và đặc tả `docs/qa/a03-today-ux-spec.md` (`A03`) rất rõ ràng, bám sát contract.
