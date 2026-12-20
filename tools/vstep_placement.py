@@ -17,7 +17,7 @@ def validate(root=ROOT, keys_path=None):
     p=root/'content-src/vstep/placement'
     f=p/'diagnostic.public.json'
     d=read(f);policy=read(p/'policy.json')
-    require(d['status']==policy['status']=='draft_review_required' and d['version']==policy['version']==1,'version/status')
+    require(d['status']==policy['status']=='draft_review_required' and d['version']==policy['version']==policy['assessment']['version']==2,'version/status')
     require(d['scope']=='low_stakes_screening_not_cefr','scope')
     require(set(d)=={'schema_version','id','version','status','scope','estimated_minutes','passages','questions','listening_refs','open_tasks'},'unexpected public field')
     q=d['questions']; ids={x['id'] for x in q}
@@ -123,7 +123,7 @@ def select_variant(error,candidates,max_level=None):
     matches=[c for c in candidates if eligible(c) and c.get('level') in LEVELS and LEVELS.index(c['level'])<=LEVELS.index(ceiling) and c.get('skill')==error['skill'] and ALIAS.get(error['tag'],error['tag']) in [ALIAS.get(t,t) for t in c.get('tags',[])] and c.get('family_id') and c['family_id']!=error['family_id']]
     return min(matches,key=lambda c:(LEVELS.index(c['level']),c['id'],c['version'])) if matches else None
 
-def daily_plan(today,budget,profiles,candidates,completed,due,resume=None):
+def daily_plan(today,budget,profiles,candidates,completed,due,resume=None,prerequisite_versions=None):
     """Pure selection. candidates/dues are eligibility-projected for one user. Persist output/day in app."""
     require(type(today)==date and budget in BUDGETS,'budget/date')
     tasks=[];remaining=budget;used=set()
@@ -150,7 +150,16 @@ def daily_plan(today,budget,profiles,candidates,completed,due,resume=None):
     byid={c['id']:c for c in valid}
     require(len(byid)==len(valid),'one authorized version per candidate ID')
     def done(c):return (c['id'],c['version']) in completed
-    def prereq_done(req):return req in byid and done(byid[req])
+    registry=dict(prerequisite_versions or {})
+    require(all(isinstance(k,str) and k and type(v)==int and v>=1 for k,v in registry.items()),'invalid prerequisite registry')
+    def prereq_pair(req):
+        if isinstance(req,dict):
+            require(set(req)=={'id','version'} and isinstance(req['id'],str) and type(req['version'])==int and req['version']>=1,'invalid prerequisite ref')
+            return req['id'],req['version']
+        require(isinstance(req,str) and req,'invalid prerequisite ID')
+        return req,registry.get(req,byid.get(req,{}).get('version'))
+    def prereq_done(req):
+        return prereq_pair(req) in completed
     def weak(c):
         p=profiles.get(c['skill'],{})
         ratio=p.get('ratio')
@@ -164,7 +173,8 @@ def daily_plan(today,budget,profiles,candidates,completed,due,resume=None):
         if c['id'] in trail or (c.get('kind')=='lesson' and done(c)):return None
         for req in c.get('prerequisites',[]):
             if not prereq_done(req):
-                p=byid.get(req);return actionable(p,trail+(c['id'],)) if p and p.get('kind')=='lesson' else None
+                ref_id,ref_version=prereq_pair(req)
+                p=byid.get(ref_id);return actionable(p,trail+(c['id'],)) if p and p['version']==ref_version and p.get('kind')=='lesson' else None
         return c
     for _ in range(2):
         pool=[]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "placement-l22",
-  "version": 1,
+  "version": 2,
   "status": "draft_review_required",
   "scope": "low_stakes_screening_not_cefr",
   "estimated_minutes": 35,
@@ -455,10 +455,10 @@
       "tag": "detail",
       "prompt": "What changed in the second month of the project?",
       "choices": [
-        "The council stopped funding tools.",
+        "The council stopped lending equipment to the workshop.",
         "Volunteers began recording the reasons for repairs.",
-        "The workshop charged a fee.",
-        "Residents stopped bringing bicycles."
+        "The workshop introduced a charge for bicycle repairs.",
+        "Residents began bringing spare parts instead of bicycles."
       ],
       "passage_id": "D22-R-B1"
     },
@@ -469,9 +469,9 @@
       "tag": "inference",
       "prompt": "Why did the organisers change their approach?",
       "choices": [
-        "They wanted to advertise new bicycles.",
-        "They needed fewer volunteers.",
-        "They were required to sell tools.",
+        "They wanted to encourage residents to buy new bicycles.",
+        "They hoped to reduce the number of volunteers needed.",
+        "They planned to teach residents how to sell spare tools.",
         "They wanted to understand recurring problems."
       ],
       "passage_id": "D22-R-B1"
@@ -497,10 +497,10 @@
       "tag": "main_idea",
       "prompt": "What is the author's main argument?",
       "choices": [
-        "Libraries should replace surveys with entrance counters.",
-        "Longer opening hours guarantee better learning.",
+        "Libraries should replace visitor surveys with entrance counters.",
+        "Longer opening hours are the best measure of learning.",
         "A mixture of evaluation methods gives a fuller picture.",
-        "Small libraries should avoid collecting data."
+        "Smaller libraries should rely on feedback from frequent users."
       ],
       "passage_id": "D22-R-B2"
     },
@@ -512,9 +512,9 @@
       "prompt": "Why might entrance counts alone be misleading?",
       "choices": [
         "They do not show whether visitors achieved their aims.",
-        "They count only staff members.",
-        "They depend on readers paying a fee.",
-        "They cannot record evening visits."
+        "They exclude people who visit the library for work.",
+        "They depend on readers registering for a paid service.",
+        "They record visits during a limited part of the day."
       ],
       "passage_id": "D22-R-B2"
     },

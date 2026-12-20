@@ -1,36 +1,88 @@
 {
   "schema_version": 1,
-  "version": 1,
+  "version": 2,
   "status": "draft_review_required",
   "assessment": {
     "id": "placement-l22",
-    "version": 1,
-    "levels": ["A1","A2","B1","B2"],
-    "core_skills": ["grammar","vocabulary","reading"],
+    "version": 2,
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "core_skills": [
+      "grammar",
+      "vocabulary",
+      "reading"
+    ],
     "questions_per_skill_level": 3,
     "min_correct_per_band": 2,
     "listening_min_correct_per_band": 4,
     "min_listening_evidence_per_band": 6,
-    "listening_bands": ["B1","B2"],
+    "listening_bands": [
+      "B1",
+      "B2"
+    ],
     "interpretation": "provisional_learning_entry_not_CEFR_not_VSTEP_score",
     "incomplete": "unknown_band",
     "open_skills": "self_check_only_until_independent_rubric_evidence"
   },
   "daily": {
     "timezone": "Asia/Ho_Chi_Minh",
-    "budgets_minutes": [15,30,45,60],
-    "priority": ["resume","due_error_review","due_vocab_review","prerequisite","weak_skill","secondary_skill","recap"],
+    "budgets_minutes": [
+      15,
+      30,
+      45,
+      60
+    ],
+    "priority": [
+      "resume",
+      "due_error_review",
+      "due_vocab_review",
+      "prerequisite",
+      "weak_skill",
+      "secondary_skill",
+      "recap"
+    ],
     "max_new_lessons": 2,
     "tie_break": "estimated_level_then_id",
-    "max_review_items_by_budget": {"15":3,"30":5,"45":8,"60":10},
-    "eligibility": ["authorized","approved","exact_version","audio_ready_if_required"],
+    "max_review_items_by_budget": {
+      "15": 3,
+      "30": 5,
+      "45": 8,
+      "60": 10
+    },
+    "eligibility": [
+      "authorized",
+      "approved",
+      "exact_version",
+      "audio_ready_if_required"
+    ],
     "defer_when_no_budget": true,
-    "no_api": true
+    "no_api": true,
+    "prerequisite_contract": "exact id/version pairs or authoritative prerequisite_versions registry, independent of candidate pool"
   },
   "error_review": {
     "event_id": "stable_server_attempt_id_plus_item_id_plus_version",
-    "source": ["diagnostic_scored","vle_scored","grammar_scored"],
-    "store_fields": ["user_id","item_id","version","skill","tag","family_id","due_date","step","lapse_count","last_event_id","resolved"],
+    "source": [
+      "diagnostic_scored",
+      "vle_scored",
+      "grammar_scored"
+    ],
+    "store_fields": [
+      "user_id",
+      "item_id",
+      "version",
+      "skill",
+      "tag",
+      "family_id",
+      "due_date",
+      "step",
+      "lapse_count",
+      "last_event_id",
+      "resolved"
+    ],
     "no_answer_in_queue": true,
     "again": "reset_step_due_next_local_day",
     "resolve": "two_successes_on_distinct_local_days_and_step_at_least_2",

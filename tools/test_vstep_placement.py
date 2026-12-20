@@ -81,6 +81,14 @@ class PlacementTest(unittest.TestCase):
         cs=[cand('base'),cand('advanced',level='A2',prerequisites=['base'])]
         self.assertEqual(daily_plan(D,15,{'reading':{'entry_level':'A2'}},cs,[('base',0)],[])['tasks'][0]['id'],'base')
         self.assertEqual(daily_plan(D,15,{'reading':{'entry_level':'A2'}},cs,[('base',1)],[])['tasks'][0]['id'],'advanced')
+    def test_prerequisite_not_in_candidates(self):
+        cs=[cand('advanced',level='A2',prerequisites=['base'])]
+        ps={'reading':{'entry_level':'A2'}}
+        self.assertEqual(daily_plan(D,15,ps,cs,[('base',1)],[],prerequisite_versions={'base':1})['tasks'][0]['id'],'advanced')
+        self.assertEqual(daily_plan(D,15,ps,cs,[('base',1)],[],prerequisite_versions={'base':2})['tasks'][0]['id'],'daily-recap')
+        self.assertEqual(daily_plan(D,15,ps,cs,[('base',1)],[])['tasks'][0]['id'],'daily-recap')
+        cs[0]['prerequisites']=[{'id':'base','version':1}]
+        self.assertEqual(daily_plan(D,15,ps,cs,[('base',1)],[])['tasks'][0]['id'],'advanced')
     def test_resume_and_no_eligible(self):
         p=daily_plan(D,15,{},[],[],[],cand('resume',minutes=30))
         self.assertTrue(p['over_budget']);self.assertEqual(len(p['tasks']),1)

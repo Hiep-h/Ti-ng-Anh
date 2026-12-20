@@ -30,3 +30,6 @@ PLACEMENT_KEYS=/path/private/diagnostic.keys.json python3 tools/test_vstep_place
 python3 tools/vstep_placement.py --keys /path/private/diagnostic.keys.json
 ```
 Không cần build content/ để chạy validator mới. Test public có fixture đáp án tổng hợp vô nghĩa để kiểm thuật toán, không là key thật. Không auto export học liệu draft vào content/manifest. Anti review câu hỏi, đáp án, độ khó ước tính, coverage, logic và bias, Claude tích hợp sau khi Hiệp duyệt; không merge main.
+
+## Bản sửa L23 (diagnostic v2)
+4 câu D22-31/32/34/35 cân lại distractor, không đổi vị trí key. Public/policy version 2; key v2 từ English-Learning-Private / work/lot23-srs / handoff/lot23/placement. Giữ v1 cho attempt lịch sử; cấm trộn key/hash. Candidate planner nhận exact prerequisite [{id,version}] hoặc registry prerequisite_versions cho ID string (trusted server), đã học hợp lệ dù bài prerequisite không còn trong candidates. Nếu không biết version phải chặn. Contract SRS L23: ../srs/README.md; không cộng thêm quota khi dùng review_queue. 
