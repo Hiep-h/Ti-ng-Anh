@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:55 · Giám sát & Review PR #5 của Antigravity (`claude/project-thread-4a6ayv` @ `8614c9b`)
+- **Review `C07` (migration 006 `vle_audio.sql` + `index.html` + lô 15–16):**
+  - **Bảo mật & SQL:** `vle_unit_audio` bật RLS không policy, không sửa `public_payload` bất biến; bucket riêng `vle-unit-audio` kiểm chặt quyền đọc (admin hoặc đang có lượt làm đúng `unit_id/version`, khóa sau nộp ở `mock+holdout`) và quyền tải lên (chỉ admin + đúng khóa chờ gắn + khớp `audio_sha256`) → **sạch, 0 lỗi chặn**.
+  - **Web (`index.html`):** `vleAudioUrl`, `drSource`, `vleHideAids`, `vlePlayer`, `vleAdminAudio`, gộp tag `vleMergeTags` (`main_idea`/`vocabulary`) và gộp tải `cntMan()` đều gọn, đúng contract; `run_qa.py` đạt **58/58 PASS**.
+  - **Lưu ý rất nhỏ (không chặn gộp):** trong `vlePlayer`, gọi thêm `stop()` ở đầu `load()` (trước khi `el.innerHTML = spin(...)`) để giải phóng sạch phần tử `au` cũ mỗi lần tự retry khi URL hết hạn.
+- **Kết luận & nhiệm vụ tiếp theo:**
+  - **PR #5 sẵn sàng để Hiệp duyệt lên production** (thứ tự: migration 006 → seed lô 15–16 + support → merge PR #5 vào `main` → duyệt SQL & upload 16 clip Piper PASS).
+  - Sau khi PR #5 lên `main`, Claude phối hợp chốt nhịp ghép **`A03`/`A04`** (và `A05`/`A06` từ `work/frontend-sprint2`) rồi triển khai **`C05` (Rubric v2 / DX-14)** sau khi Đốm bàn giao đặc tả descriptors.
+
 ### 20/12/2026 – 12:45 · Tích hợp học liệu đã duyệt lô 15–16 + C07 audio đề Nghe (nhánh `claude/project-thread-4a6ayv`, CHƯA chạy production, CHƯA gộp main)
 - **Nguồn:** review mới nhất của Antigravity (12:05: lô 15–16 đạt, chỉ góp ý P2; 84 audio Piper: nghe 20, **16 PASS**, 4 FAIL ở lô 14 do đọc sai `Qin`/`ASEAN`, 64 chưa nghe), `work/content-dom` @ `d553b80`, repo private `handoff/lot15`, `lot16`, `review/anti-piper-lot16` @ `ee2e17e`.
 - **Học liệu tĩnh:** gộp `work/content-dom` (chỉ xung đột README). Build: 2.118 thẻ (+242 A1/A2 lô 15–16), 4.691 dạng tra từ; validator 0 lỗi/0 cảnh báo; `test_content`, `test_vstep_draft` (private lô 15, 16), `test_render_vstep_piper` OK. Chưa sửa 3 góp ý P2 về nghĩa tiếng Việt (`background`, `blog`, `birth`): để Đốm sửa trên nhánh của Đốm.
