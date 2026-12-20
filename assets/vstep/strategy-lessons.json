@@ -1,0 +1,1729 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "draft_review_required",
+  "purpose": "VSTEP strategy and study-method teaching; not scored assessment",
+  "lessons": [
+    {
+      "id": "study-recall",
+      "version": 1,
+      "skill": "foundation",
+      "level": "A1",
+      "estimated_minutes": 6,
+      "prerequisites": [],
+      "title_vi": "Tự nhớ trước khi xem đáp án",
+      "objective_vi": "Tự tạo câu tiếng Anh từ nghĩa hoặc tình huống mà không nhìn mẫu.",
+      "steps_vi": [
+        "Che đáp án",
+        "nói hoặc viết từ/câu",
+        "mở đáp án đối chiếu",
+        "tự đánh dấu mức nhớ thật."
+      ],
+      "worked_example": "Chủ đề đi lại: che mặt sau của 'take a bus'; tự nói I take a bus to school, rồi kiểm tra.",
+      "formative_check": {
+        "id": "study-recall-check",
+        "question": "Chưa nhớ từ, có nên lật ngay?",
+        "options": [
+          "Thử nhớ trong vài giây rồi xem và sửa.",
+          "Đọc đáp án nhiều lần không cần tự thử.",
+          "Đánh dấu Dễ vì thấy từ quen."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Tự truy hồi cho biết mình có nhớ độc lập hay chỉ nhận ra.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Đọc lại mà không tự nhớ",
+        "đánh dấu Dễ khi vừa nhìn đáp án."
+      ],
+      "apply_vi": "Tự tạo 3 câu từ các thẻ đến hạn, không nhìn đáp án; kiểm lại sau.",
+      "practice_links": [
+        {
+          "kind": "vocab_deck",
+          "id": "a1-daily-01",
+          "version": 1,
+          "requires_approved": true
+        }
+      ],
+      "tags": [
+        "retrieval"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "study-spacing",
+      "version": 1,
+      "skill": "foundation",
+      "level": "A1",
+      "estimated_minutes": 7,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Ôn cách quãng, không nhồi một buổi",
+      "objective_vi": "Chia lượt ôn thành các ngày và phân biệt biết thật với nhớ ngắn hạn.",
+      "steps_vi": [
+        "Ôn mục đến hạn trước",
+        "tự trả lời",
+        "đánh giá Sai/Khó/Đúng/Dễ",
+        "quay lại vào ngày hệ thống hẹn."
+      ],
+      "worked_example": "Hôm nay nhớ 'borrow' nhưng nhầm 'lend': sửa ví dụ và hẹn ngày mai. Khi nhớ độc lập nhiều lần mới giãn lịch.",
+      "formative_check": {
+        "id": "study-spacing-check",
+        "question": "Vừa sửa xong một từ sai, bước nào tiếp theo?",
+        "options": [
+          "Bỏ luôn vì đã đọc nghĩa.",
+          "Thử lại sau vài mục khác rồi ôn ngày mai.",
+          "Đợi 30 ngày dù vừa sai."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Khoảng cách ôn điều chỉnh theo lần nhớ thực tế; không giãn khi vừa quên.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Ôn hết hàng trăm từ trong một buổi",
+        "dùng streak thay kết quả."
+      ],
+      "apply_vi": "Ôn 6 thẻ đến hạn, tự đánh giá; ghi lại 2 từ cần ôn ngày mai.",
+      "practice_links": [
+        {
+          "kind": "review_queue",
+          "id": "due-vocab"
+        }
+      ],
+      "tags": [
+        "spacing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "study-error",
+      "version": 1,
+      "skill": "foundation",
+      "level": "A2",
+      "estimated_minutes": 8,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Biến lỗi sai thành bài ôn",
+      "objective_vi": "Phân loại lỗi theo nguyên nhân và tạo nhiệm vụ ôn lại.",
+      "steps_vi": [
+        "Lưu câu sai và bằng chứng",
+        "phân biệt không hiểu từ, ngữ pháp, đọc thiếu hoặc đoán",
+        "sửa một lần",
+        "thử một ví dụ mới sau."
+      ],
+      "worked_example": "I have visited Da Nang last year → I visited Da Nang last year. Mốc quá khứ đã kết thúc nên dùng past simple.",
+      "formative_check": {
+        "id": "study-error-check",
+        "question": "Sửa một câu rồi làm đúng chính câu ấy ngay có đủ chứng minh thành thạo không?",
+        "options": [
+          "Đủ vì nhớ đáp án.",
+          "Xóa lỗi khỏi lịch sử.",
+          "Chưa, cần câu mới và kiểm tra lại sau."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Sửa đúng câu cũ có thể chỉ là nhớ đáp án.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Lưu nguyên câu sai nhưng không ghi nguyên nhân",
+        "lặp lại nguyên đề mỗi ngày."
+      ],
+      "apply_vi": "Ghi 1 lỗi thật, giải thích bằng tiếng Việt, tự tạo 2 câu tương tự khác ngữ cảnh.",
+      "practice_links": [
+        {
+          "kind": "error_queue",
+          "id": "unresolved"
+        },
+        {
+          "kind": "grammar",
+          "id": "a2-past",
+          "version": 1,
+          "requires_approved": true
+        },
+        {
+          "kind": "grammar",
+          "id": "a2-pp",
+          "version": 1,
+          "requires_approved": true
+        }
+      ],
+      "tags": [
+        "error_review"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "study-vocab",
+      "version": 1,
+      "skill": "foundation",
+      "level": "A1",
+      "estimated_minutes": 8,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Học từ theo cụm và ngữ cảnh",
+      "objective_vi": "Dùng mỗi từ trong cụm và câu, không chỉ dịch đơn lẻ.",
+      "steps_vi": [
+        "Hiểu nghĩa đúng ngữ cảnh",
+        "đọc IPA/nghe cách đọc nếu có",
+        "ghi cụm thường đi cùng",
+        "tạo câu của mình",
+        "ôn hai chiều."
+      ],
+      "worked_example": "'make a decision' = đưa ra quyết định. I need to make a decision by Friday.",
+      "formative_check": {
+        "id": "study-vocab-check",
+        "question": "Cụm tự nhiên để nói đưa ra quyết định là gì?",
+        "options": [
+          "make a decision",
+          "do a decision",
+          "make an information"
+        ],
+        "answer_index": 0,
+        "explain_vi": "Make a decision là cụm phổ biến. Take a decision cũng có trong một số ngữ cảnh BrE, nhưng không đồng nghĩa với do a decision.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Học một bản dịch cho mọi nghĩa",
+        "nhồi từ khó khi chưa biết cụm thông dụng."
+      ],
+      "apply_vi": "Chọn 5 thẻ, tạo cụm và câu mới; hôm sau tự nhớ cả câu.",
+      "practice_links": [
+        {
+          "kind": "vocab_deck",
+          "id": "a1-daily-01",
+          "version": 1,
+          "requires_approved": true
+        }
+      ],
+      "tags": [
+        "vocabulary"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "study-grammar",
+      "version": 1,
+      "skill": "foundation",
+      "level": "A2",
+      "estimated_minutes": 9,
+      "prerequisites": [
+        "study-error"
+      ],
+      "title_vi": "Ngữ pháp từ nhận diện đến vận dụng",
+      "objective_vi": "Chọn cấu trúc vì ý định giao tiếp, dùng được trong câu mới.",
+      "steps_vi": [
+        "Xem chức năng và dấu hiệu",
+        "đối chiếu hai câu khác nhau",
+        "làm bài không gợi ý",
+        "viết câu của mình và tự sửa."
+      ],
+      "worked_example": "I work on Mondays (routine). I am working now (at this moment).",
+      "formative_check": {
+        "id": "study-grammar-check",
+        "question": "Câu nào diễn đạt việc đang xảy ra?",
+        "options": [
+          "They study every Sunday.",
+          "They are studying now.",
+          "They studied yesterday."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Present continuous diễn đạt việc đang diễn ra; hai câu kia khác thời gian.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chọn thì chỉ vì nhìn thấy từ khóa",
+        "làm MCQ mà không tự viết."
+      ],
+      "apply_vi": "Làm 5 câu về thì, rồi tạo 3 câu nói về lịch và việc hôm nay.",
+      "practice_links": [
+        {
+          "kind": "grammar",
+          "id": "a1-ps",
+          "version": 1,
+          "requires_approved": true
+        },
+        {
+          "kind": "grammar",
+          "id": "a1-pc",
+          "version": 1,
+          "requires_approved": true
+        }
+      ],
+      "tags": [
+        "grammar"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "study-mixed",
+      "version": 1,
+      "skill": "foundation",
+      "level": "B1",
+      "estimated_minutes": 10,
+      "prerequisites": [
+        "study-spacing",
+        "study-error"
+      ],
+      "title_vi": "Xen kẽ kỹ năng và tự kiểm tra",
+      "objective_vi": "Chuyển từ học theo từng dạng sang luyện hỗn hợp, có phản hồi.",
+      "steps_vi": [
+        "Học một kỹ thuật mới theo dạng trước",
+        "thử các dạng đã biết xen kẽ",
+        "cuối buổi tự kiểm tra không nhìn mẫu",
+        "xem kết quả để xếp lịch."
+      ],
+      "worked_example": "Buổi 30 phút: 6 phút từ đến hạn, 12 phút Reading, 8 phút nói, 4 phút tổng kết. Điều chỉnh nếu lỗi nghe nhiều.",
+      "formative_check": {
+        "id": "study-mixed-check",
+        "question": "Khi mới học một dạng khó, nên làm gì trước khi trộn dạng?",
+        "options": [
+          "Trộn mọi dạng ngay và không sửa lỗi.",
+          "Chỉ làm một dạng mãi.",
+          "Luyện vài ví dụ có hướng dẫn, rồi thử dạng xen kẽ."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Xen kẽ hữu ích sau khi đã có nền và phản hồi; không phải mọi trường hợp nên trộn ngay.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chỉ học kỹ năng yêu thích",
+        "coi số bài đã làm là trình độ."
+      ],
+      "apply_vi": "Lập một buổi 30 phút với 2 kỹ năng và review đến hạn; cuối buổi ghi điểm yếu.",
+      "practice_links": [
+        {
+          "kind": "daily_plan",
+          "id": "mixed-practice"
+        }
+      ],
+      "tags": [
+        "interleaving"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-01",
+      "version": 1,
+      "skill": "reading",
+      "level": "A2",
+      "estimated_minutes": 8,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Skimming: nắm bản đồ đoạn văn",
+      "objective_vi": "Nêu ý chính ngắn và chức năng từng đoạn trước khi đọc chi tiết.",
+      "steps_vi": [
+        "Xem tiêu đề và câu chủ đề",
+        "lướt từ nối",
+        "viết 3–5 từ tóm tắt",
+        "đọc kỹ khi câu hỏi cần bằng chứng."
+      ],
+      "worked_example": "A library extended its opening hours. The change helps students who work in the afternoon. Some staff schedules were adjusted. → longer hours for students.",
+      "formative_check": {
+        "id": "read-01-check",
+        "question": "Ý chính của đoạn ví dụ?",
+        "options": [
+          "Thư viện đổi giờ mở để phục vụ người học.",
+          "Mọi nhân viên nghỉ buổi chiều.",
+          "Lịch học chiều bị hủy."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Đáp án bao quát lý do và thay đổi, không suy thêm.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Dịch từng từ trước khi nắm ý",
+        "lấy một chi tiết làm ý chính."
+      ],
+      "apply_vi": "Lướt một bài trong 2 phút, ghi chủ đề mỗi đoạn rồi làm bài đúng thời gian luyện.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-01",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "main_idea"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-02",
+      "version": 1,
+      "skill": "reading",
+      "level": "B1",
+      "estimated_minutes": 10,
+      "prerequisites": [
+        "read-01"
+      ],
+      "title_vi": "Scanning và câu hỏi chi tiết",
+      "objective_vi": "Xác định đoạn chứa thông tin và so sánh đúng quan hệ với câu hỏi.",
+      "steps_vi": [
+        "Đọc stem",
+        "khoanh chủ thể/hành động/mốc",
+        "tìm paraphrase",
+        "đọc câu cạnh evidence",
+        "chọn đáp án đủ điều kiện."
+      ],
+      "worked_example": "The workshop starts at nine, but registration opens at eight thirty. → hỏi registration, không hỏi workshop.",
+      "formative_check": {
+        "id": "read-02-check",
+        "question": "Registration mở lúc nào?",
+        "options": [
+          "9:00",
+          "8:30",
+          "9:30"
+        ],
+        "answer_index": 1,
+        "explain_vi": "Đối chiếu đúng hoạt động registration, không lấy số gần nhất.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Tìm từ giống đáp án mà bỏ chủ thể",
+        "nhầm thời gian dự định và thực tế."
+      ],
+      "apply_vi": "Làm các câu detail của bài gắn kèm; tự chỉ dòng evidence sau nộp.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-02",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "detail"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-03",
+      "version": 1,
+      "skill": "reading",
+      "level": "B1",
+      "estimated_minutes": 10,
+      "prerequisites": [
+        "read-02"
+      ],
+      "title_vi": "Paraphrase và loại trừ nhiễu",
+      "objective_vi": "Nhận ra hai diễn đạt cùng nghĩa và loại phương án lệch thời gian/chủ thể/phạm vi.",
+      "steps_vi": [
+        "Tóm tắt evidence bằng lời mình",
+        "kiểm từng lựa chọn",
+        "đánh dấu điểm lệch",
+        "không suy đáp án từ độ dài hoặc từ tuyệt đối."
+      ],
+      "worked_example": "The fee was reduced for members who booked online. = Members received a discount for online bookings.",
+      "formative_check": {
+        "id": "read-03-check",
+        "question": "Phương án đồng nghĩa đúng là gì?",
+        "options": [
+          "Tất cả khách mua tại quầy được giảm phí.",
+          "Thành viên phải trả thêm phí online.",
+          "Thành viên đặt trực tuyến được giảm giá."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Hai nhiễu đổi điều kiện và chiều thay đổi.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chọn phương án dài nhất",
+        "thấy từ trùng thì chọn ngay."
+      ],
+      "apply_vi": "Làm bài; ghi nguyên nhân loại 2 phương án sai cho 3 câu.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-05",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "detail"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-04",
+      "version": 1,
+      "skill": "reading",
+      "level": "B1",
+      "estimated_minutes": 11,
+      "prerequisites": [
+        "read-02"
+      ],
+      "title_vi": "Suy luận từ bằng chứng",
+      "objective_vi": "Rút kết luận nhỏ có căn cứ, không đưa kiến thức ngoài vào.",
+      "steps_vi": [
+        "Tìm 1–2 câu liên quan",
+        "nối nguyên nhân/kết quả",
+        "so sánh mức độ chắc chắn",
+        "loại suy luận vượt văn bản."
+      ],
+      "worked_example": "The last bus left before Mai finished work. She arranged a ride with a colleague. → likely could not use that bus.",
+      "formative_check": {
+        "id": "read-04-check",
+        "question": "Có thể suy luận điều gì?",
+        "options": [
+          "Mai cần cách về khác vì đã lỡ chuyến xe.",
+          "Mai ghét xe buýt.",
+          "Đồng nghiệp của Mai lái taxi toàn thời gian."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Chỉ kết luận có thể đọc ra từ dữ kiện.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Suy luận quá mức",
+        "chọn lời khẳng định mạnh hơn bài."
+      ],
+      "apply_vi": "Làm câu inference và ghi hai bằng chứng nối được với kết luận.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-06",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "inference"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-05",
+      "version": 1,
+      "skill": "reading",
+      "level": "B1",
+      "estimated_minutes": 10,
+      "prerequisites": [
+        "read-02"
+      ],
+      "title_vi": "Đoán nghĩa và tham chiếu",
+      "objective_vi": "Thay từ trong câu và tìm danh từ mà đại từ chỉ tới.",
+      "steps_vi": [
+        "Đọc câu trước/sau",
+        "đoán loại từ",
+        "thử thay bằng đáp án",
+        "với đại từ kiểm số ít/nhiều và quan hệ nghĩa."
+      ],
+      "worked_example": "The road was narrow, so large trucks could not pass. 'narrow' đối lập với wide. In 'The students borrowed maps. They returned them later', them = maps.",
+      "formative_check": {
+        "id": "read-05-check",
+        "question": "Them chỉ gì?",
+        "options": [
+          "students",
+          "maps",
+          "the library"
+        ],
+        "answer_index": 1,
+        "explain_vi": "Them là tân ngữ số nhiều được trả lại, phù hợp maps.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Dùng nghĩa từ điển không hợp ngữ cảnh",
+        "chọn danh từ gần nhất dù vô lý."
+      ],
+      "apply_vi": "Làm câu vocabulary và reference; giải thích phép thay từ.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-10",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "vocabulary",
+        "reference"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-06",
+      "version": 1,
+      "skill": "reading",
+      "level": "B2",
+      "estimated_minutes": 11,
+      "prerequisites": [
+        "read-03",
+        "read-04"
+      ],
+      "title_vi": "NOT / EXCEPT và mục đích tác giả",
+      "objective_vi": "Phân biệt câu hỏi phủ định với câu thường, nhận ra vai trò của ví dụ.",
+      "steps_vi": [
+        "Gạch NOT/EXCEPT",
+        "kiểm evidence cho từng phương án",
+        "với purpose hỏi tại sao tác giả đưa chi tiết vào",
+        "phân biệt mục đích với chủ đề."
+      ],
+      "worked_example": "A centre offers evening classes, a repair workshop and a free reading room. It mentions the workshop to illustrate practical services.",
+      "formative_check": {
+        "id": "read-06-check",
+        "question": "Mục nào KHÔNG được nêu?",
+        "options": [
+          "evening classes",
+          "a reading room",
+          "a swimming pool"
+        ],
+        "answer_index": 2,
+        "explain_vi": "Bể bơi không có bằng chứng; hai lựa chọn kia xuất hiện.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Bỏ sót NOT",
+        "purpose chỉ nhắc lại chi tiết."
+      ],
+      "apply_vi": "Luyện hai bài gắn kèm; chọn evidence của các phương án được nêu và giải thích chức năng ví dụ.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-03",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-07",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "not_mentioned",
+        "purpose"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-07",
+      "version": 1,
+      "skill": "reading",
+      "level": "B2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "read-05",
+        "read-06"
+      ],
+      "title_vi": "Liên kết đoạn và chèn câu",
+      "objective_vi": "Dùng từ chỉ quan hệ, đại từ và mạch chủ đề để xác định vị trí câu.",
+      "steps_vi": [
+        "Đọc câu cần chèn",
+        "xác định quan hệ tương phản/bổ sung/kết quả",
+        "kiểm tham chiếu cả trước và sau",
+        "đọc lại đoạn hoàn chỉnh."
+      ],
+      "worked_example": "[A] The park had no lights. [B] Residents reported safety concerns. [C] The council installed lamps. Câu 'As a result, visitors could walk there later.' cần đứng sau hành động lắp đèn.",
+      "formative_check": {
+        "id": "read-07-check",
+        "question": "Vị trí tốt nhất?",
+        "options": [
+          "Sau [C]",
+          "Trước [A]",
+          "Giữa [A] và [B]"
+        ],
+        "answer_index": 0,
+        "explain_vi": "As a result cần nguyên nhân có đèn; trước đó chưa có hành động giải quyết.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chỉ dựa từ trùng",
+        "kiểm một phía mà quên câu sau."
+      ],
+      "apply_vi": "Tự chọn 3 câu nối trong một đoạn đọc và giải thích liên kết; kho hiện chưa có câu insertion chuẩn, dùng ví dụ học này trước.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-11",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "reference"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "read-08",
+      "version": 1,
+      "skill": "reading",
+      "level": "B2",
+      "estimated_minutes": 13,
+      "prerequisites": [
+        "read-04",
+        "read-06"
+      ],
+      "title_vi": "Chiến thuật Reading 60 phút",
+      "objective_vi": "Chia thời gian, đánh dấu câu cần quay lại, hoàn thành 40 câu trong lượt timed.",
+      "steps_vi": [
+        "Thử mốc luyện 12/14/15/15 phút cho 4 bài, 4 phút kiểm",
+        "chỉnh theo tốc độ",
+        "nếu mắc một câu quá lâu đánh dấu rồi đi tiếp",
+        "quay lại kiểm evidence."
+      ],
+      "worked_example": "Sau hai bài đã dùng 30 phút, còn 30 phút: giữ 26–27 phút cho 2 bài và vài phút kiểm thay vì kẹt một câu.",
+      "formative_check": {
+        "id": "read-08-check",
+        "question": "Khi một câu inference mất quá lâu, nên làm gì?",
+        "options": [
+          "Đọc lại toàn bài nhiều lần bất kể thời gian.",
+          "Đánh dấu và làm câu khác, quay lại nếu còn thời gian.",
+          "Xóa đáp án các câu đã chắc."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Giữ ngân sách thời gian để không bỏ nhiều câu khác.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Đoán bằng mẹo thứ tự đáp án",
+        "không canh giờ."
+      ],
+      "apply_vi": "Luyện 4 bài theo blueprint đã duyệt và được phép; ghi thời gian từng bài và sai theo tag.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-13",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-14",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-15",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "R-L18-16",
+          "version": 2,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "blueprint_selector",
+          "id": "reading-40"
+        }
+      ],
+      "tags": [
+        "timing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-01",
+      "version": 1,
+      "skill": "listening",
+      "level": "A2",
+      "estimated_minutes": 8,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Đọc trước câu hỏi và dự đoán",
+      "objective_vi": "Xác định loại thông tin cần nghe mà không đoán đáp án từ đề.",
+      "steps_vi": [
+        "Đọc stem trước khi audio nếu mode cho phép",
+        "chỉ rõ who/where/when/why",
+        "dự đoán từ đồng nghĩa",
+        "tập trung vào tín hiệu nghe được."
+      ],
+      "worked_example": "Question: What time does the shop close? Dự đoán cần giờ đóng; không chọn giờ xuất hiện đầu tiên.",
+      "formative_check": {
+        "id": "listen-01-check",
+        "question": "Nên dự đoán điều gì trước khi nghe câu hỏi trên?",
+        "options": [
+          "Chắc chắn là 5 giờ.",
+          "Mọi thông tin về lịch của cửa hàng.",
+          "Cần nghe thời điểm đóng cửa."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Dự đoán loại dữ liệu, không khóa đáp án khi chưa nghe.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Đọc cả phương án liên tục trong lúc audio chạy",
+        "bỏ lỡ câu."
+      ],
+      "apply_vi": "Luyện Part 1, đánh dấu từ hỏi trước khi phát, ghi từ khóa sau nộp.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "L1-L19-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        }
+      ],
+      "tags": [
+        "preview"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-02",
+      "version": 1,
+      "skill": "listening",
+      "level": "B1",
+      "estimated_minutes": 9,
+      "prerequisites": [
+        "listen-01"
+      ],
+      "title_vi": "Part 1: sửa ý, số và thông báo",
+      "objective_vi": "Chọn thông tin cuối cùng được xác nhận và phân biệt mốc/số.",
+      "steps_vi": [
+        "Nghe ý định",
+        "theo dõi but/instead/actually",
+        "ghi mốc theo đối tượng",
+        "xác nhận câu cuối, không chọn từ đầu tiên."
+      ],
+      "worked_example": "The meeting was planned for Tuesday, but the room is busy. Let's meet on Thursday instead.",
+      "formative_check": {
+        "id": "listen-02-check",
+        "question": "Cuộc họp chuyển sang ngày nào?",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        "answer_index": 0,
+        "explain_vi": "Thursday là lịch mới được đề xuất; Tuesday là kế hoạch cũ.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Nhầm số gần giống",
+        "bỏ qua câu sửa ý."
+      ],
+      "apply_vi": "Luyện 3 đoạn Part 1, sau đó nghe lại để tìm tín hiệu sửa ý.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "L1-L19-02",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "L1-L19-16",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "L1-L19-32",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        }
+      ],
+      "tags": [
+        "detail"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-03",
+      "version": 1,
+      "skill": "listening",
+      "level": "B1",
+      "estimated_minutes": 11,
+      "prerequisites": [
+        "listen-02"
+      ],
+      "title_vi": "Part 2: hội thoại và quan điểm",
+      "objective_vi": "Theo dõi hai người nói, phân biệt ai muốn gì và lý do.",
+      "steps_vi": [
+        "Gắn nhãn A/B trong ghi chú",
+        "nghe dấu đổi lượt",
+        "ghi việc đề xuất/chấp nhận/từ chối",
+        "dùng lý do ngay cạnh ý kiến."
+      ],
+      "worked_example": "A: We could drive. B: Parking is expensive. A: Then let's take the train. → hai người chọn tàu vì chi phí đỗ xe.",
+      "formative_check": {
+        "id": "listen-03-check",
+        "question": "Vì sao họ đổi phương tiện?",
+        "options": [
+          "The train is cancelled.",
+          "Parking costs too much.",
+          "A cannot drive."
+        ],
+        "answer_index": 1,
+        "explain_vi": "B nêu chi phí đỗ xe, A đổi sang tàu.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Gán quan điểm người này cho người kia",
+        "dịch từng câu."
+      ],
+      "apply_vi": "Làm 1 hội thoại Part 2, ghi A/B và quyết định rồi so evidence sau nộp.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "L2-L19-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "L2-L19-02",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        }
+      ],
+      "tags": [
+        "detail",
+        "inference"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-04",
+      "version": 1,
+      "skill": "listening",
+      "level": "B2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "listen-03"
+      ],
+      "title_vi": "Part 3: bài nói, bài giảng",
+      "objective_vi": "Tạo bản đồ ý theo tín hiệu diễn ngôn, nắm chủ đề và mục đích.",
+      "steps_vi": [
+        "Nghe mở đầu",
+        "ghi 1–3 từ cho mỗi ý",
+        "đánh dấu first/however/finally",
+        "không cố chép cả bài",
+        "tiếp tục nếu lỡ câu."
+      ],
+      "worked_example": "Today I will explain why gardens help cities. First, they cool streets. However, they need regular care. → lợi ích và điều kiện.",
+      "formative_check": {
+        "id": "listen-04-check",
+        "question": "Mục đích chính?",
+        "options": [
+          "Dạy cách sửa máy làm vườn.",
+          "Kể lịch sử một thành phố.",
+          "Giải thích lợi ích của vườn trong thành phố và điều cần lưu ý."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Mở đầu nêu chủ đề, however bổ sung điều kiện.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Bám một ví dụ nhỏ",
+        "lỡ một câu rồi bỏ các câu sau."
+      ],
+      "apply_vi": "Luyện một bài Part 3 có audio đã duyệt, tóm tắt 3 ý sau lần nghe đầu.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "L3-L19-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "L3-L19-07",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        }
+      ],
+      "tags": [
+        "main_idea",
+        "inference"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-05",
+      "version": 1,
+      "skill": "listening",
+      "level": "A2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "listen-01",
+        "study-error"
+      ],
+      "title_vi": "Dictation và shadowing có mục đích",
+      "objective_vi": "Nhận diện cụm âm chưa nghe ra và luyện nhịp nói theo.",
+      "steps_vi": [
+        "Nghe đoạn ngắn không script",
+        "chép từ nghe được",
+        "đối chiếu transcript sau khi được phép",
+        "tìm âm nối/âm yếu",
+        "nghe-nhại theo cụm, thu lại nếu có."
+      ],
+      "worked_example": "For example, in 'Could you send it today?', đánh dấu cụm could you và send it, nghe lại rồi nhại; đừng bắt chước tốc độ quá sức.",
+      "formative_check": {
+        "id": "listen-05-check",
+        "question": "Nếu nghe sai một cụm, nên làm gì?",
+        "options": [
+          "Đối chiếu, nghe lại đúng cụm rồi thử nói lại.",
+          "Chỉ tăng tốc toàn bài.",
+          "Chép transcript ngay trước lần nghe đầu."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Luyện mục cụ thể thay vì chỉ nghe lại thụ động.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Lặp video dài mà không kiểm chỗ sai",
+        "shadowing trước khi hiểu câu."
+      ],
+      "apply_vi": "Chọn 1 dictation/shadowing từ kho đã duyệt; ghi tối đa 3 cụm âm lỗi và thử lại.",
+      "practice_links": [
+        {
+          "kind": "drill_level",
+          "id": "dictation:A2"
+        },
+        {
+          "kind": "drill_level",
+          "id": "shadowing:A2"
+        }
+      ],
+      "tags": [
+        "dictation",
+        "shadowing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "listen-06",
+      "version": 1,
+      "skill": "listening",
+      "level": "B2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "listen-03",
+        "listen-04"
+      ],
+      "title_vi": "Chiến thuật Listening khi thi",
+      "objective_vi": "Duy trì tập trung qua 3 part và không để một câu hỏng kéo theo câu sau.",
+      "steps_vi": [
+        "Đọc hướng dẫn thực tế",
+        "theo nhịp phát",
+        "ghi từ khóa tối giản",
+        "chọn/đánh dấu theo giao diện",
+        "bỏ qua khi lỡ để bắt câu tiếp",
+        "cuối bài kiểm theo thời gian cho phép."
+      ],
+      "worked_example": "Bị lỡ câu 12 của hội thoại: đánh dấu, nhìn câu 13 và xác định thông tin cần nghe tiếp thay vì tua giả định.",
+      "formative_check": {
+        "id": "listen-06-check",
+        "question": "Nếu audio thi không cho tua lại, xử lý thế nào?",
+        "options": [
+          "Cố nhớ lại toàn bộ đoạn và bỏ lỡ câu kế.",
+          "Tiếp tục nghe câu sau, đánh dấu câu chưa chắc.",
+          "Tự dừng audio nếu hệ thống không cho."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Tuân mode thi, bảo toàn cơ hội câu tiếp theo.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Luyện timed vẫn tua lại tùy ý",
+        "coi script luyện ngắn là recording thi 40 phút."
+      ],
+      "apply_vi": "Luyện 1 chuỗi 35 câu chỉ khi đủ audio đạt; chữa lỗi theo nguyên nhân sau lượt nghe.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "L2-L19-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "L3-L19-08",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": true
+        },
+        {
+          "kind": "blueprint_selector",
+          "id": "listening-35"
+        }
+      ],
+      "tags": [
+        "timing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "write-01",
+      "version": 1,
+      "skill": "writing",
+      "level": "A2",
+      "estimated_minutes": 9,
+      "prerequisites": [
+        "study-grammar"
+      ],
+      "title_vi": "Task 1: phân tích yêu cầu và register",
+      "objective_vi": "Xác định người nhận, mục đích và đủ ý yêu cầu trước khi viết.",
+      "steps_vi": [
+        "Gạch 3 yêu cầu",
+        "chọn formal/informal theo quan hệ",
+        "lập 3 bullet",
+        "mở thư nêu mục đích",
+        "kết phù hợp."
+      ],
+      "worked_example": "Viết cho course coordinator để hỏi lịch, lệ phí và đăng ký. Dear Ms Green, I am writing to ask about ... Kind regards, ...",
+      "formative_check": {
+        "id": "write-01-check",
+        "question": "Cách mở phù hợp với người điều phối chưa quen?",
+        "options": [
+          "Hey buddy, what's up?",
+          "This essay will discuss the course.",
+          "I am writing to ask about the course."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Mở thư lịch sự đúng mục đích; không dùng văn luận.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chép mẫu không đổi người nhận",
+        "bỏ mất ý thứ ba."
+      ],
+      "apply_vi": "Lập dàn ý và viết thư ít nhất 120 từ theo prompt; tự tick từng yêu cầu.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "W1-L20-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "task_fulfillment"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "write-02",
+      "version": 1,
+      "skill": "writing",
+      "level": "B1",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "write-01"
+      ],
+      "title_vi": "Task 1: phát triển 3 ý và tự soát",
+      "objective_vi": "Viết thư rõ mục đích với chi tiết đủ để người nhận phản hồi.",
+      "steps_vi": [
+        "Mỗi ý 1–2 câu đủ thông tin",
+        "thêm lý do/câu hỏi cụ thể",
+        "nối đoạn tự nhiên",
+        "kiểm register, tense, tên, lời kết."
+      ],
+      "worked_example": "Could you let me know whether the course fee includes materials? I would also like to know how to register.",
+      "formative_check": {
+        "id": "write-02-check",
+        "question": "Câu hỏi nào đủ cụ thể về chi phí?",
+        "options": [
+          "Could you tell me whether materials are included in the fee?",
+          "Tell me everything.",
+          "The course is nice."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Câu đầu hỏi rõ phần phí bao gồm gì.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Đủ từ nhưng thiếu ý",
+        "dùng câu template không liên quan."
+      ],
+      "apply_vi": "Viết một bản Task 1, tự sửa theo rubric v2 rồi xem mẫu đúng ID sau nộp.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "W1-L20-02",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "organization",
+        "task_fulfillment"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "write-03",
+      "version": 1,
+      "skill": "writing",
+      "level": "B1",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "study-grammar"
+      ],
+      "title_vi": "Task 2: đúng dạng đề và lập luận",
+      "objective_vi": "Xác định câu hỏi, thesis và hai luận điểm có giải thích/ví dụ.",
+      "steps_vi": [
+        "Nhận dạng opinion/discussion/advantages-disadvantages/problem-solution theo câu hỏi thật",
+        "lập thesis",
+        "mỗi body có claim → reason → example",
+        "kết luận trả lời đề."
+      ],
+      "worked_example": "Should cities improve public transport? Thesis: Yes, investment can reduce car use and improve access. Body 1 cost/access, Body 2 congestion.",
+      "formative_check": {
+        "id": "write-03-check",
+        "question": "Thesis nào trả lời trực tiếp đề?",
+        "options": [
+          "Transport is a topic in the world.",
+          "Cities should invest in public transport because it improves access and reduces traffic.",
+          "This essay has many words."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Thesis nêu lập trường và hai lý do liên quan.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chỉ viết chung chung",
+        "dùng cùng template cho mọi dạng",
+        "bỏ một vế."
+      ],
+      "apply_vi": "Lập dàn ý 5 câu trước khi viết bài luận tối thiểu 250 từ.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "W2-L20-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "task_fulfillment"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "write-04",
+      "version": 1,
+      "skill": "writing",
+      "level": "B2",
+      "estimated_minutes": 13,
+      "prerequisites": [
+        "write-03"
+      ],
+      "title_vi": "Task 2: cohesion, phản biện và ví dụ",
+      "objective_vi": "Liên kết luận điểm với bằng chứng, tránh lặp từ nối vô nghĩa.",
+      "steps_vi": [
+        "Một đoạn một luận điểm",
+        "giải thích cơ chế",
+        "ví dụ cụ thể hợp lý",
+        "nêu hạn chế/đối lập khi cần",
+        "kết luận nhất quán."
+      ],
+      "worked_example": "Public buses can be affordable. However, if routes are infrequent, commuters may still choose cars. Therefore, service frequency matters.",
+      "formative_check": {
+        "id": "write-04-check",
+        "question": "Câu However làm nhiệm vụ gì?",
+        "options": [
+          "Thêm một ví dụ không liên quan.",
+          "Khẳng định xe buýt luôn rẻ.",
+          "Nêu điều kiện hạn chế lợi ích vừa nói."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Quan hệ tương phản đủ rõ, không tuyệt đối hóa.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Lạm dụng Firstly/Moreover",
+        "tạo số liệu giả."
+      ],
+      "apply_vi": "Viết một đoạn 90–110 từ với claim, reason, example và hạn chế nếu phù hợp.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "W2-L20-02",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "organization",
+        "vocabulary"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "write-05",
+      "version": 1,
+      "skill": "writing",
+      "level": "B2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "write-02",
+        "write-04"
+      ],
+      "title_vi": "Chiến thuật Writing 60 phút",
+      "objective_vi": "Chia thời gian theo trọng số hai bài và dùng checklist cuối giờ.",
+      "steps_vi": [
+        "Chọn mốc 18 phút Task 1, 38 phút Task 2, 4 phút kiểm",
+        "hoặc 20 + 38 + 2",
+        "lập dàn ý ngắn",
+        "kiểm đáp ứng yêu cầu, từ, logic và lỗi phổ biến."
+      ],
+      "worked_example": "Nếu Task 1 còn một ý chưa trả lời, bổ sung câu cụ thể trước khi đánh bóng từ vựng.",
+      "formative_check": {
+        "id": "write-05-check",
+        "question": "Ưu tiên sửa điều nào khi thiếu thời gian?",
+        "options": [
+          "Ý đề chưa trả lời, câu khó hiểu và lỗi thay đổi nghĩa.",
+          "Đổi mọi từ thường thành từ hiếm.",
+          "Thêm câu trang trí cho đủ dài."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Đáp ứng nhiệm vụ và rõ nghĩa quan trọng hơn độ cầu kỳ.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Viết Task 1 quá lâu dù Task 2 trọng số lớn hơn",
+        "học thuộc bài mẫu."
+      ],
+      "apply_vi": "Luyện cặp Task 1+2 đúng tổng 60 phút; tự so rubric trước khi dùng AI tùy chọn.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "W1-L20-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "W2-L20-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "timing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "speak-01",
+      "version": 1,
+      "skill": "speaking",
+      "level": "A2",
+      "estimated_minutes": 8,
+      "prerequisites": [
+        "study-recall"
+      ],
+      "title_vi": "Part 1: câu trả lời ngắn nhưng đủ ý",
+      "objective_vi": "Trả lời trực tiếp và mở rộng bằng lý do hoặc ví dụ cá nhân.",
+      "steps_vi": [
+        "Nghe câu hỏi",
+        "trả lời trực tiếp",
+        "thêm because/one example",
+        "dừng khi đủ, không học thuộc đoạn dài."
+      ],
+      "worked_example": "Do you use public transport? Yes, I do. I take the bus to class because it is inexpensive.",
+      "formative_check": {
+        "id": "speak-01-check",
+        "question": "Câu trả lời nào hữu ích hơn?",
+        "options": [
+          "Yes.",
+          "Yes. I take the bus to class because it saves money.",
+          "Public transport has many definitions."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Trả lời đúng rồi thêm chi tiết cá nhân.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Chỉ nói yes/no",
+        "nói ngoài câu hỏi",
+        "học lời chào dài."
+      ],
+      "apply_vi": "Thu âm 6 câu Part 1, nghe lại và tự kiểm có trả lời trực tiếp không.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "S1-L20-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "task_coverage"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "speak-02",
+      "version": 1,
+      "skill": "speaking",
+      "level": "B1",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "speak-01"
+      ],
+      "title_vi": "Part 2: chọn phương án và phản biện",
+      "objective_vi": "Chọn một phương án, giải thích và so sánh cả hai phương án còn lại.",
+      "steps_vi": [
+        "Đọc tình huống",
+        "chọn tiêu chí quan trọng",
+        "nêu lựa chọn + 2 lý do",
+        "nói vì sao 2 lựa chọn khác kém phù hợp",
+        "kết rõ lựa chọn."
+      ],
+      "worked_example": "Chọn phương tiện đi học: bus, bicycle, taxi. Bus rẻ và đi được khi mưa; bicycle khó khi mưa; taxi tốn hơn.",
+      "formative_check": {
+        "id": "speak-02-check",
+        "question": "Cách lập luận nào đáp ứng tình huống?",
+        "options": [
+          "Chỉ liệt kê ba phương án.",
+          "Khen taxi dù đã chọn bus, không giải thích.",
+          "Chọn bus, giải thích và đối chiếu bicycle, taxi theo điều kiện."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Phải thể hiện quyết định và cơ sở so sánh.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Bỏ qua hai phương án không chọn",
+        "nói theo mẫu mà không gắn tình huống."
+      ],
+      "apply_vi": "Chuẩn bị bullet, ghi âm Part 2, tự kiểm đủ lựa chọn/lý do/so sánh.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "S2-L20-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "task_coverage",
+        "discourse_management"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "speak-03",
+      "version": 1,
+      "skill": "speaking",
+      "level": "B1",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "speak-02"
+      ],
+      "title_vi": "Part 3: phát triển chủ đề và follow-up",
+      "objective_vi": "Tạo bài nói có luận điểm, giải thích, ví dụ và trả lời câu hỏi phụ.",
+      "steps_vi": [
+        "Nêu chủ đề",
+        "phát triển 2–3 ý, mỗi ý có giải thích/ví dụ",
+        "chuyển ý",
+        "kết",
+        "trả lời follow-up trực tiếp không đọc lại nguyên bài."
+      ],
+      "worked_example": "Topic: online learning. Flexibility → students can review after class; access → learners in remote places. Limitation: weak internet.",
+      "formative_check": {
+        "id": "speak-03-check",
+        "question": "Sau luận điểm 'flexibility', nên thêm gì?",
+        "options": [
+          "Ví dụ cách người học xem lại bài khi rảnh.",
+          "Một định nghĩa không liên quan.",
+          "Lặp nguyên từ flexibility nhiều lần."
+        ],
+        "answer_index": 0,
+        "explain_vi": "Ví dụ cụ thể giúp phát triển luận điểm.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Đọc các bullet như danh sách",
+        "quên follow-up."
+      ],
+      "apply_vi": "Thu âm Part 3, nghe lại và đánh dấu vị trí từng luận điểm, ví dụ và câu kết.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "S3-L20-01",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "discourse_management"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "speak-04",
+      "version": 1,
+      "skill": "speaking",
+      "level": "B1",
+      "estimated_minutes": 10,
+      "prerequisites": [
+        "speak-01",
+        "listen-05"
+      ],
+      "title_vi": "Phát âm dễ hiểu và độ trôi chảy",
+      "objective_vi": "Tự phát hiện đoạn nói vấp hoặc âm làm đổi nghĩa từ bản ghi.",
+      "steps_vi": [
+        "Nói theo cụm ý",
+        "thu 30–60 giây",
+        "nghe lại",
+        "đánh dấu từ chưa rõ/ngắt không hợp",
+        "tập cụm rồi thu lại",
+        "không cần accent bản ngữ."
+      ],
+      "worked_example": "I usually / take the bus / because it is cheaper. Cụm ý giúp người nghe theo dõi; không bắt buộc ngắt đúng mọi dấu gạch.",
+      "formative_check": {
+        "id": "speak-04-check",
+        "question": "Đánh giá phát âm từ transcript không có audio có đáng tin không?",
+        "options": [
+          "Có, chỉ cần đếm từ.",
+          "Không, cần bản ghi hoặc nghe trực tiếp.",
+          "Có, dựa vào từ vựng hiếm."
+        ],
+        "answer_index": 1,
+        "explain_vi": "Phát âm/fluency thiếu evidence âm thanh phải để chưa biết.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Cố nói quá nhanh",
+        "chấm accent thay intelligibility."
+      ],
+      "apply_vi": "Thu hai lượt 45 giây cùng chủ đề, tự nghe và chọn 2 điểm cải thiện.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "S1-L20-02",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "pronunciation",
+        "fluency"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    },
+    {
+      "id": "speak-05",
+      "version": 1,
+      "skill": "speaking",
+      "level": "B2",
+      "estimated_minutes": 12,
+      "prerequisites": [
+        "speak-02",
+        "speak-03",
+        "speak-04"
+      ],
+      "title_vi": "Chiến thuật Speaking 12 phút",
+      "objective_vi": "Duy trì phản xạ qua 3 phần, xử lý bí ý và tự kiểm đúng rubric.",
+      "steps_vi": [
+        "Tuân thời gian và hướng dẫn phòng thi",
+        "chuẩn bị bullet ngắn được phép",
+        "trả lời trực tiếp, nếu bí dùng lý do/ví dụ gần đời sống",
+        "diễn đạt lại nếu thiếu từ",
+        "không cố nói memorized script."
+      ],
+      "worked_example": "Nếu quên 'affordable', nói 'not too expensive'. Nếu cần chút thời gian, mở bằng 'I think the main reason is ...' rồi nói ý thật.",
+      "formative_check": {
+        "id": "speak-05-check",
+        "question": "Khi quên một từ khóa, nên làm gì?",
+        "options": [
+          "Dừng toàn bộ bài nói.",
+          "Bịa một từ hiếm.",
+          "Diễn đạt lại bằng từ đơn giản tương đương."
+        ],
+        "answer_index": 2,
+        "explain_vi": "Paraphrase giữ giao tiếp và ý nghĩa.",
+        "scope": "public_learning_only"
+      },
+      "common_errors_vi": [
+        "Học cứng template",
+        "nói ngoài đề để kéo thời gian."
+      ],
+      "apply_vi": "Làm đủ 3 phần theo mode luyện, nghe bản ghi, tự chấm từng tiêu chí có bằng chứng.",
+      "practice_links": [
+        {
+          "kind": "vstep_unit",
+          "id": "S1-L20-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "S2-L20-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        },
+        {
+          "kind": "vstep_unit",
+          "id": "S3-L20-03",
+          "version": 1,
+          "requires_approved": true,
+          "requires_audio": false
+        }
+      ],
+      "tags": [
+        "timing"
+      ],
+      "complete_when": {
+        "check_correct": true,
+        "apply_self_confirmed": true,
+        "mastery_evidence": false
+      }
+    }
+  ]
+}

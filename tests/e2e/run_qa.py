@@ -269,6 +269,59 @@ SUPABASE_MOCK_JS = r"""
         if (fn === 'vle_list_units') return { data: units, error: null };
         if (fn === 'vle_review_due') return { data: window.__QA.dueItems || [], error: null };
         if (fn === 'vle_progress') return { data: { skills: [], qtypes: [], topics: [], history: [], profile: {} }, error: null };
+        // VSTEP v1.0 (migration 008): mock tối thiểu, ghi lại lời gọi để kiểm
+        window.__QA.rpcLog = (window.__QA.rpcLog || []).concat([{ fn, args }]);
+        const V1 = window.__QA.v1 = window.__QA.v1 || { session: null, daily: null, placement: [] };
+        const sessJson = () => {
+          const s = V1.session; if (!s) return null;
+          return Object.assign({}, s, { attempts: Object.values(store.attempts).filter(a => a.form_session_id === s.session_id)
+            .map(a => ({ attempt_id: a.attempt_id, unit_id: a.unit_id, unit_version: 1, status: a.status })) });
+        };
+        if (fn === 'vle_form_list') return { data: [{ id: 'VSTEP-PRACTICE-20-01', available: true, blocked: [], minutes: 172, questions: 75, units: 23,
+          last: V1.session ? { session_id: V1.session.session_id, finished: !!V1.session.finished_at, practice_mean: null } : null }], error: null };
+        if (fn === 'vle_readiness') return { data: { status: 'insufficient_evidence', forms: 0, skills: {}, priority_skills: [], pass_prediction: null }, error: null };
+        if (fn === 'vle_form_start') {
+          V1.session = V1.session || { session_id: 'sess-1', form_id: args.p_form, sections: ['reading', 'writing'], finished_at: null, report: null,
+            deadline: new Date(Date.now() + 3 * 3600e3).toISOString(), full_four_skills: false,
+            units: [{ id: 'R1-01', version: 1, skill: 'reading', part: 1, questions: 2 }, { id: 'W1-01', version: 1, skill: 'writing', part: 1, questions: 0 }] };
+          return { data: sessJson(), error: null };
+        }
+        if (fn === 'vle_form_get') return V1.session && V1.session.session_id === args.p_session ? { data: sessJson(), error: null } : { data: null, error: { message: 'session_not_found' } };
+        if (fn === 'vle_form_attempt') {
+          const ex = Object.values(store.attempts).find(a => a.form_session_id === args.p_session && a.unit_id === args.p_unit);
+          if (ex) return { data: ex, error: null };
+          const id = 'fatt-' + args.p_unit;
+          const u = unitPayload[args.p_unit];
+          store.attempts[id] = { attempt_id: id, unit_id: args.p_unit, version: 1, unit_version: 1, skill: u.skill, mode: 'practice',
+            status: 'in_progress', started_at: new Date().toISOString(), unit: u, form_session_id: args.p_session };
+          return { data: store.attempts[id], error: null };
+        }
+        if (fn === 'vle_form_finish') {
+          V1.session.finished_at = new Date().toISOString();
+          V1.session.report = { skills: { reading: { status: 'scored_practice', score: 5, correct: 1, total: 2, independent: true },
+            writing: { status: 'submitted_unscored', score: null } }, practice_mean: null, not_official: true };
+          return { data: sessJson(), error: null };
+        }
+        if (fn === 'vle_placement_info') return { data: { id: 'placement-l22', version: 2, listening_refs: [{ id: 'L1-A1', version: 1, level: 'B1' }] }, error: null };
+        if (fn === 'vle_placement_submit') {
+          V1.placement.push(args);
+          const qs = Object.keys(args.p_responses || {}).map(id => ({ id, selected_index: args.p_responses[id], answer: 0, is_correct: args.p_responses[id] === 0, explain_vi: 'Giải thích.' }));
+          const band = { observed_through: 'A2', entry_level: 'B1', confidence: 'incomplete', bands: { A1: { answered: 3, correct: 3, total: 3, status: 'pass' } } };
+          return { data: { assessment_id: 'placement-l22', version: 2, total: 36, answered: qs.length, questions: qs, errors: [], no_cefr: true,
+            skills: { grammar: band, vocabulary: band, reading: band, listening: { entry_level: null, bands: {} } } }, error: null };
+        }
+        if (fn === 'vle_mastery') return { data: { skills: { reading: { attempts: 3, correct: 20, total: 30, ratio: 0.667, score: 6.67, evidence: 'enough' } },
+          weak_tags: [], due_reviews: 0, placement: null, readiness: { status: 'insufficient_evidence', forms: 0, skills: {}, pass_prediction: null }, not_cefr: true }, error: null };
+        if (fn === 'vle_daily_get') return { data: V1.daily, error: null };
+        if (fn === 'vle_daily_save') {
+          if ((V1.daily ? V1.daily.revision : 0) !== args.p_expected) return { data: { stale: true, current: V1.daily }, error: null };
+          V1.daily = { local_date: '2026-12-20', revision: (V1.daily ? V1.daily.revision : 0) + 1, budget: args.p_budget, plan: args.p_plan };
+          return { data: Object.assign({ stale: false }, V1.daily), error: null };
+        }
+        if (fn === 'vle_daily_step') {
+          const t = V1.daily.plan.tasks.find(x => x.slot === args.p_slot); t.state = args.p_state; V1.daily.revision++;
+          return { data: V1.daily, error: null };
+        }
         if (fn === 'vle_start_attempt') {
           const id = 'att-' + args.p_unit_id + '-' + Object.keys(store.attempts).length;
           const u = unitPayload[args.p_unit_id];
@@ -428,6 +481,7 @@ class QARunner:
                 self.test_c07_listening_audio(browser)
                 self.test_progress_qtype_merge(browser)
                 self.test_zero_ai(browser)
+                self.test_vstep_v1(browser)
             finally:
                 browser.close()
 
@@ -1277,6 +1331,95 @@ def _zero_ai(self, browser: Any) -> None:
         ctx.close()
 
 QARunner.test_zero_ai = _zero_ai
+
+
+def _vstep_v1(self, browser: Any) -> None:
+    # 1. Thi thử 4 kỹ năng: phiên ghim bài, nộp trong phiên KHÔNG mở đáp án, kết thúc mới xem; 0 request AI
+    ctx, page, gem, perrs, cerrs = self.new_page(browser)
+    try:
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.locator('#vle-tabs button[data-t="form"]').click()
+        page.wait_for_timeout(200)
+        page.locator('[data-form]').click()
+        page.locator('.confirm button.btn:not(.ghost)').click()
+        page.wait_for_timeout(250)
+        in_sess = page.locator('#vle-fin').count() == 1
+        page.locator('[data-u="R1-01"]').click()
+        page.wait_for_timeout(250)
+        page.locator('.vle-qs input[type=radio]').first.check()
+        page.locator('#vle-sub').click()
+        if page.locator('.confirm').count():
+            page.locator('.confirm button.btn:not(.ghost)').click()
+        page.wait_for_timeout(300)
+        back_to_sess = page.locator('#vle-fin').count() == 1
+        reviews_before = page.evaluate("(window.__QA.rpcLog||[]).filter(x=>x.fn==='vle_attempt_review').length")
+        page.locator('#vle-fin').click()
+        page.locator('.confirm button.btn:not(.ghost)').click()
+        page.wait_for_timeout(300)
+        report = page.locator('#vle-body').inner_text()
+        page.locator('[data-rv]').first.click()
+        page.wait_for_timeout(300)
+        reviewed = page.locator('.vle-score').count() > 0
+        ok = (in_sess and back_to_sess and reviews_before == 0 and 'Kết quả phiên' in report and 'Đã nộp, chưa chấm' in report
+              and reviewed and page.evaluate("window.__QA.aiCalls.length") == 0 and len(gem) == 0 and not perrs)
+        self.record("VSTEP-V1", "Thi thử: phiên ghim bài, nộp trong phiên không mở đáp án, kết thúc mới có kết quả + xem bài, 0 AI",
+                    ok, f"inSess={in_sess}, back={back_to_sess}, reviewsBefore={reviews_before}, reviewed={reviewed}, ai={page.evaluate('window.__QA.aiCalls.length')}, pageErrors={perrs[:2]}")
+    finally:
+        ctx.close()
+
+    # 2. Đầu vào v2: 36 câu từ file công khai (không có đáp án), nộp lên máy chủ chấm, hiện điểm bắt đầu; Nghe dùng Kho đề
+    ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+    try:
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.locator('#vle-tabs button[data-t="place"]').click()
+        page.wait_for_timeout(400)
+        nq = page.locator('#vle-body fieldset.q').count()
+        overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1")
+        pub = page.evaluate("fetch('assets/vstep/placement-v2.json').then(r=>r.text())")
+        leak = any(k in pub for k in ('"answer_index"', '"answer"', '"explain_vi"'))
+        page.locator('#vle-body fieldset.q').first.locator('input').first.check()
+        page.locator('#pl-sub').click()
+        page.locator('.confirm button.btn:not(.ghost)').click()
+        page.wait_for_timeout(300)
+        txt = page.locator('#vle-body').inner_text()
+        sent = page.evaluate("window.__QA.v1.placement[0]")
+        ok = (nq == 36 and not leak and not overflow and 'Kết quả đầu vào' in txt and 'B1' in txt and sent and sent['p_version'] == 2
+              and list(sent['p_responses'].values()) == [0] and page.evaluate("window.__QA.aiCalls.length") == 0 and not perrs)
+        self.record("VSTEP-V1", "Đầu vào v2: 36 câu từ file công khai không có đáp án, chấm ở máy chủ, 390px không tràn, 0 AI",
+                    ok, f"questions={nq}, leak={leak}, overflow={overflow}, sent={sent}, pageErrors={perrs[:2]}")
+    finally:
+        ctx.close()
+
+    # 3. Kế hoạch VSTEP hôm nay: tạo 1 bản (CAS revision 0), chọn kỹ năng yếu, đánh dấu xong; Hồ sơ năng lực + 30 phương pháp
+    ctx, page, gem, perrs, cerrs = self.new_page(browser)
+    try:
+        page.goto(f"{self.base_url}/index.html#today", wait_until="networkidle")
+        page.wait_for_timeout(600)
+        plan_txt = page.locator('#td-vle').inner_text()
+        saves = page.evaluate("(window.__QA.rpcLog||[]).filter(x=>x.fn==='vle_daily_save').map(x=>x.args.p_expected)")
+        tasks = page.evaluate("window.__QA.v1.daily && window.__QA.v1.daily.plan.tasks.map(t=>t.act+':'+(t.skill||''))")
+        page.locator('#td-vle [data-dd]').first.click()
+        page.wait_for_timeout(300)
+        done = page.evaluate("window.__QA.v1.daily.plan.tasks.filter(t=>t.state==='done').length")
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.locator('#vle-tabs button[data-t="prog"]').click()
+        page.wait_for_timeout(300)
+        prog = page.locator('#vle-body').inner_text()
+        page.locator('#vle-tabs button[data-t="learn"]').click()
+        page.wait_for_timeout(400)
+        n_learn = page.locator('#vle-body details[data-sl]').count()
+        ok = ('Kế hoạch VSTEP hôm nay' in plan_txt and saves[:1] == [0] and tasks and tasks[-1] == 'recap:' and done == 1
+              and 'Hồ sơ năng lực' in prog and 'Chưa đủ bằng chứng' in prog and n_learn == 30
+              and page.evaluate("window.__QA.aiCalls.length") == 0 and len(gem) == 0 and not perrs)
+        self.record("VSTEP-V1", "Kế hoạch ngày lưu máy chủ (CAS), đánh dấu xong; Hồ sơ năng lực + readiness; 30 phương pháp; 0 AI",
+                    ok, f"saves={saves}, tasks={tasks}, done={done}, learn={n_learn}, pageErrors={perrs[:2]}")
+    finally:
+        ctx.close()
+
+QARunner.test_vstep_v1 = _vstep_v1
 
 
 def main() -> int:
