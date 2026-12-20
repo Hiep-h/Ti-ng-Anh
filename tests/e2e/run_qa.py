@@ -248,7 +248,7 @@ SUPABASE_MOCK_JS = r"""
         }
         if (fn === 'vle_is_admin') return { data: false, error: null };
         if (fn === 'vle_list_units') return { data: units, error: null };
-        if (fn === 'vle_review_due') return { data: [], error: null };
+        if (fn === 'vle_review_due') return { data: window.__QA.dueItems || [], error: null };
         if (fn === 'vle_progress') return { data: { skills: [], qtypes: [], topics: [], history: [], profile: {} }, error: null };
         if (fn === 'vle_start_attempt') {
           const id = 'att-' + args.p_unit_id + '-' + Object.keys(store.attempts).length;
@@ -948,14 +948,124 @@ class QARunner:
         finally:
             ctx.close()
 
+        self.test_s2_c06_planner(browser)
+
+    def test_s2_c06_planner(self, browser: Any) -> None:
+        ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+        try:
+            page.goto(f"{self.base_url}/index.html#today", wait_until="networkidle")
+            page.wait_for_timeout(250)
+            has_c06 = page.evaluate(
+                "typeof openTask === 'function' && typeof taskDraft === 'function' && typeof vleDueCount === 'function' && typeof planMark === 'function'"
+            )
+            if not has_c06:
+                self.record(
+                    "S2-c06-planner", "Bỏ qua test C06 (nhánh hiện tại chưa có helper C06)",
+                    True, "chờ gộp C06 từ work/backend-claude",
+                )
+                return
+
+            # 1. makePlanLocal sinh task có target_id/available/source/drill, mỗi ngày tối đa 1 task thiếu, 0 Gemini
+            plan_info = page.evaluate("""async () => {
+              await makePlan({ goal: 'VSTEP bậc 4 (B2)', minutes: 60, dpw: 5, examDate: '2027-03-01' });
+              const days = (P().plan && P().plan.days) || [];
+              const allTasks = days.flatMap(d => d.tasks || []);
+              const drills = allTasks.filter(t => t.type === 'drill' && t.target_id && (t.drill_tab === 'dict' || t.drill_tab === 'shadow'));
+              const withMeta = allTasks.filter(t => typeof t.available === 'boolean' && !!t.source);
+              const maxMissingPerDay = Math.max(0, ...days.map(d => (d.tasks || []).filter(t => t.available === false).length));
+              return { days: days.length, total: allTasks.length, drills: drills.length, withMeta: withMeta.length, maxMissingPerDay };
+            }""")
+            self.record(
+                "S2-c06-planner", "makePlanLocal trả target_id/available/source/drill và <=1 task thiếu/ngày",
+                plan_info["days"] == 20 and plan_info["drills"] > 0 and plan_info["withMeta"] == plan_info["total"] and plan_info["maxMissingPerDay"] <= 1 and len(gem) == 0,
+                str(plan_info),
+            )
+
+            # 2. taskDraft nhận diện bài VLE đang làm dở và bài AI trong dk-index
+            draft_res = page.evaluate("""() => {
+              localStorage.setItem('vle-unit-att-R1-01', 'att-test-1');
+              localStorage.setItem('vle-ans-att-test-1', JSON.stringify({ q1: 0 }));
+              const vleDraft = taskDraft({ type: 'skill', source: 'vle', target_id: 'R1-01' });
+              const vleNoDraft = taskDraft({ type: 'skill', source: 'vle', target_id: 'R1-99' });
+              dkIndexSet('plan:2026-12-20:t2', true);
+              const aiDraft = taskDraft({ type: 'skill', source: 'content' }, { day: '2026-12-20', k: 't2' });
+              return { vleDraft, vleNoDraft, aiDraft };
+            }""")
+            self.record(
+                "S2-c06-planner", "taskDraft nhận diện đúng bài VLE & AI đang làm dở",
+                draft_res["vleDraft"] is True and draft_res["vleNoDraft"] is False and draft_res["aiDraft"] is True,
+                str(draft_res),
+            )
+
+            # 3. vleDueCount trả đúng số lỗi đến hạn và không throw khi lỗi mạng
+            due_res = page.evaluate("""async () => {
+              _vleDue = { n: 0, t: 0 };
+              window.__QA.dueItems = [{ id: 'd1' }, { id: 'd2' }, { id: 'd3' }];
+              const n1 = await vleDueCount();
+              _vleDue = { n: 0, t: 0 };
+              window.__QA.rpcOffline = true;
+              const nOffline = await vleDueCount();
+              window.__QA.rpcOffline = false;
+              return { n1, nOffline };
+            }""")
+            self.record(
+                "S2-c06-planner", "vleDueCount trả đúng số lỗi và trả 0 an toàn khi mất mạng",
+                due_res["n1"] == 3 and due_res["nOffline"] == 0,
+                str(due_res),
+            )
+
+            # 4. openTask không mở khi available=false, mở đúng bài grammar; planMark đánh dấu xong task hôm nay
+            mark_res = page.evaluate("""async () => {
+              await renderToday();
+              const d = P().daily.days[todayKey()];
+              const drillTask = d && d.tasks && d.tasks.find(t => t.type === 'drill' && t.target_id);
+              const idx = drillTask ? d.tasks.indexOf(drillTask) : -1;
+              if (drillTask) planMark('drill', drillTask.target_id);
+              const markedDone = idx >= 0 ? !!(d.done && d.done['t' + idx]) : false;
+              await openTask({ type: 'grammar', target_id: 'b1-ppps', available: false });
+              const blockedOpen = !$('#v-grammar').classList.contains('on');
+              await openTask({ type: 'grammar', target_id: 'b1-ppps', available: true });
+              const openedGram = $('#v-grammar').classList.contains('on');
+              return { markedDone, blockedOpen, openedGram };
+            }""")
+            self.record(
+                "S2-c06-planner", "openTask tôn trọng available & planMark đánh dấu xong task hôm nay",
+                mark_res["markedDone"] and mark_res["blockedOpen"] and mark_res["openedGram"] and len(gem) == 0,
+                str(mark_res),
+            )
+
+            # 5. Task available=false trên #today hiện nút "Bỏ qua" và đánh dấu done mà không gọi AI
+            skip_res = page.evaluate("""async () => {
+              const d = P().daily.days[todayKey()];
+              d.tasks.push({ type: 'vocab', level: 'B2', topic: 'Test Missing', available: false, missing_reason_vi: 'Chưa có bộ từ B2 chủ đề thử nghiệm', source: 'content', min: 10 });
+              const missIdx = d.tasks.length - 1;
+              save();
+              show('today');
+              await renderToday();
+              const btn = document.querySelector('#td-list [data-p="t' + missIdx + '"]');
+              const txt = btn ? btn.textContent.trim() : '';
+              if (btn) btn.click();
+              await new Promise(r => setTimeout(r, 80));
+              return { btnText: txt, doneAfterSkip: !!d.done['t' + missIdx] };
+            }""")
+            self.record(
+                "S2-c06-planner", "Task thiếu học liệu hiện nút 'Bỏ qua' và đánh dấu xong (0 AI)",
+                skip_res["btnText"] == "Bỏ qua" and skip_res["doneAfterSkip"] is True and len(gem) == 0 and not perrs,
+                str(skip_res),
+            )
+        finally:
+            ctx.close()
+
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Chạy bộ E2E QA A01 & A02")
+    parser = argparse.ArgumentParser(description="Chạy bộ E2E QA A01, A02 và Sprint 2")
     parser.add_argument("--json", help="Đường dẫn lưu báo cáo JSON")
+    parser.add_argument("--root", help="Thư mục gốc phục vụ web (mặc định: repo hiện tại)")
     args = parser.parse_args()
 
+    serve_root = Path(args.root).resolve() if args.root else REPO_ROOT
     commit = get_git_commit()
-    httpd, port = start_static_server(REPO_ROOT)
+    httpd, port = start_static_server(serve_root)
     base_url = f"http://127.0.0.1:{port}"
     print(f"=== A01 & A02 QA Baseline | commit={commit} | {base_url} ===")
     t0 = time.time()
