@@ -29,7 +29,7 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1756)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1800)
             self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
             self.assertGreaterEqual(m['counts']['dictation'], 100)
             self.assertGreaterEqual(m['counts']['shadowing'], 100)
@@ -50,6 +50,9 @@ class ContentTests(unittest.TestCase):
             # All 48 A1-B2 curriculum IDs must have actual static lessons.
             curriculum = json.loads((out / 'curriculum/a1-b2.json').read_text())['units']
             core_ids = {u['grammar_id'] for u in curriculum}
+            self.assertEqual(len({u['can_do_vi'] for u in curriculum}), 48)
+            goals = json.loads((TOOLS.parent / 'content-src/curriculum_can_do.json').read_text())
+            self.assertEqual({u['grammar_id']: u['can_do_vi'] for u in curriculum}, goals)
             self.assertEqual(len(core_ids),48)
             self.assertEqual({g for g in actual_grammar_ids if g[:2] in ('a1','a2','b1','b2')}, core_ids)
             for bank in ('dictation','shadowing'):
@@ -90,7 +93,7 @@ class ContentTests(unittest.TestCase):
                 self.assertEqual(set(answer_positions), set(range(3 if part==2 else 4)))
                 self.assertLessEqual(max(answer_positions.values()) - min(answer_positions.values()),
                                      max(2,len(qs)//5))
-            self.assertGreaterEqual(m['counts']['toeic_questions'], 247)
+            self.assertGreaterEqual(m['counts']['toeic_questions'], 265)
             self.assertEqual(len({q['id'] for t in toeic for q in t['items']}), m['counts']['toeic_questions'])
             self.assertTrue(all(e['version']==t['version'] for e,t in zip(m['banks']['toeic'],toeic)))
             for part in (3,4):

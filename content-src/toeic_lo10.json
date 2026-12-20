@@ -350,7 +350,7 @@
     },
     {
       "id": "toeic-p5-b1-lo10-01",
-      "version": 1,
+      "version": 2,
       "part": 5,
       "skill": "reading",
       "level": "B1",
@@ -391,7 +391,7 @@
           "options": [
             "repairs",
             "will repair",
-            "has repair",
+            "has repaired",
             "was repairing"
           ],
           "answer": 3,

@@ -15,8 +15,9 @@ Q_PUBLIC = {'id','qtype','q','options'}
 Q_PRIVATE = {'id','qtype','answer','explain_vi','evidence','evidence_quote','why_vi'}
 EXPECTED = {('reading',None):4,('listening',1):8,('listening',2):3,('listening',3):3,
             ('speaking',1):2,('speaking',2):2,('speaking',3):2,('writing',1):2,('writing',2):2}
+PROFILES = {10: EXPECTED, 11: {**EXPECTED, ('reading',None):6, ('speaking',1):4, ('speaking',2):4, ('speaking',3):4, ('writing',1):4, ('writing',2):4}}
 Q_COUNTS = {('reading',None):10,('listening',1):1,('listening',2):4,('listening',3):5}
-FORBIDDEN = {'answer','script','translation_vi','evidence','evidence_quote','explain_vi','why_vi','guide','private_payload'}
+FORBIDDEN = {'answer','script','translation_vi','evidence','evidence_quote','explain_vi','why_vi','guide','private_payload','transcript','model_answers'}
 ROOT=Path(__file__).resolve().parents[1]
 
 def need(ok,message):
@@ -32,19 +33,24 @@ def recursively_safe(obj):
         for x in obj:recursively_safe(x)
 
 def validate(bank, private=False):
+    need(set(bank)=={'schema_version','status','units'},'unknown bank field')
     need(bank.get('schema_version')==1 and bank.get('status')=='draft','bank must be draft schema 1')
     units=bank.get('units')
     need(isinstance(units,list),'units must be list')
+    need(bool(units) and isinstance(units[0],dict),'bank must contain units')
+    match=re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L(10|11)-\d{2}',str(units[0].get('id')))
+    need(match is not None,'unknown lot')
+    lot=int(match.group(1));expected=PROFILES[lot]
     counts=Counter();qids=set();ids=set();families=set();prompts=set();answers={}
     for u in units:
         uid=u.get('id')
-        need(isinstance(uid,str) and re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L10-\d{2}',uid),f'invalid ID {uid}')
+        need(isinstance(uid,str) and re.fullmatch(rf'(?:R|L[123]|S[123]|W[12])-L{lot}-\d{{2}}',uid),f'invalid ID {uid}')
         need(uid not in ids and u.get('family_id')==uid and uid not in families,f'duplicate ID/family {uid}')
         ids.add(uid);families.add(uid)
         need(type(u.get('version')) is int and u['version']==1,f'{uid}: draft version 1 required')
         need(u.get('status')=='draft' and u.get('split')=='practice' and u.get('origin')=='original_practice',f'{uid}: invalid status/split/origin')
         sk=u.get('skill');part=u.get('part');k=(sk,part)
-        need(k in EXPECTED,f'{uid}: invalid skill/part');counts[k]+=1
+        need(k in expected,f'{uid}: invalid skill/part');counts[k]+=1
         prefix={'reading':'R','listening':f'L{part}','speaking':f'S{part}','writing':f'W{part}'}[sk]
         need(uid.startswith(prefix+'-'),f'{uid}: skill/ID mismatch')
         need(string(u.get('topic')) and string(u.get('target')),f'{uid}: missing metadata')
@@ -93,7 +99,7 @@ def validate(bank, private=False):
             if sk=='writing':
                 need(u.get('target_words')==(120 if part==1 else 250),f'{uid}: word requirement')
                 if part==1:need(len(u.get('requirements',[]))==3,f'{uid}: Task 1 requirements')
-    need(counts==EXPECTED,f'coverage mismatch {counts}')
+    need(counts==expected,f'coverage mismatch {counts}')
     if private:
         for k,a in answers.items():
             need(set(a)==set(range(4)) and max(a.values())-min(a.values())<=1,f'{k}: unbalanced answer positions')
@@ -125,7 +131,7 @@ def sql_seed(public, private):
         lines.append(f"insert into public.vle_units(id,version,family_id,skill,part,topic,status,public_payload) values ({uid},{v},{fam},{quote(u['skill'])},{part},{quote(u['topic'])},'draft',{j(u)}) on conflict do nothing;")
         lines.append(f"insert into public.vle_unit_private(unit_id,unit_version,private_payload) values ({uid},{v},{j(p)}) on conflict do nothing;")
         # Abort entire transaction if a conflicting ID already contains different data.
-        lines.append(f"do $$ begin if not exists(select 1 from public.vle_units where id={uid} and version={v} and family_id={fam} and skill={quote(u['skill'])} and part is not distinct from {part} and topic={quote(u['topic'])} and public_payload={j(u)}) or not exists(select 1 from public.vle_unit_private where unit_id={uid} and unit_version={v} and private_payload={j(p)}) or not exists(select 1 from public.vle_families where family_id={fam} and split='practice') then raise exception 'VLE lot 10 conflicting ID: %', {uid}; end if; end $$;")
+        lines.append(f"do $$ begin if not exists(select 1 from public.vle_units where id={uid} and version={v} and family_id={fam} and skill={quote(u['skill'])} and part is not distinct from {part} and topic={quote(u['topic'])} and public_payload={j(u)}) or not exists(select 1 from public.vle_unit_private where unit_id={uid} and unit_version={v} and private_payload={j(p)}) or not exists(select 1 from public.vle_families where family_id={fam} and split='practice') then raise exception 'VLE conflicting ID: %', {uid}; end if; end $$;")
     return '\n'.join(lines+['commit;',''])
 
 def dump(path,obj):path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -136,6 +142,6 @@ def main():
     need(a.output is not None,'export requires outside-repo output');dest=a.output.resolve()
     need(not dest.is_relative_to(ROOT),'Do not export answer keys inside repository')
     dest.mkdir(parents=True,exist_ok=True);pub,priv=project(bank)
-    dump(dest/'units.public.json',pub);dump(dest/'units.private.json',priv);(dest/'seed_lot10.sql').write_text(sql_seed(pub,priv),encoding='utf-8')
+    dump(dest/'units.public.json',pub);dump(dest/'units.private.json',priv);(dest/f"seed_lot{pub['units'][0]['id'].split('-')[1][1:]}.sql").write_text(sql_seed(pub,priv),encoding='utf-8')
     print(json.dumps(validate(bank,True)))
 if __name__=='__main__':main()

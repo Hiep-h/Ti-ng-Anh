@@ -142,22 +142,22 @@ files['dictionary'] = [w('dict/index.json', {"id": "dict-index", "version": 1, "
     "provenance": prov(["KAIKKI", "CMU"], note="Dạng từ mới khai báo trong nguồn; lô cũ dùng quy tắc + bảng bất quy tắc. IPA lấy từ Vocabulary Bank, chưa đối chiếu CMUdict")})]
 
 # 8. Curriculum: 48 đơn vị A1–B2 theo ID ngữ pháp sẵn có
-CANDO = {"A1": "Hiểu và dùng câu rất quen thuộc về bản thân, gia đình, nơi ở; trao đổi đơn giản khi người kia nói chậm.",
-         "A2": "Trao đổi thông tin quen thuộc hằng ngày; kể ngắn về quá khứ, kế hoạch; viết tin nhắn đơn giản.",
-         "B1": "Hiểu ý chính về chủ đề quen thuộc; xử lý tình huống khi đi lại; viết văn bản liên kết đơn giản; nêu và giải thích ý kiến.",
-         "B2": "Hiểu văn bản phức tạp về chủ đề cụ thể và trừu tượng; giao tiếp trôi chảy; viết rõ ràng, chi tiết và lập luận có ưu nhược điểm."}
+CANDO = read_json(SRC / "curriculum_can_do.json")
+expected_cando = {gid for lv in ["A1", "A2", "B1", "B2"] for gid, _, _ in GRAM[lv]}
+if set(CANDO) != expected_cando or len(set(CANDO.values())) != len(expected_cando) or any(not isinstance(v, str) or not v.strip() for v in CANDO.values()):
+    raise ValueError("Curriculum can-do must contain a distinct objective for every grammar ID")
 SK = ["reading", "listening", "writing", "speaking"]
 units, prev = [], None
 for lv in ["A1", "A2", "B1", "B2"]:
     for i, (gid, title, summ) in enumerate(GRAM[lv]):
         uid = f"cu-{lv.lower()}-{i+1:02d}"
         units.append({"id": uid, "level": lv, "order": len(units) + 1, "title": title.replace("\\'", "'"), "objective_vi": summ.replace("\\'", "'"),
-                      "can_do_vi": CANDO[lv], "skill_focus": SK[i % 4], "vocab_topic": TOPICS[(i + {"A1": 0, "A2": 3, "B1": 6, "B2": 9}[lv]) % len(TOPICS)],
+                      "can_do_vi": CANDO[gid], "skill_focus": SK[i % 4], "vocab_topic": TOPICS[(i + {"A1": 0, "A2": 3, "B1": 6, "B2": 9}[lv]) % len(TOPICS)],
                       "grammar_id": gid, "dictation_level": lv, "shadowing_level": lv, "estimated_minutes": 60,
                       "prerequisites": [prev] if prev else [], "mastery": {"grammar_min_ratio": 0.8, "vocab_mastered_ratio": 0.7}})
         prev = uid
-files['curriculum'] = [w('curriculum/a1-b2.json', {"id": "curriculum-a1-b2", "version": 1, "units": units,
-    "provenance": prov(["CEFR", "EGP", "MAC-B1", "MAC-B2", "CAM-EGIU"], note="Thứ tự theo danh sách GRAM của web; can-do diễn đạt lại theo thang chung CEFR")})]
+files['curriculum'] = [w('curriculum/a1-b2.json', {"id": "curriculum-a1-b2", "version": 2, "units": units,
+    "provenance": prov(["CEFR", "EGP", "MAC-B1", "MAC-B2", "CAM-EGIU"], note="Thứ tự theo danh sách GRAM của web; can-do tự soạn theo điểm ngữ pháp và kỹ năng; mục tiêu thực hành, không phải chứng nhận CEFR")})]
 
 # 9. TOEIC-inspired public practice, independent of VSTEP registry.
 toeic = []

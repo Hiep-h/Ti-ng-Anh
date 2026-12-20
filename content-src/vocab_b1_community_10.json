@@ -1,6 +1,6 @@
 {
   "id": "b1-community-10",
-  "version": 1,
+  "version": 2,
   "lvl": "B1",
   "cat": "topic",
   "topic": "Society & social issues",
@@ -29,7 +29,9 @@
         }
       ],
       "forms": [
-        "community centres"
+        "community centres",
+        "community center",
+        "community centers"
       ]
     },
     {
@@ -238,7 +240,9 @@
           "vi": "cộng đồng"
         }
       ],
-      "forms": []
+      "forms": [
+        "neighborhood watch"
+      ]
     },
     {
       "id": "shared-space.n.1",
@@ -403,6 +407,6 @@
     "author": "Đốm (ChatGPT)",
     "status": "pilot",
     "reviewer": null,
-    "level_note": "Ước tính CEFR, tự soạn theo bối cảnh TOEIC, không phải đề ETS."
+    "level_note": "Tự soạn theo bối cảnh VSTEP; CEFR ước tính, chưa hiệu chuẩn."
   }
 }

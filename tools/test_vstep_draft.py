@@ -15,6 +15,22 @@ class DraftTests(unittest.TestCase):
         self.assertEqual(validate(self.pub),{'units':28,'questions':75,'by_skill':{'reading':4,'listening':14,'speaking':6,'writing':4}})
         self.assertEqual(len({u['id'] for u in self.pub['units']}),28)
 
+    def test_lot11_and_cross_lot(self):
+        new=json.loads((ROOT/'content-src/vstep/lo11.public.json').read_text())
+        self.assertEqual(validate(new),{'units':40,'questions':95,'by_skill':{'reading':6,'listening':14,'speaking':12,'writing':8}})
+        combined=self.pub['units']+new['units']
+        for field in ('id','family_id'):
+            self.assertEqual(len({u[field] for u in combined}),len(combined))
+        for field in ('text','prompt'):
+            values=[u[field].strip().casefold() for u in combined if field in u]
+            self.assertEqual(len(set(values)),len(values))
+        bad=copy.deepcopy(new)
+        bad['units'][0]['id']='R-L10-99'
+        with self.assertRaises(ValueError):validate(bad)
+        bad=copy.deepcopy(new)
+        bad['units'][0]['questions'][0]['explain_vi']='private'
+        with self.assertRaises(ValueError):validate(bad)
+
     def test_reject_answer_and_transcript(self):
         bad=copy.deepcopy(self.pub)
         bad['units'][0]['questions'][0]['answer']=0
@@ -23,6 +39,9 @@ class DraftTests(unittest.TestCase):
         next(u for u in bad['units'] if u['skill']=='listening')['script']='private'
         with self.assertRaises(ValueError):validate(bad)
         with self.assertRaises(ValueError):recursively_safe({'nested':[{'answer':0}]})
+        with self.assertRaises(ValueError):recursively_safe({'nested':[{'transcript':'private'}]})
+        bad=copy.deepcopy(self.pub);bad['extra']='unexpected'
+        with self.assertRaises(ValueError):validate(bad)
 
     def test_reject_ready_and_wrong_count(self):
         bad=copy.deepcopy(self.pub)
@@ -36,8 +55,10 @@ class DraftTests(unittest.TestCase):
     def test_private_roundtrip(self):
         src=json.loads(Path(os.environ['VSTEP_PRIVATE_INPUT']).read_text())
         pub,priv=project(src)
-        self.assertEqual(pub,self.pub)
-        self.assertEqual(len(priv),28)
+        lot=src['units'][0]['id'].split('-')[1][1:]
+        expected=json.loads((ROOT/f'content-src/vstep/lo{lot}.public.json').read_text())
+        self.assertEqual(pub,expected)
+        self.assertEqual(len(priv),len(expected['units']))
         for u,p,q in zip(src['units'],pub['units'],priv):
             for item,public,key in zip(u.get('questions',[]),p.get('questions',[]),q['questions']):
                 self.assertEqual(item['id'],public['id'])
@@ -45,7 +66,7 @@ class DraftTests(unittest.TestCase):
                 self.assertNotIn('answer',public)
         sql=sql_seed(pub,priv)
         self.assertTrue(sql.endswith('commit;\n'))
-        self.assertEqual(sql.count('insert into public.vle_units('),28)
+        self.assertEqual(sql.count('insert into public.vle_units('),len(expected['units']))
         bad=copy.deepcopy(src)
         bad['units'][0]['questions'][0]['evidence'][0]['quote']='not in the passage'
         with self.assertRaises(ValueError):project(bad)
