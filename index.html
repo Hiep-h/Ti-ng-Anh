@@ -4210,7 +4210,7 @@ async function installDeck(d){
 async function renderPreDecks(){
   const el=$('#v-pre');if(!el||!CNT)return;const all=await cntDeckMeta();
   if(!all.length){el.innerHTML='';return;}
-  const lvs=['A1','A2','B1','B2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
+  const lvs=['A1','A2','B1','B2','C1','C2'].filter(l=>all.some(d=>d.lvl===l));const P0=P();
   let lv=state.preLvl;if(!lvs.includes(lv)){const g=(P0.test&&P0.test.overall)||P0.daily.level||'B1';lv=lvs.includes(g)?g:lvs[0];}
   const ds=all.filter(d=>d.lvl===lv);
   el.innerHTML=`<h2>Bộ từ soạn sẵn</h2><p class="mute" style="margin-top:0">${all.length} bộ, ${all.reduce((a,d)=>a+(d.n||0),0)} từ. Có sẵn nghĩa, phát âm, ví dụ và từ liên quan; thêm vào là học ngay, không cần AI.</p>

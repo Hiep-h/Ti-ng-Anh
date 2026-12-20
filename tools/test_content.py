@@ -29,14 +29,14 @@ class ContentTests(unittest.TestCase):
             run('validate_content.py')
             manifest = out / 'manifest.json'
             m = json.loads(manifest.read_text())
-            self.assertGreaterEqual(m['counts']['vocab_cards'], 1711)
+            self.assertGreaterEqual(m['counts']['vocab_cards'], 1876)
             self.assertGreaterEqual(m['counts']['grammar_exercises'], 1440)
             self.assertGreaterEqual(m['counts']['dictation'], 100)
             self.assertGreaterEqual(m['counts']['shadowing'], 100)
             self.assertGreaterEqual(m['counts']['grammar_lessons'], 48)
             self.assertGreaterEqual(m['counts']['model_answers'], 50)
             self.assertEqual(m['counts']['curriculum_units'], 48)
-            for level, minimum in {'A1':265,'A2':279,'B1':621,'B2':546}.items():
+            for level, minimum in {'A1':318,'A2':302,'B1':651,'B2':561}.items():
                 self.assertGreaterEqual(m['vocab_by_level'][level], minimum)
             # Coverage and balance of the complete public practice bank and 30-question lessons.
             complete = set()
@@ -50,6 +50,9 @@ class ContentTests(unittest.TestCase):
             # All 48 A1-B2 curriculum IDs must have actual static lessons.
             curriculum = json.loads((out / 'curriculum/a1-b2.json').read_text())['units']
             core_ids = {u['grammar_id'] for u in curriculum}
+            self.assertEqual(len({u['can_do_vi'] for u in curriculum}), 48)
+            goals = json.loads((TOOLS.parent / 'content-src/curriculum_can_do.json').read_text())
+            self.assertEqual({u['grammar_id']: u['can_do_vi'] for u in curriculum}, goals)
             self.assertEqual(len(core_ids),48)
             self.assertEqual({g for g in actual_grammar_ids if g[:2] in ('a1','a2','b1','b2')}, core_ids)
             for bank in ('dictation','shadowing'):
@@ -81,8 +84,8 @@ class ContentTests(unittest.TestCase):
                              {q['q'] for q in b2['exercises'] if q['type']=='mcq'})
             # Catalog, stable IDs, and exact practice coverage.
             toeic = [json.loads((out / e['path']).read_text()) for e in m['banks']['toeic']]
-            self.assertGreaterEqual(len(toeic), 37)
-            floor = {2:36,3:15,4:15,5:80,6:36,7:41}
+            self.assertGreaterEqual(len(toeic), 43)
+            floor = {2:36,3:21,4:21,5:88,6:36,7:45}
             for part, minimum in floor.items():
                 qs = [q for t in toeic if t['part']==part for q in t['items']]
                 self.assertGreaterEqual(len(qs), minimum)
@@ -90,7 +93,7 @@ class ContentTests(unittest.TestCase):
                 self.assertEqual(set(answer_positions), set(range(3 if part==2 else 4)))
                 self.assertLessEqual(max(answer_positions.values()) - min(answer_positions.values()),
                                      max(2,len(qs)//5))
-            self.assertGreaterEqual(m['counts']['toeic_questions'], 223)
+            self.assertGreaterEqual(m['counts']['toeic_questions'], 265)
             self.assertEqual(len({q['id'] for t in toeic for q in t['items']}), m['counts']['toeic_questions'])
             self.assertTrue(all(e['version']==t['version'] for e,t in zip(m['banks']['toeic'],toeic)))
             for part in (3,4):
@@ -98,7 +101,9 @@ class ContentTests(unittest.TestCase):
             self.assertTrue(all(t['split']=='practice' for t in toeic))
             all_cards = {c['id']:d['id'] for e in m['banks']['vocab']
                          for d in [json.loads((out/e['path']).read_text())] for c in d['cards']}
-            self.assertEqual(json.loads((out/'dict/index.json').read_text())['card_decks'], all_cards)
+            self.assertEqual(json.loads((out/'dict/index.json').read_text())['card_deck'], all_cards)
+            self.assertTrue(all('version' in e and 'n' in e and 'status' in e for bank in ('vocab','grammar') for e in m['banks'][bank]))
+            self.assertFalse((out/'vstep').exists(), 'VLE draft content must never be emitted as public static bank')
             entries = [c for e in m['banks']['vocab'] for c in json.loads((out/e['path']).read_text())['cards']]
             self.assertEqual(len(entries),len({(c['w'].strip().casefold(),c['pos'].strip().casefold()) for c in entries}))
             original = snapshot()
@@ -189,7 +194,7 @@ class ContentTests(unittest.TestCase):
             manifest.write_text(json.dumps(m))
             self.assertIn('TOEIC Part 3: phân bố',run('validate_content.py',False))
             run('build_content.py')
-            tamper('dictionary','dict/index.json',lambda d:d['card_decks'].clear(),'card_decks')
+            tamper('dictionary','dict/index.json',lambda d:d['card_deck'].clear(),'card_deck')
             tamper('model','model/vle-lo3.json',lambda d:d['answers']['S2-02'].update(prompt_version=True),'số nguyên')
             deck.unlink()
             self.assertIn('thiếu file', run('validate_content.py', False))
