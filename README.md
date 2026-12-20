@@ -48,6 +48,22 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 13:10 · Đồng bộ `work/frontend-sprint2` lên `main` (`2e1ac29`) + đặc tả `A05`/`A06` + E2E 60/60 + nghe đủ 14/14 `legacy` Piper (Antigravity)
+- **Đồng bộ `main` (`2e1ac29`, PR #5 `C07`):** gộp sạch `origin/main` vào `work/frontend-sprint2` (commit `33a626b`), giữ bộ E2E `C07` (`vle-unit-audio`) và các đặc tả `A03`/`A04` đã có.
+- **Đặc tả UX `A05` & `A06` (không sửa `index.html` đồng thời với Claude):**
+  - `docs/qa/a05-listening-toeic-ux-spec.md`: hoàn thiện UX mobile 360–390px cho Phòng Nghe VLE (`vlePlayer` sticky, ghi chú khi khóa `#vle-sub`, nhãn `mock`), `#drill` (`drSource`), và `#toeic` (`renderToeicBank`/`openToeicSet` tiến độ theo Part, nút bộ tiếp theo).
+  - `docs/qa/a06-writing-speaking-ux-spec.md`: phòng Viết/Nói (đếm từ mục tiêu 120/250, xác nhận nộp thiếu từ), tách bạch 3 trạng thái chấm AI (`busy_grading`, lỗi lưu an toàn, `cached`), và khung "Tự soát bài" (`vleSupportHTML` đếm tiến độ checklist, không trùng `#vle-model`, ẩn trong `mock`).
+- **Mở rộng E2E `tests/e2e/run_qa.py` lên 60 ca (+2 ca `S2-support` cho migration 005 `vle_unit_support`):**
+  - Kiểm tra practice Viết sau nộp: hiện khung `Tự soát bài` + `Bài mẫu minh hoạ`, lưu checkbox `[data-ck="0"]` vào `localStorage['vle-ck-*']`, không trùng `#vle-model`, 390px không tràn ngang.
+  - Kiểm tra `mock` Viết sau nộp: ẩn hoàn toàn `Tự soát bài` và bài mẫu.
+  - **Kết quả chạy thực tế:** **60/60 PASS, 0 FAIL, 0 request Gemini** (`docs/qa/sprint2-e2e-60.json`, Playwright Chromium + Supabase mock cục bộ, không phải production).
+- **Nghe duyệt tiếp Piper (repo private `English-Learning-Private`, nhánh `review/anti-piper-lot16` @ `332934f`) & duyệt mù Đọc:**
+  - **Đã nghe đủ 14/14 file `legacy`** (nâng tổng số đã nghe trực tiếp lên **31/84**: **25 PASS, 6 FAIL, 53 pending**):
+    - **Bắt được 2 lỗi P0 mới ở `legacy`:** `L1-03` (`legacy/L1-03-v1.mp3`) và `L1-06` (`legacy/L1-06-v1.mp3`) **đọc thành tiếng nhãn người nói `"Clerk"` / `"Customer"` và dùng chung 1 giọng** do script viết liền 1 dòng. Quét regex toàn bộ 84 script xác nhận **chỉ duy nhất 2 file này** bị lỗi nhãn giữa dòng. Đề nghị Đốm sửa parser `render_vstep_piper.py` và render lại cùng 4 file FAIL `lot14` (`Qin`/`ASEAN`).
+    - 12/14 file `legacy` còn lại đều **PASS** sạch.
+  - **Duyệt mù `R-L12-02` (`lo12.public.json`, 10 câu):** khớp **10/10** với đáp án gốc, câu hỏi và phương án nhiễu rõ ràng (không đưa đáp án vào repo công khai).
+- **Chưa làm & chỗ cần review:** Chưa áp code `A03`–`A06` vào `index.html` (chờ chốt nhịp với Claude để tránh xung đột); còn 53/84 clip Piper `pending` (`lot10–14`) cần nghe tiếp; chưa kiểm trên production thật.
+
 ### 20/12/2026 – 12:55 · Giám sát & Review PR #5 của Antigravity (`claude/project-thread-4a6ayv` @ `8614c9b`)
 - **Review `C07` (migration 006 `vle_audio.sql` + `index.html` + lô 15–16):**
   - **Bảo mật & SQL:** `vle_unit_audio` bật RLS không policy, không sửa `public_payload` bất biến; bucket riêng `vle-unit-audio` kiểm chặt quyền đọc (admin hoặc đang có lượt làm đúng `unit_id/version`, khóa sau nộp ở `mock+holdout`) và quyền tải lên (chỉ admin + đúng khóa chờ gắn + khớp `audio_sha256`) → **sạch, 0 lỗi chặn**.

@@ -331,6 +331,8 @@ SUPABASE_MOCK_JS = r"""
               first_unassisted: true, is_retry: false, locked,
               raw_correct: 0, raw_total: 1,
               unit: a.unit, response: r0, assessments: a.assessments || [],
+              attempt_id: a.id,
+              support: (a.mode !== 'mock' && !locked && window.__QA.mockSupport) ? window.__QA.mockSupport : null,
             },
             error: null,
           };
@@ -427,6 +429,7 @@ class QARunner:
                 self.test_s2_open_task_drill_race(browser)
                 self.test_c07_listening_audio(browser)
                 self.test_progress_qtype_merge(browser)
+                self.test_s2_vle_unit_support(browser)
             finally:
                 browser.close()
 
@@ -1192,6 +1195,75 @@ def _progress_qtype_merge(self, browser: Any) -> None:
 
 
 QARunner.test_progress_qtype_merge = _progress_qtype_merge
+
+
+def _s2_vle_unit_support(self, browser: Any) -> None:
+    """Migration 005 (vle_unit_support): khung Tự soát bài hiện sau nộp ở practice, lưu checklist, ẩn ở mock."""
+    sample_support = {
+        "guide": {
+            "outline_vi": "Mở đầu chào hỏi, thân bài nêu 2 lý do, kết thư cảm ơn.",
+            "phrases": ["I am writing to...", "I would appreciate it if..."],
+            "checklist": ["Đủ ít nhất 120 từ", "Trả lời đủ 3 ý trong đề"],
+        },
+        "model": {
+            "answer": "Dear Friend, I am writing to share a few tips about your first week.",
+            "level_estimate": "B1-B2",
+        },
+    }
+    # 1. Practice: hiện đủ Tự soát bài + lưu checkbox + không trùng #vle-model + 390px không tràn ngang
+    ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+    try:
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.evaluate(f"window.__QA.aiMode = '503'; window.__QA.mockSupport = {json.dumps(sample_support, ensure_ascii=False)};")
+        page.locator('[data-start="W1-01"]').click()
+        page.wait_for_timeout(200)
+        page.locator("#vle-txt").fill(" ".join(["practice"] * 125))
+        page.locator("#vle-sub").click()
+        page.wait_for_timeout(500)
+        body = page.locator("#vle-body").inner_text()
+        has_panel = "Tự soát bài" in body and "Mở đầu chào hỏi" in body and "I am writing to..." in body
+        has_model = "Bài mẫu minh hoạ" in body and "B1-B2" in body
+        ck0 = page.locator('[data-ck="0"]')
+        ck0.check()
+        page.wait_for_timeout(100)
+        saved_ck = page.evaluate("""() => {
+          const k = Object.keys(localStorage).find(x => x.startsWith('vle-ck-'));
+          return k ? JSON.parse(localStorage.getItem(k) || '{}')['0'] === true : false;
+        }""")
+        no_dup_model = page.locator("#vle-model").inner_text().strip() == ""
+        overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth")
+        self.record(
+            "S2-support", "Practice Viết sau nộp: hiện Tự soát bài, lưu checklist, không trùng #vle-model, 390px không tràn",
+            has_panel and has_model and saved_ck and no_dup_model and not overflow and not perrs,
+            f"panel={has_panel}, model={has_model}, savedCk={saved_ck}, noDup={no_dup_model}, overflow={overflow}, pageErrors={len(perrs)}",
+        )
+    finally:
+        ctx.close()
+
+    # 2. Mock: không hiển thị Tự soát bài và không lộ bài mẫu
+    ctx, page, gem, perrs, cerrs = self.new_page(browser, viewport={"width": 390, "height": 844})
+    try:
+        page.goto(f"{self.base_url}/index.html#vle", wait_until="networkidle")
+        page.wait_for_timeout(200)
+        page.evaluate(f"window.__QA.forceMode = 'mock'; window.__QA.aiMode = '503'; window.__QA.mockSupport = {json.dumps(sample_support, ensure_ascii=False)};")
+        page.locator('[data-start="W1-01"]').click()
+        page.wait_for_timeout(200)
+        page.locator("#vle-txt").fill(" ".join(["mock"] * 125))
+        page.locator("#vle-sub").click()
+        page.wait_for_timeout(500)
+        body = page.locator("#vle-body").inner_text()
+        hidden_in_mock = ("Tự soát bài" not in body) and ("Bài mẫu minh hoạ" not in body) and ("Dear Friend" not in body)
+        self.record(
+            "S2-support", "Mock Viết sau nộp: ẩn hoàn toàn khung Tự soát bài và bài mẫu",
+            hidden_in_mock and not perrs,
+            f"hiddenInMock={hidden_in_mock}, pageErrors={len(perrs)}",
+        )
+    finally:
+        ctx.close()
+
+
+QARunner.test_s2_vle_unit_support = _s2_vle_unit_support
 
 
 def main() -> int:
