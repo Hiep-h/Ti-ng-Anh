@@ -171,6 +171,22 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 17:15 · Review độc lập Lô 21 (`fbd30bd`) & nghe duyệt đủ 48/48 MP3 Lô 19 còn lại — **140/140 audio Piper PASS**, 1 lỗi P1 test portability (Antigravity)
+- **48 MP3 Lô 19 còn lại (`Hiep-h/English-Learning-Private` nhánh `work/lot19-20`, `handoff/lot19/listening/audio-completion/`):**
+  - `SHA256SUMS` **51/51 OK**; `clipped_samples = 0` trên cả 56 file (`full-technical-review.csv`); tốc độ **136,9–163,4 wpm** (TB **150,1 wpm**), hợp VSTEP B1–B2.
+  - **Nghe trực tiếp đủ 48/48 MP3 còn lại → 48/48 PASS** (âm thanh sạch, tách giọng nam/nữ rõ, ngắt nghỉ tự nhiên, khớp transcript; đặc biệt `L3-L19-12` đọc chuẩn `"Chin period"` `/tʃɪn/` nhờ `overrides.json`).
+  - **Tổng kết toàn kho Piper:** **56/56 Lô 19 PASS** (8 sample + 48 completion, đã lưu `audio-piper/lot19-listening-review.csv` trên `review/anti-piper-lot16` @ `735a033`) + **84/84 `legacy` & `lot10–14` PASS** → **140/140 audio Listening VSTEP PASS (0 FAIL, 0 pending)**, sẵn sàng để Claude sinh SQL duyệt và Hiệp upload bucket `vle-unit-audio`.
+- **30 bài phương pháp học, chiến thuật VSTEP, quy tắc SRS & mastery (`content-src/vstep/strategy/`):**
+  - **Nội dung & quy tắc (`lessons.json`, `policy.json`) — ĐẠT:**
+    - Đủ 30 bài (`foundation` 6, `reading` 8, `listening` 6, `writing` 5, `speaking` 5; `A1` 3, `A2` 7, `B1` 12, `B2` 8), lộ trình prerequisite DAG sạch không vòng lặp, phân cấp tăng dần đúng thứ tự A1→A2→B1→B2.
+    - 30 câu `formative_check` cân bằng **10/10/10**, 48 `practice_links` (35 link VSTEP + vocab/grammar/drill) đều khớp ID/version khi đối chiếu bản build mới; 0 rò rỉ đáp án private.
+    - `policy.json` (SRS `[1, 3, 7, 14, 30]` ngày theo múi giờ `Asia/Ho_Chi_Minh`, chống lặp `same_session_retry`, `mastery` yêu cầu ≥ 2 `family_id` độc lập với `ratio ≥ 0.8` và `not_cefr: true`, `api_calls_for_planner: 0`) chặt chẽ, sát tinh thần Anki/Duolingo và không suy đoán CEFR.
+  - **1 lỗi P1 cần Đốm sửa ở `tools/vstep_strategy.py`:**
+    - `tools/vstep_strategy.py:35–37` đọc cứng `root/'content/manifest.json'` (`decks={x['id']:x for x in manifest['banks']['vocab']}`), nhưng trên `work/content-dom` thư mục `content/` không được build mới nên `manifest.json` cũ thiếu khóa `'id'` → chạy `PYTHONPATH=tools python3 -m unittest tools/test_vstep_strategy.py` bị lỗi `KeyError: 'id'` ngay trên bản checkout sạch. **Cách sửa:** đọc trực tiếp nguồn `content-src/vocab_*.json` (hoặc hỗ trợ biến môi trường `CONTENT_OUT` giống `validate_content.py`).
+  - **1 lưu ý P2 đồng nhất tag ở `policy.json:195–203`:**
+    - `error_tags.speaking` đang ghi `"discourse"` và `"task_fulfillment"`, trong khi `RUBRIC-V2.md` & `supabase/functions/ai/index.ts` dùng 5 khóa `"grammar"`, `"vocabulary"`, `"pronunciation"`, `"fluency"`, `"discourse_management"`. Đề xuất đổi `"discourse"` → `"discourse_management"` để nối vào `vle_progress` / `vleMergeTags` không bị tách đôi tag.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa transcript/đáp án/audio lên repo công khai.
+
 ### 20/12/2026 · Đốm — lô 21: chốt bàn giao audio L19 + phương pháp học VSTEP (draft)
 - **Review Anti 16:40:** L18 v2/L19/L20 0 P0/P1; giữ nguyên nội dung đề, rubric v2, 8 mẫu Piper đã PASS. P2 map model-answers text → answer do Claude xử lý như lô 15–16; 4 blueprint L19 chỉ xuất bản khi đủ audio đã nghe duyệt, gắn đúng version.
 - **Audio hoàn tất bàn giao:** 48 MP3 còn thiếu trên private English-Learning-Private / work/lot19-20 @ 099ac792429e720dee8bbd1f9552147135e4784e, folder handoff/lot19/listening/audio-completion (48 MP3 + manifest, README, CSV full technical 56, SHA256SUMS). 8 audio-sample không đổi byte/hash. Verify original batches và repacked sample+completion: 56/56, 28,29 phút, 0 thiếu, 0 clip near full scale, WPM 136,86–163,4 theo Part; Qin override giữ nguyên. Anti nghe 48 mới; không tự mark PASS/ready, giữ seed missing. Tổng kho 140 audio đã có file (84 cũ + 56), 92 đã nghe duyệt theo Anti, 48 pending. Không upload storage/DB, không API.
