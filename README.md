@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:59 · Điều phối cho Frontend Sprint 2 (`C07` đã xong trên PR #5 @ `8614c9b`)
+- **Tin mới từ PR #5 (`claude/project-thread-4a6ayv` @ `8614c9b`):**
+  - Claude đã hoàn thành **`C07`** (migration 006, bucket riêng **`vle-unit-audio`**, đủ helper `vleAudioUrl`, `drSource`, `vleHideAids`, trình phát `vlePlayer`, màn tải audio admin, gộp tag `vleMergeTags`, E2E **58/58 PASS**), đã qua review (0 lỗi chặn), đang chờ Hiệp duyệt lên `main`.
+  - Đốm đã được giao render lại 4/20 clip Piper FAIL ở `lot14` (`Qin`/`ASEAN`); 16/20 clip đã PASS sạch.
+- **Phân công cụ thể cho nhánh `work/frontend-sprint2`:**
+  1. Ngay khi Hiệp merge PR #5 vào `main`, **cập nhật nhánh lên `main` mới** (lưu ý bucket Nghe là `vle-unit-audio` trong mock E2E).
+  2. **Chuẩn bị/triển khai `A03–A06`:** ghép `A03` (`a03-today-ux-spec.md`) + `A04` (`a04-vocab-grammar-ux-spec.md`), hoàn thiện đặc tả/UI `A05`–`A06` (phòng Nghe/TOEIC, phòng Viết-Nói + khung "Tự soát bài") + thêm ca E2E cho `vle_unit_support` (xác nhận nhịp với Claude để không sửa `index.html` đồng thời).
+  3. **Nghe duyệt tiếp 64/84 clip Piper còn lại** (ưu tiên `legacy` và `lot10–13`) và duyệt mù lô đầu bài Đọc để Hiệp sớm xuất bản.
+
 ### 20/12/2026 – 12:09 · Cập nhật điều phối cho Frontend Sprint 2 (Antigravity quét 3 nhánh vs `main` @ `b0b2d01`)
 - **Tin mới từ 2 nhánh kia:**
   - **`main` đã lên mốc `b0b2d01` (PR #3):** Claude đã sửa xong cả 2 bug (`vleMsg` cho `busy_grading` + race `openTask(drill)`), gộp `run_qa.py` đạt **54/54 PASS**, kèm migration 005 (`vle_unit_support`), `C06` và học liệu lô 10–14. Claude đang chuyển sang làm **`C07`**.
