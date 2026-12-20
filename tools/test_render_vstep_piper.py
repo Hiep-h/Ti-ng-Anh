@@ -3,11 +3,15 @@ import json
 import math
 import struct
 import shutil
+import ctypes.util
+import subprocess
+import sys
 import tempfile
 import unittest
 import wave
 from pathlib import Path
 from render_vstep_piper import split_turns, word_count, load_units, render_one, ROOT, RATE, outside
+from verify_vstep_audio import inspect_mp3
 
 class PiperTests(unittest.TestCase):
     def test_speakers(self):
@@ -15,6 +19,21 @@ class PiperTests(unittest.TestCase):
         self.assertEqual([x[0] for x in turns],['female','male'])
         self.assertEqual(word_count(turns),6)
         with self.assertRaises(ValueError):split_turns('Unknown: Hello.')
+        self.assertEqual(split_turns('Man: First line.\nContinuation.')[1][0],'male')
+    @unittest.skipUnless(sys.platform=="linux" and ctypes.util.find_library("seccomp"), "Linux/libseccomp required")
+    def test_offline_guard(self):
+        child="""import socket, errno
+for family in (socket.AF_INET, socket.AF_INET6):
+    try:
+        socket.socket(family, socket.SOCK_STREAM)
+    except OSError as e:
+        assert e.errno == errno.EPERM
+    else:
+        raise AssertionError("socket opened")
+"""
+        code=("from piper_offline_guard import deny_network\nimport subprocess,sys\ndeny_network()\n"
+              + f"subprocess.run([sys.executable, '-c', {child!r}],check=True)")
+        subprocess.run([sys.executable, '-c', code],cwd=ROOT/'tools',check=True)
     def test_reject_repo(self):
         with self.assertRaises(ValueError):outside(ROOT/'content')
     def test_duplicate_and_state(self):
@@ -41,5 +60,8 @@ class PiperTests(unittest.TestCase):
             self.assertTrue(135<=report['wpm']<=155)
             self.assertEqual(report['status'],'generated_preview_not_reviewed')
             self.assertGreater(report['bytes'],0)
+            metrics=inspect_mp3(dest)
+            self.assertEqual(metrics['clipped_samples'],0)
+            self.assertAlmostEqual(metrics['duration'],report['duration_seconds'],places=2)
 
 if __name__=='__main__':unittest.main()
