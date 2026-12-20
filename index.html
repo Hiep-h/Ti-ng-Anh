@@ -431,7 +431,7 @@ h1,h2,h3{font-weight:600}
   .toast-bar{bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 10px)}
 }
 /* Hiệp bỏ mục AI khỏi giao diện (20/12): ẩn nút cài đặt AI/key Gemini */
-#ai-btn{display:none!important}
+#ai-btn,#gpt-btn{display:none!important}
 /* chấm trạng thái đồng bộ: không ăn style .err của danh sách lỗi */
 .gptbtn .dot{flex:none;width:8px;height:8px;padding:0!important;margin:0!important;border:0!important;font-size:0}
 /* ---- shell pages (navy / trắng / xám ấm) ---- */
@@ -947,7 +947,7 @@ select,input,textarea{border-radius:8px}
   </div>
 </div>
 
-<div class="wrap"><div class="foot">Đăng nhập để lưu tiến độ vào tài khoản. AI dùng ChatGPT của bạn qua copy–dán. Phần nói thành chữ chạy tốt nhất trên Chrome. Điểm do AI chấm chỉ là ước lượng theo tiêu chí công khai của VSTEP/ETS, không thay thế điểm thi thật. Đề do AI soạn mới, không phải đề thi chính thức.
+<div class="wrap"><div class="foot">Đăng nhập để lưu tiến độ vào tài khoản. Phần nói thành chữ chạy tốt nhất trên Chrome. Điểm do AI chấm chỉ là ước lượng theo tiêu chí công khai của VSTEP/ETS, không thay thế điểm thi thật. Đề do AI soạn mới, không phải đề thi chính thức.
   <div class="note" id="ai-off" style="display:none">Chưa kết nối được AI của Claude ở đây. Bấm nút ChatGPT trên thanh menu để tạo đề và chấm bài bằng ChatGPT.</div></div></div>
 
 </main>
