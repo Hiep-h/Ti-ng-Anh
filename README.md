@@ -44,9 +44,64 @@ AGENTS.md                        quy tắc cho trợ lý AI (Codex/ChatGPT, Anti
 KE-HOACH.md                      nơi đề xuất và phản biện kế hoạch phát triển
 ```
 
+## Quyết định của Hiệp — lộ trình học tự động VSTEP (20/12/2026)
+
+**ĐÃ CHỐT PHƯƠNG ÁN, CHƯA TRIỂN KHAI.** Kết hợp ôn tập ngắt quãng lấy cảm hứng từ Anki, lộ trình cá nhân hóa lấy cảm hứng từ Duolingo và luyện đề VSTEP chuyên sâu. Mục tiêu: người học mở web, bấm “Bắt đầu học hôm nay”, hệ thống chọn bài, ôn lỗi và tăng độ khó; không cần tự tìm bài. Ưu tiên B1 rồi B2, sau đó TOEIC. Thiết kế riêng cho web, không sao chép giao diện hoặc dữ liệu độc quyền.
+
+### Thứ tự thực hiện (cổng kiểm định)
+
+| Mốc | Đầu ra | Điều kiện chuyển tiếp |
+| --- | --- | --- |
+| 21 — Chốt ngân hàng VSTEP | Hoàn thành bàn giao 56 audio L19, xử lý review L18–20, kiểm nguồn, rubric, template, 10 blueprint luyện 4 kỹ năng | Anti review, Hiệp duyệt; xác nhận version/hash, không gán nhãn đề thật hoặc mock chuẩn hóa cho practice |
+| 22 — Chiến thuật & bài học | Mỗi kỹ năng có bài hướng dẫn, ví dụ giải từng bước, bài áp dụng, ôn lỗi; lộ trình A1→A2→B1→B2 có prerequisites | Nội dung gắn ID học liệu thực tế; Anti kiểm độ khó, đáp án và hướng dẫn |
+| 23 — SRS & mastery | Quy tắc ôn từ, ngữ pháp, lỗi sai; lịch ôn và điểm thành thạo theo kỹ năng/dạng câu | Test lịch đến hạn, sai lại, bỏ ngày, không lặp đề vô hạn |
+| 24 — Daily planner | Kiểm tra đầu vào, thời lượng theo ngày, kế hoạch cá nhân, tiếp tục buổi dở, dashboard năng lực | Mobile QA, đồng bộ đa thiết bị, dữ liệu 2 người tách riêng đúng RLS |
+| 25 — Luyện thi & readiness | Luyện theo Part/Task, bài có timer, đề đủ 4 kỹ năng đã duyệt, báo cáo lỗi và kế hoạch ôn trước thi | Kiểm chấm điểm, bảo mật, audio, liệu pháp không dùng API; không dự báo đỗ khi thiếu hiệu chuẩn |
+| 26+ — Mở rộng | Vocabulary lên 4.000 mục tiêu; TOEIC LR rồi SW, chương trình riêng | Không làm suy giảm lộ trình VSTEP hoặc tăng chi phí API mặc định |
+
+Mốc là thứ tự đề xuất để triển khai, không phải cam kết đã hoàn thành hoặc ngày giao. Có thể chia nhỏ PR theo quyền hiện có; chỉ bắt đầu sau khi qua cổng kiểm định tương ứng.
+
+### Nội dung lộ trình và phương pháp
+
+- Reading: skimming/scanning, tìm evidence, chi tiết, suy luận, vocabulary/reference, NOT/EXCEPT, purpose/tone, insertion nếu có; phân tích distractor và luyện giới hạn thời gian.
+- Listening: đọc trước câu hỏi, dự đoán ngữ cảnh, paraphrase, bẫy phủ định/sửa ý, số liệu/tên, dictation/shadowing. Chỉ dùng audio đã duyệt; transcript/đáp án sau nộp.
+- Writing: phân tích yêu cầu, Task 1 thư/email (tối thiểu 120 từ), Task 2 luận (tối thiểu 250 từ); dàn ý theo dạng, mẫu ở mức B1/B2, checklist và sửa lỗi. Không đánh đồng thuộc template với đạt điểm.
+- Speaking: Part 1 giao tiếp, Part 2 thảo luận giải pháp, Part 3 phát triển chủ đề; luyện phản xạ, mở rộng ý, ví dụ, cách xử lý bí ý, ghi âm tự so sánh. Không suy đoán phát âm hoặc độ trôi chảy từ văn bản.
+- Từ vựng/ngữ pháp: học theo ngữ cảnh, từ/cụm, collocation, word family, vận dụng ở 4 kỹ năng; bài ngắn, gắn prerequisite và lỗi thực tế.
+- Mỗi lesson cần mục tiêu đo được, trình độ ước tính, thời lượng, prerequisite ID, skill/tag, hướng dẫn, ví dụ, bài thực hành, kiểm tra và tiêu chí hoàn thành; không tạo ID trùng, liên kết bằng version có sẵn.
+
+### Luồng “Bắt đầu học hôm nay”
+
+1. Thi đầu vào ngắn theo kỹ năng; thiếu dữ liệu thì dùng default A1/A2/B1 phù hợp mục tiêu người học tự chọn, đánh dấu chưa đủ bằng chứng (không tự kết luận CEFR).
+2. Chọn giờ học (15/30/45/60 phút), mục tiêu B1/B2, ngày thi tùy chọn; kế hoạch ưu tiên lỗi và ôn đến hạn, kỹ năng yếu, prerequisite, mức độ chưa làm; vẫn phân bổ các kỹ năng còn lại.
+3. Ví dụ 60 phút: 10 phút từ đến hạn + 10 phút ngữ pháp/sổ lỗi + 20 phút kỹ năng yếu + 15 phút kỹ năng bổ trợ + 5 phút kiểm tra/tổng kết. Giảm hoặc co giãn theo thời lượng và lịch ôn, không ép học hết backlog.
+4. Persist kế hoạch theo user/date/timezone Asia/Ho_Chi_Minh; tiếp tục attempt/draft dở, không đổi đề giữa bài. Nếu bỏ ngày: dời nhiệm vụ chưa xong, tính lại review đến hạn, không phạt do streak.
+5. Sau mỗi bài: chấm MCQ bằng server/code, cập nhật mastery và lỗi theo ID; chỉ mở giải thích/guide/mẫu khi đủ điều kiện; tạo nhiệm vụ ôn lại. Cho phép người học chọn lại hoặc bỏ qua bài với lý do.
+6. Định kỳ làm bài timed từ bank đã duyệt; so sánh tiến bộ theo từng kỹ năng, dạng câu, mức độ và thời gian. Bốn kỹ năng đầy đủ mới báo cáo kết quả tổng hợp, và chỉ là ước tính luyện tập nếu chưa hiệu chuẩn độc lập.
+
+### MVP thuật toán không gọi API (đề xuất để Anti phản biện, Claude triển khai)
+
+- SRS đơn giản, chưa tuyên bố FSRS/SM-2 chính xác: các mốc thành công 1/3/7/14/30 ngày, có thể điều chỉnh. Sai → lặp trong buổi với khoảng cách ít nhất 2 mục khác, rồi ôn ngày sau; khó → giữ hoặc giảm interval; đúng → tăng bậc; dễ → tăng khi đủ lịch sử. Lưu due_at, interval/step, lapse, last_result, attempts. Thẻ mới giới hạn theo thời lượng; ưu tiên đến hạn và lỗi lặp.
+- Mastery theo skill/tag + CEFR estimate: ghi nhận số lần làm độc lập, kết quả và lần gần nhất; tách attempt học có gợi ý khỏi bài độc lập. MVP có thể dùng EWMA điểm (trọng số mới 0,25) và yêu cầu >=80% trên ít nhất 2 lần độc lập từ những câu/bài khác nhau trước khi tăng mức; nhãn chỉ là mastery nội bộ, không phải điểm VSTEP chính thức. Các ngưỡng là giả thuyết cần pilot, không cứng nhắc.
+- Planner deterministic: due review → prerequisite → weak skill/error tags → kỹ năng bổ trợ; chọn trong các học liệu đủ quyền, approved, phù hợp level, không vừa làm lại cùng item. Tie-break ổn định theo ID/seed của buổi; giữ khoảng ôn và thời lượng; fallback nếu bank thiếu. Không dùng AI sinh lại đề.
+- Error notebook: item/version, tag, câu trả lời, lỗi/giải thích có sẵn, ngày sai, số lần lặp, trạng thái ôn; không tiết lộ nội dung locked trước submit. Với W/S chỉ dùng self-check/feedback đã có hoặc bài AI chấm theo yêu cầu người dùng, không suy diễn điểm nếu chưa có bằng chứng.
+- Chi phí: SRS, scheduler, MCQ, thống kê, từ/mẫu, hướng dẫn offline/DB. W/S AI tự chọn, dùng cache/cap hiện hành, không gọi AI tự động mỗi ngày; lưu kết quả theo attempt/version, không gọi lại khi xem lịch sử. Piper offline, signed URLs theo hợp đồng hiện có. Không thêm API trả phí.
+- QA: determinism, mốc ngày/timezone, nghỉ ngày, đổi mục tiêu, due backlog, resume, điểm/đáp án server, bài thiếu evidence, thiếu audio, dữ liệu người dùng tách riêng/RLS, mobile yếu mạng, idempotency/import và tương thích tiến độ cũ.
+
+### Phân công và phạm vi
+
+- Đốm: theo từng lô xây học liệu/chiến thuật/rubric, catalogue bài học và quy tắc SRS/mastery/planner (content-src, tools và tài liệu được chủ repo cấp quyền); kiểm test/build/validate rồi push nhánh riêng.
+- Anti: kiểm định nội dung, tham chiếu format, độ khó, rubric, nghe định tính audio, phản biện các ngưỡng và kiểm thử độc lập; ghi review README.
+- Claude: phản biện hợp đồng tích hợp, thực hiện code planner/UI tiến độ/DB/RLS/sync, lazy-load và kiểm thử staging. Dùng ID, version, manifest đã duyệt; không import/publish draft, không tự merge.
+- Hiệp: duyệt mỗi cổng, quyết định merge main. Mọi người giữ nguyên dữ liệu học viên, không đưa private keys, đáp án, transcript, audio hoặc seed lên public. Tuân AGENTS.md. 
+
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
+
+### 20/12/2026 · Hiệp + Đốm — chốt phương án lộ trình tự động
+- Hiệp đồng ý hướng SRS kiểu Anki + cá nhân hóa kiểu Duolingo + luyện VSTEP chuyên sâu, ưu tiên B1–B2 và hạn chế API. Xem mục “Quyết định của Hiệp — lộ trình học tự động VSTEP” ở trên.
+- Chỉ chỉnh README trên work/content-dom; chưa triển khai tính năng. Kế hoạch bắt đầu sau cổng review ngân hàng VSTEP; các ngưỡng mastery/SRS là MVP cần Anti phản biện và Claude test staging. Không thay đổi main, DB, UI hoặc bank hiện hành.
 
 ### 20/12/2026 · Đốm – lô 19–20 + Reading lô 18 v2 (work/content-dom)
 - L19: +56 Listening/140 MCQ (32 P1, 12 P2, 12 P3; B1/B2 28 mỗi mức); 4 chuỗi 35 câu, 20 motif tham khảo hồi tưởng 2023–2026; câu/script tự soạn, không phải đề thật. Piper offline preview riêng, seed missing/null, không publish trước kiểm nghe.
