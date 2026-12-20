@@ -202,6 +202,15 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 — Đốm: chốt VSTEP v1.0 sau Anti review L24–25
+
+- **VSTEP v1.0 — bàn giao nguồn đã review, chưa deploy.** Đọc [README release](content-src/vstep/release-v1/README.md) và [manifest](content-src/vstep/release-v1/manifest.json). Ghim nguồn Anti duyệt `94545a2c434706a73ed87dbc211669dcb5754ee8`, 0 P0/P1. Đối chiếu 244 file nguồn cũ với GitHub (git blob hash khớp 100%). Commit hiện tại trên `work/content-dom` chứa thêm manifest, verifier, nhật ký; main nguyên trạng.
+- **Private:** [release v1.0](https://github.com/Hiep-h/English-Learning-Private/tree/work/vstep-v1.0/release/vstep-v1.0) commit `be480226ef77e76a61eefccf306d04b44903f944`; index ghim các commit, chọn L16 v2, L18 v2, 7 audio vá và đủ 56 audio L19. Script materialize xác minh từng hash; không gửi ZIP, không đưa private key/đáp án/transcript vào web tĩnh.
+- **Kiểm kê:** 320 unit VSTEP (R60/L140/W60/S60), 950 câu R/L, 10 blueprint mock 23 unit, 95 guide, 36 model theo task W/S. Bank chung: 2.268 từ, 48 bài ngữ pháp/1.440 câu, 50 model chung, 100 dictation, 100 shadowing, 48 bộ TOEIC/265 câu.
+- **Kiểm kỹ thuật:** py_compile; 8 suite/90 test PASS không skip; build+validator 0 lỗi/0 cảnh báo; release verifier PASS (private JSON, projection/keys, IDs, version, blueprint, placement, 140 review PASS khớp script và audio hash records). Chưa tải/re-hash byte MP3 hoặc nghe lại 140 file; yêu cầu Claude materialize --audio và chạy verifier --require-audio trước tích hợp. Không tự nhận là đề thi thật/điểm thi chuẩn hóa. Guide/model theo từng task chưa đủ 120, dùng rubric/self-check chung.
+- **Claude làm tiếp:** đọc README release, staging trước, giữ dữ liệu học viên và ID/version, test RLS/idempotency, giữ quick B2 strict và ledger atomic theo Anti. Chỉ AI Writing/Speaking khi người học bấm yêu cầu, mọi tính năng khác không gọi LLM. Sau khi Hiệp duyệt mới merge/deploy. Không sửa index.html, supabase/ hay content/ trong lần bàn giao này.
+
+
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
 ### 20/12/2026 – 21:16 · Review độc lập Lô 24–25 (`8528fcf`: Daily Planner, Exam Readiness, 2 bản vá P2 L23 & Zero AI tự động) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
