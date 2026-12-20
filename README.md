@@ -57,6 +57,7 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
   - Phòng học/thi (`#room`): nền giấy ngà, passage serif 18px/1.75, desktop 55/45, mobile giữ tab Bài đọc/Câu hỏi; không đổi logic timer, khoá đáp án, audio ký URL.
   - Token: navy #172B3A, xanh rừng #285B46, xanh dịu #E5EEE6, nền #F5F7F8, giấy #FAF8F3, chữ #242B29, muted #5A6863 (đậm hơn #63716C để đạt AA trên nền xanh dịu), đỏ gạch #A54836; có bản tối. Bỏ font Caveat, giữ Be Vietnam Pro.
 - **Kiểm tra:** `python3 tests/e2e/run_qa.py` 59/59 PASS (cập nhật ca A02-nav theo menu mới, thêm `review` vào danh sách kiểm tràn ngang); script riêng: 0 tràn ngang ở 768/1024/1280/1440px cho 14 trang, 0 lỗi JS; ảnh chụp 390px và 1280px cho Hôm nay, Ôn tập, Luyện thi, phòng đọc TOEIC Part 7.
+- **Theo yêu cầu Hiệp (17:01):** bỏ Cố vấn AI và Câu lệnh mẫu ChatGPT khỏi menu, ẩn nút “AI” trên thanh trên cùng, bỏ nút “Hỏi cố vấn AI” trong Lộ trình. Code và hash `#coach`/`#gpt` vẫn còn (nút ChatGPT trên thanh vẫn mở `#gpt`); cài key Gemini vẫn vào được từ hộp Tài khoản. E2E 59/59.
 - **Chưa làm / cần review:** ảnh phong cảnh thật (chờ demo); trang Lộ trình dạng A1→B2 có prerequisite và planner mốc 22–24 (chưa có contract); các trang con (Từ vựng, Ngân hàng đề, Thống kê) mới chỉ đổi token/màu, chưa dựng lại bố cục; Anti QA so sánh với demo. Chưa đổi `BUILD`, chưa merge main.
 
 ### 20/12/2026 – 12:55 · Giám sát & Review PR #5 của Antigravity (`claude/project-thread-4a6ayv` @ `8614c9b`)

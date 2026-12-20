@@ -430,6 +430,8 @@ h1,h2,h3{font-weight:600}
   .top .gptbtn .dot{position:absolute;top:6px;right:6px}
   .toast-bar{bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 10px)}
 }
+/* Hiệp bỏ mục AI khỏi giao diện (20/12): ẩn nút cài đặt AI/key Gemini */
+#ai-btn{display:none!important}
 /* chấm trạng thái đồng bộ: không ăn style .err của danh sách lỗi */
 .gptbtn .dot{flex:none;width:8px;height:8px;padding:0!important;margin:0!important;border:0!important;font-size:0}
 /* ---- shell pages (navy / trắng / xám ấm) ---- */
@@ -566,10 +568,8 @@ select,input,textarea{border-radius:8px}
     <button data-v="vle" role="menuitem">Ngân hàng đề</button>
     <button data-v="bank" role="menuitem">Kho đề</button>
     <button data-v="toeic" role="menuitem">TOEIC</button>
-    <div class="mm-h" role="presentation">Theo dõi & AI</div>
+    <div class="mm-h" role="presentation">Theo dõi</div>
     <button data-v="progress" role="menuitem">Thống kê & bài làm</button>
-    <button data-v="coach" role="menuitem">Cố vấn AI</button>
-    <button data-v="gpt" role="menuitem">Câu lệnh mẫu cho ChatGPT</button>
   </div>
 </nav>
 <div class="top"><div class="in">
@@ -3825,7 +3825,7 @@ function planOverviewHTML(){
   return `<details class="tpl"><summary><span>Lộ trình của ${esc(p.name)} <small>${esc(pl.goal)}${pl.examDate?' · thi '+pl.examDate.split('-').reverse().join('/'):''} · ngày ${Math.min(pl.cur+1,pl.days.length)}/${pl.days.length}</small></span></summary><div class="tplb">
    <p>${esc(pl.summary)}</p>${(pl.weeks||[]).length?`<h5>Trọng tâm từng tuần</h5><ul>${pl.weeks.map(w=>`<li><b>Tuần ${w.week}:</b> ${esc(w.focus_vi)}</li>`).join('')}</ul>`:''}
    <h5>Các ngày học</h5><div class="tw"><table>${pl.days.map((d,i)=>`<tr${i===cur?' style="background:var(--ink-2)"':''}><td style="white-space:nowrap">${i<pl.cur?'✓ ':''}Ngày ${i+1}</td><td><b>${esc(d.title_vi)}</b><div class="mute">${d.tasks.map(x=>esc(taskLabel(x))).join(' · ')}</div></td></tr>`).join('')}</table></div>
-   <div class="row" style="margin-top:10px"><button class="btn ghost sm" id="pl-redo">Tạo lại lộ trình</button><button class="btn ghost sm" id="pl-retest">Làm lại bài test</button><button class="btn ghost sm" data-go="coach">Hỏi cố vấn AI</button></div></div></details>`;
+   <div class="row" style="margin-top:10px"><button class="btn ghost sm" id="pl-redo">Tạo lại lộ trình</button><button class="btn ghost sm" id="pl-retest">Làm lại bài test</button></div></div></details>`;
 }
 /* Lộ trình đi theo ngày học: hôm trước có học (làm ít nhất 1 phần) thì hôm nay sang ngày mới; phần chưa làm được mang sang, không bị kẹt */
 function dayStudied(x){if(!x||!x.done)return false;return Object.keys(x.done).some(k=>(k[0]==='t'||k==='review')&&x.done[k]===true)||!!x.complete;}

@@ -685,7 +685,7 @@ class QARunner:
                 page.wait_for_timeout(60)
                 if page.locator(f"#v-{v}.view.on").count() != 1:
                     dead_btns.append(v)
-            for v in ["vocab", "progress", "toeic", "coach", "grammar", "tips", "vle", "drill", "bank", "gpt"]:
+            for v in ["vocab", "progress", "toeic", "grammar", "tips", "vle", "drill", "bank"]:
                 more_btn.click()
                 page.wait_for_timeout(80)
                 item = page.locator(f'#more-m button[data-v="{v}"]')
@@ -699,7 +699,7 @@ class QARunner:
             self.record(
                 "A02-nav", "Không có nút chết trên thanh điều hướng mobile 390px",
                 len(dead_btns) == 0,
-                f"dead={dead_btns}" if dead_btns else "14/14 nút hoạt động",
+                f"dead={dead_btns}" if dead_btns else "12/12 nút hoạt động",
             )
             if dead_btns:
                 self.finding(
