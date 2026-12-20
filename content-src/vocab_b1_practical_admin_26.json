@@ -1,0 +1,342 @@
+{
+  "id": "b1-practical-admin-26",
+  "version": 1,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Education & learning",
+  "cards": [
+    {
+      "id": "booking.n.1",
+      "w": "booking",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈbʊkɪŋ/",
+      "accent": "BrE",
+      "vi": "việc đặt chỗ",
+      "def": "an arrangement to use a room, seat or service at a particular time",
+      "ex": "I made a booking for two nights.",
+      "ex_vi": "Tôi đã đặt phòng cho hai đêm.",
+      "col": [
+        "make a booking",
+        "cancel a booking"
+      ],
+      "fam": "book (v)",
+      "rel": [
+        {
+          "w": "reservation",
+          "type": "liên quan",
+          "vi": "sự đặt chỗ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "collection.n.1",
+      "w": "collection",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəˈlekʃən/",
+      "accent": "BrE",
+      "vi": "việc thu gom hoặc đến lấy",
+      "def": "the act of collecting something from a place",
+      "ex": "The parcel is ready for collection.",
+      "ex_vi": "Bưu kiện đã sẵn sàng để đến lấy.",
+      "col": [
+        "ready for collection",
+        "arrange collection"
+      ],
+      "fam": "collect (v)",
+      "rel": [
+        {
+          "w": "pickup",
+          "type": "liên quan",
+          "vi": "việc đến lấy"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "register.v.1",
+      "w": "register",
+      "pos": "v",
+      "lvl": "B1",
+      "ipa": "/ˈredʒɪstə/",
+      "accent": "BrE",
+      "vi": "đăng ký",
+      "def": "to put your name on an official list",
+      "ex": "You must register before Friday.",
+      "ex_vi": "Bạn phải đăng ký trước thứ Sáu.",
+      "col": [
+        "register online",
+        "register for a course"
+      ],
+      "fam": "registration (n)",
+      "rel": [
+        {
+          "w": "enrol",
+          "type": "liên quan",
+          "vi": "đăng ký học"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "compulsory.adj.1",
+      "w": "compulsory",
+      "pos": "adj",
+      "lvl": "B2",
+      "ipa": "/kəmˈpʌlsəri/",
+      "accent": "BrE",
+      "vi": "bắt buộc",
+      "def": "required by a rule rather than a choice",
+      "ex": "Attendance at the safety session is compulsory.",
+      "ex_vi": "Việc tham dự buổi hướng dẫn an toàn là bắt buộc.",
+      "col": [
+        "compulsory training",
+        "make something compulsory"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "mandatory",
+          "type": "liên quan",
+          "vi": "bắt buộc"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "suggestion.n.1",
+      "w": "suggestion",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/səˈdʒestʃən/",
+      "accent": "BrE",
+      "vi": "lời đề xuất",
+      "def": "an idea offered for someone to consider",
+      "ex": "Thank you for your suggestion about the timetable.",
+      "ex_vi": "Cảm ơn bạn vì đề xuất về thời khóa biểu.",
+      "col": [
+        "make a suggestion",
+        "consider a suggestion"
+      ],
+      "fam": "suggest (v)",
+      "rel": [
+        {
+          "w": "recommendation",
+          "type": "liên quan",
+          "vi": "lời đề nghị"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "improvement.n.1",
+      "w": "improvement",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ɪmˈpruːvmənt/",
+      "accent": "BrE",
+      "vi": "sự cải thiện",
+      "def": "a change that makes something better",
+      "ex": "There has been a clear improvement in her writing.",
+      "ex_vi": "Bài viết của cô ấy đã có sự cải thiện rõ rệt.",
+      "col": [
+        "make an improvement",
+        "notice an improvement"
+      ],
+      "fam": "improve (v)",
+      "rel": [
+        {
+          "w": "progress",
+          "type": "liên quan",
+          "vi": "tiến bộ"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "workshop.n.1",
+      "w": "workshop",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈwɜːkʃɒp/",
+      "accent": "BrE",
+      "vi": "buổi học thực hành",
+      "def": "a meeting where people learn a skill through activities",
+      "ex": "The library is holding a writing workshop.",
+      "ex_vi": "Thư viện đang tổ chức một buổi thực hành viết.",
+      "col": [
+        "attend a workshop",
+        "run a workshop"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "training session",
+          "type": "liên quan",
+          "vi": "buổi đào tạo"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "organiser.n.1",
+      "w": "organiser",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈɔːɡənaɪzə/",
+      "accent": "BrE",
+      "vi": "người tổ chức",
+      "def": "a person who plans and arranges an event",
+      "ex": "Please contact the organiser if you cannot attend.",
+      "ex_vi": "Vui lòng liên hệ người tổ chức nếu bạn không thể tham dự.",
+      "col": [
+        "event organiser",
+        "contact the organiser"
+      ],
+      "fam": "organise (v), organisation (n)",
+      "rel": [
+        {
+          "w": "coordinator",
+          "type": "liên quan",
+          "vi": "điều phối viên"
+        }
+      ],
+      "forms": [
+        "organizer"
+      ]
+    },
+    {
+      "id": "coordinator.n.1",
+      "w": "coordinator",
+      "pos": "n",
+      "lvl": "B2",
+      "ipa": "/kəʊˈɔːdɪneɪtə/",
+      "accent": "BrE",
+      "vi": "điều phối viên",
+      "def": "a person who arranges different people or activities so they work together",
+      "ex": "The volunteer coordinator assigned each person a task.",
+      "ex_vi": "Điều phối viên tình nguyện giao nhiệm vụ cho từng người.",
+      "col": [
+        "project coordinator",
+        "volunteer coordinator"
+      ],
+      "fam": "coordinate (v), coordination (n)",
+      "rel": [
+        {
+          "w": "organiser",
+          "type": "liên quan",
+          "vi": "người tổ chức"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "payment.n.1",
+      "w": "payment",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpeɪmənt/",
+      "accent": "BrE",
+      "vi": "khoản thanh toán",
+      "def": "money paid for goods or services",
+      "ex": "We received your payment yesterday.",
+      "ex_vi": "Chúng tôi nhận được khoản thanh toán của bạn hôm qua.",
+      "col": [
+        "receive a payment",
+        "payment method"
+      ],
+      "fam": "pay (v)",
+      "rel": [
+        {
+          "w": "fee",
+          "type": "liên quan",
+          "vi": "khoản phí"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "proof.n.1",
+      "w": "proof",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/pruːf/",
+      "accent": "BrE",
+      "vi": "bằng chứng",
+      "def": "information showing that something is true",
+      "ex": "Please bring proof of your booking.",
+      "ex_vi": "Vui lòng mang theo bằng chứng đặt chỗ.",
+      "col": [
+        "proof of identity",
+        "proof of purchase"
+      ],
+      "fam": "prove (v)",
+      "rel": [
+        {
+          "w": "evidence",
+          "type": "liên quan",
+          "vi": "bằng chứng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "out-of-stock.phr.1",
+      "w": "out of stock",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/aʊt əv stɒk/",
+      "accent": "BrE",
+      "vi": "hết hàng",
+      "def": "not available because all the items have been sold",
+      "ex": "The smaller model is currently out of stock.",
+      "ex_vi": "Mẫu nhỏ hơn hiện đang hết hàng.",
+      "col": [
+        "currently out of stock",
+        "temporarily out of stock"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "unavailable",
+          "type": "liên quan",
+          "vi": "không có sẵn"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "on-time.phr.1",
+      "w": "on time",
+      "pos": "phr",
+      "lvl": "A2",
+      "ipa": "/ɒn taɪm/",
+      "accent": "BrE",
+      "vi": "đúng giờ",
+      "def": "at the planned time, not late",
+      "ex": "Please arrive on time for the interview.",
+      "ex_vi": "Vui lòng đến đúng giờ cho buổi phỏng vấn.",
+      "col": [
+        "arrive on time",
+        "finish on time"
+      ],
+      "fam": "",
+      "rel": [
+        {
+          "w": "punctual",
+          "type": "liên quan",
+          "vi": "đúng giờ"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "CEFR ước tính, IPA BrE soạn tay chờ Anti duyệt; ngữ cảnh VSTEP Writing/Speaking và TOEIC, không phải danh sách chính thức."
+  }
+}

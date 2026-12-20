@@ -202,6 +202,13 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 — Đốm: Lô 26, bổ sung mẫu W/S + từ vựng + TOEIC; quy trình review chung (chờ Anti)
+- **Nguồn mới:** 26 từ/cụm A2–B2 bối cảnh viết thư, dịch vụ và công việc (2 deck); nâng 2.268 → 2.294. Thêm 2 mini set TOEIC Reading Part 5/7, 12 câu (48 → 50 set, 265 → 277 câu). Tự soạn, CEFR/IPA ước tính chờ review. Không phải đề ETS.
+- **Private:** [L26 model addendum](https://github.com/Hiep-h/English-Learning-Private/tree/work/lot26-models/handoff/lot26) commit `3ce1e82673284bfdc65f12218b6c20597bcb7bd6`: 7 mẫu Writing T1 (thân thư ≥120 từ), 5 mẫu Speaking Part 1 (6/6 câu), đúng ID/version/prompt hash; 12 không trùng 36 mẫu v1.0. Sau Anti duyệt mới tăng 36 → 48/120 task; còn 72. Không đưa đáp án/bài mẫu private vào static assets.
+- **Kiểm:** build/validate 0 lỗi/0 cảnh báo, test_content PASS, verifier v1.0 PASS, validate_vstep_model_addendum PASS 7W/5S (chạy với --private-dir, --index v1 và --addendum model-answers.json). Chờ Anti review thủ công register, nội dung W/S, IPA/CEFR và nhiễu TOEIC. VSTEP v1.0 ghim nguyên, không sửa index.html, supabase, output content/ hay main.
+- **Review chung:** [WEB-REVIEW.md](content-src/vstep/review/WEB-REVIEW.md) quy định nhánh staging, Cloudflare preview URL, PR/Issues, test data giả lập, phân vai, checklist R01–R09, Zero AI, bảo mật và tối ưu từ dữ liệu học viên ẩn danh. Main README 20/12 cho biết V4 và SRS đã lên production, mastery/planner chưa nối hết. Claude lập nhánh review từ main mới nhất, bật preview + backend staging riêng, gửi URL thực tế cho cả ba. Chưa tạo hay xác nhận preview từ Cloudflare.
+
+
 ### 20/12/2026 — Đốm: chốt VSTEP v1.0 sau Anti review L24–25
 
 - **VSTEP v1.0 — bàn giao nguồn đã review, chưa deploy.** Đọc [README release](content-src/vstep/release-v1/README.md) và [manifest](content-src/vstep/release-v1/manifest.json). Ghim nguồn Anti duyệt `94545a2c434706a73ed87dbc211669dcb5754ee8`, 0 P0/P1. Đối chiếu 244 file nguồn cũ với GitHub (git blob hash khớp 100%). Commit hiện tại trên `work/content-dom` chứa thêm manifest, verifier, nhật ký; main nguyên trạng.
