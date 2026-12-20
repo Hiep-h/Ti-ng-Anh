@@ -26,7 +26,9 @@ class DraftTests(unittest.TestCase):
                 # shorten all passages without breaking their basic min length
                 u['text']="[1] "+("word "*320)
         with self.assertRaises(ValueError):validate(bad)
-        combined=self.pub['units']+new['units']+lot12['units']
+        lot13=json.loads((ROOT/'content-src/vstep/lo13.public.json').read_text())
+        self.assertEqual(validate(lot13),{'units':33,'questions':75,'by_skill':{'reading':4,'listening':14,'speaking':9,'writing':6}})
+        combined=self.pub['units']+new['units']+lot12['units']+lot13['units']
         for field in ('id','family_id'):
             self.assertEqual(len({u[field] for u in combined}),len(combined))
         for field in ('text','prompt'):
@@ -38,6 +40,31 @@ class DraftTests(unittest.TestCase):
         bad=copy.deepcopy(new)
         bad['units'][0]['questions'][0]['explain_vi']='private'
         with self.assertRaises(ValueError):validate(bad)
+
+    def test_lot13_references(self):
+        bank=json.loads((ROOT/'content-src/vstep/lo13.public.json').read_text())
+        refs=json.loads((ROOT/'content-src/vstep/lo13.references.json').read_text())
+        by_id={u['id']:u for u in bank['units']}
+        self.assertEqual(refs['lot'],13)
+        self.assertEqual(len(refs['units']),len(by_id))
+        self.assertEqual({u['unit_id'] for u in refs['units']},set(by_id))
+        for row in refs['units']:
+            unit=by_id[row['unit_id']]
+            self.assertEqual(len(row['references']),2 if unit['skill']=='speaking' and unit['part']==1 else 1)
+            for ref in row['references']:
+                self.assertEqual(ref['skill'],unit['skill'])
+                self.assertTrue(ref['summary_vi'])
+                self.assertTrue(ref['occurrences'])
+                for occurrence in ref['occurrences']:
+                    self.assertFalse(occurrence['original_verified'])
+                    self.assertTrue(occurrence['occurrence_id'])
+                    if unit['skill'] in ('speaking','writing'):
+                        self.assertEqual(occurrence['reported_part'],unit['part'])
+                    self.assertTrue(occurrence['sources'])
+                    for source in occurrence['sources']:
+                        self.assertTrue(source['source_url'].startswith('https://'))
+                        self.assertTrue(source['source_locator'])
+        recursively_safe(refs)
 
     def test_reject_answer_and_transcript(self):
         bad=copy.deepcopy(self.pub)

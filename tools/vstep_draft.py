@@ -17,6 +17,7 @@ EXPECTED = {('reading',None):4,('listening',1):8,('listening',2):3,('listening',
             ('speaking',1):2,('speaking',2):2,('speaking',3):2,('writing',1):2,('writing',2):2}
 PROFILES = {10: EXPECTED, 11: {**EXPECTED, ('reading',None):6, ('speaking',1):4, ('speaking',2):4, ('speaking',3):4, ('writing',1):4, ('writing',2):4}}
 PROFILES[12] = {**EXPECTED, ('speaking',1):3, ('speaking',2):3, ('speaking',3):3, ('writing',1):3, ('writing',2):3}
+PROFILES[13] = PROFILES[12].copy()
 Q_COUNTS = {('reading',None):10,('listening',1):1,('listening',2):4,('listening',3):5}
 FORBIDDEN = {'answer','script','translation_vi','evidence','evidence_quote','explain_vi','why_vi','guide','private_payload','transcript','model_answers'}
 ROOT=Path(__file__).resolve().parents[1]
@@ -39,7 +40,7 @@ def validate(bank, private=False):
     units=bank.get('units')
     need(isinstance(units,list),'units must be list')
     need(bool(units) and isinstance(units[0],dict),'bank must contain units')
-    match=re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L(10|11|12)-\d{2}',str(units[0].get('id')))
+    match=re.fullmatch(r'(?:R|L[123]|S[123]|W[12])-L(10|11|12|13)-\d{2}',str(units[0].get('id')))
     need(match is not None,'unknown lot')
     lot=int(match.group(1));expected=PROFILES[lot]
     counts=Counter();qids=set();ids=set();families=set();prompts=set();answers={}
@@ -100,9 +101,9 @@ def validate(bank, private=False):
             if sk=='writing':
                 need(u.get('target_words')==(120 if part==1 else 250),f'{uid}: word requirement')
                 if part==1:need(len(u.get('requirements',[]))==3,f'{uid}: Task 1 requirements')
-    if lot==12:
+    if lot in (12,13):
         reading_words=sum(len(re.findall(r"\b[\w]+(?:['’-][\w]+)*\b",re.sub(r"\[\d+\]","",u['text']))) for u in units if u['skill']=='reading')
-        need(1900<=reading_words<=2050, f'lot12 reading word total {reading_words}')
+        need(1900<=reading_words<=2050, f'lot{lot} reading word total {reading_words}')
     need(counts==expected,f'coverage mismatch {counts}')
     if private:
         for k,a in answers.items():

@@ -1,0 +1,1377 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "units": [
+    {
+      "id": "R-L13-01",
+      "family_id": "R-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Homestays",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "A different kind of holiday",
+      "text": "[1] When Maya booked a room in a village rather than a large hotel, she was mainly interested in saving money. A friend had shown her a website where visitors could stay with local families. Maya expected a small room and a simple breakfast, but she had not considered how different the experience would be. On her first evening, her host invited her to join the family for dinner. They talked about the area, and she discovered a walking route that was not marked on her tourist map.\n\n[2] A homestay is not necessarily cheaper than a hotel. The price depends on the facilities, the season and the services provided. Some families offer meals or bicycle hire, while others provide only a bedroom. Guests should read the description carefully and check which services are included. One useful question is whether visitors have access to the kitchen. Families may be happy for guests to prepare a snack but may need the kitchen for their own meals at certain times.\n\n[3] The village where Maya stayed had recently started a scheme to help families welcome visitors. The organisers were concerned that people might open their homes without understanding what guests would expect. They offered short workshops on cleaning, communicating with visitors and dealing with bookings. Families were not asked to change their daily lives completely. Instead, they were encouraged to explain their routines and house rules clearly before a visitor arrived. This helped prevent misunderstandings without making every home feel like a hotel.\n\n[4] There were also benefits for residents who did not offer accommodation. A farmer began selling fruit to hosts, and two young people started a small business renting bicycles. However, not everyone was pleased. Some neighbours complained that vehicles belonging to visitors blocked the narrow road on busy weekends. In response, the village arranged a parking area near the entrance and put up signs showing drivers where to leave their cars. Hosts agreed to include this information in their booking messages.\n\n[5] Maya returned home with a more realistic idea of what a homestay could offer. She enjoyed the personal contact, but she understood that this kind of holiday would not suit every traveller. A person who wanted complete privacy or a late breakfast every morning might prefer a hotel. For Maya, the most valuable thing was that the family helped her see the village from a resident's point of view. She decided that next time she travelled, she would ask more questions before choosing accommodation. She would also leave enough time to talk to local people, rather than filling every hour with organised activities. Her experience suggests that a successful homestay depends as much on clear expectations as on the quality of the room. Both guests and hosts benefit when they understand what the other person needs.",
+      "questions": [
+        {
+          "id": "R-L13-01-Q01",
+          "qtype": "detail",
+          "q": "Why did Maya initially choose the village room?",
+          "options": [
+            "She hoped to spend less.",
+            "She already knew the family.",
+            "She needed kitchen facilities.",
+            "She wanted to hire a bicycle."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q02",
+          "qtype": "detail",
+          "q": "What did Maya learn from her host over dinner?",
+          "options": [
+            "About the cost of bicycle hire.",
+            "About a route missing from her map.",
+            "About a new booking service.",
+            "About a cheaper hotel nearby."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q03",
+          "qtype": "detail",
+          "q": "What does paragraph 2 advise visitors to check?",
+          "options": [
+            "Which services the price covers.",
+            "Whether hotels have lower prices in winter.",
+            "How often hosts travel abroad.",
+            "How many neighbours own bicycles."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q04",
+          "qtype": "vocab",
+          "q": "The word \"facilities\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "booking dates",
+            "family members",
+            "equipment and amenities",
+            "local customs"
+          ]
+        },
+        {
+          "id": "R-L13-01-Q05",
+          "qtype": "detail",
+          "q": "Why did the village organise workshops?",
+          "options": [
+            "To help hosts understand visitors' needs.",
+            "To persuade residents to build hotels.",
+            "To train farmers in selling fruit.",
+            "To provide free tours for visitors."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q06",
+          "qtype": "inference",
+          "q": "How did the workshops try to preserve local life?",
+          "options": [
+            "By asking visitors to cook every meal.",
+            "By requiring all families to follow the same timetable.",
+            "By limiting hosting to professional hotel staff.",
+            "By encouraging hosts to communicate their existing routines."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q07",
+          "qtype": "detail",
+          "q": "What problem did some neighbours report?",
+          "options": [
+            "Visitor cars obstructed the road.",
+            "The bicycles were too expensive.",
+            "Guests booked too far in advance.",
+            "There was not enough fruit."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q08",
+          "qtype": "reference",
+          "q": "What does \"this information\" in paragraph 4 refer to?",
+          "options": [
+            "Which bicycles could be hired.",
+            "When shops opened.",
+            "Where visitors could buy fruit.",
+            "Where visitors should park."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q09",
+          "qtype": "inference",
+          "q": "Who would probably be less satisfied with a homestay?",
+          "options": [
+            "Someone who values complete privacy.",
+            "Someone who enjoys family conversations.",
+            "Someone who wants local recommendations.",
+            "Someone who is interested in village life."
+          ]
+        },
+        {
+          "id": "R-L13-01-Q10",
+          "qtype": "main",
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How to start a bicycle rental company.",
+            "How homestays can work well for guests and communities.",
+            "Why hotels should reduce their prices.",
+            "Why tourists should avoid small villages."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L13-02",
+      "family_id": "R-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Employment websites",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Finding the right vacancy",
+      "text": "[1] Looking for a first job can be confusing. Hundreds of advertisements may appear on an employment website, yet only a few will be suitable. Lan, a recent college graduate, initially applied for almost every office job she saw. After two weeks, she had received no invitations to interviews. She asked a careers adviser to look at her applications. The adviser noticed that Lan had sent the same general letter to each employer, even when the duties were quite different.\n\n[2] The adviser suggested a different approach. First, Lan made a list of things she wanted from her first position: an opportunity to learn, reasonable travelling time and regular contact with other people. She then searched for jobs using several related terms, rather than a single job title. For instance, a company might call a position a customer service assistant, while another might use the title client support officer. Reading the duties helped her see when differently named jobs required similar skills.\n\n[3] Lan also learned how to read requirements. Some advertisements distinguish between essential and desirable qualifications. Essential ones are those that applicants must have, such as a particular professional licence. Desirable skills are useful but are not always necessary. Lan had previously ignored any advertisement containing a skill she lacked. She now applied when she met the essential requirements and could explain how she would develop the remaining abilities. This increased the number of relevant positions without making her applications less focused.\n\n[4] An employment website can also contain advertisements that are out of date. A vacancy may have been filled before the closing date, or a company may have forgotten to remove an old notice. Lan began checking the employer's own website whenever possible. She kept a simple record of the dates and positions for which she applied. This prevented her from sending the same application twice, and it helped her prepare when an employer called unexpectedly. She could quickly find the original description and remind herself why she had been interested.\n\n[5] Finally, Lan changed the way she wrote her letters. Instead of listing everything from her course, she chose an example that matched the responsibilities in the advertisement. When applying for a role involving customer enquiries, she described a time she had helped organise a student event and answered questions from participants. Within a month, she was invited to two interviews. Although she did not get the first job, she asked for feedback and used it to improve her next interview. She realised that an employment website was a tool, not a complete solution. Finding a suitable job still required careful decisions and patience. She continued setting aside a little time each week to learn about different employers. As a result, she could judge whether a vacancy was worth applying for before spending an evening preparing another letter. Her aim was not simply to get any reply, but to find a position where she could grow.",
+      "questions": [
+        {
+          "id": "R-L13-02-Q01",
+          "qtype": "detail",
+          "q": "What problem did the adviser identify first?",
+          "options": [
+            "Lan missed every closing date.",
+            "Lan had not completed college.",
+            "Lan used a general letter for different jobs.",
+            "Lan applied to only one employer."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q02",
+          "qtype": "detail",
+          "q": "Which factor mattered to Lan when choosing work?",
+          "options": [
+            "How frequently employees changed roles.",
+            "How long it would take to travel there.",
+            "Whether the company was international.",
+            "Whether the office was newly built."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q03",
+          "qtype": "inference",
+          "q": "Why did Lan search for several related job titles?",
+          "options": [
+            "A longer search term always gives fewer results.",
+            "Similar work may be advertised under different names.",
+            "All job websites use identical titles.",
+            "Employers always hide the actual duties."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q04",
+          "qtype": "vocab",
+          "q": "What does \"desirable\" mean in paragraph 3?",
+          "options": [
+            "Helpful but not strictly required.",
+            "No longer available.",
+            "Difficult to learn.",
+            "Required by law."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q05",
+          "qtype": "detail",
+          "q": "When did Lan now decide to apply?",
+          "options": [
+            "When she knew someone in the company.",
+            "Whenever the salary was published.",
+            "Only when she had every skill listed.",
+            "When she had the required qualifications and a plan to learn more."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q06",
+          "qtype": "detail",
+          "q": "Why did Lan check employer websites?",
+          "options": [
+            "To compare staff photographs.",
+            "To download a record of her own applications.",
+            "To find directions to interviews.",
+            "To check that advertised jobs were still available."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q07",
+          "qtype": "reference",
+          "q": "What does \"This\" in \"This prevented her\" refer to?",
+          "options": [
+            "Calling employers immediately.",
+            "Removing advertisements.",
+            "Keeping a record of applications.",
+            "Changing job titles."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q08",
+          "qtype": "detail",
+          "q": "Which example did Lan use for a customer-facing role?",
+          "options": [
+            "Writing the website for her college.",
+            "Studying independently for a licence.",
+            "Answering participants' questions at a student event.",
+            "Travelling to several interviews."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q09",
+          "qtype": "inference",
+          "q": "What did Lan do after an unsuccessful interview?",
+          "options": [
+            "She applied again with the same letter.",
+            "She stopped searching online.",
+            "She decided to reject office work.",
+            "She treated it as a chance to improve."
+          ]
+        },
+        {
+          "id": "R-L13-02-Q10",
+          "qtype": "main",
+          "q": "What is the central message?",
+          "options": [
+            "First interviews determine long-term career success.",
+            "A selective and thoughtful job search is more effective than applying indiscriminately.",
+            "Job titles are more important than duties.",
+            "Graduates should apply only to companies with their own websites."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L13-03",
+      "family_id": "R-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Body language",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Reading signals in context",
+      "text": "[1] A communication trainer once asked a group of trainees to watch a short video without sound. They saw two colleagues discussing a document. One leaned backwards, folded her arms and looked towards the window. Most trainees interpreted her behaviour as a sign that she disagreed with the speaker. When they watched the same scene with sound, however, they discovered that a noisy machine outside had interrupted the conversation and that the room was unusually cold. The exercise demonstrated how readily an observer can attach a single meaning to a gesture without considering its circumstances.\n\n[2] Non-verbal communication is nevertheless useful. A speaker may notice that several listeners are looking confused and decide to explain an idea again. A person waiting to speak might indicate this by leaning forward or making eye contact. Such signals can help participants manage the exchange even when nobody explicitly describes what they are doing. Problems arise when observers treat signs as definitive evidence of another person's intentions. Body movements can be affected by physical comfort, habits and many other factors that have little to do with a person's attitude.\n\n[3] Cultural conventions create an additional layer of complexity. In one setting, looking directly at an older speaker may indicate attention; in another, prolonged eye contact might be considered inappropriate. It would be equally misleading to assume that everyone from a particular country follows exactly the same conventions. Experience, occupation and individual preference all influence behaviour. A person who has worked in several countries may adapt their style depending on the group they are addressing. Thus, awareness of cultural differences should encourage curiosity rather than provide a fixed set of labels for interpreting people.\n\n[4] Video calls present another challenge. A participant who appears to avoid looking at colleagues may simply be watching their faces on the screen instead of looking at the camera. Delays in sound can also make someone appear to interrupt deliberately. Teams can reduce misunderstandings by agreeing on practical conventions, such as leaving a brief pause before responding or using a digital hand signal to request a turn. These arrangements make it less necessary to rely on ambiguous visual cues, particularly when participants are unfamiliar with one another.\n\n[5] The trainer's final exercise invited the trainees to compare two possible explanations for each gesture they observed. They were then asked what additional information would help them distinguish between these explanations. The purpose was not to eliminate interpretation altogether, but to make it more provisional. Rather than announcing that a colleague was bored, a trainee might ask whether they wanted a short break or whether the task needed further clarification. In a professional environment, such questions can be more productive than silent assumptions. A gesture is therefore best understood as a clue that may be combined with other observations, not as a reliable verdict on someone else's thoughts. This approach is especially valuable when the consequences of misinterpreting a colleague are significant.",
+      "questions": [
+        {
+          "id": "R-L13-03-Q01",
+          "qtype": "detail",
+          "q": "What changed the trainees' first interpretation of the scene?",
+          "options": [
+            "Watching the gestures a second time without sound.",
+            "Finding out the colleagues had never met.",
+            "Hearing the conversation and learning about the surroundings.",
+            "Learning that the document was incorrect."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q02",
+          "qtype": "vocab",
+          "q": "The word \"definitive\" in paragraph 2 is closest to:",
+          "options": [
+            "indirect",
+            "conclusive",
+            "visible",
+            "temporary"
+          ]
+        },
+        {
+          "id": "R-L13-03-Q03",
+          "qtype": "detail",
+          "q": "How can gestures help participants in a discussion?",
+          "options": [
+            "They can remove the need for spoken language entirely.",
+            "They can guarantee that everyone agrees.",
+            "They can accurately reveal private motivations.",
+            "They can indicate when someone wishes to speak."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q04",
+          "qtype": "inference",
+          "q": "What warning does the author give about cultural conventions?",
+          "options": [
+            "Studying abroad makes gestures meaningless.",
+            "All cultures value prolonged eye contact.",
+            "Individuals may differ even within a cultural group.",
+            "Culture determines behaviour more than any other factor."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q05",
+          "qtype": "reference",
+          "q": "What does \"another\" in paragraph 3 refer to?",
+          "options": [
+            "Another cultural setting.",
+            "Another training exercise.",
+            "Another eye movement.",
+            "Another older speaker."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q06",
+          "qtype": "detail",
+          "q": "Why might someone on a video call appear to avoid eye contact?",
+          "options": [
+            "They are waiting for a digital hand signal.",
+            "They have deliberately turned off the sound.",
+            "They have not read the document.",
+            "They are looking at faces on their screen."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q07",
+          "qtype": "detail",
+          "q": "Which measure can improve online turn-taking?",
+          "options": [
+            "Speaking as soon as a thought occurs.",
+            "Waiting briefly before replying.",
+            "Requiring continuous eye contact.",
+            "Removing all audio delays manually."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q08",
+          "qtype": "vocab",
+          "q": "In paragraph 5, \"provisional\" means:",
+          "options": [
+            "carefully concealed",
+            "fully predictable",
+            "universally accepted",
+            "open to revision"
+          ]
+        },
+        {
+          "id": "R-L13-03-Q09",
+          "qtype": "inference",
+          "q": "What would the trainer advise if a colleague seems bored?",
+          "options": [
+            "Ignore all gestures from colleagues.",
+            "Assume the colleague is tired and leave.",
+            "Ask a neutral question to clarify the situation.",
+            "Report their attitude as a confirmed problem."
+          ]
+        },
+        {
+          "id": "R-L13-03-Q10",
+          "qtype": "main",
+          "q": "Which statement best expresses the author's argument?",
+          "options": [
+            "Non-verbal cues are useful but require contextual interpretation.",
+            "People should avoid gestures at work.",
+            "Video calls are unsuitable for professional discussions.",
+            "Cultural differences make communication impossible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R-L13-04",
+      "family_id": "R-L13-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "reading",
+      "part": null,
+      "topic": "Urban agriculture",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "title": "Can a city grow its own food?",
+      "text": "[1] In a densely populated district, a community association converted an unused courtyard into a garden. The organisers hoped that residents would be able to buy fewer vegetables from distant suppliers. During the first season, the garden produced enough leafy vegetables for several shared meals, although the amount was insignificant compared with the district's overall demand. The project nevertheless attracted volunteers, including people who had shown little interest in gardening before. Its modest harvest raised a question: should the success of urban agriculture be measured mainly by the volume of food produced?\n\n[2] Growing vegetables within a city can shorten the distance between producer and consumer. This does not automatically make every urban farm environmentally preferable. A heated greenhouse, for example, may require considerable energy during cold months. A garden that depends on frequent deliveries of soil and equipment also creates transport demand. Evaluating the environmental performance of an urban project requires information about its methods and local circumstances, not merely the distance food travels after it has been harvested. Some projects concentrate on crops that suit the local climate because this reduces the need for artificial conditions.\n\n[3] Access to land is another significant obstacle. A plot that is available today may be needed for housing or other public facilities in the future. Gardeners who have only short-term permission to use a site may hesitate to install expensive equipment or improve its soil. Portable containers can provide a partial solution because they can be moved elsewhere if a lease ends. Yet containers are not equally suitable for all crops, and relocating them still costs time and money. Long-term agreements can give community projects greater confidence to plan ahead.\n\n[4] A city garden may have social and educational value beyond its agricultural output. In the courtyard project, volunteers from different age groups exchanged practical knowledge. Children learned that food production involved seasonal changes and uncertainty, while older residents gained opportunities to meet their neighbours. The association also discovered that distributing the harvest fairly was not straightforward. Initially, people who attended most often received the largest share, but residents with irregular working hours felt excluded. The group eventually agreed to reserve some produce for community meals, benefiting people who could not regularly volunteer.\n\n[5] Urban agriculture is unlikely to replace large-scale farming in most cities. It may, however, complement existing food systems while serving other community needs. Local authorities evaluating a proposal should consider its purpose before deciding how to assess it. A commercial rooftop farm may need to demonstrate that it can cover its operating costs; a neighbourhood education garden may be judged partly by participation and learning. Applying the same harvest target to both would overlook the different services they provide. The courtyard project did not transform the city's food supply, but it created a space where residents could learn, cooperate and discuss decisions about food. Its experience illustrates why a narrow measure of success may underestimate a project's contribution, while a broader assessment must still acknowledge its real limitations.",
+      "questions": [
+        {
+          "id": "R-L13-04-Q01",
+          "qtype": "detail",
+          "q": "What happened in the first growing season?",
+          "options": [
+            "The association stopped using outside suppliers.",
+            "The harvest supplied several shared meals but little of total local demand.",
+            "The garden met all vegetable demand in the district.",
+            "The volunteers began exporting produce."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q02",
+          "qtype": "vocab",
+          "q": "What does \"modest\" mean in paragraph 1?",
+          "options": [
+            "Unexpectedly expensive.",
+            "Limited in size.",
+            "Highly profitable.",
+            "Carefully measured."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q03",
+          "qtype": "inference",
+          "q": "Why is a short distance to consumers not sufficient to prove environmental benefits?",
+          "options": [
+            "Production methods may use considerable resources.",
+            "Consumers always prefer imported vegetables.",
+            "Urban produce is usually sold abroad.",
+            "All gardens require the same energy input."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q04",
+          "qtype": "detail",
+          "q": "Why might farmers select crops suited to the local climate?",
+          "options": [
+            "To reduce reliance on artificial growing conditions.",
+            "To prolong temporary land agreements.",
+            "To prevent volunteers from changing sites.",
+            "To increase the number of deliveries."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q05",
+          "qtype": "detail",
+          "q": "Why can short-term permission discourage investment?",
+          "options": [
+            "The equipment is always owned by the city.",
+            "Crops cannot be grown during a lease.",
+            "The gardeners might lose access to the site later.",
+            "Authorities require all plants to be moved daily."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q06",
+          "qtype": "reference",
+          "q": "What does \"them\" in \"relocating them\" refer to?",
+          "options": [
+            "Public facilities.",
+            "Long-term agreements.",
+            "Crop seasons.",
+            "Portable containers."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q07",
+          "qtype": "detail",
+          "q": "What prompted a change in harvest distribution?",
+          "options": [
+            "The harvest was too large to store.",
+            "The association decided to sell all vegetables.",
+            "People with irregular working hours felt left out.",
+            "The children wanted more responsibility."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q08",
+          "qtype": "inference",
+          "q": "How does the author distinguish commercial and educational gardens?",
+          "options": [
+            "Only commercial gardens use local produce.",
+            "Their goals call for different assessment criteria.",
+            "Both must achieve identical food yields.",
+            "Educational gardens should always earn more money."
+          ]
+        },
+        {
+          "id": "R-L13-04-Q09",
+          "qtype": "vocab",
+          "q": "The word \"complement\" in paragraph 5 is closest to:",
+          "options": [
+            "compete against exclusively",
+            "measure the size of",
+            "add to and support",
+            "fully replace"
+          ]
+        },
+        {
+          "id": "R-L13-04-Q10",
+          "qtype": "main",
+          "q": "Which title also fits the passage?",
+          "options": [
+            "A guide to greenhouse equipment.",
+            "How to replace rural farming with city gardens.",
+            "Why volunteers should share vegetables equally every day.",
+            "Urban gardens: benefits and limitations beyond food output."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-01",
+      "family_id": "L1-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Parking",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-01-Q01",
+          "qtype": "detail",
+          "q": "When will the annual permit begin?",
+          "options": [
+            "Sunday evening",
+            "Monday",
+            "Today",
+            "Saturday morning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-02",
+      "family_id": "L1-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Holiday changes",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-02-Q01",
+          "qtype": "detail",
+          "q": "What will the speakers do tomorrow?",
+          "options": [
+            "Stay at their accommodation.",
+            "Travel to the island in the morning.",
+            "Take the Thursday ferry.",
+            "Visit the old town."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-03",
+      "family_id": "L1-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Summer activities",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-03-Q01",
+          "qtype": "detail",
+          "q": "What should photography students bring?",
+          "options": [
+            "A camera.",
+            "A tripod.",
+            "A drama script.",
+            "A weekly attendance sheet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-04",
+      "family_id": "L1-L13-04",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Football news",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-04-Q01",
+          "qtype": "detail",
+          "q": "Where can fans follow the match live?",
+          "options": [
+            "On the local radio station.",
+            "On the sports TV channel.",
+            "In a recorded discussion.",
+            "At the city team's home ground."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-05",
+      "family_id": "L1-L13-05",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Party music",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-05-Q01",
+          "qtype": "detail",
+          "q": "What music arrangement does the woman suggest?",
+          "options": [
+            "Renting new sound equipment.",
+            "Hiring a band.",
+            "A playlist based on guests' suggestions.",
+            "Asking guests to bring instruments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-06",
+      "family_id": "L1-L13-06",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Garden flowers",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-06-Q01",
+          "qtype": "detail",
+          "q": "Which plants should a customer choose for a shady garden?",
+          "options": [
+            "Plants with yellow labels.",
+            "Plants with red labels.",
+            "Plants without labels.",
+            "Plants with blue labels."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-07",
+      "family_id": "L1-L13-07",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Holiday accommodation",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-07-Q01",
+          "qtype": "detail",
+          "q": "What accommodation is available?",
+          "options": [
+            "A room at the shuttle station.",
+            "The guesthouse beside the lake.",
+            "A village guesthouse.",
+            "A hotel in the town centre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L1-L13-08",
+      "family_id": "L1-L13-08",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 1,
+      "topic": "Cooking competition",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L1-L13-08-Q01",
+          "qtype": "detail",
+          "q": "Which dish received the best score?",
+          "options": [
+            "The fruit dessert.",
+            "The soup.",
+            "A traditional main course.",
+            "A vegetable salad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L13-01",
+      "family_id": "L2-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "University transfers",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L13-01-Q01",
+          "qtype": "detail",
+          "q": "Which documents are needed to assess previous studies?",
+          "options": [
+            "An interview report and an accommodation contract.",
+            "A housing application and an identity card.",
+            "A certificate of attendance and a deposit receipt.",
+            "A transcript and course descriptions."
+          ]
+        },
+        {
+          "id": "L2-L13-01-Q02",
+          "qtype": "detail",
+          "q": "How long does the review usually take?",
+          "options": [
+            "Six weeks.",
+            "Until next Friday.",
+            "Until January.",
+            "About three weeks."
+          ]
+        },
+        {
+          "id": "L2-L13-01-Q03",
+          "qtype": "inference",
+          "q": "What should the student do before paying the deposit?",
+          "options": [
+            "Wait for the university's decision.",
+            "Complete six more subjects.",
+            "Reserve a room immediately.",
+            "Visit the academic department in person."
+          ]
+        },
+        {
+          "id": "L2-L13-01-Q04",
+          "qtype": "detail",
+          "q": "What is the condition of joining the housing list?",
+          "options": [
+            "A room is not guaranteed.",
+            "It is compulsory for transfer applicants.",
+            "It can only be done after January.",
+            "It requires the tuition deposit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L13-02",
+      "family_id": "L2-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Foreign teachers",
+      "target": "B1 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L13-02-Q01",
+          "qtype": "detail",
+          "q": "What listening strategy did the teacher recommend?",
+          "options": [
+            "Avoid recordings with unfamiliar accents.",
+            "Identify the main point before details.",
+            "Translate each word while listening.",
+            "Write down every unfamiliar expression."
+          ]
+        },
+        {
+          "id": "L2-L13-02-Q02",
+          "qtype": "detail",
+          "q": "What is the weekly assignment?",
+          "options": [
+            "Record a brief spoken explanation.",
+            "Interview a local shopkeeper.",
+            "Complete a grammar worksheet.",
+            "Write a report on a classmate."
+          ]
+        },
+        {
+          "id": "L2-L13-02-Q03",
+          "qtype": "detail",
+          "q": "Which aspect is the woman currently improving?",
+          "options": [
+            "Writing longer sentences.",
+            "Using a wider range of tenses.",
+            "Pausing between ideas.",
+            "Asking questions more frequently."
+          ]
+        },
+        {
+          "id": "L2-L13-02-Q04",
+          "qtype": "inference",
+          "q": "How can the man find an appropriate class?",
+          "options": [
+            "Submit his weekly recording first.",
+            "Wait until the current course ends.",
+            "Join the existing group without checking.",
+            "Take a short placement interview."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2-L13-03",
+      "family_id": "L2-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 2,
+      "topic": "Job satisfaction",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L2-L13-03-Q01",
+          "qtype": "detail",
+          "q": "What did staff want besides better pay?",
+          "options": [
+            "More customer contact.",
+            "More control over organising their work.",
+            "More frequent changes of department.",
+            "More compulsory meetings."
+          ]
+        },
+        {
+          "id": "L2-L13-03-Q02",
+          "qtype": "inference",
+          "q": "Why is the service team offered a different scheduling arrangement?",
+          "options": [
+            "It has no weekly rota.",
+            "Its tasks are entirely individual.",
+            "Its work requires cover at fixed times.",
+            "Its employees have rejected flexible working."
+          ]
+        },
+        {
+          "id": "L2-L13-03-Q03",
+          "qtype": "detail",
+          "q": "What improvement is proposed for staff training?",
+          "options": [
+            "Replace courses with pay increases.",
+            "Give courses only to the highest earners.",
+            "Connect courses with actual work projects.",
+            "Require every worker to attend the same course."
+          ]
+        },
+        {
+          "id": "L2-L13-03-Q04",
+          "qtype": "inference",
+          "q": "How does the woman suggest evaluating the trial?",
+          "options": [
+            "Compare training attendance alone.",
+            "Use feedback and examine emerging difficulties.",
+            "Count only the employees who remain.",
+            "Ask only managers whether it worked."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L13-01",
+      "family_id": "L3-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Distributed workforce",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L13-01-Q01",
+          "qtype": "main",
+          "q": "What is the talk mainly about?",
+          "options": [
+            "Recruiting designers from overseas.",
+            "Designing communication for teams in different locations.",
+            "Replacing every meeting with emails.",
+            "Choosing office buildings for new companies."
+          ]
+        },
+        {
+          "id": "L3-L13-01-Q02",
+          "qtype": "detail",
+          "q": "What did the company include in each decision record?",
+          "options": [
+            "A reason and the responsible person's name.",
+            "Every participant's working schedule.",
+            "The cost of all project equipment.",
+            "The entire meeting transcript."
+          ]
+        },
+        {
+          "id": "L3-L13-01-Q03",
+          "qtype": "detail",
+          "q": "When were live meetings retained?",
+          "options": [
+            "For difficult disagreements.",
+            "Only to introduce new employees.",
+            "Whenever a minor decision was made.",
+            "At the end of each message exchange."
+          ]
+        },
+        {
+          "id": "L3-L13-01-Q04",
+          "qtype": "detail",
+          "q": "How did new employees benefit?",
+          "options": [
+            "They automatically received promotions.",
+            "They no longer needed to communicate.",
+            "They could understand past project decisions.",
+            "They chose which office to close."
+          ]
+        },
+        {
+          "id": "L3-L13-01-Q05",
+          "qtype": "inference",
+          "q": "Why did managers introduce a short template?",
+          "options": [
+            "Employees had no urgent tasks.",
+            "Too much detail made records harder to use.",
+            "The organisation lacked messaging software.",
+            "Records were too brief to be understood."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L13-02",
+      "family_id": "L3-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Music and plant growth",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L13-02-Q01",
+          "qtype": "detail",
+          "q": "What did the teacher initially warn about?",
+          "options": [
+            "The recordings might be too short to hear.",
+            "The class needed to use mature plants.",
+            "Differences in water or light could affect the comparison.",
+            "Seedlings could not grow in identical containers."
+          ]
+        },
+        {
+          "id": "L3-L13-02-Q02",
+          "qtype": "detail",
+          "q": "What unexpected difference did the students discover?",
+          "options": [
+            "The seedlings were different species.",
+            "The groups were near windows in different conditions.",
+            "The music had been played at night.",
+            "One group received no water."
+          ]
+        },
+        {
+          "id": "L3-L13-02-Q03",
+          "qtype": "inference",
+          "q": "Why did they plan to repeat the experiment?",
+          "options": [
+            "They wanted to avoid recording measurements.",
+            "The music group had already proved their theory.",
+            "The first comparison might have been affected by another factor.",
+            "The teacher demanded a different research question."
+          ]
+        },
+        {
+          "id": "L3-L13-02-Q04",
+          "qtype": "detail",
+          "q": "What did students decide about measuring growth?",
+          "options": [
+            "Measure the height once and stop.",
+            "Remove all plants to examine their roots daily.",
+            "Record only the number of containers.",
+            "Use several measurements, not only height."
+          ]
+        },
+        {
+          "id": "L3-L13-02-Q05",
+          "qtype": "main",
+          "q": "What was the main educational purpose?",
+          "options": [
+            "Find the best window-cleaning method.",
+            "Prove a specific musical style increases growth.",
+            "Show that all seedlings grow at the same speed.",
+            "Learn to investigate an idea without assuming its truth."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3-L13-03",
+      "family_id": "L3-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "listening",
+      "part": 3,
+      "topic": "Underwater volcanoes",
+      "target": "B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "audio_status": "missing",
+      "audio_path": null,
+      "questions": [
+        {
+          "id": "L3-L13-03-Q01",
+          "qtype": "detail",
+          "q": "Why might researchers map the seabed before collecting samples?",
+          "options": [
+            "To determine exactly when every ridge formed.",
+            "To identify promising locations to investigate.",
+            "To avoid using observations of water.",
+            "To replace all future research trips."
+          ]
+        },
+        {
+          "id": "L3-L13-03-Q02",
+          "qtype": "detail",
+          "q": "What difference did students initially notice?",
+          "options": [
+            "An apparent change in ridge height.",
+            "A missing rock sample.",
+            "A new island marked on both maps.",
+            "A decline in water temperature."
+          ]
+        },
+        {
+          "id": "L3-L13-03-Q03",
+          "qtype": "inference",
+          "q": "Why was the initial explanation uncertain?",
+          "options": [
+            "The ridge was measured every day.",
+            "The instructor had lost the recent survey.",
+            "The newer survey had greater measurement detail.",
+            "The two maps covered different oceans."
+          ]
+        },
+        {
+          "id": "L3-L13-03-Q04",
+          "qtype": "detail",
+          "q": "What information is especially important when collecting rock samples?",
+          "options": [
+            "Their precise locations.",
+            "The size of the research team.",
+            "The price of the instruments.",
+            "Their colour only."
+          ]
+        },
+        {
+          "id": "L3-L13-03-Q05",
+          "qtype": "main",
+          "q": "What lesson does the speaker emphasise?",
+          "options": [
+            "Scientists should study only volcanoes on land.",
+            "Underwater images always prove geological changes.",
+            "Maps can replace all physical sampling.",
+            "Interpret evidence in light of how it was obtained."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S1-L13-01",
+      "family_id": "S1-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Free time and Cooking",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Free time\n1. How do you spend a free afternoon?\n2. Who do you usually spend your leisure time with?\n3. Is there a new hobby you would like to try?\nTopic 2: Cooking\n1. What meal can you prepare well?\n2. Who taught you to cook?\n3. Do you prefer cooking alone or with others?"
+    },
+    {
+      "id": "S1-L13-02",
+      "family_id": "S1-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Sports and School subjects",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Sports\n1. What sport do you enjoy watching or playing?\n2. When did you last take part in a sporting activity?\n3. What makes a sport enjoyable for you?\nTopic 2: School subjects\n1. Which subject did you enjoy at school?\n2. How did you prepare for its lessons?\n3. Which subject would you recommend to younger students?"
+    },
+    {
+      "id": "S1-L13-03",
+      "family_id": "S1-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 1,
+      "topic": "Mobile phones and Social events",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Topic 1: Mobile phones\n1. When do you find your phone most useful?\n2. Which phone feature do you use least?\n3. How has your phone use changed in recent years?\nTopic 2: Social events\n1. What kind of social event do you like attending?\n2. How do you usually prepare for one?\n3. Would you rather attend a small or a large gathering?"
+    },
+    {
+      "id": "S2-L13-01",
+      "family_id": "S2-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Choosing a first job",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your cousin has received three job offers after graduating and wants to build a long-term career. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "a well-paid job with limited training",
+        "a modestly paid job with a structured training programme",
+        "a flexible freelance position"
+      ]
+    },
+    {
+      "id": "S2-L13-02",
+      "family_id": "S2-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Internet failure",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your group is about to give a remote presentation when the main presenter loses internet access. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "let another member present from a shared copy",
+        "ask the organisers to move the presentation to the next day",
+        "wait for the connection to return"
+      ]
+    },
+    {
+      "id": "S2-L13-03",
+      "family_id": "S2-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 2,
+      "topic": "Noise at home",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your neighbour regularly plays loud music when you are preparing for an important examination. Choose the best option, explain your choice and discuss why the other two are less suitable.",
+      "options": [
+        "have a polite conversation with the neighbour",
+        "ask the building manager to help",
+        "study at a nearby library until the examination is over"
+      ]
+    },
+    {
+      "id": "S3-L13-01",
+      "family_id": "S3-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Traffic congestion",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Cities can reduce traffic congestion in several ways. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "improving public transport",
+        "changing working schedules",
+        "making walking and cycling easier"
+      ],
+      "follow_up": [
+        "Why do some commuters prefer private vehicles?",
+        "How could a city make transport changes fair for low-income residents?"
+      ]
+    },
+    {
+      "id": "S3-L13-02",
+      "family_id": "S3-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Team sports",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Participating in team sports can benefit young people. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "learning to cooperate",
+        "developing responsibility",
+        "building social connections"
+      ],
+      "follow_up": [
+        "How can schools include students who are not confident in sports?",
+        "Should competitive results be the main goal of school sports?"
+      ]
+    },
+    {
+      "id": "S3-L13-03",
+      "family_id": "S3-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "speaking",
+      "part": 3,
+      "topic": "Recycling",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Recycling programmes can benefit a community. Develop your response using the ideas and an example of your own. Then answer the follow-up questions.",
+      "ideas": [
+        "reducing waste sent to landfill",
+        "encouraging resource awareness",
+        "creating opportunities for local initiatives"
+      ],
+      "follow_up": [
+        "What makes recycling difficult for some households?",
+        "How can local councils increase participation?"
+      ]
+    },
+    {
+      "id": "W1-L13-01",
+      "family_id": "W1-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Camping advice",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "An English-speaking friend plans to join a two-day camping trip organised by your club and has asked for advice. Write an email of at least 120 words.",
+      "requirements": [
+        "Describe the campsite and planned activities.",
+        "Recommend what the friend should bring.",
+        "Explain how the friend can reach the meeting point."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L13-02",
+      "family_id": "W1-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "Hotel feedback",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "You stayed at a hotel during a weekend workshop and have received an email from the manager requesting feedback. Write an email of at least 120 words.",
+      "requirements": [
+        "Mention something you appreciated.",
+        "Describe a problem with one service.",
+        "Suggest how the hotel could improve it."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W1-L13-03",
+      "family_id": "W1-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 1,
+      "topic": "New home",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Your English-speaking friend knows that you have recently moved to a new neighbourhood and would like to visit. Write an email of at least 120 words.",
+      "requirements": [
+        "Describe your new home and neighbourhood.",
+        "Explain what you like and what you find inconvenient.",
+        "Suggest a time and activity for the visit."
+      ],
+      "target_words": 120
+    },
+    {
+      "id": "W2-L13-01",
+      "family_id": "W2-L13-01",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Water scarcity",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some towns face increasing difficulty providing enough water for residents. What factors may contribute to this problem, and what measures could communities and local authorities take? Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L13-02",
+      "family_id": "W2-L13-02",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Food delivery",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Ordering prepared meals through delivery services is increasingly common. Discuss the advantages and disadvantages of this trend for customers and restaurants. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    },
+    {
+      "id": "W2-L13-03",
+      "family_id": "W2-L13-03",
+      "version": 1,
+      "status": "draft",
+      "split": "practice",
+      "skill": "writing",
+      "part": 2,
+      "topic": "Mobile phones at work",
+      "target": "B1–B2 practice; CEFR estimated",
+      "origin": "original_practice",
+      "prompt": "Some employers allow staff to use their personal mobile phones during working hours, while others limit their use. Discuss both approaches and give your own opinion. Write an essay of at least 250 words. Give reasons and relevant examples.",
+      "target_words": 250
+    }
+  ]
+}

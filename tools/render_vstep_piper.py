@@ -47,7 +47,7 @@ def load_units(paths):
         for u in json.loads(outside(path).read_text())['units']:
             if u['skill']!='listening':continue
             uid=u['id'];v=u['version'];part=u['part']
-            need(re.fullmatch(r'L[123]-(?:L(?:10|11|12)-)?\d{2}',uid) is not None,'Unexpected unit ID')
+            need(re.fullmatch(r'L[123]-(?:L(?:10|11|12|13)-)?\d{2}',uid) is not None,'Unexpected unit ID')
             need(type(v) is int and v>=1 and type(part) is int and part in (1,2,3),'Bad metadata')
             need(uid.startswith(f'L{part}-'),'ID/part mismatch')
             need((uid,v) not in seen,'Duplicate ID/version')

@@ -1,6 +1,6 @@
 # Piper TTS offline — quy trình chủ repo/Anti
 
-Không gọi dịch vụ TTS online; không phát hành libflite. Công cụ tools/render_vstep_piper.py chỉ nhận JSON private từ ngoài repo, không kết nối DB, không xuất vào repo. Lô gốc/10/11/12 có 56 unit Listening cần xử lý nếu DB vẫn đúng version/transcript. Chỉ chạy với bản source đã đối chiếu với DB.
+Không gọi dịch vụ TTS online; không phát hành libflite. Công cụ tools/render_vstep_piper.py chỉ nhận JSON private từ ngoài repo, không kết nối DB, không xuất vào repo. Lô gốc/10/11/12/13 có 70 unit Listening cần xử lý nếu DB vẫn đúng version/transcript. Chỉ chạy với bản source đã đối chiếu với DB.
 
 ## Chuẩn bị một lần trên Ubuntu CPU
 - Cài FFmpeg và Piper vào virtual environment riêng. Cần internet/tệp cài đặt từ nguồn tin cậy **một lần**, không cần internet khi suy luận.
@@ -14,11 +14,11 @@ Giải nén các ZIP vào thư mục private ngoài repo (legacy là units.json 
 ```sh
 python tools/render_vstep_piper.py \
   ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
-  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json --plan
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json --plan
 
 python tools/render_vstep_piper.py \
   ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
-  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json \
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json \
   --female-model ~/voices/female/en_US-ljspeech-medium.onnx \
   --female-card ~/voices/female/MODEL_CARD \
   --male-model ~/voices/male/en_US-joe-medium.onnx \
@@ -32,3 +32,5 @@ Lệnh mẫu chỉ là hướng dẫn; flag licenses-reviewed chỉ dùng khi ch
 1. Nghe **từng clip** với transcript ngoài repo; so từ, tên, số, ngày, âm cuối, ngắt câu, sự phân biệt hai giọng, ngữ điệu và âm lượng. Đo WPM không chứng minh phát âm hay nghe tự nhiên. Cần thử offline model thật trước khi đánh giá.
 2. Đối chiếu ID/version/script hash với DB staging. Chỉ sau khi đạt nghe duyệt mới tạo version mới, lưu file vào private bucket vle-audio theo C07, audio_key units/<unit_id>/<version>.mp3, signed URL 10 phút, không lộ transcript; test RLS, player di động. Không gán audio ready bằng script này.
 3. Với câu trả lời chung, không dùng preview cũ libflite. Lô 12 chỉ bàn giao transcript và công cụ; chưa có MP3 neural mới, thiếu Piper/ONNX/model trong môi trường Đốm. Đã kiểm --plan 56 unit và test render pipeline bằng fixture tổng hợp không lời; không phải kiểm âm giọng Piper.
+
+**Lô 13:** mở rộng ID parser tới L13, kiểm kế hoạch 70 unit với 14 transcript mới (không có file audio mới); mọi audio vẫn missing/null tới khi Anti nghe duyệt.
