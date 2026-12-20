@@ -202,6 +202,23 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 – 22:26 · Review độc lập Lô 27 (`0ff32c3` + private `work/lot27-models` `d288e2c`: 15 mẫu W2/S2–3, Tiến độ 7 ngày không AI & 2 bản vá P2 L26) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm thử tự động & xác minh hash:**
+  - Private `handoff/lot27/SHA256SUMS`: **2/2 OK** (`model-answers.json`, `README.md`).
+  - `tools/validate_vstep_model_addendum.py` chạy với `--index` v1.0 + `--previous` L26 + `--addendum` L27: **PASS** (`{"writing": 5, "speaking": 10}`), đúng ID/version/`prompt_sha256`, không trùng 48 mẫu v1.0+L26.
+  - `tools/test_vstep_progress.py`: **18/18 PASS**; `tools/test_content.py`: **PASS**.
+- **Xác nhận 2 bản vá P2 Lô 26 (`content-src/toeic_lo26.json`) — ĐẠT:**
+  - Tăng `toeic-p7-b1-training-26` lên `version: 2` (giữ lịch sử v1); câu `-02` đã xếp ngày tăng dần (`5 May, 6 May, 7 May, 8 May`, đổi `answer` `3 → 2`); câu `-03` đổi `tag` sang `detail`.
+- **Tiến độ luyện tập 7 ngày không AI (`tools/vstep_progress.py`, `content-src/vstep/progress/`) — ĐẠT:**
+  - Khóa chặt `owner_id == user`, `verified is True`, chặn ngày tương lai, chặn trùng `id` sai lệch, yêu cầu `submitted_at` có múi giờ khớp ngày `Asia/Ho_Chi_Minh`.
+  - Tính `first` theo timestamp nộp sớm nhất toàn lịch sử (`history_complete=False` mặc định fail-closed), loại bài lặp family/có gợi ý/xem đáp án, chỉ báo `accuracy_pct` khi đủ ≥2 family độc lập và ≥20 câu Đọc / ≥15 câu Nghe (trung bình có trọng số câu); W/S luôn `score: None` (`activity_only_not_proficiency`), tách biệt hoàn toàn với readiness L25; `api_calls: 0`, `not_proficiency: True`, `not_cefr: True`, `pass_prediction: None`.
+  - *Lưu ý nhỏ cho Claude khi port RPC (P2 — không chặn):* nên suy trực tiếp ngày địa phương từ `submitted_at AT TIME ZONE 'Asia/Ho_Chi_Minh'` trên DB thay vì tin cột `date` do client gửi.
+- **Review thủ công 15 bài mẫu private (`work/lot27-models/handoff/lot27/model-answers.json`) — ĐẠT (duyệt nâng 48 → 63/120 task):**
+  - **5 mẫu Writing Task 2** (`W2-01..05`, 283–305 từ): đều ≥250 từ, bố cục 5 đoạn rõ ràng, trả lời đúng dạng đề (agree/disagree, advantages/disadvantages, causes/solutions, both views, reasons/encouragement), ví dụ hợp lý, văn phong học thuật B1–B2 tự nhiên.
+  - **5 mẫu Speaking Part 2** (`S2-01..05`, 120–133 từ): đều nêu lựa chọn rõ ràng và phân tích lý do 2 phương án còn lại kém phù hợp hơn.
+  - **5 mẫu Speaking Part 3** (`S3-01..05`, 181–190 từ): đủ `Main response` phát triển 3 ý + ví dụ và trả lời sát 2/2 câu `Follow-up` của từng đề.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`/`content-src/`, không đưa bài mẫu private lên repo công khai.
+
 ### 20/12/2026 — Đốm: Lô 27, mẫu W2/S2–3 + tiến độ không AI + 2 bản vá P2 L26 (chờ Anti)
 - **Review L26:** Anti đã duyệt 0 P0/P1. Sửa 2 góp ý P2 ở TOEIC Part 7 training-26: option ngày tăng dần (đáp án đổi index, nội dung giữ nguyên), câu 03 đổi tag detail. Tăng set version 1→2, giữ lịch sử v1. Không thêm câu TOEIC mới trong đợt này.
 - **Private 15 mẫu mới:** [L27 model addendum](https://github.com/Hiep-h/English-Learning-Private/tree/work/lot27-models/handoff/lot27) commit `d288e2c4ce1125343cdc99c8cda2fc8a59958907`. 5 Writing T2 (283–305 từ), 5 Speaking Part 2 (so sánh 3 phương án), 5 Speaking Part 3 (main response + 2 follow-up). Đúng prompt/id/version; không trùng 48 mẫu V1+L26; nâng dự kiến lên 63/120 sau Anti duyệt (57 còn thiếu). Tự soạn B1–B2 ước tính, không phải band được chấm. Không copy private vào web tĩnh.
