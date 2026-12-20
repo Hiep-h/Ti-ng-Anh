@@ -90,6 +90,8 @@ Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, v�
 - Trình soạn SQL của Supabase tự lưu câu đang mở. Câu cuối để lại trong đó là câu đếm, không phải seed.
 
 **Người học chưa thấy đề mới:** đề vẫn là nháp. Muốn mở thì Hiệp duyệt từng đề trong màn "Duyệt đề" (reviewed → pilot → published). Đề Nghe không lên pilot được cho tới khi có audio (Piper, Antigravity nghe duyệt).
+- Kiểm trang chính sau khi Cloudflare deploy: BUILD `1797741875`; 8 trang mở bình thường; có các hàm C06 và khung Tự soát bài; bộ lọc từ vựng hiện A1 13 / A2 14 / B1 39 / B2 34 / C1 1 bộ.
+
 **Chưa kiểm:** làm bài thật trên production bằng tài khoản thật (chưa có đề nào published trong lô mới).
 
 ### 20/12/2026 – 13:25 · Ngân hàng đề VSTEP lô 10 (staging) → đủ lô 10–14 (nhánh `work/backend-claude`, CHƯA chạy production, CHƯA gộp main)
