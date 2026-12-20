@@ -1,0 +1,412 @@
+{
+  "id": "b1-community-10",
+  "version": 2,
+  "lvl": "B1",
+  "cat": "topic",
+  "topic": "Society & social issues",
+  "cards": [
+    {
+      "id": "community-centre.n.1",
+      "w": "community centre",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəˈmjuːnəti ˈsentə/",
+      "accent": "BrE",
+      "vi": "trung tâm cộng đồng",
+      "def": "a place providing local activities and services",
+      "ex": "The community centre offers free evening classes.",
+      "ex_vi": "Trung tâm cộng đồng tổ chức lớp tối miễn phí.",
+      "col": [
+        "local community centre",
+        "visit a community centre"
+      ],
+      "fam": "community (n), centre (n)",
+      "rel": [
+        {
+          "w": "local service",
+          "type": "liên quan",
+          "vi": "dịch vụ địa phương"
+        }
+      ],
+      "forms": [
+        "community centres",
+        "community center",
+        "community centers"
+      ]
+    },
+    {
+      "id": "public-facility.n.1",
+      "w": "public facility",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpʌblɪk fəˈsɪləti/",
+      "accent": "BrE",
+      "vi": "cơ sở công cộng",
+      "def": "a place or service provided for public use",
+      "ex": "The library is an important public facility.",
+      "ex_vi": "Thư viện là cơ sở công cộng quan trọng.",
+      "col": [
+        "maintain public facilities",
+        "improve a public facility"
+      ],
+      "fam": "public (adj), facility (n)",
+      "rel": [
+        {
+          "w": "infrastructure",
+          "type": "liên quan",
+          "vi": "cơ sở hạ tầng"
+        }
+      ],
+      "forms": [
+        "public facilities"
+      ]
+    },
+    {
+      "id": "local-council.n.1",
+      "w": "local council",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈləʊkl ˈkaʊnsl/",
+      "accent": "BrE",
+      "vi": "hội đồng địa phương",
+      "def": "an elected body managing local affairs",
+      "ex": "The local council plans to improve the park.",
+      "ex_vi": "Hội đồng địa phương dự định cải thiện công viên.",
+      "col": [
+        "contact the local council",
+        "local council decision"
+      ],
+      "fam": "local (adj), council (n)",
+      "rel": [
+        {
+          "w": "authority",
+          "type": "liên quan",
+          "vi": "cơ quan"
+        }
+      ],
+      "forms": [
+        "local councils"
+      ]
+    },
+    {
+      "id": "resident-survey.n.1",
+      "w": "resident survey",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈrezɪdənt ˈsɜːveɪ/",
+      "accent": "BrE",
+      "vi": "khảo sát cư dân",
+      "def": "a set of questions asked of people living in an area",
+      "ex": "The resident survey revealed a need for more buses.",
+      "ex_vi": "Khảo sát cư dân cho thấy nhu cầu thêm xe buýt.",
+      "col": [
+        "conduct a resident survey",
+        "complete a resident survey"
+      ],
+      "fam": "reside (v), resident (n)",
+      "rel": [
+        {
+          "w": "questionnaire",
+          "type": "liên quan",
+          "vi": "bảng hỏi"
+        }
+      ],
+      "forms": [
+        "resident surveys"
+      ]
+    },
+    {
+      "id": "fundraising.n.1",
+      "w": "fundraising",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈfʌndreɪzɪŋ/",
+      "accent": "BrE",
+      "vi": "gây quỹ",
+      "def": "the activity of collecting money for a purpose",
+      "ex": "The students organised a fundraising event.",
+      "ex_vi": "Sinh viên tổ chức sự kiện gây quỹ.",
+      "col": [
+        "fundraising campaign",
+        "fundraising event"
+      ],
+      "fam": "fund (n/v), raise (v)",
+      "rel": [
+        {
+          "w": "donation",
+          "type": "liên quan",
+          "vi": "khoản quyên góp"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "donation-box.n.1",
+      "w": "donation box",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/dəʊˈneɪʃn bɒks/",
+      "accent": "BrE",
+      "vi": "hộp quyên góp",
+      "def": "a box used to collect donations",
+      "ex": "There is a donation box near the entrance.",
+      "ex_vi": "Có hộp quyên góp gần lối vào.",
+      "col": [
+        "place a donation box",
+        "empty a donation box"
+      ],
+      "fam": "donate (v), donation (n)",
+      "rel": [
+        {
+          "w": "charity",
+          "type": "liên quan",
+          "vi": "từ thiện"
+        }
+      ],
+      "forms": [
+        "donation boxes"
+      ]
+    },
+    {
+      "id": "voluntary-work.n.1",
+      "w": "voluntary work",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈvɒləntri wɜːk/",
+      "accent": "BrE",
+      "vi": "công việc tình nguyện",
+      "def": "unpaid work done by choice to help others",
+      "ex": "She does voluntary work at the library.",
+      "ex_vi": "Cô làm công việc tình nguyện ở thư viện.",
+      "col": [
+        "do voluntary work",
+        "take part in voluntary work"
+      ],
+      "fam": "volunteer (n/v), voluntary (adj)",
+      "rel": [
+        {
+          "w": "community service",
+          "type": "liên quan",
+          "vi": "phục vụ cộng đồng"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "public-awareness.n.1",
+      "w": "public awareness",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpʌblɪk əˈweənəs/",
+      "accent": "BrE",
+      "vi": "nhận thức cộng đồng",
+      "def": "public knowledge of a particular issue",
+      "ex": "The campaign aims to increase public awareness.",
+      "ex_vi": "Chiến dịch nhằm nâng cao nhận thức cộng đồng.",
+      "col": [
+        "raise public awareness",
+        "increase public awareness"
+      ],
+      "fam": "aware (adj), awareness (n)",
+      "rel": [
+        {
+          "w": "campaign",
+          "type": "liên quan",
+          "vi": "chiến dịch"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "neighbourhood-watch.n.1",
+      "w": "neighbourhood watch",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈneɪbəhʊd wɒtʃ/",
+      "accent": "BrE",
+      "vi": "nhóm theo dõi an ninh khu phố",
+      "def": "a group of residents who help keep an area safe",
+      "ex": "The neighbourhood watch meets once a month.",
+      "ex_vi": "Nhóm theo dõi an ninh khu phố gặp mỗi tháng.",
+      "col": [
+        "join a neighbourhood watch",
+        "local neighbourhood watch"
+      ],
+      "fam": "neighbour (n), neighbourhood (n)",
+      "rel": [
+        {
+          "w": "community",
+          "type": "liên quan",
+          "vi": "cộng đồng"
+        }
+      ],
+      "forms": [
+        "neighborhood watch"
+      ]
+    },
+    {
+      "id": "shared-space.n.1",
+      "w": "shared space",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ʃeəd speɪs/",
+      "accent": "BrE",
+      "vi": "không gian dùng chung",
+      "def": "an area used by several people",
+      "ex": "Please keep the shared space clean.",
+      "ex_vi": "Vui lòng giữ không gian dùng chung sạch sẽ.",
+      "col": [
+        "maintain a shared space",
+        "use a shared space"
+      ],
+      "fam": "share (v), shared (adj)",
+      "rel": [
+        {
+          "w": "common area",
+          "type": "liên quan",
+          "vi": "khu vực chung"
+        }
+      ],
+      "forms": [
+        "shared spaces"
+      ]
+    },
+    {
+      "id": "community-event.n.1",
+      "w": "community event",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəˈmjuːnəti ɪˈvent/",
+      "accent": "BrE",
+      "vi": "sự kiện cộng đồng",
+      "def": "an event organised for people in a local area",
+      "ex": "A community event will take place on Sunday.",
+      "ex_vi": "Một sự kiện cộng đồng diễn ra Chủ nhật.",
+      "col": [
+        "organise a community event",
+        "attend a community event"
+      ],
+      "fam": "community (n), event (n)",
+      "rel": [
+        {
+          "w": "festival",
+          "type": "liên quan",
+          "vi": "lễ hội"
+        }
+      ],
+      "forms": [
+        "community events"
+      ]
+    },
+    {
+      "id": "public-library.n.1",
+      "w": "public library",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/ˈpʌblɪk ˈlaɪbrəri/",
+      "accent": "BrE",
+      "vi": "thư viện công cộng",
+      "def": "a library available to the general public",
+      "ex": "The public library lends books for free.",
+      "ex_vi": "Thư viện công cộng cho mượn sách miễn phí.",
+      "col": [
+        "visit a public library",
+        "public library membership"
+      ],
+      "fam": "public (adj), library (n)",
+      "rel": [
+        {
+          "w": "librarian",
+          "type": "liên quan",
+          "vi": "thủ thư"
+        }
+      ],
+      "forms": [
+        "public libraries"
+      ]
+    },
+    {
+      "id": "community-garden.n.1",
+      "w": "community garden",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/kəˈmjuːnəti ˈɡɑːdn/",
+      "accent": "BrE",
+      "vi": "vườn cộng đồng",
+      "def": "a garden cultivated by people in a local area",
+      "ex": "Residents grow vegetables in the community garden.",
+      "ex_vi": "Cư dân trồng rau tại vườn cộng đồng.",
+      "col": [
+        "start a community garden",
+        "maintain a community garden"
+      ],
+      "fam": "community (n), garden (n/v)",
+      "rel": [
+        {
+          "w": "green space",
+          "type": "liên quan",
+          "vi": "không gian xanh"
+        }
+      ],
+      "forms": [
+        "community gardens"
+      ]
+    },
+    {
+      "id": "affordable-housing.n.1",
+      "w": "affordable housing",
+      "pos": "n",
+      "lvl": "B1",
+      "ipa": "/əˈfɔːdəbl ˈhaʊzɪŋ/",
+      "accent": "BrE",
+      "vi": "nhà ở có giá phải chăng",
+      "def": "housing that people with modest incomes can afford",
+      "ex": "The town needs more affordable housing.",
+      "ex_vi": "Thị trấn cần thêm nhà ở giá phải chăng.",
+      "col": [
+        "provide affordable housing",
+        "affordable housing scheme"
+      ],
+      "fam": "afford (v), affordable (adj)",
+      "rel": [
+        {
+          "w": "rent",
+          "type": "liên quan",
+          "vi": "tiền thuê"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "id": "access-to-services.phr.1",
+      "w": "access to services",
+      "pos": "phr",
+      "lvl": "B1",
+      "ipa": "/ˈækses tə ˈsɜːvɪsɪz/",
+      "accent": "BrE",
+      "vi": "khả năng tiếp cận dịch vụ",
+      "def": "the ability to use services when needed",
+      "ex": "Better transport improves access to services.",
+      "ex_vi": "Giao thông tốt hơn cải thiện khả năng tiếp cận dịch vụ.",
+      "col": [
+        "improve access to services",
+        "equal access to services"
+      ],
+      "fam": "access (n/v), service (n)",
+      "rel": [
+        {
+          "w": "availability",
+          "type": "liên quan",
+          "vi": "tính sẵn có"
+        }
+      ],
+      "forms": []
+    }
+  ],
+  "provenance": {
+    "author": "Đốm (ChatGPT)",
+    "status": "pilot",
+    "reviewer": null,
+    "level_note": "Tự soạn theo bối cảnh VSTEP; CEFR ước tính, chưa hiệu chuẩn."
+  }
+}

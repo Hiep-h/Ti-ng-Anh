@@ -1,0 +1,1310 @@
+{
+  "schema_version": 1,
+  "lot": 13,
+  "status": "draft",
+  "method": "topic-only adaptation; original practice, not recovered exam text; CEFR estimate and part assignments not verified unless reported",
+  "reference_banks": [
+    "VSTEP_Reference_Bank_2023-2026.json",
+    "VSTEP_Reading_Listening_Reference_2023-2026.json"
+  ],
+  "units": [
+    {
+      "unit_id": "R-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-524d5e05e878",
+          "skill": "reading",
+          "summary_vi": "Lưu trú homestay",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-7b0f9a5f902a",
+              "reported_date": "2023-07-26",
+              "year": 2023,
+              "institution": "Đại học Hà Nội",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review 26/7 HANU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-42db4862680a",
+          "skill": "reading",
+          "summary_vi": "Trang web tìm việc",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-381f5b97954d",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-5322279dd151",
+          "skill": "reading",
+          "summary_vi": "Ngôn ngữ cơ thể",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-96c98c85d98a",
+              "reported_date": "2023-07-26",
+              "year": 2023,
+              "institution": "Đại học Hà Nội",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review 26/7 HANU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "R-L13-04",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-896a26592e9b",
+          "skill": "reading",
+          "summary_vi": "Nông nghiệp đô thị",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-644f2dbf745a",
+              "reported_date": "2025-04-19",
+              "year": 2025,
+              "institution": "Đại học Sư phạm TP.HCM",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R25",
+                  "source_url": "https://www.scribd.com/document/991811373/Review-%C4%91%E1%BB%81-Vstep-2025",
+                  "source_locator": "HCMUE chiều 19/4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-89e7a55e712c",
+          "skill": "listening",
+          "summary_vi": "Thuê chỗ đỗ xe theo năm",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-6ddb145d0f68",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-5100261af09a",
+          "skill": "listening",
+          "summary_vi": "Thay đổi kế hoạch kỳ nghỉ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-16f5b6e38363",
+              "reported_date": "2026-10-24",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "Q24",
+                  "source_url": "https://thayquocanh.com/review-de-thi-vstep-ngay-24-10-2026/",
+                  "source_locator": "VLU chiều",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-e490bc10f84c",
+          "skill": "listening",
+          "summary_vi": "Hoạt động ngoại khóa mùa hè",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-ae03d822c9ff",
+              "reported_date": "2024-03-10",
+              "year": 2024,
+              "institution": "Đại học Hà Nội",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "HANU chiều 10/3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-04",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-0c606fedaba8",
+          "skill": "listening",
+          "summary_vi": "Tin về trận bóng",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-538905c6510e",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-05",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-70e77dcc34de",
+          "skill": "listening",
+          "summary_vi": "Chọn nhạc cho buổi tiệc",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-539c91de96ac",
+              "reported_date": "2026-10-24",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "Q24",
+                  "source_url": "https://thayquocanh.com/review-de-thi-vstep-ngay-24-10-2026/",
+                  "source_locator": "VLU chiều",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-06",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-80c4ae28fd40",
+          "skill": "listening",
+          "summary_vi": "Loài hoa trong vườn",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-063db3255fb7",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-07",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-1de8484a36e8",
+          "skill": "listening",
+          "summary_vi": "Địa điểm kỳ nghỉ",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-12fa847e8e91",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L1-L13-08",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-f502b84b47ba",
+          "skill": "listening",
+          "summary_vi": "Món ăn giúp thắng cuộc thi",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-38b47cf8b7cc",
+              "reported_date": "2026-10-24",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "Q24",
+                  "source_url": "https://thayquocanh.com/review-de-thi-vstep-ngay-24-10-2026/",
+                  "source_locator": "VLU chiều",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-780e6806e79b",
+          "skill": "listening",
+          "summary_vi": "Chuyển trường đại học",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-581929c1704a",
+              "reported_date": "2023-07-24",
+              "year": 2023,
+              "institution": "Đại học Văn Lang",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R23",
+                  "source_url": "https://www.scribd.com/document/853044058/T%E1%BB%94NG-H%E1%BB%A2P-%C4%90%E1%BB%80-THI-VSTEP",
+                  "source_locator": "Review VLU 24/07, hai bản ghi",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-20b8d35e85f0",
+          "skill": "listening",
+          "summary_vi": "Giáo viên nước ngoài",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-db47a86f59d7",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L2-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-83b5052c3a43",
+          "skill": "listening",
+          "summary_vi": "Yếu tố hài lòng trong công việc",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-f8a75f5eedeb",
+              "reported_date": "2024-02-25",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "CTU 25/2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-3cccffa1737f",
+          "skill": "listening",
+          "summary_vi": "Lực lượng lao động phân tán",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-39438ad536cb",
+              "reported_date": "2026-10-03",
+              "year": 2026,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT1",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-moi-nhat-dau-thang-10",
+                  "source_locator": "AJC 03/10, review thứ hai",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-fb589264ada8",
+          "skill": "listening",
+          "summary_vi": "Âm nhạc và sự tăng trưởng thực vật",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-d30cd95e8626",
+              "reported_date": "2024-03-24",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": null,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "R24",
+                  "source_url": "https://www.studocu.vn/vn/document/hoc-vien-tai-chinh/tieng-anh-chuan-dau-ra/cap-nhat-de-thi-vstep-2024-by-huyen-le/111172473",
+                  "source_locator": "Đề 24/3 CTU",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "L3-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "RL-T-4b9b59600b82",
+          "skill": "listening",
+          "summary_vi": "Thềm lục địa và núi lửa ngầm",
+          "occurrences": [
+            {
+              "occurrence_id": "RL-O-7ae0330ac321",
+              "reported_date": "2026-10-09",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "OCT2",
+                  "source_url": "https://tienganhb1.com/review-de-thi-vstep-b1-b2-c1-tuan-2-thang-10",
+                  "source_locator": "VLU 09/10 (hai bản trùng)",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S1-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-67c4122e9eb4",
+          "skill": "speaking",
+          "summary_vi": "Hoạt động lúc rảnh",
+          "occurrences": [
+            {
+              "occurrence_id": "O-46b41f6b01ab",
+              "reported_date": "2024-12-15",
+              "year": 2024,
+              "institution": "Đại học Kinh tế - Tài chính TP.HCM",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "O24",
+                  "source_url": "https://onthivstep.vn/tong-hop-review-de-thi-vstep-moi-nhat-thang-12-2024-thang-1-2025",
+                  "source_locator": "2024-12-15 / N1 / mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-7fa019950a2d",
+              "reported_date": "2025-06-27",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 27/06/2025, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-93593a4b0578",
+              "reported_date": "2026-01-24",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 24/01/2026, mục 7",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "topic_id": "T-16a44276b02d",
+          "skill": "speaking",
+          "summary_vi": "Thói quen nấu ăn",
+          "occurrences": [
+            {
+              "occurrence_id": "O-4a753a070f52",
+              "reported_date": "2026-01-18",
+              "year": 2026,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 18/01/2026, mục 4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-a5f9e8f99be3",
+              "reported_date": "2026-02-06",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 06/02/2026, mục 4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S1-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-fe4a28203cc6",
+          "skill": "speaking",
+          "summary_vi": "Môn thể thao yêu thích",
+          "occurrences": [
+            {
+              "occurrence_id": "O-87ea3788adf3",
+              "reported_date": "2023-02-18",
+              "year": 2023,
+              "institution": "Đại học Ngân hàng TP.HCM",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "E23S",
+                  "source_url": "https://vstepeasy.edu.vn/tong-hop-de-thi",
+                  "source_locator": "2023-02-18 / N1 / mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-4593ffffa97a",
+              "reported_date": "2026-01-09",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 09/01/2026, mục 8",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "topic_id": "T-bd1ec08aa11f",
+          "skill": "speaking",
+          "summary_vi": "Môn học yêu thích",
+          "occurrences": [
+            {
+              "occurrence_id": "O-3cb330ef5222",
+              "reported_date": "2023-03-01",
+              "year": 2023,
+              "institution": "Đại học Bách khoa Hà Nội",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "E23S",
+                  "source_url": "https://vstepeasy.edu.vn/tong-hop-de-thi",
+                  "source_locator": "2023-03-01 / N1 / mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-96aaab82cd31",
+              "reported_date": "2025-06-28",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 28/06/2025, mục 11",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S1-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-75cd29c59c17",
+          "skill": "speaking",
+          "summary_vi": "Cách sử dụng điện thoại",
+          "occurrences": [
+            {
+              "occurrence_id": "O-298ff4387efa",
+              "reported_date": "2025-06-08",
+              "year": 2025,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 08/06/2025, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "topic_id": "T-ebd87d67528c",
+          "skill": "speaking",
+          "summary_vi": "Tham gia sự kiện xã hội",
+          "occurrences": [
+            {
+              "occurrence_id": "O-cb40f3a95f77",
+              "reported_date": "2026-01-18",
+              "year": 2026,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 18/01/2026, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-3da6a115df32",
+              "reported_date": "2026-02-06",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 06/02/2026, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S2-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-de9a8e546f6b",
+          "skill": "speaking",
+          "summary_vi": "Chọn việc theo môi trường, lương và phát triển",
+          "occurrences": [
+            {
+              "occurrence_id": "O-c265f66b0f2b",
+              "reported_date": "2024-12-15",
+              "year": 2024,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "O24",
+                  "source_url": "https://onthivstep.vn/tong-hop-review-de-thi-vstep-moi-nhat-thang-12-2024-thang-1-2025",
+                  "source_locator": "2024-12-15 / N2 / mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S2-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-b275a0b5c7ab",
+          "skill": "speaking",
+          "summary_vi": "Xử lý mất mạng khi họp trực tuyến",
+          "occurrences": [
+            {
+              "occurrence_id": "O-ea84c8f74a43",
+              "reported_date": "2024-12-12",
+              "year": 2024,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 12/12/2024, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-2851c975392c",
+              "reported_date": "2025-01-16",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 16/01/2025, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S2-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-dc574cc5a296",
+          "skill": "speaking",
+          "summary_vi": "Xử lý hàng xóm ồn ào",
+          "occurrences": [
+            {
+              "occurrence_id": "O-8d4ec2342668",
+              "reported_date": "2025-08-17",
+              "year": 2025,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 17/08/2025, mục 5",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-22f8ecac36ef",
+              "reported_date": "2026-04-17",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 17/04/2026, ca chiều, mục 4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S3-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-0347c9e104eb",
+          "skill": "speaking",
+          "summary_vi": "Ùn tắc giao thông đô thị",
+          "occurrences": [
+            {
+              "occurrence_id": "O-9d2db113254d",
+              "reported_date": "2025-01-22",
+              "year": 2025,
+              "institution": "Đại học Hà Nội",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "HANU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-ha-noi/",
+                  "source_locator": "Kỳ thi ngày 22/01/2025, mục 5",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-be0aaa6ed8d6",
+              "reported_date": "2026-10-24",
+              "year": 2026,
+              "institution": "Đại học Sài Gòn",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "QA26",
+                  "source_url": "https://thayquocanh.com/review-de-thi-vstep-ngay-24-10-2026/",
+                  "source_locator": "2026-10-24 / N3 / mục 4",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S3-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-ab9e156a7bd6",
+          "skill": "speaking",
+          "summary_vi": "Lợi ích của thể thao đồng đội",
+          "occurrences": [
+            {
+              "occurrence_id": "O-da92c3c4dbb1",
+              "reported_date": "2026-01-18",
+              "year": 2026,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 18/01/2026, mục 7",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-eb4d950c3d3b",
+              "reported_date": "2026-02-06",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 06/02/2026, mục 6",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "S3-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-c6074fac5b90",
+          "skill": "speaking",
+          "summary_vi": "Lợi ích tái chế",
+          "occurrences": [
+            {
+              "occurrence_id": "O-6c44754750d3",
+              "reported_date": "2024-12-15",
+              "year": 2024,
+              "institution": "Học viện Báo chí và Tuyên truyền",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "O24",
+                  "source_url": "https://onthivstep.vn/tong-hop-review-de-thi-vstep-moi-nhat-thang-12-2024-thang-1-2025",
+                  "source_locator": "2024-12-15 / N3 / mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-f9d5e2e98509",
+              "reported_date": "2025-07-10",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 3,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 10/07/2025, mục 5",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-21e1ded57ab3",
+          "skill": "writing",
+          "summary_vi": "Chuẩn bị đi cắm trại",
+          "occurrences": [
+            {
+              "occurrence_id": "O-52e6bcb2929f",
+              "reported_date": "2025-03-11",
+              "year": 2025,
+              "institution": "Đại học Hà Nội",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "HANU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-ha-noi/",
+                  "source_locator": "Kỳ thi ngày 11/03/2025, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-deb466d5b7e7",
+              "reported_date": "2025-08-21",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 21/08/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-27e328e4c7d6",
+          "skill": "writing",
+          "summary_vi": "Phản hồi chính thức sau khi ở khách sạn",
+          "occurrences": [
+            {
+              "occurrence_id": "O-728cbb13f740",
+              "reported_date": "2026-01-18",
+              "year": 2026,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 18/01/2026, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-a3f945c3ef53",
+              "reported_date": "2026-10-24",
+              "year": 2026,
+              "institution": "Đại học Sài Gòn",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "QA26",
+                  "source_url": "https://thayquocanh.com/review-de-thi-vstep-ngay-24-10-2026/",
+                  "source_locator": "2026-10-24 / V1 / mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W1-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-5a0dc90a3020",
+          "skill": "writing",
+          "summary_vi": "Trả lời về nhà mới",
+          "occurrences": [
+            {
+              "occurrence_id": "O-c2e52d2eee00",
+              "reported_date": "2025-06-28",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 28/06/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-e87c9331aa1c",
+              "reported_date": "2025-09-20",
+              "year": 2025,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 1,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 20/09/2025, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L13-01",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-191c598653ea",
+          "skill": "writing",
+          "summary_vi": "Thiếu nước, nguyên nhân và giải pháp",
+          "occurrences": [
+            {
+              "occurrence_id": "O-5d7afb00db5e",
+              "reported_date": "2025-08-22",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 22/08/2025, mục 5",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-b2ea8ae94c8f",
+              "reported_date": "2026-01-18",
+              "year": 2026,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 18/01/2026, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-5f6db013ca99",
+              "reported_date": "2026-04-17",
+              "year": 2026,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 17/04/2026, ca chiều, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L13-02",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-1578dcd25976",
+          "skill": "writing",
+          "summary_vi": "Hai mặt của giao đồ ăn",
+          "occurrences": [
+            {
+              "occurrence_id": "O-d8a8ee356bc0",
+              "reported_date": "2025-04-02",
+              "year": 2025,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 02/04/2025, mục 1",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            },
+            {
+              "occurrence_id": "O-0f943603f39e",
+              "reported_date": "2025-05-11",
+              "year": 2025,
+              "institution": "Đại học Văn Lang",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "VLU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/van-lang/",
+                  "source_locator": "Kỳ thi ngày 11/05/2025, mục 2",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "W2-L13-03",
+      "adaptation": "New context, questions and wording; only thematic relationship to candidate recall.",
+      "references": [
+        {
+          "topic_id": "T-75646c6d3f15",
+          "skill": "writing",
+          "summary_vi": "Hai mặt của điện thoại cá nhân ở nơi làm việc",
+          "occurrences": [
+            {
+              "occurrence_id": "O-a44405baa170",
+              "reported_date": "2024-12-17",
+              "year": 2024,
+              "institution": "Đại học Cần Thơ",
+              "reported_part": 2,
+              "original_verified": false,
+              "sources": [
+                {
+                  "source_id": "CTU",
+                  "source_url": "https://apponthivstep.vn/lich-thi-vstep/dai-hoc-can-tho/",
+                  "source_locator": "Kỳ thi ngày 17/12/2024, mục 3",
+                  "source_type": "candidate_recall"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

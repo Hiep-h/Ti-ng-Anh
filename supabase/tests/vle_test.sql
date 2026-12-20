@@ -148,6 +148,19 @@ select pg_temp.ok(jsonb_array_length(:'as1'::jsonb->'feedback'->'errors') = 2, '
 select pg_temp.ok(:'as1'::jsonb->'feedback'->'errors'->1->>'cat' = 'other', 'unknown category normalised');
 select pg_temp.ok(t_err(format($$select vle_save_ai_assessment('00000000-0000-0000-0000-00000000000b', %L, '{"criteria":[]}', 'x')$$, :'w1')) ~ 'attempt_not_found', 'service checks owner');
 reset role;
+-- 7b. Migration 005: dàn ý/checklist/bài mẫu chỉ trả sau khi nộp, qua vle_attempt_review; không đọc thẳng bảng
+reset role;
+insert into vle_unit_support(unit_id,unit_version,guide,model,source) values ('W1-01',1,'{"outline_vi":"Mở thư, trả lời 3 ý, kết thư","phrases":["I am writing to"],"checklist":["Đủ 3 ý"]}','{"level_estimate":"B1","answer":"Dear Tom, ..."}','test');
+select pg_temp.ok(t_err($$insert into vle_unit_support(unit_id,unit_version,guide) values ('W1-01',9,'{}')$$) ~ 'foreign key', 'support must reference an existing unit version');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.ok(t_err('select count(*) from vle_unit_support') ~ 'permission denied', 'learner cannot read support table directly');
+select pg_temp.ok(vle_attempt_review(:'w1')->'support'->'guide'->>'outline_vi' = 'Mở thư, trả lời 3 ý, kết thư' and vle_attempt_review(:'w1')->'support'->'model'->>'answer' = 'Dear Tom, ...', 'submitted writing review includes guide + model');
+select pg_temp.ok(not (vle_get_attempt(:'w1')::text ~ 'outline_vi|level_estimate'), 'attempt payload never carries support');
+set role anon;
+select pg_temp.ok(t_err('select count(*) from vle_unit_support') ~ 'permission denied', 'anon cannot read support table');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select pg_temp.ok(t_err(format('select vle_attempt_review(%L)', :'w1')) ~ 'attempt_not_found', 'other user cannot get support via review');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
 -- 8. Nói không có ghi âm: không chấm phát âm → không có điểm tổng
 set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
 select (vle_start_attempt('S1-01',1,'practice','idem-a-0006')->>'attempt_id') as s1a \gset

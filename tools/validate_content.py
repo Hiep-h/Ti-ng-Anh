@@ -55,7 +55,7 @@ if fails:
 if man.get('content_revision') and man['content_revision'] != hashlib.sha256(json.dumps(man['banks'], sort_keys=True).encode()).hexdigest():
     F('manifest: content_revision sai')
 card_ids = {}
-card_decks = {}
+card_deck = {}
 keys, deck_ids, gram_seen, ids, model_seen, drill_seen = set(), set(), set(), set(), set(), set()
 levels = {}
 # 1. Vocabulary
@@ -70,13 +70,16 @@ for f in man['banks'].get('vocab', []):
     for k, v in exp.items():
         if f.get(k) != v: F(f'manifest {f["path"]}: {k} tóm tắt sai ({f.get(k)!r} ≠ {v!r})')
     expected_counts['vocab_cards'] += len(d['cards'])
+    meta = dict(id=d['id'], version=d.get('version',1), lvl=d['lvl'], cat=d.get('cat','topic'), topic=d['topic'],
+                n=sum(not c.get('retired') for c in d['cards']), status=(d.get('provenance') or {}).get('status'))
+    if any(f.get(k)!=v for k,v in meta.items()): F(f'{f["path"]}: vocab catalog metadata sai')
     for c in d['cards']:
         cid = c.get('id', '?'); where = f'{f["path"]}#{cid}'
         for k in ('id', 'w', 'pos', 'lvl', 'ipa', 'vi', 'def', 'ex', 'ex_vi'):
             if not c.get(k): F(f'{where}: thiếu {k}')
         if cid in card_ids: F(f'{where}: trùng id với {card_ids[cid]}')
         card_ids[cid] = f['path']
-        card_decks[cid] = d['id']
+        card_deck[cid] = d['id']
         levels[c['lvl']] = levels.get(c['lvl'], 0) + 1
         key = (c['w'].lower(), c['pos'], c['def'].lower())
         if key in keys: F(f'{where}: trùng lemma+pos+nghĩa')
@@ -106,6 +109,8 @@ EX_TYPES = {'mcq', 'type', 'error', 'order', 'rewrite', 'trans'}
 for f in man['banks'].get('grammar', []):
     g = load(f['path']); chk_prov(g.get('provenance'), f['path']); gid = g.get('id')
     if gid not in gram_ids: F(f'{f["path"]}: id {gid} không có trong GRAM')
+    meta = dict(id=gid, version=g.get('version'), level=g.get('level'), n=len(g.get('exercises',[])), status=(g.get('provenance') or {}).get('status'))
+    if any(f.get(k)!=v for k,v in meta.items()): F(f'{f["path"]}: grammar catalog metadata sai')
     for k in ('intro_vi', 'form', 'usage', 'notes_vi', 'mistakes', 'exercises'):
         if not g.get(k): F(f'{f["path"]}: thiếu {k}')
     if gid in gram_seen: F(f'{f["path"]}: trùng grammar ID')
@@ -225,7 +230,7 @@ for f in man['banks'].get('dictionary', []):
     d = load(f['path'])
     expected_counts['dictionary_forms'] += len(d['entries'])
     if set(d.get('decks', {})) != deck_ids: F('dictionary: danh sách deck chưa khớp')
-    if d.get('card_decks') != card_decks: F('dictionary: card_decks không khớp mục từ/deck')
+    if d.get('card_deck') != card_deck: F('dictionary: card_deck không khớp mục từ/deck')
     if any(d['decks'].get(deck) != f'vocab/{deck}.json' for deck in deck_ids): F('dictionary: đường dẫn deck sai')
     covered = set()
     for form, ids in d['entries'].items():

@@ -1,0 +1,38 @@
+# Piper TTS offline — quy trình chủ repo/Anti
+
+Không gọi dịch vụ TTS online; không phát hành libflite. Công cụ tools/render_vstep_piper.py chỉ nhận JSON private từ ngoài repo, không kết nối DB, không xuất vào repo. Lô gốc/10/11/12/13/14 có 84 unit Listening cần xử lý nếu DB vẫn đúng version/transcript. Chỉ chạy với bản source đã đối chiếu với DB.
+
+## Chuẩn bị một lần trên Ubuntu CPU
+- Cài FFmpeg và Piper vào virtual environment riêng. Cần internet/tệp cài đặt từ nguồn tin cậy **một lần**, không cần internet khi suy luận.
+- Tài liệu upstream: https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md (Python API, CPU).
+- Chọn hai giọng tiếng Anh đơn speaker, nghe mẫu trước. Ứng viên giọng nam: en_US-joe-medium (model card https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/joe/medium/MODEL_CARD, dataset CC0). Ứng viên nữ: en_US-ljspeech-medium (model card https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_US/ljspeech/medium/MODEL_CARD, dataset public domain ở revision đó). Kiểm card và license **của đúng revision tải xuống**; không mặc định mọi Piper voice đều cho phép sử dụng thương mại. Lưu model .onnx, config .onnx.json, MODEL_CARD riêng từng giọng ngoài repo; lưu hash, nguồn và version của package. Không tải từ script tự động.
+- Trên máy có mạng, `python3 -m venv ~/vstep-tts`, `source ~/vstep-tts/bin/activate`, `pip install piper-tts`. Chuẩn bị hai model local theo hướng dẫn upstream; bản mới dùng module piper_tts, cũ dùng piper. Bản model hiện hành có thể yêu cầu Piper >=1.5. Không dùng GPU. Không đưa models hoặc dependencies lên website.
+
+## Kế hoạch và chạy
+Giải nén các ZIP vào thư mục private ngoài repo (legacy là units.json từ Learning Engine, nếu khớp bản DB). Kiểm SHA256SUMS trước. Chạy từ repo trên local:
+
+```sh
+python tools/render_vstep_piper.py \
+  ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json ~/private-vstep/lot14/units.json --plan
+
+python tools/render_vstep_piper.py \
+  ~/private-vstep/legacy/units.json ~/private-vstep/lot10/units.json \
+  ~/private-vstep/lot11/units.json ~/private-vstep/lot12/units.json ~/private-vstep/lot13/units.json ~/private-vstep/lot14/units.json \
+  --female-model ~/voices/female/en_US-ljspeech-medium.onnx \
+  --female-card ~/voices/female/MODEL_CARD \
+  --male-model ~/voices/male/en_US-joe-medium.onnx \
+  --male-card ~/voices/male/MODEL_CARD \
+  --licenses-reviewed --output ~/private-vstep/piper-preview-v1
+```
+
+Lệnh mẫu chỉ là hướng dẫn; flag licenses-reviewed chỉ dùng khi chủ repo đã xác nhận quyền sử dụng của model cụ thể. Công cụ tách turn theo speaker, hai giọng distinct/hash khác; thử điều chỉnh length_scale; gộp mono PCM 22,050 Hz có khoảng nghỉ 0,25 giây, loudnorm -19 LUFS và MP3 64 kbps. Kiểm decode, thời lượng và tốc độ trung bình tính trên số từ (135–155 WPM Part 1/2, 145–165 Part 3, gồm khoảng nghỉ). Nếu không đạt dừng, không xuất thư mục thành phẩm. Manifest chứa source version, hash transcript/model/config/card, hash audio, WPM; vẫn generated_preview_not_reviewed. Chạy lại với thư mục output mới sau khi sửa. Không có transcript text trong manifest.
+
+## Anti nghiệm thu
+1. Nghe **từng clip** với transcript ngoài repo; so từ, tên, số, ngày, âm cuối, ngắt câu, sự phân biệt hai giọng, ngữ điệu và âm lượng. Đo WPM không chứng minh phát âm hay nghe tự nhiên. Cần thử offline model thật trước khi đánh giá.
+2. Đối chiếu ID/version/script hash với DB staging. Chỉ sau khi đạt nghe duyệt mới tạo version mới, lưu file vào private bucket vle-audio theo C07, audio_key units/<unit_id>/<version>.mp3, signed URL 10 phút, không lộ transcript; test RLS, player di động. Không gán audio ready bằng script này.
+3. Với câu trả lời chung, không dùng preview cũ libflite. Lô 12 chỉ bàn giao transcript và công cụ; chưa có MP3 neural mới, thiếu Piper/ONNX/model trong môi trường Đốm. Đã kiểm --plan 56 unit và test render pipeline bằng fixture tổng hợp không lời; không phải kiểm âm giọng Piper.
+
+**Lô 13:** mở rộng ID parser tới L13, kiểm kế hoạch 70 unit với 14 transcript mới (không có file audio mới); mọi audio vẫn missing/null tới khi Anti nghe duyệt.
+
+**Lô 14:** parser nhận ID L14, plan 84 unit gồm 14 transcript mới; chưa có neural MP3, vẫn missing/null. Kiểm thử plumbing bỏ qua có ghi lý do nếu ffmpeg hoặc ffprobe chưa cài (không coi skip là kiểm encode thành công).
