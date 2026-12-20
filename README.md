@@ -171,6 +171,22 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 21:05 · Review độc lập Lô 23 (`952247e` + `work/lot23-srs`: SRS, Mastery & bản vá L22) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm tra tự động & bảo mật:**
+  - `handoff/lot23/placement/SHA256SUMS` **3/3 OK**; `diagnostic.public.json` v2 khớp **100% byte-for-byte** với bản private, **0 trường bí mật rò rỉ**.
+  - Unit tests chạy độc lập trên checkout sạch: `test_vstep_srs.py` **21/21 PASS**, `test_vstep_placement.py` (kèm `PLACEMENT_KEYS` v2) **15/15 PASS (0 skipped)**, `test_vstep_strategy.py` **8/8 PASS**, `test_render_vstep_piper.py` **7/7 OK (1 skipped `ffmpeg`)**.
+- **Xác nhận 2 bản vá P2 Lô 22 — ĐẠT:**
+  - `tools/vstep_placement.py`: `daily_plan` đã hỗ trợ `prerequisite_versions` / `prereq_pair` kiểm exact `(id, version)` trong `completed` mà không đòi bài đã học vẫn nằm trong `candidates`; thiếu version fail closed.
+  - `diagnostic.public.json` v2: 4 câu Đọc B1–B2 (`D22-31`, `D22-32`, `D22-34`, `D22-35`) đã viết lại distractor tự nhiên, không đổi đáp án (giữ 9 A/B/C/D), kéo `longest_correct` từ **38,9% → 30,6%** (11/36).
+- **SRS & Mastery (`tools/vstep_srs.py`, `content-src/vstep/srs/`) — ĐẠT:**
+  - `transition()` & `local_day()`: múi giờ `Asia/Ho_Chi_Minh`, idempotent theo `event_id`, binary (`again`/`good`) cho grammar/error và 4 mức cho vocab; chống kéo dài lịch bằng guided/same-day/early, gộp tối đa 1 lapse/ngày, đóng lỗi chỉ sau ≥ 2 lượt đúng độc lập đúng hạn khác ngày (`step ≥ 2`), sai lại `reopen`.
+  - `review_queue()`: giữ cứng ưu tiên `due` cũ nhất & lỗi trước, hết backlog mới thêm mục mới, đúng quota 3/5/8/10 và trần `budget // 3`.
+  - `mastery_profile()` & `migrate_l22_error()`: EWMA `alpha = 0,25`, yêu cầu ≥ 2 `family_id` độc lập, loại `diagnostic`/`formative`/`hinted`/`self_rated`/replay cùng family, W/S chỉ nhận `rubric_reviewed`, > 30 ngày chuyển `review_due`, `not_cefr: true`; adapter `migrate_l22_error` chuyển trạng thái 1 lần sạch sẽ.
+- **2 lưu ý nhỏ cho Claude khi tích hợp runtime (P2 — không chặn gộp):**
+  1. Trong `review_queue()` (`tools/vstep_srs.py:71,91`), ngân sách 15 phút có trần ôn tập `15 // 3 = 5` phút: khi gán thời lượng cho mục ôn `due`, đảm bảo `minutes ≤ 5` để không bị kẹt backlog vô hạn trên gói 15 phút.
+  2. Trong `planner_profiles()` (`tools/vstep_srs.py:164`), tag ở trạng thái `review_due` (> 30 ngày) bị loại khỏi trung bình `ratio`: trên UI nên hiện rõ nhãn *"cần làm thêm 1 bài mới để xác nhận"* cho các tag `review_due` thay vì hiển thị chung là *"chưa có dữ liệu"*.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`, không đưa `diagnostic.keys.json` hay đáp án lên repo công khai.
+
 ### 20/12/2026 · Đốm — Lô 23: SRS + mastery và sửa review L22 (chờ Anti)
 - **P2 L22:** planner kiểm prerequisite bằng exact (id,version) từ metadata hoặc registry trusted, không đòi bài đã học vẫn nằm trong candidates; thiếu version fail closed. Placement v2 chỉ sửa distractor D22-31/32/34/35, không đổi index đáp án; longest_correct theo ký tự 11/36 (30,6%), theo từ 4/36; giữ bản v1 cho history. Key v2 riêng English-Learning-Private / work/lot23-srs @ ad292f2e8d61bbc25b022c2d13bd1a1f0e547a53, handoff/lot23/placement, SHA256SUMS; không lộ đáp án ở public.
 - **SRS:** tools/vstep_srs.py + content-src/vstep/srs/{policy.json,README.md}, scheduler thuần đồ thị 1/3/7/14/30 ngày, 4 mức tự đánh giá từ vựng; grammar/error binary scored; chống retry/early/guided kéo dài lịch, nghỉ học không phạt, due cũ ưu tiên, quota 3/5/8/10 và tối đa 1/3 budget, hết backlog mới thêm mục mới. Error đóng sau 2 lượt đúng độc lập đúng hạn khác ngày; reopen khi sai. Adapter chuyển trạng thái L22 một lần, không chạy hai scheduler hoặc ghi đè history.
