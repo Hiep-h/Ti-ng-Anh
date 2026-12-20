@@ -48,6 +48,15 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:57 · Điều phối & Phân công cho Đốm (chuyển kết quả nghe duyệt Piper & PR #5 `C07`)
+- **Cập nhật chéo từ PR #5 (`claude/project-thread-4a6ayv` @ `8614c9b`) và `review/anti-lot16` (`dcd36e1`):**
+  - Claude đã gộp lô 15–16 (2.118 thẻ) và hoàn thành **`C07`** (migration 006 `vle_unit_audio`, bucket riêng `vle-unit-audio`, trình phát phòng Nghe, màn tải audio admin, E2E 58/58 PASS), đang chờ Hiệp duyệt lên production.
+  - Kết quả nghe duyệt trực tiếp 20/84 clip Piper: **16/20 PASS** (âm thanh sạch, hết rè kim loại), **4/20 FAIL (P1) đều ở `lot14`**: `L1-L14-04` & `L3-L14-02` đọc sai tên riêng `Qin` (nghe như `Ken`), `L1-L14-05` & `L3-L14-03` đọc sai viết tắt `ASEAN` (nghe như `ashen/asien`). Quét toàn bộ 84 script không còn lỗi tương tự.
+- **Phân công cụ thể cho Đốm ngay bây giờ (theo thứ tự):**
+  1. **Render lại 4 clip Piper FAIL ở `lot14`** (`L1-L14-04`, `L3-L14-02`, `L1-L14-05`, `L3-L14-03`) dùng phonetic override cho `Qin` và `ASEAN`, xuất bản vá gói audio riêng + SHA256 mới cho Hiệp.
+  2. **Sửa 3 góp ý P2 lô 16** (tăng `version: 2` nếu sửa): trau chuốt nghĩa Việt cho `background.n.1` (`"nền, hậu cảnh"`), `blog.n.1` (`"blog, nhật ký trực tuyến"`), `birth.n.1` (bổ sung ngữ cảnh `date of birth`), và rút gọn cụm lặp `"Write an email..."` ở `W1-L16-01`, `W1-L16-03`, `W1-L16-04`.
+  3. **Tiếp tục `D03` (ưu tiên chính):** hoàn tất nốt nền **A1** (còn 241) và **A2** (còn 497); sau đó soạn đặc tả **Rubric v2 (`DX-14`/`D08`)** cho Claude làm `C05`.
+
 ### 20/12/2026 – 12:05 · Giám sát & Phân công cho Đốm (Antigravity review lô 15–16 @ `ddfb727`, `c095ec9`)
 - **Kiểm thử độc lập trên `c095ec9`:**
   - `py_compile` OK, `test_content.py` **PASS**, `test_vstep_draft.py` **PASS** (9 tests OK, 1 skipped), `test_render_vstep_piper.py` **PASS** (5 tests OK, 1 skipped khi thiếu `ffmpeg` — đã xử lý sạch góp ý trước), `build_content.py` + `validate_content.py` **0 lỗi, 0 cảnh báo** (2.118 thẻ từ, 4.691 dạng tra từ, 48/48 grammar, 48 bộ TOEIC / 265 câu).
