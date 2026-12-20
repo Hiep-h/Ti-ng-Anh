@@ -426,6 +426,7 @@ class QARunner:
                 self.test_s2_contract_and_toeic_cache(browser)
                 self.test_s2_open_task_drill_race(browser)
                 self.test_c07_listening_audio(browser)
+                self.test_progress_qtype_merge(browser)
             finally:
                 browser.close()
 
@@ -1170,6 +1171,27 @@ def _c07_listening_audio(self, browser: Any) -> None:
 
 
 QARunner.test_c07_listening_audio = _c07_listening_audio
+
+
+def _progress_qtype_merge(self, browser: Any) -> None:
+    """Tiến độ: dạng câu main_idea/vocabulary (lô 11–12, 16) gộp với main/vocab, không tách đôi."""
+    ctx, page, gem, perrs, cerrs = self.new_page(browser)
+    try:
+        page.goto(f"{self.base_url}/index.html#home", wait_until="networkidle")
+        r = page.evaluate("""() => {
+          const q = vleMergeTags([{tag:'reading:main',correct:2,total:3},{tag:'reading:main_idea',correct:1,total:3},{tag:'reading:vocabulary',correct:0,total:1}], ['correct','total']);
+          const e = vleMergeTags([{tag:'reading:vocab',count:2,due:1},{tag:'reading:vocabulary',count:3,due:0}], ['count','due']);
+          return {q, e, name: vleTagName(vleTagNorm('reading:main_idea'))};
+        }""")
+        main = next((x for x in r["q"] if x["tag"] == "reading:main"), {})
+        ok = len(r["q"]) == 2 and main.get("correct") == 3 and main.get("total") == 6 and main.get("enough") is True \
+            and len(r["e"]) == 1 and r["e"][0]["count"] == 5 and r["e"][0]["due"] == 1 and "Ý chính" in r["name"]
+        self.record("PROG-qtype", "Tiến độ gộp main_idea→main, vocabulary→vocab (dạng câu và sổ lỗi)", ok and not perrs, str(r))
+    finally:
+        ctx.close()
+
+
+QARunner.test_progress_qtype_merge = _progress_qtype_merge
 
 
 def main() -> int:

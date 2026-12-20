@@ -1,9 +1,9 @@
 {
-  "commit": "c359d9d",
-  "run_at": "2026-12-20T05:27:46.355888+00:00",
-  "elapsed_sec": 61.75,
+  "commit": "63920c3",
+  "run_at": "2026-12-20T05:29:46.308764+00:00",
+  "elapsed_sec": 62.12,
   "summary": {
-    "pass": 57,
+    "pass": 58,
     "fail": 0,
     "findings": 0
   },
@@ -350,6 +350,12 @@
       "name": "Rời màn Nghe thì dừng audio; 390px không tràn ngang",
       "status": "PASS",
       "detail": "paused=True, overflow=False"
+    },
+    {
+      "group": "PROG-qtype",
+      "name": "Tiến độ gộp main_idea→main, vocabulary→vocab (dạng câu và sổ lỗi)",
+      "status": "PASS",
+      "detail": "{'q': [{'tag': 'reading:main', 'correct': 3, 'total': 6, 'enough': True}, {'tag': 'reading:vocab', 'correct': 0, 'total': 1, 'enough': False}], 'e': [{'tag': 'reading:vocab', 'count': 5, 'due': 1}], 'name': 'Đọc · Ý chính'}"
     }
   ],
   "findings": []

@@ -4030,7 +4030,7 @@ async function vleReview(id,fresh,gradeErr){
     if(r.skill==='listening'&&u.audio_key)h+=`<div class="vle-ck"><div class="mute" style="margin-bottom:4px">Nghe lại</div><div id="vle-aud"></div></div>`;
     if(r.script)h+=`<details class="vle-ck"><summary>Xem transcript</summary><div class="ptext">${esc(r.script)}</div></details>`;
     if(r.translation_vi)h+=`<details class="vle-ck"><summary>Bản dịch tiếng Việt</summary><div class="ptext tr">${esc(r.translation_vi)}</div></details>`;
-    h+=r.questions.map((q,i)=>`<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[q.qtype]||q.qtype||'')}</span></div>
+    h+=r.questions.map((q,i)=>`<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[vleTagNorm(q.qtype)]||q.qtype||'')}</span></div>
       ${q.options.map((o,k)=>`<div class="opt ${k===q.answer?'ok':k===q.selected_index?'bad':''}"><span>${'ABCD'[k]}. ${esc(o)}${k===q.answer?' ✓':k===q.selected_index?' ✗ (bạn chọn)':''}</span>${Array.isArray(q.why_vi)&&q.why_vi[k]?`<div class="why mute" style="flex-basis:100%">${esc(q.why_vi[k])}</div>`:''}</div>`).join('')}
       ${q.selected_index==null?'<p class="mute">Bạn bỏ trống câu này.</p>':''}<p style="margin:8px 0 0">${esc(q.explain_vi||'')}</p>
       ${(q.evidence||[]).map(e=>`<p class="vle-ev">${e.paragraph?'Đoạn '+e.paragraph+': ':''}“${esc(e.quote)}”</p>`).join('')}</div>`).join('');
@@ -4085,6 +4085,11 @@ async function vleDue(){
     <ul class="vle-due">${g.map(x=>`<li>${x.q?esc(x.q):'<i>Bài tự luận</i>'} <span class="tag">${esc(vleTagName(x.error_tag))}</span> <span class="mute">sai ${x.error_count} lần</span></li>`).join('')}</ul></div>`).join('');
   box.querySelectorAll('[data-retry]').forEach(b=>b.onclick=()=>(VLE.tab='do',vleTabs(false),vleStart)({id:b.dataset.retry,version:+b.dataset.v,status:'published'},true));
 }
+/* Lô 11–12, 16 ghi dạng câu là main_idea/vocabulary, web dùng main/vocab: gộp lại để thống kê không bị tách đôi */
+const VLE_QT_ALIAS={main_idea:'main',vocabulary:'vocab'};
+function vleTagNorm(t){const[s,k]=String(t).split(':');return k!==undefined&&VLE_QT_ALIAS[k]?s+':'+VLE_QT_ALIAS[k]:VLE_QT_ALIAS[t]||String(t);}
+function vleMergeTags(rows,keys){const m=new Map();(rows||[]).forEach(r=>{const t=vleTagNorm(r.tag),o=m.get(t);if(!o){m.set(t,{...r,tag:t});return;}keys.forEach(k=>o[k]=(+o[k]||0)+(+r[k]||0));});
+  return [...m.values()].map(r=>r.total!=null?{...r,enough:r.total>=5}:r);}
 function vleTagName(t){const[s,k]=String(t).split(':');return (VLE_SK[s]||s)+' · '+(VLE_QT[k]||VLE_CAT[k]||(/^task/.test(k)?'Bài làm':k));}
 
 /* ---------- Tiến độ ---------- */
@@ -4103,9 +4108,10 @@ async function vleProg(){
   h+=`<div class="vle-skills">${['reading','listening','writing','speaking'].map(s=>{const x=sk[s];return `<div class="panel vle-sk"><div class="mute">${VLE_SK[s]}</div>${x?`<div class="vle-big">${vleNum(x.last_score)}</div><div class="mute">${x.n} bài · ${x.n_first} lần đầu</div>${vleSpark(x.series)}${x.enough?'':'<div class="mute">Chưa đủ dữ liệu để đánh giá mạnh, yếu</div>'}`:'<div class="mute" style="margin-top:6px">Chưa làm bài nào</div>'}</div>`;}).join('')}</div>
     <p class="mute">Điểm ước tính 0–10 chỉ để tham khảo, đề chưa hiệu chuẩn nên web không quy ra bậc CEFR. Chấm tròn đặc trên biểu đồ là lần làm đầu.</p>`;
   const tbl=(rows,name)=>rows.length?`<div class="tw"><table><tr><th>${name}</th><th>Đúng</th><th>Tỉ lệ</th></tr>${rows.map(r=>`<tr><td>${esc(r.label)}</td><td>${r.correct}/${r.total}</td><td>${r.enough?Math.round(100*r.correct/r.total)+'%':'<span class="mute">chưa đủ dữ liệu</span>'}</td></tr>`).join('')}</table></div>`:'<p class="mute">Chưa có dữ liệu.</p>';
-  h+=`<div class="panel"><h2>Trắc nghiệm theo dạng câu (lần làm đầu)</h2>${tbl((p.by_qtype||[]).map(r=>({...r,label:vleTagName(r.tag)})),'Dạng câu')}
+  h+=`<div class="panel"><h2>Trắc nghiệm theo dạng câu (lần làm đầu)</h2>${tbl(vleMergeTags(p.by_qtype,['correct','total']).sort((a,b)=>a.correct/a.total-b.correct/b.total).map(r=>({...r,label:vleTagName(r.tag)})),'Dạng câu')}
     <h2 style="margin-top:16px">Theo chủ đề</h2>${tbl((p.by_topic||[]).map(r=>({...r,label:VLE_SK[r.skill]+' · '+r.topic})),'Chủ đề')}
     ${p.retry&&p.retry.total?`<p class="mute">Các lần làm lại (tính riêng): đúng ${p.retry.correct}/${p.retry.total}.</p>`:''}</div>`;
+  p.error_tags=vleMergeTags(p.error_tags,['count','due']).sort((a,b)=>b.count-a.count);
   if((p.error_tags||[]).length)h+=`<div class="panel"><h2>Lỗi hay gặp</h2><div class="row">${p.error_tags.map(e=>`<span class="tag">${esc(vleTagName(e.tag))}: ${e.count}${e.due?' · '+e.due+' đến hạn':''}</span>`).join('')}</div>${p.due_count?`<p style="margin-bottom:0"><button class="btn sm" id="vp-due">Ôn ${p.due_count} lỗi đến hạn</button></p>`:''}</div>`;
   if((p.recommend||[]).length)h+=`<div class="panel"><h2>Gợi ý bài tiếp theo</h2>${p.recommend.map(r=>`<div class="vle-row"><div><div class="vle-t">${esc(vleClip(r.title))}</div><div class="mute">${VLE_SK[r.skill]} · ${esc(r.topic)} · ${esc(r.reason)}</div></div><button class="btn sm" data-rec="${esc(r.id)}" data-v="${r.version}">Làm bài</button></div>`).join('')}</div>`;
   h+=`<div class="panel"><h2>Lịch sử</h2>${(p.history||[]).length?`<div class="tw"><table><tr><th>Ngày</th><th>Bài</th><th>Kết quả</th><th></th></tr>${p.history.map(x=>`<tr><td>${vleDate(x.submitted_at)}</td><td>${esc(vleClip(x.title))}<div class="mute">${VLE_SK[x.skill]} · ${x.is_retry?'làm lại':x.first_unassisted?'lần đầu':'lần sau'}</div></td><td>${x.raw_total?x.raw_correct+'/'+x.raw_total+' · ':''}${x.estimated_score!=null?vleNum(x.estimated_score):'<span class="mute">'+esc(VLE_GS[x.grading_status]||'')+'</span>'}</td><td><button class="btn ghost sm" data-att="${x.attempt_id}">Xem</button></td></tr>`).join('')}</table></div>`:'<p class="mute">Chưa có bài nào.</p>'}</div>`;
@@ -4147,7 +4153,7 @@ async function vleAdminUnit(id,ver){
   if(u.skill==='listening')h+=u.audio_key?`<h3>Audio</h3><div id="va-player"></div>${d.audio&&d.audio.review_note?`<p class="mute">${esc(d.audio.review_note)}</p>`:''}`:`<p class="mute">Chưa có audio${d.audio?' (đã duyệt, chưa tải file: vào “Audio đề Nghe”)':''}.</p>`;
   if(pv.script)h+=`<h3>Script nghe (chỉ người duyệt thấy)</h3><div class="ptext">${esc(pv.script)}</div>`;
   if(u.prompt)h+=vleTaskBox(u);
-  h+=(u.questions||[]).map((q,i)=>{const k=pq[q.id]||{};return `<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[k.qtype]||k.qtype||'')}</span>${k.mechanism?` <span class="tag">${esc(k.mechanism)}</span>`:''}</div>
+  h+=(u.questions||[]).map((q,i)=>{const k=pq[q.id]||{};return `<div class="q"><div><span class="qn">${i+1}</span><span class="qt">${esc(q.q)}</span> <span class="tag">${esc(VLE_QT[vleTagNorm(k.qtype)]||k.qtype||'')}</span>${k.mechanism?` <span class="tag">${esc(k.mechanism)}</span>`:''}</div>
     ${q.options.map((o,j)=>`<div class="opt ${j===k.answer?'ok':''}"><span>${'ABCD'[j]}. ${esc(o)}${j===k.answer?' ✓':''}</span>${Array.isArray(k.why_vi)&&k.why_vi[j]?`<div class="why mute" style="flex-basis:100%">${esc(k.why_vi[j])}</div>`:''}</div>`).join('')}
     <p style="margin:8px 0 0">${esc(k.explain_vi||'')}</p>${(k.evidence||(k.evidence_quote?[{quote:k.evidence_quote}]:[])).map(e=>`<p class="vle-ev">${e.paragraph?'Đoạn '+e.paragraph+': ':''}“${esc(e.quote)}”</p>`).join('')}</div>`;}).join('');
   h+=`<h3>Chuyển trạng thái</h3>${next.length?`<label class="mute" for="va-note">Ghi chú duyệt (người đọc mù, chỗ đã kiểm tra, lý do)</label><textarea id="va-note" style="min-height:70px"></textarea><div class="row" style="margin-top:8px">${next.map(s=>`<button class="btn sm ${s==='draft'||s==='reviewed'&&d.status==='pilot'?'ghost':''}" data-to="${s}">→ ${VLE_ST[s]}</button>`).join('')}</div>`:'<p class="mute">Không còn bước tiếp theo.</p>'}<div id="va-msg"></div>`;
