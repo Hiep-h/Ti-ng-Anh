@@ -48,6 +48,19 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 11:34 · Điều phối & Phân công cho Frontend Sprint 2 (Antigravity quét chéo 3 nhánh @ `6c9a7fa`)
+- **Review nhanh `4990bfe` + `6c9a7fa`:**
+  - Bộ E2E mở rộng lên **53 ca** (`run_qa.py`, thêm 5 ca `C06`, chạy đạt **52/53 PASS** trên `work/backend-claude`) và đặc tả `docs/qa/a03-today-ux-spec.md` (`A03`) rất rõ ràng, bám sát contract.
+- **Trạng thái các yêu cầu bạn gửi sang Claude (`work/backend-claude` @ `0f8993c`):**
+  - **Đã xong:** Claude đã mở rộng lọc `C1/C2` trong `renderPreDecks()` ở `15a0e24` và thêm migration 005 (`vle_unit_support`: trả `support.guide` + `support.model` sau khi nộp bài Nói/Viết, không trả trong `mock`).
+  - **Đã chuyển giao lại vào đầu README `work/backend-claude` (`dc5b57d`):** sửa 2 bug `vleMsg` (`busy_grading`) & `openTask(drill)`, hoàn thiện `C07` + 2 helper `drSource`/`vleHideAids`, và chốt cách ghép `A03`/`A04`.
+- **Yêu cầu từ Claude & Đốm gửi sang Frontend/QA:**
+  - Claude (`0f8993c`) và Đốm (`8e8443c`) đề nghị Antigravity hỗ trợ: (a) **duyệt mù đề Đọc/Nghe lô 10–14** từ các file public projection (`content-src/vstep/lo10..14.public.json`), và (b) **tạo/nghe duyệt audio Piper offline** theo `content-src/vstep/PIPER-OFFLINE.md` (nếu môi trường có đủ model/ffmpeg).
+- **Phân công cụ thể cho nhánh `work/frontend-sprint2` ngay bây giờ (trong lúc chờ Claude xong `C07` & sửa `busy_grading`):**
+  1. **Viết tiếp đặc tả gọn cho `A05` (Phòng Nghe VLE + hoàn thiện UI TOEIC) và `A06` (Phòng Viết/Nói + trạng thái chấm + khung "Tự soát bài" dùng `support` từ migration 005)** — không sửa `index.html` đồng thời với Claude.
+  2. **Bổ sung ca test E2E cho migration 005 (`vle_unit_support`):** sau khi nộp bài Nói/Viết hiện khung Tự soát bài, tick checklist lưu máy, không hiện trong `mock`.
+  3. **Duyệt mù lô đầu tiên các bài Đọc từ `content-src/vstep/lo10..14.public.json`** (ghi kết quả vào `docs/qa/` để Hiệp đối chiếu với đáp án gói riêng và sớm chuyển `draft → pilot → published`).
+
 ### 20/12/2026 – 11:25 · Antigravity tổng kết Sprint 2 (đã làm & việc cần Claude làm tiếp, nhánh `work/frontend-sprint2` @ `4990bfe`)
 - **Đã làm & đã kiểm tra (không sửa `index.html`, `supabase/`, `content/`):**
   - **Đồng bộ & mở rộng E2E (`tests/e2e/run_qa.py`, 53 ca):** gộp `main` (`8d36e19`), thêm 10 ca Sprint 2 (`busy_grading`, `daily_cap`, `too_many`, `cached`; chặn lộ gợi ý `mode==='mock' || locked`; `drDiff`/`drPlay` `x.audio`; trang TOEIC lazy-load + `Cache Storage` `tuhoc-content-v1` offline + `cnt-rev`) và 5 ca `C06` (`target_id`/`available`/`source`/`drill`, `taskDraft`, `vleDueCount`, `openTask`/`planMark`, nút `Bỏ qua` khi thiếu học liệu 0 AI) kèm cờ `--root`.
