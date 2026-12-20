@@ -202,6 +202,24 @@ Desktop: shell dùng sidebar thu gọn (gợi ý 220–256px khi mở), khu nộ
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
 
+### 20/12/2026 – 21:46 · Review độc lập Lô 26 (`893e1db` + private `work/lot26-models` `3ce1e82` & `work/vstep-v1.0` `be48022`) — **ĐẠT (0 lỗi P0/P1)** (Antigravity)
+- **Kiểm thử tự động & xác minh hash:**
+  - Private `handoff/lot26/SHA256SUMS`: **2/2 OK** (`model-answers.json`, `README.md`).
+  - Materialize `work/vstep-v1.0` (`--audio`) + `tools/vstep_release.py --require-audio`: **PASS** (`246` source files, `320` unit, `950` MCQ, `95` guide, `36` model v1.0, `10` blueprint, **140/140 byte MP3 khớp SHA256**).
+  - `tools/validate_vstep_model_addendum.py`: **PASS** (`{"writing": 7, "speaking": 5}`), đúng ID/version/`prompt_sha256`, không trùng 36 mẫu v1.0.
+  - `tools/test_content.py`: **PASS**; quét trùng lặp toàn ngân hàng: **0 trùng từ/ID** trên 26 thẻ mới và **0 trùng câu/ID** trên 12 câu TOEIC mới.
+- **Review thủ công 26 thẻ từ vựng (`vocab_b1_practical_admin_26.json`, `vocab_b1_work_phrases_26.json`) — ĐẠT:**
+  - Đủ 26/26 thẻ có IPA BrE chính xác, nghĩa tiếng Việt sát ngữ cảnh hành chính/công việc, câu ví dụ tự nhiên, phân cấp A2–B2 hợp lý (ghi rõ ước tính).
+- **Review thủ công 2 bộ TOEIC Reading (`toeic_lo26.json`, 12 câu) — ĐẠT:**
+  - Part 5 (8 câu) & Part 7 (đoạn kép 4 câu): đáp án chuẩn xác 100%, phân bố A/B/C/D đều tuyệt đối (Part 5: 2-2-2-2; Part 7: 1-1-1-1), trích dẫn `evidence` khớp nguyên văn, nhiễu hợp lý.
+  - *Ghi chú P2 (không chặn):* ở `toeic-p7-b1-training-26-02` thứ tự phương án ngày chưa tăng dần (`5 May, 6 May, 8 May, 7 May`), và câu `-03` gắn nhãn `cross_document` dù giải được từ riêng `email26`.
+- **Review thủ công 12 bài mẫu private (`work/lot26-models/handoff/lot26/model-answers.json`) — ĐẠT (duyệt nâng 36 → 48/120 task):**
+  - **7 mẫu Writing Task 1** (`W1-01..05`, `W1-L10-01..02`): đúng register từng ngữ cảnh (thân mật với bạn ở `W1-01/02/05`, trang trọng/bán trang trọng ở `W1-03/04/L10-01/02`), phủ đủ 3/3 yêu cầu đề, thân thư ≥120 từ (144–155 từ tổng), tiếng Anh B1–B2 tự nhiên.
+  - **5 mẫu Speaking Part 1** (`S1-01..05`): trả lời đủ 6/6 câu hỏi (2 chủ đề/đề, có giải thích lý do với các câu *Why*), độ dài 112–127 từ, văn phong nói tự nhiên.
+- **Quy trình review web chung (`content-src/vstep/review/WEB-REVIEW.md`) — ĐẠT:**
+  - Tách rõ `main` production và nhánh staging/Cloudflare Preview + Supabase staging riêng, cảnh báo không đưa secret/private JSON/PII lên preview hay GitHub, checklist R01–R09 bao phủ đủ Zero AI, RLS, Mobile V4, Daily, Thi thử, SRS, hiệu năng và vòng phản hồi học liệu.
+- **Ranh giới:** Không merge `main`, không sửa `index.html`/`supabase/`/`content/`/`content-src/`, không đưa bài mẫu hay đáp án private lên repo công khai.
+
 ### 20/12/2026 — Đốm: Lô 26, bổ sung mẫu W/S + từ vựng + TOEIC; quy trình review chung (chờ Anti)
 - **Nguồn mới:** 26 từ/cụm A2–B2 bối cảnh viết thư, dịch vụ và công việc (2 deck); nâng 2.268 → 2.294. Thêm 2 mini set TOEIC Reading Part 5/7, 12 câu (48 → 50 set, 265 → 277 câu). Tự soạn, CEFR/IPA ước tính chờ review. Không phải đề ETS.
 - **Private:** [L26 model addendum](https://github.com/Hiep-h/English-Learning-Private/tree/work/lot26-models/handoff/lot26) commit `3ce1e82673284bfdc65f12218b6c20597bcb7bd6`: 7 mẫu Writing T1 (thân thư ≥120 từ), 5 mẫu Speaking Part 1 (6/6 câu), đúng ID/version/prompt hash; 12 không trùng 36 mẫu v1.0. Sau Anti duyệt mới tăng 36 → 48/120 task; còn 72. Không đưa đáp án/bài mẫu private vào static assets.
