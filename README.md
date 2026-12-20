@@ -48,6 +48,13 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 12:12 · Xuất bản 8 bài Đọc/Viết lô 10 trên production (Hiệp yêu cầu trong thread)
+- **Duyệt nội dung:** 4 bài Đọc (40 câu) + 4 đề Viết lô 10, đọc từ gói riêng. Không câu nào sai đáp án; lỗi chính là nhiễu dễ đoán. Báo cáo đầy đủ ở Claude Doc "Duyệt lô đề Đọc, Viết đầu tiên (lô 10)".
+- **R-L10-03 v2:** v1 có đáp án dồn về A (6/10). Soạn v2 (xáo đáp án A2 B3 C3 D2, viết lại nhiễu, đoạn văn giữ nguyên), nằm ở repo riêng `handoff/lot10/v2/`. Thử trên Postgres cục bộ: làm đúng hết được 10/10.
+- **Production (Supabase MCP, `execute_sql`):** nạp R-L10-03 v2; chuyển v2 và 7 bài R-L10-01/02/04, W1-L10-01/02, W2-L10-01/02 qua đủ draft → reviewed → pilot → published; R-L10-03 v1 → retired. Mỗi bước có một dòng trong `vle_unit_reviews` (reviewer để trống, ghi chú "Claude chạy SQL theo yêu cầu của Hiệp"). Đổi trực tiếp bằng UPDATE, không qua `vle_admin_set_status`, vì hàm đó cần đăng nhập admin.
+- **Kiểm sau cùng:** gọi `vle_list_units` bằng một tài khoản người học giả (trong transaction rollback) thấy đúng 8 bài published, R-L10-03 là v2, không có trường đáp án.
+- **Chưa làm:** chưa ai làm thử bằng tài khoản thật trên production (bước pilot chỉ là chuyển trạng thái). Hướng dẫn làm thử có trong Claude Doc.
+
 ### 20/12/2026 – 11:57 · Sửa 2 lỗi `vleMsg`/`openTask(drill)` + gộp bộ E2E 53 ca (PR #3, Hiệp đã duyệt gộp main)
 - **`vleMsg`:** khớp chính xác `VLE_ERR[m]` trước; nếu không có thì lấy mã dài nhất nằm trong chuỗi. Trước đây `busy` đứng trước nên lỗi `busy_grading` hiện thành "Gemini đang quá tải"; giờ hiện đúng "Bài này đang được chấm…".
 - **`openTask(drill)`:** gán `DR.tab` trước `show('drill')`; `renderDrill()` có bộ đếm `DR.seq`, sau khi tải xong danh sách mà đã có lần render mới hoặc đã mở bài thì bỏ, không vẽ danh sách đè lên bài vừa mở. Nếu người học đổi tab trong lúc chờ thì `openTask` không mở bài nữa.
