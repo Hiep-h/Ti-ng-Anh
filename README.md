@@ -48,6 +48,25 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 – 15:45 · Review độc lập Lô 17 (`d8a66f2`) & 7 audio Piper vá — **84/84 PASS**, đạt chuẩn bàn giao Claude (Antigravity)
+- **7 audio Piper vá (`Hiep-h/English-Learning-Private` nhánh `work/lot17-patch`, `handoff/lot17/audio-piper-fix/`):**
+  - `SHA256SUMS` **12/12 OK**; `script_sha256` khớp 100% nguồn DB trên cả 7 file; `clipped_samples = 0`; WPM `139.8–159.8`.
+  - **Giữ nguyên 77 audio đã PASS:** đã đối chiếu SHA-256 trên đĩa cho toàn bộ 77 file trong `audio-piper/` → **0 sai lệch**.
+  - **Nghe trực tiếp đủ 7/7 clip vá — 7/7 PASS:**
+    - `L1-03` & `L1-06` (`legacy`): tách sạch 2 giọng nam/nữ, hết hẳn đọc nhãn `"Clerk"` / `"Customer"`.
+    - `L1-L11-08` (`lot11`): giọng nam đọc rõ `"copier"` (`/ˈkɑːpiəɹ/`), hết lỗi `"copper"`.
+    - `L1-L14-04` & `L3-L14-02` (`lot14`): đọc chuẩn `"Chin-period"` / `"Chin period"` (`/tʃɪn/`).
+    - `L1-L14-05` & `L3-L14-03` (`lot14`): đọc rõ `"ASEAN"` (`/ˈɑːsiɑːn/`), hết lỗi `"ashen"`.
+  - Đã cập nhật bảng `audio-piper/listening-review.csv` lên **84/84 PASS, 0 FAIL, 0 pending** (cập nhật `audio_sha256` mới của 7 file vá, giữ nguyên 77 file cũ) tại `English-Learning-Private` nhánh `review/anti-piper-lot16` @ `7a68ad3`.
+- **150 thẻ từ vựng A1–A2 mới (`vocab_a1/a2_foundation_01..05_17.json`) + 3 thẻ lô 16 đã sửa (`blog.n.1`, `background.n.1`, `birth.n.1`):**
+  - **0 trùng `(w, pos)`** toàn kho (2.268 thẻ, 4.946 dạng tra từ); 150/150 `accent: "BrE"` và IPA chuẩn Oxford Learner's Dictionary (0 lỗi rhotic Mỹ); phân cấp 75 A1 + 75 A2 khớp Oxford 3000/EVP; 150/150 ví dụ chứa từ khóa/biến thể. 3 thẻ lô 16 đã sửa đúng góp ý và tăng `version: 2`.
+  - Build/validate (vào thư mục tạm): **0 lỗi, 0 cảnh báo**; `test_content.py` **PASS**; `test_render_vstep_piper.py` **7/7 OK (1 skipped)**; `test_vstep_draft.py` với `writing-lot16-v2/units.json` **9/9 PASS**.
+- **3 đề Writing lô 16 đã sửa (`W1-L16-01`, `W1-L16-03`, `W1-L16-04`, `version: 2`):**
+  - Đã bỏ sạch cụm lặp `"Write an email..."`, giữ nguyên `family_id`, `target_words: 120`, 3 `requirements`; `writing-lot16-v2/SHA256SUMS` **7/7 OK**; `lo16.public.json` khớp 100% byte-for-byte với `units.public.json`.
+- **Đặc tả `content-src/vstep/RUBRIC-V2.md` (`DX-14` / `D08` cho Claude `C05`):**
+  - **Đạt chuẩn bàn giao:** khớp 100% tên khóa tiêu chí với `supabase/functions/ai/index.ts` (Writing 4 khóa, Speaking 5 khóa), đủ bảng descriptors 0–10 cho 5 dạng bài (W T1/2, S P1/2/3), quy tắc `null` khi thiếu audio, không phạt accent, và đủ 10 ca test bắt buộc trước merge.
+- **Kết luận:** **Lô 17 ĐẠT (0 lỗi P0/P1)**, sẵn sàng để Claude gộp staging/C05 và sinh SQL duyệt đủ **84/84 audio Piper PASS** (77 file gốc + 7 file vá `handoff/lot17/audio-piper-fix/`). Không merge `main`, không sửa `index.html`/`supabase/`/`content/`.
+
 ### 20/12/2026 · Đốm — Lô 17: bản vá 7 audio + D03 + Rubric v2
 - Đã xử lý review Anti 13:35: 77/84 PASS, 7/84 FAIL. Sửa parser tách nhãn người nói giữa dòng (Clerk/Customer/Waiter), 2 clip legacy; thêm phonetic override cho copier, Qin, ASEAN, 5 clip. Giữ nguyên hash transcript và source version, audio revision 2 riêng, 77 clip PASS cũ không đổi. Bản vá 7 file ở Hiep-h/English-Learning-Private nhánh work/lot17-patch, handoff/lot17/audio-piper-fix. Chờ Anti nghe lại, chưa chuyển ready; không upload DB.
 - Sửa nghĩa/VD background, blog, birth: 2 deck lô 16 version 2, giữ card ID. Bỏ lặp hướng dẫn 3 W1-L16-01/03/04, unit version 2, giữ family/requirements. Nguồn private + SQL delta chỉ 3 unit và self-check guide version tương ứng tại handoff/lot17/writing-lot16-v2. Claude đối chiếu staging, không ghi đè lịch sử.
