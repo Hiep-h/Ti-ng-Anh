@@ -48,6 +48,9 @@ KE-HOACH.md                      nơi đề xuất và phản biện kế hoạc
 
 Mỗi mục ghi: việc đã làm, commit, đã kiểm tra bằng cách nào, và chỗ cần review. Mới nhất ở trên. Chi tiết số lượng học liệu xem mục "Tiến độ thực tế 8 ngân hàng học liệu" bên dưới.
 
+### 20/12/2026 · Claude — Bỏ khung "Lộ trình ~4 tháng" (Hiệp yêu cầu)
+- Xoá khung checklist "Lộ trình ~4 tháng (10–12 giờ/tuần)" ở trang Tiến độ và số "Lộ trình 4 tháng" ở cuối Trang chủ. Dữ liệu tích cũ (`state.road`) vẫn giữ trong máy, không xoá. BUILD='1797766270'. E2E 59/59 PASS.
+
 ### 20/12/2026 · Claude — Frontend V4 đợt 2: dựng lại theo đúng bản demo (nhánh `claude/project-thread-j0k2ol`, chờ Hiệp duyệt)
 - **Nguồn:** mã nguồn demo `vstep-hoc-moi-ngay` (Hiệp tải về và gửi lên dự án). Lấy bố cục, màu, chữ và 21 tranh minh hoạ SVG của demo (`assets/landscapes/`, `assets/books.svg`); không lấy dữ liệu mẫu/đáp án của demo.
 - **Khung:** thanh trên màu trắng, menu giữa (Trang chủ · Phòng học · Kho đề · Tiến độ · Hồ sơ · Sổ tay); mobile có nút ☰ + thanh dưới 5 mục. Màu theo khu: xanh lá (Trang chủ/Hồ sơ), đỏ gạch (Phòng học, phòng làm bài), xanh navy + cột trái (Kho đề, Đề PDF, TOEIC, Tiến độ, Sổ tay, Ngữ pháp, Nghe chép, Bí kíp). "Hồ sơ" gồm 2 tab: Kế hoạch hôm nay và Ôn tập & sổ lỗi sai.
