@@ -596,6 +596,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
   .seg button{border:1px solid var(--rule)!important;border-radius:8px;min-height:44px;background:#fff}
   .seg button.on{border-color:var(--ink)!important}
 }
+.rv-run{border:1px solid var(--line,#ddd);border-radius:12px;padding:14px;margin:10px 0;background:#fff}
 </style>
 </head>
 <body>
@@ -667,7 +668,7 @@ body[data-page=bank] .hero h1{color:var(--n-ink)}
     <p class="lead">Những gì đến hạn ôn và chỗ bạn hay sai, gom về một chỗ. Ôn theo lịch lặp lại ngắt quãng: đúng thì giãn lịch, sai thì ôn lại sớm.</p>
     <div class="ptabs4" role="tablist"><button data-v="today" role="tab">Hôm nay</button><button data-v="review" role="tab">Ôn tập & sổ lỗi sai</button></div>
   </div></div>
-  <div class="wrap"><ul class="rv" id="rv-q"></ul><ul class="rv" id="rv-list"></ul></div>
+  <div class="wrap"><ul class="rv" id="rv-q"></ul><ul class="rv" id="rv-srv"></ul><div id="rv-run" class="rv-run" style="display:none"></div><ul class="rv" id="rv-list"></ul></div>
 </div>
 
 <!-- ================= PRACTICE ================= -->
@@ -1270,7 +1271,7 @@ async function acctInit(){
   acctChip();
   if($('#v-vle').classList.contains('on'))renderVle();
 }
-function useAcct(u){acct=u;try{renderPractice();}catch(e){}uid=u.id;setTimeout(srsFlush,3000);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();}
+function useAcct(u){acct=u;try{renderPractice();}catch(e){}uid=u.id;setTimeout(srsFlush,3000);setTimeout(gramSrsFlush,3500);db=supaDb();acctChip();grpLoad();loadKeyFromAccount();VLE.admin=null;if($('#v-vle').classList.contains('on'))renderVle();const rv=$('div#v-review');if(rv&&rv.classList.contains('on'))renderReview();}
 function acctName(){return acct?(acct.email||'').split('@')[0]:'';}
 function syncSt(st){syncState=st;const d=$('#acct-dot');if(d)d.className='dot '+({ok:'on',busy:'busy',wait:'busy',err:'err'}[st]||'');const m=document.querySelector('#ac-sync');if(m)m.innerHTML=syncText();}
 function syncText(){return {ok:'Đã lưu lên tài khoản.',busy:'Đang lưu…',wait:'Sắp lưu…',err:'Chưa lưu được lên mạng (mất mạng?). Dữ liệu vẫn còn trên máy, sẽ lưu lại khi bạn học tiếp.'}[syncState]||'Dữ liệu tự lưu lên tài khoản mỗi khi bạn học.';}
@@ -2185,7 +2186,7 @@ function renderHomeV4(){
   $('#h4-src').textContent=plan?'Theo lộ trình cá nhân bạn đã tạo.':'Theo luồng học hằng ngày hiện có. Lộ trình tự động theo năng lực đang được xây.';
 }
 function renderReview(){
-  const box=$('#rv-list');if(!box||!state.profiles)return;renderSrsQueue();const due=dueList().length,{q,e,g}=focusData();
+  const box=$('#rv-list');if(!box||!state.profiles)return;renderSrsQueue();renderSrvReview();const due=dueList().length,{q,e,g}=focusData();
   const weak=q.filter(x=>x.acc<.8).length;
   const rows=[
     {t:'Thẻ từ đến hạn',v:due,m:due?'Ôn bằng thẻ nhớ: Quên, Khó, Nhớ, Dễ. Lịch giãn dần 1, 3, 7, 14, 30 ngày.':'Không có thẻ đến hạn. Học từ mới ở Lộ trình hoặc Từ vựng.',b:due?'Ôn ngay':'Mở Từ vựng',a:'vocab-due'},
@@ -2221,6 +2222,63 @@ async function renderSrsQueue(){
     if(v.length){show('vocab');setTimeout(()=>{const b=studyBox();b.innerHTML='<h2>Ôn ưu tiên hôm nay</h2><div id="v-rev"></div>';flash(v,$('#v-rev'),()=>{if(ne){VLE.tab='due';show('vle');}});},0);}
     else{VLE.tab='due';show('vle');}};
 }
+
+/* Lô 27: ôn ngữ pháp và lỗi bài đầu vào chấm ở MÁY CHỦ (migration 010). Máy chỉ gửi câu trả lời, máy chủ đọc khoá theo version bài.
+   Bài tự soát (viết lại, dịch, sắp xếp có thể có cách khác) không gửi: không giả đúng/sai. Không đăng nhập thì chỉ lưu tiến độ trên máy như cũ. */
+function gramSrsQueue(it,ver){
+  if(!it||!it.xid||!Number.isInteger(+ver)||+ver<1||it._resp==null||it._resp==='')return;
+  if(!['mcq','error','type'].includes(it.gt)&&!(it.gt==='order'&&!it.selfCheck))return;
+  (state.gSrsQ=state.gSrsQ||[]).push({event_id:vleIdem(),id:it.xid,version:+ver,response:it._resp,independent:true});
+  if(state.gSrsQ.length>500)state.gSrsQ.splice(0,state.gSrsQ.length-500);
+  save();clearTimeout(gramSrsQueue.t);gramSrsQueue.t=setTimeout(gramSrsFlush,2500);}
+async function gramSrsFlush(){
+  const q=state.gSrsQ||[];if(!q.length||!supa||!acct||gramSrsFlush.busy)return;gramSrsFlush.busy=true;
+  try{const part=q.slice(0,100);await vleRpc('vle_srs_grammar_review',{p_events:part});
+    state.gSrsQ=(state.gSrsQ||[]).filter(e=>!part.includes(e));save();if(state.gSrsQ.length)setTimeout(gramSrsFlush,500);}
+  catch(e){const m=String(e&&e.message||'');if(/srs_/.test(m)){state.gSrsQ=(state.gSrsQ||[]).slice(1);save();}}
+  finally{gramSrsFlush.busy=false;}}
+function srvBox(title){const w=$('#rv-run');w.style.display='block';
+  w.innerHTML=`<div class="row" style="justify-content:space-between"><h2 style="margin:0;font-size:16px">${esc(title)}</h2><button class="btn ghost sm" id="rv-x">Đóng</button></div><div id="rv-run-b" style="margin-top:12px"></div>`;
+  $('#rv-x').onclick=()=>{w.style.display='none';renderReview();};w.scrollIntoView({behavior:'smooth'});return $('#rv-run-b');}
+async function renderSrvReview(){
+  const host=$('#rv-srv');if(!host)return;if(!supa||!acct){host.innerHTML='';return;}
+  const today=SRS.day();let g=null,p=null;
+  try{await gramSrsFlush();const r=await vleRpc('vle_srs_my_states',{p_kind:'grammar'});g=(Array.isArray(r)?r:[]).filter(x=>!x.resolved&&x.due_date<=today);}catch(e){g=null;}
+  try{const r=await vleRpc('vle_placement_due');p=(Array.isArray(r)?r:[]).filter(x=>x.due_date<=today);}catch(e){p=null;}
+  const rows=[];
+  if(g)rows.push({t:'Ngữ pháp đến hạn ôn',v:g.length,m:g.length?'Câu ngữ pháp bạn từng làm sai hoặc đến lượt nhắc lại. Máy chủ chấm, đúng thì giãn lịch.':'Không có câu ngữ pháp nào đến hạn. Làm bài trong Ngữ pháp để có lịch ôn.',a:'g'});
+  if(p)rows.push({t:'Lỗi bài đầu vào',v:p.length,m:p.length?'Câu đã sai trong bài kiểm tra đầu vào, làm lại đến khi nhớ chắc.':'Không có câu đầu vào nào đến hạn ôn.',a:'p'});
+  host.innerHTML=rows.map(r=>`<li class="rv-r"><div class="rv-v${r.v?' on':''}">${r.v}</div><div class="rv-b"><b>${esc(r.t)}</b><small>${esc(r.m)}</small></div>${r.v?`<button class="btn sm" data-srv="${r.a}">Ôn ngay</button>`:''}</li>`).join('');
+  host.querySelectorAll('[data-srv]').forEach(b=>b.onclick=()=>b.dataset.srv==='g'?srvGramRun(g):srvPlaceRun(p));}
+async function srvGramRun(list){
+  const box=srvBox('Ôn ngữ pháp đến hạn');box.innerHTML=spin('Đang mở bài…');const L={},items=[];
+  for(const st of list.slice(0,20)){const lid=String(st.id).replace(/-\d+$/,'');if(!(lid in L))L[lid]=await cntGram(lid);const B=L[lid];
+    if(!B||+B.version!==+st.version)continue;const e=(B.exercises||[]).find(x=>x.id===st.id),it=e&&gramItem(e);if(it){it._ver=B.version;items.push(it);}}
+  if(!items.length){box.innerHTML='<p class="mute">Các câu đến hạn thuộc phiên bản bài học cũ, không còn trong học liệu hiện tại.</p>';return;}
+  exQuiz(box,shuffle(items),{onItem:(it,ok,ovr)=>{if(!ovr)gramSrsQueue(it,it._ver);},onDone:(s,t)=>{setTimeout(gramSrsFlush,0);addHist('Ngữ pháp',`${s}/${t}`,'Ôn ngữ pháp đến hạn');return '';}});}
+async function srvPlaceRun(list){
+  const box=srvBox('Ôn lỗi bài đầu vào');box.innerHTML=spin('Đang tải câu hỏi…');let pub;
+  try{pub=await vlePlacePublic();}catch(e){box.innerHTML=`<p class="mute">${esc(vleMsg(e))}</p>`;return;}
+  const qs=list.filter(x=>x.assessment_id===pub.id&&+x.version===+pub.version).map(s=>({s,q:(pub.questions||[]).find(x=>x.id===s.id)})).filter(x=>x.q&&Array.isArray(x.q.choices));
+  if(!qs.length){box.innerHTML='<p class="mute">Các câu đến hạn thuộc bản đầu vào cũ, không còn trên máy. Tải lại trang để lấy bản mới.</p>';return;}
+  let i=0,score=0;
+  const draw=()=>{
+    if(i>=qs.length){box.innerHTML=`<div class="result"><div class="row"><span class="big">${score}/${qs.length}</span><span>${score===qs.length?'Đúng hết. Máy chủ sẽ nhắc lại sau vài ngày.':'Câu sai sẽ quay lại vào ngày mai.'}</span></div></div>`;addHist('Đầu vào',`${score}/${qs.length}`,'Ôn lỗi bài đầu vào');renderSrvReview();return;}
+    const {s,q}=qs[i],ps=q.passage_id&&(pub.passages||[]).find(x=>x.id===q.passage_id);
+    box.innerHTML=`<div class="row" style="justify-content:space-between"><span class="mute">Câu ${i+1}/${qs.length}</span><span class="tag">${esc(q.skill||'')} · ${esc(q.level||'')}</span></div>${ps?`<div class="en" style="margin:8px 0;white-space:pre-wrap">${esc(ps.text||'')}</div>`:''}<div class="q" style="border:0"><div class="qt" style="font-size:16px">${fmt(q.prompt||'')}</div><div style="margin-top:8px">${q.choices.map((o,j)=>`<label class="opt"><input type="radio" name="plr" value="${j}"><span>${esc(o)}</span></label>`).join('')}</div><div class="exp hidden pl-exp"></div></div><div class="row"><button class="btn pl-go">Kiểm tra</button></div>`;
+    let sel=-1;box.querySelectorAll('input[name=plr]').forEach(x=>x.onchange=()=>{sel=+x.value;box.querySelectorAll('.opt').forEach((o,j)=>o.classList.toggle('sel',j===sel));});
+    const go=box.querySelector('.pl-go'),ex=box.querySelector('.pl-exp');
+    go.onclick=async()=>{if(go.dataset.next){i++;return draw();}if(sel<0||go.disabled)return;go.disabled=true;
+      s._ev=s._ev||{};const ev=s._ev[sel]=s._ev[sel]||vleIdem();  /* bấm lại khi mất mạng: cùng mã sự kiện, máy chủ không tính hai lần */
+      try{const r=await vleRpc('vle_placement_review',{p_events:[{event_id:ev,assessment_id:s.assessment_id,version:+s.version,id:s.id,selected_index:sel}]}),x=Array.isArray(r)&&r[0];
+        if(!x)throw{message:'Không chấm được, thử lại.'};
+        const os=box.querySelectorAll('.opt');if(os[x.answer])os[x.answer].classList.add('ok');if(!x.correct&&os[sel])os[sel].classList.add('bad');
+        box.querySelectorAll('input[name=plr]').forEach(y=>y.disabled=true);if(x.correct)score++;
+        ex.innerHTML=(x.correct?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> ')+esc(x.explain_vi||'');ex.classList.remove('hidden');
+        go.textContent=i+1<qs.length?'Câu tiếp':'Xem kết quả';go.dataset.next=1;}
+      catch(e){ex.innerHTML=esc(vleMsg(e));ex.classList.remove('hidden');}
+      finally{go.disabled=false;}};};
+  draw();}
 
 const viNum=x=>{const n=+x;return isFinite(n)?n.toFixed(1).replace('.',','):String(x);};
 /* tờ bài Viết ở hero: bài Viết đã chấm gần nhất, chưa có thì bài mẫu (có nhãn "Ví dụ bài đã chấm") */
@@ -3185,9 +3243,9 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       let ok;
-      if(it.t==='mcq'){if(sel<0)return;ok=sel===it.answer;const os=el.querySelectorAll('.opt');os[it.answer].classList.add('ok');if(!ok)os[sel].classList.add('bad');el.querySelectorAll('input').forEach(x=>x.disabled=true);}
+      if(it.t==='mcq'){if(sel<0)return;it._resp=sel;ok=sel===it.answer;const os=el.querySelectorAll('.opt');os[it.answer].classList.add('ok');if(!ok)os[sel].classList.add('bad');el.querySelectorAll('input').forEach(x=>x.disabled=true);}
       else if(it.t==='free'){const v=normA(inp.value);if(!v)return;ok=it.own?ownOK(inp.value,it.key):(it.alts||[it.answer]).some(a=>transOK(inp.value,a,it.key));inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
-      else{const v=normA(inp.value);if(!v)return;ok=[].concat(it.answer).map(normA).includes(v);inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
+      else{const v=normA(inp.value);if(!v)return;it._resp=inp.value;ok=[].concat(it.answer).map(normA).includes(v);inp.disabled=true;inp.style.borderColor=ok?'var(--ok)':'var(--red)';}
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':'<b style="color:var(--red)">Chưa đúng.</b> '+(it.t!=='mcq'?`Đáp án: <b>${esc([].concat(it.answer)[0])}</b>. `:''))+fmt(it.explain||'');ex.classList.remove('hidden');
       if(it.t==='free'){ex.innerHTML=it.own?((ok?'<b style="color:var(--ok)">Đạt.</b> Tự đọc lại xem ngữ pháp đã đúng chưa. ':'<b style="color:var(--red)">Chưa đạt.</b> Câu cần có từ đã cho và ít nhất 5 từ. ')+(it.answer?`Câu ví dụ: <b>${esc(it.answer)}</b> `:'')):(ok?'<b style="color:var(--ok)">Đạt.</b> ':'<b style="color:var(--red)">Chưa sát câu mẫu.</b> ')+`Câu mẫu: <b>${esc(it.answer)}</b> `+(ok?'':'Câu của bạn có thể vẫn đúng nếu diễn đạt khác. ')+fmt(it.explain||'');
@@ -3206,7 +3264,7 @@ function exQuiz(el,items,opt){
     go.onclick=()=>{
       if(go.dataset.next){i++;return next();}
       if(picked.length<toks.length)return;
-      const got=normA(picked.map(x=>x.t).join(' '));const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
+      it._resp=picked.map(x=>x.t).join(' ');const got=normA(it._resp);const ok=(it.alts&&it.alts.length?it.alts:[toks.join(' ')]).some(a=>normA(a)===got);
       total++;if(ok)score++;else wrong.push(it);opt.onItem&&opt.onItem(it,ok);
       build.style.borderColor=ok?'var(--ok)':'var(--red)';
       const ex=q('.ex-exp');ex.innerHTML=(ok?'<b style="color:var(--ok)">Đúng.</b> ':`<b style="color:var(--red)">Chưa đúng.</b> Câu đúng: <b>${esc(toks.join(' '))}</b> `)+fmt(it.explain||'');ex.classList.remove('hidden');
@@ -3362,7 +3420,8 @@ function renderGrammar(){
   $('#g-list').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>openGram(b.dataset.g));
 }
 const GMODES=[['mix','Trộn tất cả'],['mcq','Trắc nghiệm'],['type','Điền dạng đúng'],['error','Tìm lỗi sai'],['order','Sắp xếp câu'],['rewrite','Viết lại câu'],['trans','Dịch sang tiếng Anh']];
-function gramItem(e){
+function gramItem(e){const it=gramItem0(e);if(it&&e&&e.id)it.xid=e.id;return it;}
+function gramItem0(e){
   const ex=e.explain_vi||'',ans=[].concat(e.answer||[]).filter(Boolean);
   if(e.type==='error'&&Array.isArray(e.options))return{t:'mcq',q:'Tìm phần SAI trong câu: '+e.q,options:e.options,answer:+e.answer,explain:(e.fix?'Sửa đúng: `'+e.fix+'`. ':'')+ex,review:e.q+(e.fix?' → '+e.fix:''),gt:'error'};
   if(e.type==='order'&&ans[0]){const toks=String(ans[0]).trim().split(/\s+/);if(toks.length>=3&&toks.length<=18)return{t:'order',tokens:toks,alts:ans,selfCheck:/self_check/.test(e.grading||''),q:'Sắp xếp thành câu đúng'+(e.vi?`: “${e.vi}”`:''),explain:ex,review:ans[0],gt:'order'};return null;}
@@ -3416,7 +3475,7 @@ Return ONLY JSON: {"exercises":[{"type":"mcq|type|error|order|rewrite|trans","q"
       if(items.length<Math.min(n,mode==='mix'?n:6)){$('#g-msg').innerHTML=`<p class="mute">Kho mới có ${items.length} câu${mode==='mix'?'':' dạng này'}. Chọn ít câu hơn hoặc dạng khác, hoặc làm luôn số câu đang có.</p><button class="btn sm" id="g-anyway">Làm ${items.length} câu</button>`;
         if(!items.length){$('#g-anyway').remove();}else $('#g-anyway').onclick=()=>{$('#g-msg').innerHTML='';runEx(items);};return;}
       $('#g-msg').innerHTML='';runEx(items);};
-    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
+    const runEx=items=>exQuiz($('#g-run'),items,{onItem:(it,ok,ovr)=>{logGram(id,ok,ovr);if(B&&!ovr&&B.exercises.some(x=>x.id===it.xid))gramSrsQueue(it,B.version);},onDone:(s,t)=>{mark(`${s}/${t}`);addHist('Ngữ pháp',`${s}/${t}`,`Ngữ pháp ${lv}: ${title}`);return '';},again:()=>$('#g-ex').click()});
   };
   if(L&&L.intro_vi)return draw();
   /* Zero AI: chỉ mở bài ngữ pháp soạn sẵn; chưa có thì báo thiếu, không sinh bài */
@@ -3588,7 +3647,7 @@ function installProfiles(){
 }
 function renderAll(){
   try{renderProfileChip();renderRoad();renderScore();renderVocab();renderBank();renderHome();renderPack();}catch(e){}
-  const on=document.querySelector('.view.on');if(on){const v=on.id.slice(2);if(v==='today')renderToday();if(v==='grammar')renderGrammar();}
+  const on=document.querySelector('.view.on');if(on){const v=on.id.slice(2);if(v==='today')renderToday();if(v==='grammar')renderGrammar();if(v==='review')renderReview();}
 }
 function renderProfileChip(){const b=$('#prof-btn');if(b&&state.profiles)b.querySelector('.lbl').textContent=P().name||'Bạn';}
 function openProfiles(){

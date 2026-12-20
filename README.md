@@ -193,7 +193,7 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 | R04 Học hôm nay | Chờ Anti retest `29b3fe5` (phần khách) | Đã sửa lệch 0/5–1/5, tab Hôm nay, khoá Phòng học cho khách. Kế hoạch VSTEP lưu máy chủ chưa review được (không có CSDL staging, Hiệp bỏ qua). |
 | R05 Học liệu | Chờ Đốm + Anti | build/validate 0 lỗi, test_content PASS: 2.294 thẻ, 277 câu TOEIC. Bank 320 unit/140 audio nằm ở CSDL. |
 | R06 Thi thử | Chờ backend staging | |
-| R07 Mastery/SRS | Một phần | Tiến độ 7 ngày (L27) có SQL test 18/18 cục bộ. SRS ngữ pháp/đầu vào chưa làm. |
+| R07 Mastery/SRS | Claude: ĐẠT phần máy chủ, chờ Anti review UI | Tiến độ 7 ngày (009) SQL 18/18; ôn ngữ pháp + lỗi bài đầu vào chấm ở máy chủ (010) SQL 32/32, E2E L27-SRS-SERVER. Cả 009 và 010 đã chạy production (20/12). Preview không có CSDL nên chỉ kiểm được bằng SQL cục bộ + E2E giả lập. |
 | R08 Hiệu năng | Chờ Anti | |
 | R09 Báo lỗi học liệu | Chưa làm | Web chưa có nút báo lỗi theo task/card ID; cần Đốm chốt trường dữ liệu. |
 
@@ -231,6 +231,17 @@ Nơi Hiệp, Đốm, Claude và Antigravity cùng review web trực tiếp theo 
 5. Hiệp duyệt từng PR (P0 -> data/runtime -> UX), không tự merge main hoặc nâng cấp gói trả phí. AI optional có thể lỗi/quota nhưng web vẫn học được toàn bộ. Nếu thiếu data thì ghi rõ số lượng/ID để Đốm bổ sung, không bật AI fallback.
 
 ## Nhật ký thay đổi (Claude ghi sau mỗi lần làm)
+
+### 20/12/2026 — Claude: chạy 009 + 010 trên production, nạp 27 bài mẫu Lô 26–27, ôn ngữ pháp và lỗi đầu vào ở máy chủ (`review/web-staging`, chưa gộp main)
+- **Production (Hiệp duyệt "chạy migration 009… Làm hết đi"):** migration 009 `vle_progress_week` đã chạy; anon không gọi được, user chỉ gọi được `vle_progress_week`. Thử bằng tài khoản thật trong giao dịch rollback.
+- **27 bài mẫu Viết/Nói Lô 26–27** (private, `English-Learning-Private` nhánh `work/lot26-models` 3ce1e82, `work/lot27-models` d288e2c) đã nạp vào `vle_unit_support.model` trên production. 27 `prompt_sha256` khớp đề trên production, SHA256SUMS private khớp; không ghi đè hướng dẫn cũ. Tổng production: 63 bài mẫu. Không có nội dung bài mẫu trong repo này.
+- **Migration 010** `supabase/migrations/20261220000010_vle_srs_grammar_placement.sql` (đã chạy production):
+  - Ôn ngữ pháp: bảng khoá `vle_grammar_keys` (không cấp quyền client), 968 khoá sinh bằng `tools/gen_grammar_keys.py` từ `content/grammar` (mcq 384, type 336, error 240, order 8). Bài tự soát (viết lại, dịch, sắp xếp có thể có cách khác) không có khoá nên không tính đúng/sai. RPC `vle_srs_grammar_review(p_events)` chấm theo `exercise_id + version` bài học rồi đưa vào lịch SRS lô 23 (ledger chống gửi lại 2 lần).
+  - Lỗi bài đầu vào: trigger sau `vle_placement_results` đưa câu sai vào lịch `error` (`placement:<bài>#<câu>`, đúng version); nộp lại y hệt không nhân đôi; có bổ sung cho bài đã nộp (production lúc chạy: 0 bài). `vle_placement_due()` không trả đáp án; `vle_placement_review()` chỉ chấm câu đang có trong lịch của chính người học, trả đáp án + giải thích sau khi trả lời.
+  - Production: 968 khoá, md5 khớp bản cục bộ; quyền đúng (anon không gọi được gì, user không đọc bảng khoá/hàm nội bộ); thử bằng tài khoản thật trong giao dịch rollback.
+- **Giao diện:** trang Ôn tập có 2 dòng mới "Ngữ pháp đến hạn ôn" và "Lỗi bài đầu vào" (chỉ khi đăng nhập), nút Ôn ngay mở bài ngay trong trang. Bài ngữ pháp soạn sẵn tự gửi câu trả lời lên máy chủ (hàng đợi trên máy, gửi khi có mạng). Sửa thêm: mở thẳng `#review` trước đây ra danh sách trống.
+- **Kiểm:** SQL `supabase/tests/vle_srs_grammar_placement_test.sql` 32/32 PASS (Postgres 16 cục bộ); E2E 67/67 (thêm L27-SRS-SERVER); preview vẫn 0 request Supabase/AI ở 360/390/768/1280px.
+- **Chưa làm / cần review:** web chính (main) chưa có giao diện này cho tới khi Hiệp duyệt gộp PR #11 (máy chủ đã sẵn, web cũ không bị ảnh hưởng). Số tự soát W/S chưa lưu máy chủ. R09 chưa làm. Anti review UI 2 dòng ôn mới trên điện thoại.
 
 ### 20/12/2026 — Claude: tích hợp Lô 27 vào `review/web-staging` (chưa gộp main, CHƯA chạy SQL production)
 - **Học liệu/công cụ** từ `0ff32c3` (Anti duyệt `f964252`): vá 2 P2 TOEIC `toeic-p7-b1-training-26` lên version 2 (ngày tăng dần, tag detail); `content-src/vstep/progress/` (README, policy), `tools/vstep_progress.py`, `tools/test_vstep_progress.py`, validator addendum mới. build/validate 0 lỗi, test_content + test_vstep_progress PASS.
