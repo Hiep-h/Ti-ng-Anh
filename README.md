@@ -1,9 +1,44 @@
 # Tự học Tiếng Anh
 
-Web tự ôn VSTEP (mục tiêu B1–B2) rồi TOEIC 4 kỹ năng, dùng cho 2 người học cùng nhau. Có lộ trình theo ngày, bài Viết/Nói được AI chấm và chữa lỗi, kho đề chung theo nhóm và lưu lại mọi bài đã làm.
+Web tự ôn VSTEP (mục tiêu B1–B2) rồi TOEIC 4 kỹ năng, dùng cho 2 người học cùng nhau. Có lộ trình theo ngày, bài Viết/Nói trong Kho đề chỉ gửi AI chấm khi người học bấm yêu cầu, kho đề chung theo nhóm và lưu lại mọi bài đã làm.
 
 - Web chính: https://tu-hoc-tieng-anh.pages.dev
 - Bản dự phòng: https://hiep-h.github.io/Ti-ng-Anh
+
+## Review 21/12/2026 — Đốm, Claude và Anti
+
+**Trạng thái mở.** Đối chiếu web công khai ở chế độ khách với [main effc049](https://github.com/Hiep-h/Ti-ng-Anh/tree/effc0493a61931beeddd37e8ecd7730a71bbfbe5). Đây là danh sách việc cần làm. Chưa xác nhận bản triển khai trùng SHA, chưa đọc dữ liệu học viên, nhật ký tính phí hay cấu hình production. Các kết quả SQL và kiểm kê private bên dưới lấy từ biên bản bàn giao có sẵn. Không chạy thử trên dữ liệu thật.
+
+**Quyết định sử dụng** — Có thể tự ôn B1. Ưu tiên quyền riêng tư và kiểm soát phí trước khi mời thêm người. Sau đó thống nhất nút học và bảo toàn đề thi thử chưa gặp. Tạm hoãn tăng số lượng đề cho tới khi kiểm xong chất lượng. P0 cần kiểm trước khi mở rộng, P1 ảnh hưởng trực tiếp việc học, P2 cải tiến. Mã việc để đối chiếu khi bàn giao.
+
+### Claude — giao diện, đồng bộ và máy chủ
+
+- [ ] **C01 · P0 · Chia sẻ ngoài dự kiến.** `index.html` dòng 1221 và 2740–2748. Có nhóm và chưa đặt tuỳ chọn thì `autoShare!==false` bật chia sẻ. Nhãn chỉ nói về đề, nhưng đường nạp tài liệu cũng gọi `shareMat` ghi cả dữ liệu và tên hiển thị vào kho nhóm. Đặt mặc định riêng tư cho cả thiết lập cũ chưa thể hiện đồng ý rõ ràng. Tách đề và tài liệu, xem trước tên nhóm và nội dung, hiển thị thành công hoặc lỗi, có danh sách đã chia sẻ và thu hồi. Không tự xoá dữ liệu cũ. Đạt khi tài khoản B không thấy tài liệu của A trước khi A chủ động chia sẻ, sau thu hồi không còn đọc được bản trên máy chủ.
+- [ ] **C02 · P0 · Micro và việc gửi giọng nói.** Ở luồng Speaking cũ, `s-prep` hết giờ gọi click `s-mic` (2051–2072), bắt đầu ghi và nhận dạng nếu trình duyệt cho phép. Hết giờ chỉ báo sẵn sàng. Tách thao tác ghi trên máy, nhận dạng, lưu lên tài khoản và gửi chấm. Mặc định tắt nhận dạng trực tuyến. [MDN](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition) lưu ý một số trình duyệt gửi audio đến dịch vụ nhận dạng. Bấm Dừng, rời bài hoặc từ chối quyền phải kết thúc cả ghi và tự kết nối lại. Cho phép nhập chữ thay thế.
+- [ ] **C03 · P0 · Giữ chính sách AI theo yêu cầu.** Đã có `noAI` (1355–1368), `vleGrade` đòi thao tác bấm (4292–4295, 4376). Edge Function `supabase/functions/ai/index.ts` chỉ nhận `grade_ws`, xác thực, kiểm bài Viết/Nói đã nộp, có cache, khoá và quota. Không mở lại tạo đề, OCR, dịch hay chữa tự động. Trước khi gửi phải nêu rõ dữ liệu gửi Gemini, đặc biệt audio. Hạn mức mặc định trong mã là 20 lượt/người/ngày, chặn từ 5 bản đánh giá/bài, danh sách email chỉ giới hạn khi có cấu hình. Kiểm tra giá trị thực riêng tư. Đề xuất giới hạn cho hai người học, trần chung, công tắc tắt máy chủ, đếm cả lần thử lại và đổi model. Một lần bấm có thể phát sinh nhiều yêu cầu. Không ghi bài, audio, token hoặc bản phản hồi lỗi thô vào log. Khi AI tắt hoặc hết hạn mức vẫn nộp, lưu và tự soát được.
+- [ ] **C04 · P0 · Tách dữ liệu khách và tài khoản.** `loadState` (1147–1159) có thể lấy `vstep-state` của khách khi tài khoản chưa có bản cục bộ. Đây là nguy cơ trộn tiến độ trên máy chung, chưa có bằng chứng lộ dữ liệu. Chỉ nhập bản khách sau khi cho xem số mục và xác nhận, giữ bản sao trước khi gộp. Phân biệt hồ sơ học với tài khoản đăng nhập. Tách cả tuỳ chọn thời lượng `vle-daily-budget`. Xác minh đổi tài khoản, mất mạng rồi đồng bộ lại, hai thiết bị sửa cùng lúc. Không ghi đè lịch cũ bằng trạng thái rỗng.
+- [ ] **C05 · P1 · Một kế hoạch cho Trang chủ và Hôm nay.** Quan sát phiên khách mới báo 1/5, 0 bài đã làm, 0 thẻ đến hạn, nút Tiếp tục học. Hiển thị “Không có thẻ đến hạn” và loại mục trống khỏi mẫu số. Chỉ báo Tiếp tục khi có hoạt động thật. Nêu rõ chế độ khách và kế hoạch VSTEP cần đăng nhập. Ưu tiên bài dở, không tự thay bài lúc tải lại. Nút Xong thủ công chỉ xác nhận checklist, không tăng điểm hay thành thạo.
+- [ ] **C06 · P1 · Chọn bài đúng từng kỹ năng.** `vleDailyBuild` (4955–4972) dùng đầu vào Reading để chọn B1/B2 cho cả bốn kỹ năng, chưa có dữ liệu dùng 0,5, hết bài phù hợp thì lấy theo ID và bỏ một số điều kiện lọc. Tách mục tiêu thi khỏi mức luyện từng kỹ năng, giữ lọc họ đề, audio và đề dự trữ ở mọi nhánh. Khi chưa đo thì cho bài chẩn đoán. Nếu Đọc B2, Nghe B1, Nói chưa đo thì đề xuất đúng từng mức, giải thích lý do và cho đổi bài tương đương.
+- [ ] **C07 · P1 · Thời lượng thực.** Cùng hàm có thể thu nhãn bài Viết 25 phút xuống 4 phút mà không đổi nội dung. Ví dụ ngân sách 15 phút có lỗi và thẻ đến hạn có thể xếp 5 + 5 phút ôn, còn 5 phút vẫn xếp 4 phút luyện rồi thiếu 2 phút tổng kết. Gộp ngân sách ôn lỗi và từ, giới hạn tổng ôn theo chính sách 1/3, dành 2 phút cuối trước khi xếp bài. Nếu thiếu giờ thì dùng hoạt động ngắn thực sự hoặc dời bài. Kiểm đủ 15/30/45/60 phút và báo số mục còn nợ. Đầu vào ở web khách ghi khoảng 40 phút nhưng tổng các mục 12 + 12 + 10 + 20 + 2–3 là 56–57 phút. Tính từ cấu hình, cho lưu từng phần.
+- [ ] **C08 · P1 · Thi thử và tiến độ.** Dùng danh sách dự trữ của Đốm để loại đề thi thử khỏi gợi ý, luyện nhanh và ôn thông thường. Nếu đã gặp thì đánh dấu trước khi thi, tách khỏi kết quả làm mới. Thay lời hứa “Mỗi lần là một đề mới” ở Phòng học bằng trạng thái thực. Bảng tuần phân biệt chưa đủ mẫu, điểm 0, làm lại, tự soát và đã chấm. Khi chưa chấm Viết/Nói vẫn xem được tiến độ từng phần, không suy ra đỗ hoặc ép dùng AI.
+- [ ] **C09 · P1 · Cấu hình bảo vệ.** `_headers` chủ yếu cấu hình cache. Xác minh phản hồi thật cả web chính và dự phòng. Kiểm CSP, chống nhúng trang, giới hạn micro, chính sách referrer, nosniff và cache riêng cho dữ liệu cá nhân. Thử CSP ở chế độ báo cáo trước vì giao diện có script nội tuyến. Kiểm thời hạn giữ, cách xoá audio, quyền truy cập bản sao lưu và khả năng khôi phục bằng dữ liệu giả. Chưa kết luận thiếu header trên production.
+
+### Đốm — học liệu và kiểm tra tự động trong content-src, tools
+
+- [ ] **D01 · P1 · Kiểm kê độc lập.** Đường cơ sở từ biên bản release và cập nhật 26–27 là 60 bài Đọc, 140 đơn vị Nghe kèm audio, 60 Viết, 60 Nói, 950 câu Đọc/Nghe, 10 đề thi thử mỗi đề 23 đơn vị. Đối chiếu bản private theo ID, phiên bản và họ đề. Mỗi đề đủ Nghe 35 câu/3 phần, Đọc 40 câu/4 bài, Viết 2 nhiệm vụ, Nói 3 phần theo [định dạng VSTEP.3–5](https://vstep.vnu.edu.vn/files/uploads/2022/04/486TB_SV-va-HV-DHQG-thi_tu-01.5.22-30.4.23-1.pdf#page=6). Báo trùng nội dung kể cả khác ID, đề xuất giữ riêng ít nhất 2 bộ chưa gặp. Phân loại rõ đề mô phỏng và nguồn tham khảo. Không gắn nhãn đề thật 2023–2026 khi thiếu chứng cứ.
+- [ ] **D02 · P1 · Chất lượng đề.** Duyệt theo phần và độ khó. Mỗi câu Đọc/Nghe phải có một đáp án tốt nhất, dẫn chứng đúng đoạn hoặc mốc nghe và giải thích phương án nhiễu. Kiểm 140 file về khả năng phát, thời lượng, khoảng lặng, khớp bản ghi, chuyển Anti nghe độc lập. Ghi ID, phiên bản, lý do và trạng thái duyệt trong repo riêng. Không đưa khoá, transcript, đường dẫn ký tạm hoặc audio riêng vào README công khai.
+- [ ] **D03 · P1 · Tự soát Viết/Nói.** Bàn giao ghi 95 hướng dẫn và 63 bài mẫu riêng cho 120 nhiệm vụ. Đối chiếu ID và các nhánh chưa gộp trước khi viết thêm, không cộng 50 bài mẫu chung vào độ phủ. Ưu tiên B1 thiếu cả hai. Mỗi mục cần checklist bám đề, dàn ý, bài mẫu phù hợp mức, lỗi thường gặp và bài viết/nói lại. Tách tự nhận xét khỏi điểm thi. Xác nhận phiên bản rubric giữa dữ liệu và hàm chấm trước khi thay.
+- [ ] **D04 · P1 · Kiểm thử lịch ôn.** Lịch thẻ hiện hành 1/3/7/14/30 ngày, Quên/Khó/Nhớ/Dễ. Soạn ca Quên sau khi đã nhớ, ôn sớm, xem gợi ý, đúng hai lần cùng ngày, đúng độc lập ở hai ngày đến hạn, qua nửa đêm giờ Việt Nam, gửi lại sự kiện, lỡ học 7 ngày. So lịch máy và máy chủ. Theo bàn giao có 968/1.440 câu ngữ pháp có khoá, 472 câu còn lại cần phân loại tự soát, không tự gán sai. Đo tiến bộ bằng câu mới cùng dạng sau ôn.
+- [ ] **D05 · P2 · Kho nền và TOEIC.** Manifest main có 2.294 thẻ, trong đó 2.282 A1–B2 và 12 C1–C2, 48 bài ngữ pháp, 100 dictation, 100 shadowing, 50 bộ nhỏ TOEIC với 277 câu. Kiểm cấp độ, IPA, trùng nghĩa, nhãn VSTEP/TOEIC, báo theo Part. Không tính 50 bộ nhỏ là 50 đề đủ.
+
+### Anti — nghiệm thu độc lập trên staging
+
+- [ ] **A01 · P0 · Phí và đồng ý.** Dùng nhà cung cấp giả lập, đếm riêng yêu cầu từ trình duyệt tới hàm AI và từ hàm tới nhà cung cấp. Mở web, đăng nhập, đồng bộ, xếp lịch, làm đầu vào, ôn, nộp cả bốn kỹ năng, xem lịch sử và tải lại phải cho 0 ở cả hai bộ đếm khi chưa bấm chấm. Một lượt chấm mới thành công bình thường cho 1 và 1. Bấm lặp cùng nội dung đã có cache cho 0 yêu cầu mới tới nhà cung cấp. Ghi riêng số lần thử lại khi bận, hết hạn mức hoặc mất mạng. Xác minh không tự bật micro khi đếm ngược xong.
+- [ ] **A02 · P0 · Quyền riêng tư.** Kiểm bằng fixture khách, hai tài khoản, cùng nhóm, khác nhóm, rời nhóm trên staging. Chỉ chủ sở hữu đọc và sửa tiến độ, bài làm, nháp và audio riêng. Chỉ thành viên được xem mục chia sẻ rõ ràng. Kiểm liên kết nghe hết hạn, quyền sau thu hồi, đăng xuất và đăng nhập lại trên cùng máy. Kiểm RLS, quyền hàm và Storage theo [hướng dẫn Supabase](https://supabase.com/docs/guides/database/postgres/row-level-security). Ghi kết quả đã che thông tin riêng, không dán bản ghi mạng thô.
+- [ ] **A03 · P1 · Học thật.** Chạy C05–C08 và D04 bằng dữ liệu giả trên điện thoại và máy tính, thêm tình huống đổi thời lượng giữa bài, mất mạng và mở lại hôm sau. So số đã làm, lịch đến hạn và bài tiếp theo giữa hai máy. Xác nhận giữ được lộ trình cũ trước khi chuyển đổi.
+- [ ] **A04 · P1 · Duyệt đề.** Kiểm cả 10 cấu trúc, làm mù ít nhất 2 bộ đủ bốn kỹ năng, nghe mẫu đủ từng phần và mức, nghe lại toàn bộ clip bị đánh dấu. Báo số đã kiểm trên tổng số, không suy rộng từ mẫu. Chạy lại test_content, build và validate trên bản sạch. Ghi riêng lỗi nội dung và lỗi kỹ thuật.
+
+**Bàn giao** — Claude xử lý C01–C04 trước, Đốm làm song song D01–D04 trên nhánh học liệu, Anti chạy A01–A02 trước khi mở rộng và A03–A04 sau tích hợp. Dùng nhánh riêng, báo theo mã việc, SHA, môi trường, kết quả mong đợi/thực tế và bằng chứng đã ẩn dữ liệu. Chỉ đánh dấu xong sau khi kiểm lại. Không tự gộp main hoặc chạy migration production.
 
 ## Cách web chạy
 
@@ -13,19 +48,19 @@ Không có server riêng. Mọi thứ là trang tĩnh cộng dịch vụ miễn 
 | --- | --- | --- |
 | Giao diện | `index.html` (một file: HTML + CSS + JS) | Cloudflare Pages tự build lại khoảng 1 phút sau mỗi lần push lên `main` |
 | Tài khoản, dữ liệu | Supabase: Auth + bảng `docs`, `groups`, `group_members`, `shared` (bật RLS) | Đồng bộ tiến độ, bài làm, kho đề giữa các máy |
-| AI chấm bài | Supabase Edge Function `supabase/functions/ai/index.ts` gọi Gemini API | Key Gemini nằm trong secret của Supabase, không nằm trong HTML. Người dùng cũng có thể dán key Gemini của chính họ |
+| AI chấm bài | Supabase Edge Function `supabase/functions/ai/index.ts` gọi Gemini API | Key Gemini nằm trong secret của Supabase, không nằm trong HTML. Chỉ chấm Viết/Nói theo yêu cầu, có thể phát sinh phí |
 
 Trong `index.html` chỉ có Project URL và publishable key (`sb_publishable_…`) của Supabase. Quyền đọc/ghi do RLS quyết định.
 
 ## Chức năng chính
 
 - **Lộ trình theo ngày:** tự sang bài mới khi hôm trước đã làm ít nhất một bài; bài chưa xong được dời sang hôm sau; danh sách "Bài đã học" xem lại được.
-- **4 kỹ năng:** Đọc, Nghe (trắc nghiệm), Viết, Nói. Bài Nói ghi âm liên tục, AI nghe bản ghi và chấm phát âm, ngữ pháp, dùng từ, kèm bài mẫu.
+- **4 kỹ năng:** Đọc, Nghe (trắc nghiệm), Viết, Nói. Có thể luyện Nói và tự soát. Chấm AI trong Kho đề là tuỳ chọn.
 - **Lưu bài:** mọi lần làm (đề, bài làm, ghi âm, phần chữa) được lưu để xem lại. Bài đang làm dở có nháp, thoát ra vào lại vẫn đúng đề cũ.
 - **Tài liệu chuẩn:** tài liệu người dùng tải lên được dùng làm chuẩn cho đề và bài tập của cả web.
 - **Nhóm:** tạo/nhập mã nhóm để dùng chung kho đề.
 - **Cập nhật:** có bản mới thì hiện thanh thông báo, không tự tải lại giữa lúc đang làm bài.
-- **Ngân hàng đề** (Thêm → Ngân hàng đề): đề tự soạn qua duyệt draft → phản biện → thử nghiệm → xuất bản; chấm trắc nghiệm ở máy chủ, AI chấm Viết/Nói theo rubric, lịch sử, ôn lỗi lặp lại, tiến độ theo dạng câu. Chi tiết: [docs/VLE.md](docs/VLE.md).
+- **Ngân hàng đề** (Thêm → Ngân hàng đề): đề tự soạn qua duyệt draft → phản biện → thử nghiệm → xuất bản; chấm trắc nghiệm ở máy chủ, AI chấm Viết/Nói theo rubric khi người học yêu cầu, lịch sử, ôn lỗi lặp lại, tiến độ theo dạng câu. Chi tiết: [docs/VLE.md](docs/VLE.md).
 
 ## Thư mục
 
